@@ -40,6 +40,12 @@ jobs:
         run: |
           python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 5
           ls -la veille/app/audio veille/app/audio/* || true
+      - name: Flux podcast (RSS)
+        continue-on-error: true
+        run: |
+          owner="${GITHUB_REPOSITORY%%/*}"; repo="${GITHUB_REPOSITORY#*/}"
+          python veille/scripts/build_feed.py --app veille/app --base "https://${owner,,}.github.io/${repo}/" --config veille/config/topics.json
+          ls -la veille/app/feeds || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

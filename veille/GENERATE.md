@@ -67,6 +67,10 @@ Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres 
 
 Voix orale, phrases courtes, pas de listes, pas de tirets cadratins. Les nombres s'écrivent en toutes lettres quand ils sont courts ou ambigus. Les sigles que la voix lit mal sont corrigés dans `scripts/build_audio.py` (liste PRONOUNCE) : l'ajouter si besoin. Les "Et nous ?" ne disent rien de ce que fait le service.
 
+## Flux podcast (RSS)
+
+`veille/scripts/build_feed.py` (lancé par le workflow après l'audio) fabrique `feeds/<émission>.xml` et `feeds/matinale.xml` (toutes les émissions) avec, pour chaque épisode : titre daté, notes (chapitres, résumés, sources), mp3 en pièce jointe, durée, chapitres (ID3 dans le mp3 et fichier Podcasting 2.0 `audio/AAAA-MM-JJ/<émission>.chapters.json`), et pochette (`covers/<émission>.png`). Les titres et descriptions des émissions sont dans `topics.json` (clé `emissions`) : y ajouter toute nouvelle émission. Les flux sont publics (adresse non secrète). Pour s'abonner : Réglages de l'appli, ou ajouter l'adresse du flux dans Apple Podcasts, Overcast, Pocket Casts (CarPlay lit les abonnements d'Apple Podcasts).
+
 ## Audio
 
 `scripts/build_audio.py` fabrique `audio/AAAA-MM-JJ/<thème>.mp3` et `.json` (durée, chapitres avec temps de début). Voix : `fr-FR-RemyMultilingualNeural` (travail), `fr-FR-VivienneMultilingualNeural` (synth), débit +4 %, normalisation du volume. Les phrases déjà synthétisées sont réutilisées (cache). Les 5 derniers jours sont conservés. Un échec de synthèse n'arrête pas le déploiement.

@@ -62,6 +62,7 @@ function norm(n) {
 async function load() {
   try { S.dates = (await j("notes/index.json")).dates || []; } catch { S.dates = []; }
   try { S.audioIdx = await j("audio/index.json"); } catch { S.audioIdx = {}; }
+  try { S.feeds = await j("feeds/index.json"); } catch { S.feeds = []; }
   const take = S.dates.slice(0, 7);
   await Promise.all(take.map(async d => { try { S.notes[d] = norm(await j(`notes/${d}.json`)); } catch {} }));
   S.eps = [];
@@ -383,6 +384,7 @@ function openSettings() {
     <div class="lab">Vitesse de lecture</div><div class="opts">${RATES.map(r => `<button class="opt" data-rate="${r}" aria-pressed="${r === S.rate}">${String(r).replace(".", ",")}×</button>`).join("")}</div>
     <div class="lab">Minuteur de sommeil</div><div class="opts"><button class="opt" data-sleep="0" aria-pressed="${!S.sleepAt && !S.sleepEnd}">Non</button>${[15, 30, 45, 60].map(m => `<button class="opt" data-sleep="${m}">${m} min</button>`).join("")}<button class="opt" data-sleep="end" aria-pressed="${S.sleepEnd}">Fin du chapitre</button></div>
     <div class="lab">Téléchargement automatique (hors données mobiles)</div><div class="opts"><button class="opt" data-autodl="1" aria-pressed="${store.get("autodl", "1") === "1"}">Oui</button><button class="opt" data-autodl="0" aria-pressed="${store.get("autodl", "1") === "0"}">Non</button></div>
+    ${(S.feeds || []).length ? `<div class="lab">Écouter dans une autre appli (Podcasts, Overcast, CarPlay)</div><div class="feeds">${S.feeds.map(f => `<div class="feed"><span>${esc(f.title)}</span><a class="opt" href="podcast://${esc(f.url.replace(/^https?:\/\//, ""))}">Apple Podcasts</a><button class="opt" data-copy="${esc(f.url)}">Copier le lien</button></div>`).join("")}</div>` : ""}
     <div class="lab">Retours de lecture</div><p class="small" id="fbcount" style="margin-bottom:var(--s2)"></p><div class="opts"><button class="opt" data-act="sendfb">Envoyer mes retours</button></div>
     <div class="lab">Thème</div><div class="opts">${[["auto", "Auto"], ["light", "Clair"], ["dark", "Sombre"]].map(([v, l]) => `<button class="opt" data-theme="${v}" aria-pressed="${th === v}">${l}</button>`).join("")}</div></div>`;
   $("#set").classList.add("on"); refreshFb();
@@ -396,7 +398,7 @@ document.addEventListener("click", async e => {
   if (sn && S.cur && S.cur.audio) { const c = chapters(S.cur)[+sn.dataset.ch]; if (c) { const tt = c.start + parseFloat(sn.dataset.f) * (c.end - c.start); if (audio.paused) playEp(S.cur, tt); else audio.currentTime = tt; } return; }
   const fbb = e.target.closest("[data-fb]");
   if (fbb && S.cur) { const id = fbb.dataset.fbcar ? S._carChapId : fbb.dataset.fbch; if (id) { fbSet(S.cur, id, +fbb.dataset.fb); refreshFb(); } return; }
-  const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme],[data-autodl]"); if (!t) return;
+  const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme],[data-autodl],[data-copy]"); if (!t) return;
   const d = t.dataset;
   if (d.play) { e.stopPropagation(); return playEp(epByKey(d.play)); }
   if (d.open) { const ep = epByKey(d.open); if (ep.audio) { if (S.cur !== ep) setSrc(ep); openSheet(ep, "chap"); } else openSheet(ep, "notes"); return; }
@@ -404,6 +406,7 @@ document.addEventListener("click", async e => {
   if (d.tab) { S.tab = d.tab; renderSheet(); const sc = $("#scroll"), tb = $(".tabs"); sc.scrollTo({ top: Math.max(sc.scrollTop, tb.offsetTop - 8) }); return; }
   if (d.rate) { setRate(parseFloat(d.rate)); openSettings(); return; }
   if (d.sleep != null) { clearTimeout(S.sleepT); S.sleepAt = 0; S.sleepEnd = false; if (d.sleep === "end") S.sleepEnd = true; else if (+d.sleep) S.sleepAt = Date.now() + d.sleep * 60000; openSettings(); sheetTick(); toast(d.sleep === "0" ? "Minuteur désactivé" : "Minuteur réglé"); return; }
+  if (d.copy) { try { await navigator.clipboard.writeText(d.copy); toast("Lien copié : à coller dans ton appli de podcasts"); } catch { toast(d.copy); } return; }
   if (d.autodl) { store.set("autodl", d.autodl); openSettings(); if (d.autodl === "1") autoDownload(); return; }
   if (d.theme) { store.set("theme", d.theme); applyTheme(); openSettings(); return; }
   switch (d.act) {

@@ -9,6 +9,7 @@ Application : https://alexcartn.github.io/Matinale/
 - Un bouton pour lancer la matinée : les émissions s'enchaînent.
 - Lecteur complet : chapitres, saut de chapitre, retour de 15 secondes, avance de 30 secondes, vitesse, minuteur de sommeil, reprise de la lecture.
 - Transcript synchronisé avec la lecture (toucher une phrase pour y sauter), notes et onglet Sources : chaque chapitre a son résumé, ses liens et, quand il y en a, ce qu'il reste à vérifier.
+- Flux podcast (RSS) : un flux par émission et un flux global, avec chapitres et sources, à ajouter dans Apple Podcasts, Overcast ou Pocket Casts pour l'écouter aussi en voiture avec CarPlay.
 - Retours : pouces "Plus de ça" et "Moins" par chapitre, envoyés en un geste au dépôt pour orienter le choix des sujets.
 - Mode voiture : très gros boutons, écran maintenu allumé.
 - Hors ligne : les épisodes téléchargés se lisent sans réseau.
@@ -40,6 +41,8 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 | `veille/config/topics.json` | thèmes, requêtes de recherche, flux, acteurs |
 | `veille/scripts/harvest.py` | collecte et extraction du texte complet |
 | `veille/scripts/build_audio.py` | fabrication des épisodes audio |
+| `veille/scripts/build_feed.py` | fabrication des flux podcast RSS |
+| `veille/app/covers/` | pochettes des émissions (PNG 1600 px) |
 | `veille/scripts/vu.py` | contrôle de la note et mémoire du déjà traité (pas de répétition) |
 | `veille/data/vu.json` | adresses et titres déjà traités |
 | `veille/GENERATE.md` | procédure de rédaction de la note |

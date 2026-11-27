@@ -221,3 +221,11 @@ svg{display:block}
 /* ---------- Émissions à deux voix ---------- */
 .trans p.tl{display:block}
 .spk{display:block;font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase;color:var(--accent-ink);margin:var(--s3) 0 2px;font-weight:700}
+
+/* ---------- Abonnement podcast ---------- */
+.feeds{display:flex;flex-direction:column;gap:var(--s3);margin-bottom:var(--s5)}
+.feed{display:grid;grid-template-columns:1fr auto auto;gap:var(--s2);align-items:center}
+.feed span{font-weight:600;font-size:var(--t-s)}
+.feed .opt{height:40px;min-width:0;padding:0 var(--s3);display:inline-flex;align-items:center;font-size:var(--t-s);text-decoration:none;color:var(--ink)}
+.feed{grid-template-columns:1fr 1fr}
+.feed span{grid-column:1/-1}

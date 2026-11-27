@@ -115,6 +115,32 @@ def sting(path):
     return path
 
 
+def _esc(t):
+    return re.sub(r"([=;#\\\n])", r"\\\1", str(t))
+
+
+def tag_mp3(final, topic, chapters, date, work):
+    """Écrit titre, auteur et chapitres (ID3 CHAP) dans le mp3 : les applis de podcasts les affichent."""
+    total = duration(final)
+    lines = [";FFMETADATA1", f"title={_esc(topic.get('title', ''))} {date}", "artist=Matinale", f"album={_esc(topic.get('title', 'Matinale'))}", f"date={date[:4]}"]
+    for i, c in enumerate(chapters):
+        start = 0 if i == 0 else int(c["start"] * 1000)
+        end = int(total * 1000) if i == len(chapters) - 1 else int(chapters[i + 1]["start"] * 1000)
+        lines += ["[CHAPTER]", "TIMEBASE=1/1000", f"START={start}", f"END={max(end, start + 1)}", f"title={_esc(c['title'])}"]
+    meta = work / f"{topic['id']}-meta.txt"; meta.write_text("\n".join(lines) + "\n")
+    tmp = final.with_suffix(".tagged.mp3")
+    run(["ffmpeg", "-y", "-i", str(final), "-i", str(meta), "-map", "0:a", "-map_metadata", "1", "-map_chapters", "1", "-c", "copy", "-id3v2_version", "3", "-write_id3v1", "0", str(tmp)])
+    tmp.replace(final)
+    # chapitres au format Podcasting 2.0 (lus par Pocket Casts, Podcast Addict, Fountain...)
+    pc = {"version": "1.2.0", "title": topic.get("title", ""), "chapters": []}
+    for i, c in enumerate(chapters):
+        ch = {"startTime": 0 if i == 0 else round(c["start"], 1), "title": c["title"]}
+        src = next((x.get("sources") for x in topic.get("chapters", []) if x.get("id") == c["id"] and x.get("sources")), None)
+        if src: ch["url"] = src[0]["url"]
+        pc["chapters"].append(ch)
+    (final.parent / f"{topic['id']}.chapters.json").write_text(json.dumps(pc, ensure_ascii=False, indent=1))
+
+
 def concat(files, dest, work):
     lst = work / (dest.stem + ".txt")
     lst.write_text("".join(f"file '{Path(f).resolve()}'\n" for f in files))
@@ -168,6 +194,7 @@ async def build_episode(note, topic, out_dir, cache, work):
     concat(files[:-1], raw, work)
     final = out_dir / f"{topic['id']}.mp3"
     run(["ffmpeg", "-y", "-i", str(raw), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", *FMT, str(final)])
+    tag_mp3(final, topic, chapters, note.get("date", ""), work)
     meta = {"file": f"{topic['id']}.mp3", "voice": voice, "duration": round(duration(final), 1), "chapters": chapters,
             "bytes": final.stat().st_size}
     (out_dir / f"{topic['id']}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
