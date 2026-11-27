@@ -1,127 +1,70 @@
-# NewsGator
+# Ma matinée
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, synthé modulaire et musique électronique), rédige deux émissions avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
 
-Self-hosted, multi-user news aggregator that clusters every article about the same
-real-world event into one living **Story** — neutral summary, honest clickbait-free
-title, and a link back to the original publishers — using an external
-OpenAI-compatible LLM.
+Application : https://alexcartn.github.io/NewsGator/
 
-The server comes with a web app (desktop + touch-first mobile deck, installable PWA).
-Official native iOS/macOS apps are also available, either as clients of this server or
-as standalone apps, but they are optional: the web app is fully usable on its own.
+## Ce que fait l'application
 
-🌐 **[Project page](https://www.newsgator.app/)** — why it exists, the
-philosophy behind it, and how it feels to use.
+- Un bouton pour lancer la matinée : les émissions s'enchaînent.
+- Lecteur complet : chapitres, saut de chapitre, retour de 15 secondes, avance de 30 secondes, vitesse, minuteur de sommeil, reprise de la lecture.
+- Notes et sources : chaque chapitre a son résumé, ses liens et, quand il y en a, ce qu'il reste à vérifier.
+- Mode voiture : très gros boutons, écran maintenu allumé.
+- Hors ligne : les épisodes téléchargés se lisent sans réseau.
+- Commandes sur l'écran verrouillé et dans la voiture, grâce à un vrai fichier audio.
+- Thème clair et sombre selon le système.
 
-## Features
+## Comment ça marche
 
-- **Stories, not article lists** — articles are ingested, full-text fetched
-  (trafilatura + readability fallback), summarized in your language, embedded, and
-  clustered into Stories with a merged summary and a factual title that version as
-  new facts arrive.
-- **Three ingestion channels** — RSS feeds, IMAP newsletters (below), and
-  third-party reader accounts through the Google Reader API (FreshRSS, Miniflux,
-  Inoreader, The Old Reader, BazQux) with bidirectional read-state sync.
-- **Newsletters are feeds too** — point a per-user IMAP account + folder at your
-  newsletter mailbox (Settings) and every sender becomes a feed: article links are
-  extracted from each message (code-first parsing, then two LLM passes — one
-  deletes the intro/socials/sponsor chrome from the full email using placeholder
-  link tokens, one recovers the human-written intro text per surviving link),
-  then processed like any RSS entry. New stories show
-  the newsletter's own intro instead of the machine summary, and the article's
-  publication date comes from the linked page's explicit metadata
-  (og/JSON-LD) when it exists — otherwise the email's date (never guessed from
-  URLs or copyright lines).
-- **Your LLM, your data** — works with any OpenAI-compatible server (oMLX, Ollama,
-  llama.cpp, LM Studio…). Nothing is hardcoded to a provider; articles never leave
-  infrastructure you chose.
-- **Multi-user with per-user read state** — read stories that receive new facts come
-  back as "updated", never as unread noise. Filter the story list by feed, and see
-  per-feed story/unread counts on the Feeds page. **Story views** (presets): choose
-  and order the buttons above the story list, add custom views (feeds, categories,
-  source kinds, keyword, max age), each with its own icon, sort key and direction.
-  Defaults: Unread lists oldest first and Updated lists most sources first.
-- **Ask your archive** — a built-in chatbot answers questions across everything
-  you've loaded (RAG): your question is embedded and matched against story
-  centroids, the top story summaries ground the answer, and cited stories are
-  rendered as clickable cards. History is stored per user, so it follows you
-  across devices.
-- **Full visibility** — live activity stream (SSE) for every pipeline stage, a live
-  LLM interaction trace (see each prompt and its reply as it happens), and LLM
-  token-usage metrics per day/stage/model/feed with a price playground.
-- **Quality-of-life** — PWA (installable, works on iOS), dark mode, mobile swipe
-  deck, OPML import/export, YouTube channels as feeds and video articles (YouTube, embedded or direct video pages are flagged and playable; transcripts summarised; Takeout `subscriptions.csv` import), categories, favicons (feed icons included — with homepage `<link rel=icon>`
-  and parent-domain fallback for newsletter sender domains), story sharing with
-  on-demand translation, your Stories re-exposed as an RSS feed
-  (`GET /api/feed.xml`), optional Readeck integration.
-- **Simple to run** — one Docker container, SQLite by default (sqlite-vec for
-  vectors), optional external Qdrant.
+```
+tâche planifiée (chaque matin)
+  1. veille/scripts/harvest.py   collecte flux RSS, Bing News, Google News, arXiv, texte complet
+  2. brevets (EPO)               recherche et lecture des abrégés et revendications
+  3. rédaction                   veille/app/notes/AAAA-MM-JJ.json
+  4. commit sur main             uniquement dans veille/app/notes/
 
-| Mac — Stories | iPhone — Stories | Mac — Story detail |
-| --- | --- | --- |
-| ![Mac stories view](docs/assets/shots/app-mac-stories.jpg) | ![iPhone stories view](docs/assets/shots/app-iphone-stories.jpg) | ![Mac story detail](docs/assets/shots/app-mac-story-detail.jpg) |
+GitHub Actions (à chaque push dans veille/)
+  5. veille/scripts/build_audio.py   voix neurales + ffmpeg : un mp3 par émission, avec chapitres
+  6. GitHub Pages                    déploie veille/app/
+```
 
-| Mac — Activity | Web app — LLM usage |
+La procédure détaillée, le schéma des notes et les règles éditoriales sont dans [veille/GENERATE.md](veille/GENERATE.md). Les thèmes, requêtes, acteurs et flux sont dans [veille/config/topics.json](veille/config/topics.json).
+
+## Structure
+
+| Chemin | Rôle |
 | --- | --- |
-| ![Mac activity view](docs/assets/shots/app-mac-activity.jpg) | ![Web app LLM usage](docs/assets/shots/app-web-usage.jpg) |
+| `veille/app/` | l'application (HTML, CSS, JS, service worker, icônes) |
+| `veille/app/notes/` | une note JSON par jour, et `index.json` |
+| `veille/config/topics.json` | thèmes, requêtes de recherche, flux, acteurs |
+| `veille/scripts/harvest.py` | collecte et extraction du texte complet |
+| `veille/scripts/build_audio.py` | fabrication des épisodes audio |
+| `veille/GENERATE.md` | procédure de rédaction de la note |
+| `.github/workflows/veille-pages.yml` | fabrication de l'audio et déploiement |
+| `.impeccable.md` | contexte de conception de l'interface |
 
-See [SPEC.md](SPEC.md) for the normative spec.
-
-## Apple apps (optional)
-
-Official native iOS/macOS apps exist for NewsGator. They can connect to this server,
-but they are not required: everything the server offers is available in the web app.
-In the web app, source articles open on the publisher's site in a new browser tab,
-because most publishers block embedding via `X-Frame-Options` / CSP `frame-ancestors`.
-
-## Docker (production)
-
-Using the official multi-arch image (`linux/amd64` and `linux/arm64`):
+## Essayer en local
 
 ```bash
-cd docker
-cp .env.example .env   # set SECRET_KEY + LLM_BASE_URL for your LLM server
-docker compose up
+python3 -m http.server 8777 --directory veille/app   # ouvrir http://localhost:8777
 ```
 
-Or build from source: in `docker/docker-compose.yml`, comment out `image:` and
-uncomment the `build:` section, then run `docker compose up --build`.
-
-Then open http://localhost:3000 — first run asks you to create the admin account.
-The LLM is an external OpenAI-compatible server (oMLX, Ollama, llama.cpp, LM Studio…);
-point `LLM_BASE_URL` at it. Qdrant is optional and external (`VECTOR_BACKEND=qdrant`
-+ `QDRANT_URL`) — never spun up by this project.
-
-## Development quickstart
+Pour fabriquer l'audio en local : `pip install edge-tts`, installer ffmpeg, puis
 
 ```bash
-# Backend (http://localhost:8000, OpenAPI docs at /docs)
-cd backend
-pip install -e '.[dev]'
-uvicorn app.main:app --reload
-
-# Frontend (http://localhost:5173, proxies /api to :8000)
-cd frontend
-npm install
-npm run dev
+python3 veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 3
 ```
 
-First run: open the GUI → you'll be redirected to create the admin account, then add
-feeds on the Feeds page.
+La synthèse se fait phrase par phrase (le service refuse souvent les requêtes en parallèle) : prévoir quelques minutes par émission.
 
-## Tests & checks
+## Limites connues
 
-```bash
-cd backend && pytest && ruff check src tests && mypy src
-cd frontend && npm run check && npm run build && npm test
-```
+- Le dépôt et l'application sont publics. Rien d'interne n'est écrit dans les notes ni dans le dépôt, et les requêtes de recherche restent génériques.
+- Plusieurs sites de presse spécialisée bloquent la lecture automatique. Leurs flux RSS donnent parfois le texte complet (Equipment World, OEM Off-Highway, ForConstructionPros, International Mining), parfois seulement un extrait. Quand seul le titre est lisible, la note le dit.
+- Brevets : EPO uniquement, avec 5 recherches par minute. Les brevets américains exigent une clé USPTO qui n'est pas configurée.
+- La voix est une voix neurale en ligne, plus naturelle que celle du téléphone mais reconnaissable comme une voix de synthèse.
+- L'interface a été testée sur un écran de téléphone émulé, pas encore en voiture ni avec CarPlay.
 
-## Contributing & security
+## Licence
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the development workflow and ground rules,
-and [SECURITY.md](SECURITY.md) for how to report a vulnerability.
-
-## License
-
-[MIT](LICENSE)
+MIT, voir [LICENSE](LICENSE). Le dépôt est issu d'un fork d'un agrégateur d'actualités dont il ne reste plus de code.

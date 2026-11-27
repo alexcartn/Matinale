@@ -1,1 +1,0 @@
-"""NewsGator backend application package."""

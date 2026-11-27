@@ -1,26 +1,9 @@
 __pycache__/
 *.pyc
 .venv/
-*.db
-*.db-shm
-*.db-wal
-node_modules/
-.svelte-kit/
-build/
 .env
-**/.env
-!.env.example
-!**/.env.example
-.vscode/
-backend/newsgator.db-journal
-backend/demo_assets/
-backend/uv.lock
-deploy*.sh
 .DS_Store
 
-backup-weblocal.sh
-showlogs-weblocal.sh
-
-# veille : audio fabriqué au déploiement, jamais commité
+# audio fabriqué au déploiement, jamais commité
 veille/app/audio/
 veille/.audio-cache/
