@@ -277,6 +277,18 @@ async function download(ep, silent) {
   } catch { toast("Téléchargement impossible, réessaie avec du réseau"); }
 }
 
+// Téléchargement automatique de la matinée à l'ouverture, hors données mobiles : prête même sans réseau en voiture.
+async function autoDownload() {
+  try {
+    if (store.get("autodl", "1") !== "1" || !navigator.onLine) return;
+    const c = navigator.connection; if (c && (c.type === "cellular" || c.saveData)) return;
+    const q = todayEps().filter(e => e.audio && !isDl(e)); if (!q.length) return;
+    for (const e of q) await download(e, true);
+    if (!S.sheet && !S.car) home();
+    toast("Matinée téléchargée pour la route");
+  } catch {}
+}
+
 /* ---------- Média système (écran verrouillé, voiture) ---------- */
 function mediaMeta(ep) {
   if (!("mediaSession" in navigator)) return;
@@ -301,6 +313,7 @@ function openSettings() {
   $("#set").innerHTML = `<div class="veil" data-act="setclose"></div><div class="pane" role="dialog" aria-label="Réglages"><h2>Réglages</h2>
     <div class="lab">Vitesse de lecture</div><div class="opts">${RATES.map(r => `<button class="opt" data-rate="${r}" aria-pressed="${r === S.rate}">${String(r).replace(".", ",")}×</button>`).join("")}</div>
     <div class="lab">Minuteur de sommeil</div><div class="opts"><button class="opt" data-sleep="0" aria-pressed="${!S.sleepAt && !S.sleepEnd}">Non</button>${[15, 30, 45, 60].map(m => `<button class="opt" data-sleep="${m}">${m} min</button>`).join("")}<button class="opt" data-sleep="end" aria-pressed="${S.sleepEnd}">Fin du chapitre</button></div>
+    <div class="lab">Téléchargement automatique (hors données mobiles)</div><div class="opts"><button class="opt" data-autodl="1" aria-pressed="${store.get("autodl", "1") === "1"}">Oui</button><button class="opt" data-autodl="0" aria-pressed="${store.get("autodl", "1") === "0"}">Non</button></div>
     <div class="lab">Thème</div><div class="opts">${[["auto", "Auto"], ["light", "Clair"], ["dark", "Sombre"]].map(([v, l]) => `<button class="opt" data-theme="${v}" aria-pressed="${th === v}">${l}</button>`).join("")}</div></div>`;
   $("#set").classList.add("on");
 }
@@ -309,7 +322,7 @@ function toast(msg) { const t = $("#toast"); if (!t) return; t.textContent = msg
 
 /* ---------- Événements ---------- */
 document.addEventListener("click", async e => {
-  const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme]"); if (!t) return;
+  const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme],[data-autodl]"); if (!t) return;
   const d = t.dataset;
   if (d.play) { e.stopPropagation(); return playEp(epByKey(d.play)); }
   if (d.open) { const ep = epByKey(d.open); if (ep.audio) { if (S.cur !== ep) setSrc(ep); openSheet(ep, "chap"); } else openSheet(ep, "notes"); return; }
@@ -317,6 +330,7 @@ document.addEventListener("click", async e => {
   if (d.tab) { S.tab = d.tab; renderSheet(); const sc = $("#scroll"), tb = $(".tabs"); sc.scrollTo({ top: Math.max(sc.scrollTop, tb.offsetTop - 8) }); return; }
   if (d.rate) { setRate(parseFloat(d.rate)); openSettings(); return; }
   if (d.sleep != null) { clearTimeout(S.sleepT); S.sleepAt = 0; S.sleepEnd = false; if (d.sleep === "end") S.sleepEnd = true; else if (+d.sleep) S.sleepAt = Date.now() + d.sleep * 60000; openSettings(); sheetTick(); toast(d.sleep === "0" ? "Minuteur désactivé" : "Minuteur réglé"); return; }
+  if (d.autodl) { store.set("autodl", d.autodl); openSettings(); if (d.autodl === "1") autoDownload(); return; }
   if (d.theme) { store.set("theme", d.theme); applyTheme(); openSettings(); return; }
   switch (d.act) {
     case "morning": { const q = todayEps().filter(x => x.audio); const first = q.find(x => posOf(x) < x.dur - 5) || q[0]; playEp(first); break; }
@@ -349,6 +363,7 @@ window.addEventListener("pagehide", () => savePos(true));
   applyTheme();
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
   await load(); home();
+  autoDownload();
   const last = store.get("last"); // reprise : rouvrir le mini lecteur sur le dernier épisode
   const ep = last && epByKey(last); if (ep && ep.audio && posOf(ep) > 5) { setSrc(ep); miniUpdate(); }
   audio.addEventListener("play", () => store.set("last", S.cur.key));
