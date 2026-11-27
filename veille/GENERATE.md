@@ -1,33 +1,45 @@
 # Génération de la veille du matin
 
-Sortie unique : une note quotidienne `app/notes/AAAA-MM-JJ.json`, lue dans la PWA et lisible à voix haute comme un podcast du matin (champ `script`). Les axes et sources sont dans `config/topics.json`. Chaque axe est un thème que la PWA affiche en onglet ; le choix des thèmes affichés viendra plus tard.
+Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déploiement, le workflow transforme chaque thème en épisode audio (voix neurale, chapitres) et publie l'appli. Les thèmes de la note sont des "émissions" : `travail` (axes industriels) et `synth` (synthé modulaire et musique électronique).
 
 ## Règles
 
-1. Le dépôt et la PWA sont publics : aucune information interne, aucun nom de projet ou de collègue, ni dans les requêtes ni dans la note. Les "Et nous ?" restent génériques (axes de valeur sécurité, productivité, confort ; sujets publics du service) et ne révèlent aucun état d'avancement interne.
-2. Fenêtre : 48 h. Une info plus ancienne n'est acceptée que si elle est importante et jamais remontée : marquer "rattrapage".
-3. Au moins une recherche par axe, en anglais, français, et allemand ou japonais si utile. Priorité aux sources primaires (newsrooms OEM et fournisseurs, normes, EPO), pas d'agrégateurs ni de communiqués recyclés.
-4. Ne rien répéter : lire les 4 dernières notes avant d'écrire. Une évolution notable est marquée "suite".
-5. Noter chaque info : Pertinence x Impact x Urgence (1 à 5). Le meilleur score ouvre le podcast. TRL estimé quand pertinent. Distinguer fait vérifié, annonce, rumeur.
-6. Jamais de lien, chiffre, date ou citation inventés. Tout reformulé.
-7. Journée pauvre : raccourcir plutôt que remplir. Dire les axes où la recherche n'a rien donné.
+1. Le dépôt et l'appli sont publics : aucune information interne, aucun nom de projet ou de collègue, ni dans les requêtes ni dans la note. Les "Et nous ?" restent génériques et ne révèlent aucun état d'avancement interne.
+2. Fenêtre : 48 h en régime normal, 7 jours pour un premier remplissage. Une info plus ancienne n'est acceptée que si elle est importante et jamais remontée : "rattrapage" dans le kicker.
+3. Ne jamais citer ce qui n'a pas été lu. Un site bloqué (403, vérification anti-robot) donne un titre seulement : l'écrire dans le script ("je n'ai que le titre") et dans `flag`.
+4. Ne rien répéter : lire les 4 dernières notes avant d'écrire. Évolution notable : "suite".
+5. Chaque info : Pertinence x Impact x Urgence (1 à 5), TRL si pertinent, fait vérifié / annonce / rumeur. Le meilleur score ouvre l'émission.
+6. Jamais de lien, chiffre, date ou citation inventés. Chaque lien de `sources` vient d'un fichier de collecte ou d'un numéro de brevet réel. Tout est reformulé.
+7. Dire ce qui n'a rien donné (axes vides, sources bloquées) dans l'outro.
 
-## Flux RSS (thèmes avec une liste `rss`)
+## Étapes
 
-La recherche web générique ne trie pas par date. Pour ces thèmes : télécharger chaque flux, ne garder que les articles de moins de 48 h (`pubDate`), écarter les promos et soldes, noter les restants. Les extraits RSS ne suffisent pas pour affirmer un détail : ouvrir l'article avant de citer un prix ou une date de sortie, et signaler quand deux sources divergent. Thème `synth` : ton passionné, chaque info finit par "À écouter" ou "À surveiller" au lieu de "Et nous ?".
+1. Installer : `pip install trafilatura googlenewsdecoder edge-tts`.
+2. Collecter : `python3 veille/scripts/harvest.py --days 2 --out /tmp/harvest` (7 pour un remplissage). Le script lit `config/topics.json`, interroge flux RSS directs, Bing News, Google News et arXiv, filtre par vocabulaire du métier, retire les promos pour le thème synth, et extrait le texte complet quand le site l'autorise. Il liste les sites bloqués.
+3. Compléter : les articles prometteurs sans texte (liens Google News, sites bloqués) se lisent avec `googlenewsdecoder` puis `curl` + `trafilatura` ; sinon le titre seul.
+4. Brevets (thème travail) : outil `search_patents`, provider `epo_ops`, CQL, requêtes de `topics.json` avec `{debut}` et `{fin}` au format AAAAMMJJ. Limite EPO : 5 recherches par minute, espacer les appels (les outils de lecture, `get_abstract`, `get_claims`, `get_bibliography`, ne sont pas limités). Lire abstract et revendications des 3 à 5 plus pertinents, vérifier le déposant avec `get_bibliography`. La base européenne se remplit avec du retard : élargir à 14 jours si la fenêtre courte est vide. Les dépôts américains exigent une clé USPTO : le dire.
+5. Rédiger la note, puis valider le JSON avec un parseur.
+6. Publier : commit et push direct sur `main`, uniquement dans `veille/app/notes/`. Le workflow fabrique l'audio et déploie.
 
-## Brevets
+## Profondeur attendue
 
-Outil `search_patents` (provider `epo_ops`, CQL), requêtes de `topics.json` avec `{debut}` et `{fin}` au format AAAAMMJJ, puis `get_abstract` sur les nouveautés. Les dépôts US exigent une clé USPTO, non configurée : le dire plutôt que de les ignorer en silence. Pas d'avis juridique.
+Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres lus, les citations reformulées, ce qui est confirmé, ce qui ne l'est pas, puis "Et nous ?" (travail) ou "À écouter" / "À surveiller" (synth). Viser 350 à 500 mots parlés par chapitre important, 8 à 12 chapitres par émission, soit 25 à 45 minutes. Ne jamais remplir avec de l'info faible : raccourcir plutôt.
 
-## Schéma de la note
+## Schéma de la note (v2)
 
-Voir `app/notes/2026-11-27.json` : `date`, `topics[]` avec `id`, `title`, `summary`, `sections[].items[]` (`kind` news ou patent, `title`, `summary`, `url`, `source`, `date`) et `script`. Ajouter la date en tête de `app/notes/index.json`.
+```
+{ "version": 2, "date": "AAAA-MM-JJ",
+  "topics": [ { "id": "travail", "show": "travail", "title": "Travail", "tagline": "phrase d'accroche",
+      "intro": "texte parlé", "outro": "texte parlé",
+      "chapters": [ { "id": "cat", "title": "court", "kicker": "Axe · statut", "summary": "affiché",
+         "script": "texte parlé", "flag": "ce qui est à vérifier, sinon vide",
+         "sources": [ { "label": "Média", "url": "https://..." } ] } ] } ] }
+```
 
-## Format du script (podcast)
+## Texte parlé
 
-Voix orale, phrases courtes, pas de liste à puces, chiffres et sigles écrits pour être prononcés. Ouverture : date et fil conducteur. Un bloc par thème avec de l'info, chaque info finissant par son "Et nous ?". Cible 45 minutes (environ 6 500 mots) quand le volume le justifie, sinon plus court. Le script du premier thème doit contenir tout l'épisode : la PWA lit le script du thème affiché, donc le champ `script` de l'onglet "Podcast du matin" porte l'épisode complet.
+Voix orale, phrases courtes, pas de listes, pas de tirets cadratins. Les nombres s'écrivent en toutes lettres quand ils sont courts ou ambigus. Les sigles que la voix lit mal sont corrigés dans `scripts/build_audio.py` (liste PRONOUNCE) : l'ajouter si besoin. Les "Et nous ?" ne disent rien de ce que fait le service.
 
-## Publication
+## Audio
 
-Commit direct sur `main`, uniquement dans `veille/app/notes/`. Le workflow Pages déploie `veille/app/` à chaque push sur ce dossier.
+`scripts/build_audio.py` fabrique `audio/AAAA-MM-JJ/<thème>.mp3` et `.json` (durée, chapitres avec temps de début). Voix : `fr-FR-RemyMultilingualNeural` (travail), `fr-FR-VivienneMultilingualNeural` (synth), débit +4 %, normalisation du volume. Les phrases déjà synthétisées sont réutilisées (cache). Les 5 derniers jours sont conservés. Un échec de synthèse n'arrête pas le déploiement.

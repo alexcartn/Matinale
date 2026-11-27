@@ -1,153 +1,434 @@
 {
-  "date": "2026-11-27",
-  "topics": [
+ "version": 2,
+ "date": "2026-11-27",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Travail",
+   "tagline": "Cat généralise l'anticollision, Kobelco rachète Case, la Chine s'exporte et bauma CHINA fait du robot.",
+   "intro": "Bonjour. On est vendredi vingt-sept novembre, et voici ta veille travail. Elle est plus fournie que les précédentes : j'ai lu une trentaine d'articles en entier, des communiqués, et passé les brevets européens au crible. Au programme : Caterpillar qui rend l'anticollision de série, Volvo et Trimble qui mettent le guidage dans l'écran de la pelle, le rachat de la branche construction de CNH par Kobelco, Hitachi qui change de nom, la Chine qui exporte de plus en plus, bauma CHINA et ses robots, un peu d'hydraulique, d'électrique et de logiciel, puis les brevets et l'échéance du règlement machines. Je te dis à chaque fois ce qui est confirmé et ce qui ne l'est pas.",
+   "chapters": [
     {
-      "id": "travail",
-      "title": "Travail",
-      "summary": "Test du 27 novembre. Sept axes sur douze couverts, presse limitée à trois flux, brevets EPO. Les points à vérifier sont indiqués dans chaque info.",
-      "sections": [
-        {
-          "heading": "Signaux de la semaine",
-          "items": [
-            {
-              "kind": "news",
-              "title": "Caterpillar veut la détection de personnes et le freinage d'urgence de série en 2027",
-              "date": "2026-11-24",
-              "source": "Equipment World",
-              "url": "https://www.equipmentworld.com/workforce/safety/article/16542185/cat-makes-collision-safety-tech-standard-on-new-machines-in-2027",
-              "summary": "Annonce : l'anticollision devient standard sur la plupart des machines neuves en 2027, avec détection de personnes et d'objets et freinage d'urgence automatique selon l'extrait. À vérifier : source primaire non retrouvée. Et nous ? La sécurité passe d'option à attente de base."
-            },
-            {
-              "kind": "news",
-              "title": "Règlement Machines : application le 20 janvier 2027, dans 54 jours",
-              "date": "2027-01-20",
-              "source": "EU-OSHA",
-              "url": "https://osha.europa.eu/fr/legislation/directive/regulation-20231230eu-machinery",
-              "summary": "Fait vérifié. Les machines mises sur le marché avant cette date restent sous la directive de 2006. Et nous ? À surveiller : l'état des normes harmonisées pour les engins de chantier, non trouvé."
-            },
-            {
-              "kind": "news",
-              "title": "Volvo CE et Trimble : le guidage Earthworks dans l'écran Co-Pilot des pelles série F",
-              "date": "2026-11-24",
-              "source": "iVT",
-              "url": "https://www.ivtinternational.com/news/construction/volvo-ce-and-trimble-integrate-grade-control.html",
-              "summary": "Annonce du 19 novembre, relayée le 24. Interface unique pour l'équipe. Et nous ? Le guidage intégré à l'écran constructeur devient la norme chez Volvo."
-            },
-            {
-              "kind": "news",
-              "title": "Jungheinrich et Vector : une plateforme électronique pour chariots définis par logiciel",
-              "date": "2026-11-24",
-              "source": "iVT",
-              "url": "https://www.ivtinternational.com/news/materials-handling/jungheinrich-and-vector-develop-electronics-platform.html",
-              "summary": "Annonce, hors chantier mais même logique d'architecture SDV. Et nous ? À surveiller côté architecture logicielle."
-            },
-            {
-              "kind": "news",
-              "title": "Doosan Bobcat : démonstration de conduite autonome avec Maum.AI",
-              "date": "2026-11-24",
-              "source": "iVT",
-              "url": "https://www.ivtinternational.com/news/agriculture/doosan-bobcat-trials-autonomous-manure-handling.html",
-              "summary": "Annonce. À vérifier : le titre parle de fumier, l'extrait d'engins de construction. Et nous ? Un concurrent direct montre un démonstrateur d'autonomie."
-            }
-          ]
-        },
-        {
-          "heading": "Brevets (EPO, concurrents, E02F et F15B)",
-          "items": [
-            {
-              "kind": "patent",
-              "title": "EP4841029 Hitachi CM : calibrage automatique du courant d'ouverture d'une vanne de débit",
-              "date": "2026-11-18",
-              "source": "EPO",
-              "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4841029",
-              "summary": "Rattrapage, publié il y a 9 jours. Le contrôleur ferme la vanne de débit, ouvre le distributeur et augmente le courant de l'électrovanne jusqu'à ce que la pression change : ce courant est le courant de début d'ouverture. Ça concerne ceux qui pilotent des distributeurs électroniquement. Pas d'avis juridique."
-            },
-            {
-              "kind": "patent",
-              "title": "GB2706241 Bosch : empêcher la position flottante d'un distributeur selon la pression",
-              "date": "2026-11-18",
-              "source": "EPO",
-              "summary": "La position flottante n'est autorisée que sous condition de pression ou de force du vérin."
-            },
-            {
-              "kind": "patent",
-              "title": "EP4844141 Hitachi CM : engin électrique avec boîtiers de distribution batteries onduleur",
-              "date": "2026-11-25",
-              "source": "EPO",
-              "summary": "Quatre batteries, deux puis un boîtier, câbles et connecteurs, pour changer facilement la puissance de sortie."
-            },
-            {
-              "kind": "patent",
-              "title": "EP4844646 Volvo CE : jumeau numérique d'un cycle de travail",
-              "date": "2026-11-25",
-              "source": "EPO",
-              "summary": "Premier passage de la machine, découpage en segments, relevé de surface et de mouvement, puis génération du jumeau."
-            }
-          ]
-        }
-      ],
-      "script": "Bonjour. Voici ta veille du vendredi 27 novembre. En ouverture, Caterpillar annonce que la détection de personnes et d'objets, avec freinage d'urgence automatique, devient de série sur la plupart de ses machines neuves en 2027. C'est une annonce : je n'ai pas retrouvé le communiqué d'origine. Pour le métier, la sécurité passe d'option à attente de base. Deuxième sujet, une échéance : le Règlement Machines s'applique le 20 janvier 2027, dans cinquante-quatre jours. À surveiller : où en sont les normes harmonisées pour les engins de chantier, je n'ai rien trouvé de précis. Chez Volvo CE, le guidage Trimble Earthworks entre dans l'écran Co-Pilot des pelles série F : un seul écran pour le chef d'équipe. Jungheinrich et Vector développent une plateforme électronique pour des chariots définis par logiciel : ce n'est pas du chantier, mais c'est la même logique d'architecture. Chez Doosan Bobcat, une démonstration de conduite autonome avec Maum.AI. Attention, le titre parle d'agriculture et l'extrait de construction : je vérifie avant de conclure. Côté brevets, Hitachi décrit un contrôleur qui calibre tout seul le courant d'ouverture d'une vanne de débit, en repérant à quel courant la pression bouge. Publié le 18 novembre, c'est un rattrapage. Bosch propose d'interdire la position flottante d'un distributeur selon la pression. Hitachi décrit aussi une architecture de boîtiers entre batteries et onduleur pour changer facilement la puissance. Et Volvo CE un jumeau numérique d'un cycle de travail. Pour finir : ce test ne couvre pas tout. Les axes interface opérateur, télématique, outils et écoconception n'ont pas été cherchés, et il n'y a pas d'agenda vérifié. Bonne journée."
+     "id": "cat",
+     "title": "Caterpillar : l'anticollision de série en 2027",
+     "kicker": "Sécurité · annonce du 16 novembre",
+     "summary": "Caterpillar rend l'alerte et l'atténuation de collision standard sur la majorité de ses machines neuves en 2027, avec accès à la plateforme VisionLink pour revoir les vidéos et repérer les quasi-accidents. Selon la configuration, des mesures de mitigation peuvent se déclencher. Kiewit et VINCI Construction saluent la généralisation.",
+     "flag": "Le communiqué de Caterpillar n'a pas été lu, seulement ses reprises. Le périmètre dépend des machines et configurations éligibles. Le titre d'Equipment World cite détection de personnes et freinage d'urgence, que les autres sources ne détaillent pas.",
+     "sources": [
+      {
+       "label": "The Construction Index",
+       "url": "https://www.theconstructionindex.co.uk/news/view/cat-makes-collision-warning-tech-standard"
+      },
+      {
+       "label": "Futurum",
+       "url": "https://futurumgroup.com/?p=98084"
+      },
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/workforce/safety/article/16542185/cat-makes-collision-safety-tech-standard-on-new-machines-in-2027"
+      }
+     ],
+     "script": "Premier sujet, et c'est pour moi le plus important de la semaine : Caterpillar. Le seize novembre, l'entreprise a annoncé que l'alerte et l'atténuation de collision deviendront de série sur la majorité de ses nouvelles machines de construction, tout au long de deux mille vingt-sept. Jusqu'ici, c'était une option, seulement sur certains modèles et certaines configurations. Concrètement, d'après la presse spécialisée qui reprend l'annonce, le système donne des alertes visuelles et sonores quand un danger est détecté et, selon la configuration de la machine, il peut déclencher des mesures pour réduire la probabilité ou la gravité d'une collision. Le titre d'Equipment World parle de détection de personnes et d'objets, et d'un freinage d'urgence automatique. Attention à la nuance : Caterpillar dit lui-même que cela dépendra de la machine et de sa configuration, et parle de machines éligibles. De série ne veut donc pas dire sur absolument toutes les machines, avec toutes les fonctions. Deuxième élément, et c'est celui qui change la nature du sujet : l'accès à VisionLink. C'est la plateforme en ligne de Caterpillar. Les clients peuvent y revoir les vidéos, voir sur le chantier où les quasi-accidents se produisent le plus souvent, et former leurs conducteurs à partir de ces données. L'analyste Futurum en tire une lecture assez nette : ce n'est pas seulement une décision de sécurité, c'est un choix d'infrastructure. En rendant la détection standard, Caterpillar met aussi de la connectivité et de la télémétrie dans la configuration de base. Les clients cités sont Kiewit et VINCI Construction. Le responsable matériel de Kiewit explique que son groupe rééquipe depuis plusieurs années ses machines avec des caméras de proximité, de la détection de piétons et des indicateurs de ceinture, et que généraliser tout cela sur les machines neuves est la prochaine étape pour une adoption plus large. Chez VINCI, on dit que cela va accélérer le déploiement dans les flottes et donner aux conducteurs un accès homogène aux outils d'assistance. Le patron de Caterpillar Construction Industries, Rod Shurman, parle de rendre l'adoption plus simple d'un chantier à l'autre. Et nous ? Trois choses à retenir. Un : le leader du marché fait passer la sécurité de l'option à l'attente de base, et quand les grands donneurs d'ordre s'y mettent, cela devient vite un critère d'achat. Deux : la valeur est autant dans les données que dans le capteur. Trois : le calendrier est intéressant, puisque le règlement machines s'applique le vingt janvier. Ce que je ne sais pas encore : quelles machines exactement, et quelle part de cela touche les petites machines. À surveiller."
     },
     {
-      "id": "synth",
-      "title": "Synthé",
-      "summary": "Test du 27 novembre. Extraits de flux seulement : prix et caractéristiques à confirmer.",
-      "sections": [
-        {
-          "heading": "À écouter, à surveiller",
-          "items": [
-            {
-              "kind": "news",
-              "title": "Behringer CS Mini : un clone de poche du Yamaha CS-80, en précommande",
-              "date": "2026-11-27",
-              "source": "Synth Anatomy, Gearnews",
-              "url": "https://synthanatomy.com/2026/11/behringer-cs-mini-do-you-want-a-3-voice-cs-80-inspired-portable-analog-synth.html",
-              "summary": "Précommande à 119 euros chez Thomann d'après Synth Anatomy. À vérifier : l'extrait parle d'un oscillateur, l'adresse de l'article de 3 voix. À surveiller."
-            },
-            {
-              "kind": "news",
-              "title": "Dreadbox arrête le Nymphes",
-              "date": "2026-11-27",
-              "source": "Synth Anatomy",
-              "url": "https://synthanatomy.com/2026/11/dreadbox-nymphes-a-compact-analog-polyphonic-synthesizer-says-goodbye.html",
-              "summary": "Synthé analogique à six voix sorti au Superbooth 2021, offre de départ. À surveiller."
-            },
-            {
-              "kind": "news",
-              "title": "Kodamo Essence FM 8.0 : grosse mise à jour gratuite",
-              "date": "2026-11-27",
-              "source": "Synth Anatomy",
-              "url": "https://synthanatomy.com/2026/11/kodamo-essence-fm-8-0-major-free-characterful-update-for-the-flagship-fm-synth.html",
-              "summary": "Feedback FM et filtre améliorés, nouveaux effets, par une entreprise française à une personne. À écouter."
-            },
-            {
-              "kind": "news",
-              "title": "Erica Synths et Moritz Klein : un kit de réverb DIY à deux puces BBD",
-              "date": "2026-11-25",
-              "source": "Synthtopia",
-              "url": "https://www.synthtopia.com/content/2026/11/25/erica-synths-edu-diy-reverb-kit-uses-two-bbd-chips-to-build-an-analog-room-simulator/",
-              "summary": "De la simulation sur breadboard au module Eurorack de 10 HP. À surveiller."
-            },
-            {
-              "kind": "news",
-              "title": "All The Machines UN/T-02 : boîte à rythmes FM semi-modulaire",
-              "date": "2026-11-27",
-              "source": "Synthtopia",
-              "url": "https://www.synthtopia.com/content/2026/11/27/all-the-machines-releases-un-t-02-semi-modular-fm-drum-machine/",
-              "summary": "Plugin Windows et macOS, six voix FM, modulation par câbles virtuels. À écouter."
-            },
-            {
-              "kind": "news",
-              "title": "Laurie Spiegel et Voyager 1 à une journée-lumière de la Terre",
-              "date": "2026-11-26",
-              "source": "CDM",
-              "url": "https://cdm.link/laurie-spiegel-in-space/",
-              "summary": "CDM propose d'écouter Laurie Spiegel pour l'occasion. À écouter."
-            }
-          ]
-        }
-      ],
-      "script": "Bonjour. Voici la veille synthé du vendredi 27 novembre. On commence par Behringer, qui ouvre les précommandes de son CS Mini, une petite version du mythique Yamaha CS-80, à cent dix-neuf euros chez Thomann d'après Synth Anatomy. Deux détails se contredisent entre l'extrait et l'adresse de l'article, je ne donne donc pas le nombre de voix. À surveiller. Autre nouvelle : Dreadbox arrête le Nymphes, son petit synthé analogique à six voix sorti au Superbooth 2021, avec une offre de départ. À surveiller si tu l'avais en tête. Côté logiciel, la petite maison française Kodamo publie la version huit point zéro de l'Essence FM, gratuite, avec un feedback FM et un filtre améliorés. À écouter. Pour les bricoleurs, Erica Synths et Moritz Klein proposent un kit de réverb à deux puces BBD, de la platine d'essai jusqu'à un module Eurorack de dix HP. À surveiller. All The Machines sort l'UN/T-02, une boîte à rythmes FM semi-modulaire en plugin, avec six voix et une modulation par câbles virtuels. À écouter. Pour finir, Voyager 1 est maintenant à plus d'une journée-lumière de la Terre, et CDM te conseille d'écouter Laurie Spiegel pour l'occasion. Bonne écoute."
+     "id": "volvo",
+     "title": "Volvo CE et Trimble : le guidage dans l'écran de la pelle",
+     "kicker": "Guidage · HMI · annonce",
+     "summary": "Trimble Earthworks s'intègre directement à l'écran Co-Pilot des pelles série F de Volvo CE, sans matériel supplémentaire en cabine. Démarrage de production prévu au premier trimestre 2027 sur certaines pelles et certains marchés. Trimble annonce aussi du matériel Earthworks de nouvelle génération.",
+     "flag": "Les articles sur le nouveau matériel Trimble et sur la solution 3D à budget réduit sont restés derrière un blocage : titres seulement.",
+     "sources": [
+      {
+       "label": "BDC Magazine",
+       "url": "https://bdcmagazine.com/2026/11/volvo-construction-equipment-and-trimble-integrate-3d-machine-control-to-boost-jobsite-pro/"
+      },
+      {
+       "label": "Construction Equipment",
+       "url": "https://www.constructionequipment.com/earthmoving/article/55420858/timble-grade-control-on-volvo-excavators"
+      },
+      {
+       "label": "iVT",
+       "url": "https://www.ivtinternational.com/news/construction/volvo-ce-and-trimble-integrate-grade-control.html"
+      }
+     ],
+     "script": "Deuxième sujet : Volvo CE et Trimble. Les deux entreprises intègrent la plateforme de guidage Trimble Earthworks directement dans l'écran tactile Co-Pilot de Volvo, sur la gamme de pelles série F. Concrètement, il n'y a plus de matériel supplémentaire dans la cabine : le guidage trois D en temps réel passe par l'écran de la machine, avec les modèles trois D constructibles et des flux de travail connectés entre le terrain et le bureau. La promesse : atteindre la cote cible plus vite, limiter les reprises et les contrôles manuels de niveau. Volvo dit aussi que cela accélère la gestion quotidienne des logiciels et simplifie le support. La date à retenir : le démarrage de production est prévu au premier trimestre deux mille vingt-sept, sur certaines pelles et certains marchés. Les détails de commande et de support seront annoncés plus tard. Cela prolonge une intégration plus ancienne entre Trimble Earthworks et le système Dig Assist de Volvo. Le chef de produit systèmes d'assistance chez Volvo, Matthew McLean, résume la philosophie : la technologie doit rendre le travail du conducteur plus simple, pas plus compliqué. Dans la même semaine, Trimble a aussi annoncé du matériel de commande de machine Earthworks de nouvelle génération, ainsi qu'une solution de contrôle de pente trois D à budget réduit pour pelles. Je n'ai que les titres de ces deux articles, leur contenu était bloqué : je ne te donne donc aucun détail. Et nous ? Le point important, c'est où se place l'intégration. Quand le guidage vit dans l'écran du constructeur, l'écran devient la plateforme : c'est lui qui porte l'expérience, les mises à jour et la relation avec le client. Reste une dépendance à un fournisseur de logiciel tiers, et la question du partage de la valeur. À surveiller côté interface opérateur et architecture logicielle."
+    },
+    {
+     "id": "kobelco",
+     "title": "Kobelco rachète 70 % de la construction de CNH",
+     "kicker": "Concurrence · consolidation",
+     "summary": "CNH vend 70 % de son activité construction (Case, New Holland Construction, Eurocomach) à Kobelco Construction Machinery, pour une valeur d'environ 1 milliard de dollars. Clôture attendue d'ici fin 2027. CNH garde 30 % de la coentreprise pendant trois ans. Pas de changement annoncé des réseaux ni des marques.",
+     "flag": "Source : un article de Hoodline qui reprend Equipment World et Construction Briefing. Le communiqué officiel n'a pas été lu.",
+     "sources": [
+      {
+       "label": "Hoodline",
+       "url": "https://hoodline.com/2026/11/kobelco-s-1b-deal-for-case-construction-puts-old-abe-s-future-in-japan-s-hands/"
+      }
+     ],
+     "script": "Troisième sujet : une consolidation importante. CNH Industrial a convenu de vendre soixante-dix pour cent de son activité construction à Kobelco Construction Machinery, filiale de Kobe Steel. Sont concernées les marques Case Construction Equipment, New Holland Construction et Eurocomach. La transaction est valorisée environ un milliard de dollars, CNH doit recevoir à peu près sept cents millions de dollars en numéraire, et la clôture est attendue d'ici la fin de deux mille vingt-sept, sous réserve des autorisations réglementaires. CNH garde trente pour cent de la coentreprise pendant une période de blocage de trois ans après la clôture, et pourrait ensuite en transférer la totalité à Kobelco. L'argent sert à réduire la dette, et CNH veut devenir un pur acteur du matériel agricole, autour de marques comme Case IH. CNH Capital continuera de financer les machines Case, et les concessionnaires agricoles de CNH garderont accès aux machines de construction fournies par la nouvelle entité. Côté Kobelco, les objectifs affichés sont de renforcer sa base mondiale, de combiner des portefeuilles et des technologies complémentaires, et de développer le service après-vente. Petit rappel historique : les deux groupes avaient déjà eu une alliance sur les pelles entre deux mille deux et le début de deux mille treize. Elle s'était terminée brutalement pour beaucoup de concessionnaires Kobelco aux États-Unis, dont les contrats avaient expiré du jour au lendemain. Ce qui est dit pour l'instant : pas de changement du réseau de concessionnaires, pas de fusion des réseaux Case et Kobelco au Royaume-Uni selon Case, et pas de décision annoncée sur l'avenir des marques. Ce qui n'est pas dit : comment les réseaux se recouperont à terme, et comment les achats de pièces partagés entre l'agricole et la construction seront séparés. Et nous ? C'est un acteur japonais qui prend de la taille et un acteur américain historique qui change de mains. À surveiller : l'évolution des gammes et des réseaux. Source : un article qui reprend Equipment World et Construction Briefing. Je n'ai pas lu le communiqué officiel."
+    },
+    {
+     "id": "landcros",
+     "title": "Hitachi CM devient LANDCROS",
+     "kicker": "Concurrence · stratégie",
+     "summary": "À partir d'avril 2027, Hitachi Construction Machinery s'appellera LANDCROS, avec la campagne « Solutions Beyond Machinery ». Huitième constructeur mondial par le chiffre d'affaires, il vise le top trois en 2030 et met en avant l'ouverture aux partenaires. Neuf start-ups sur 139 retenues pour le défi européen.",
+     "flag": "Chiffres de classement et d'objectif : déclarations de l'entreprise.",
+     "sources": [
+      {
+       "label": "The Business Times",
+       "url": "https://www.businesstimes.com.sg/companies-markets/machinery-maker-solutions-partner-hitachi-construction-machinery-landcros"
+      },
+      {
+       "label": "Hitachi CM, communiqué du 24 novembre",
+       "url": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-11-24/"
+      }
+     ],
+     "script": "Quatrième sujet : Hitachi Construction Machinery change de nom. À partir d'avril deux mille vingt-sept, l'entreprise s'appellera LANDCROS. L'idée, c'est de passer de la vente et du service de machines à la fourniture de solutions complètes, high-tech et durables. Une campagne mondiale, Solutions Beyond Machinery, accompagnera le changement. Le nom combine LAND, une vision de terres et de villes prospères, et CROS, pour Customer, Reliable, Open, Solutions. Hitachi se présente comme le huitième constructeur mondial par le chiffre d'affaires, et vise le top trois d'ici deux mille trente. Son président, Masafumi Senzaki, insiste sur le mot open : travailler avec des partenaires pour répondre vite et avec souplesse aux besoins des clients. Le patron de la région Asie-Pacifique explique l'évolution des attentes. Avant, on regardait la performance de la machine : capacité de fouille, durabilité, consommation. Aujourd'hui, les clients font face au manque de conducteurs et à la baisse des émissions, et la valeur sur tout le cycle de vie compte autant que le prix d'achat : consommation, facilité de maintenance, temps de remise en service après une panne. Ils veulent aussi un guichet unique, pour acheter plusieurs types de machines chez un seul concessionnaire, et un partenaire pour le suivi de l'état de tout leur parc. Dans la même logique, Hitachi a présenté neuf start-ups retenues sur cent trente-neuf candidatures pour la session de pitch européenne de son défi LANDCROS Innovation Studios. Et la marque WIXIM, lancée pour les marchés émergents, montre la segmentation de l'offre. Et nous ? C'est un signal clair : les grands constructeurs japonais parlent désormais de solutions, de données et d'ouverture. La machine reste le socle, mais la bataille se joue sur le cycle de vie et l'écosystème. À surveiller : les partenariats que ces start-ups vont nouer. Les classements et objectifs sont ceux annoncés par l'entreprise."
+    },
+    {
+     "id": "chine",
+     "title": "Les pelles chinoises à l'export : +30 %",
+     "kicker": "Concurrence · marché · source officielle chinoise",
+     "summary": "Selon l'association chinoise du secteur citée par Xinhua : près de 110 000 pelles exportées sur trois trimestres (+30,4 %), plus de la moitié des ventes à l'étranger. Électrification et micro-réseaux, et poussée sur les mini-pelles : 75 % des exportations de mini-pelles de Shandong Rippa vont en Europe et Amérique du Nord.",
+     "flag": "Source officielle chinoise (Xinhua), chiffres non vérifiés de façon indépendante.",
+     "sources": [
+      {
+       "label": "Xinhua / People's Daily",
+       "url": "https://en.people.cn/n3/2026/1127/c90000-20523953.html"
+      }
+     ],
+     "script": "Cinquième sujet : la montée en puissance des pelles chinoises à l'export, vue par l'agence Xinhua. Attention, c'est une source officielle chinoise : je donne les chiffres tels qu'ils sont annoncés. Selon l'association chinoise de la construction mécanique, la Chine a exporté près de cent dix mille pelles sur les trois premiers trimestres de deux mille vingt-six, soit trente virgule quatre pour cent de plus que l'an dernier. Les ventes à l'étranger représentent plus de la moitié des ventes totales. Les moteurs de cette croissance : les infrastructures et les mines en Asie du Sud-Est, en Amérique latine et en Afrique, et l'électrification. Exemple cité : dans la plus grande mine de charbon du Mozambique, dix pelles électriques chinoises de la classe cent trente tonnes travaillent alimentées par câble. Le responsable pays de XCMG explique que la hausse des prix du diesel cette année a poussé l'exploitant à passer à l'électrique. Selon l'article, la valeur des exportations de pelles électriques de XCMG a bondi de deux cent quarante-trois pour cent sur les sept premiers mois de deux mille vingt-six. Les constructeurs proposent aussi des solutions de micro-réseau, avec solaire et stockage, pour les zones sans réseau électrique. À l'autre bout de la gamme, les mini-pelles : une usine de la province du Shandong, Shandong Rippa, fabrique des machines d'environ une tonne et propose plus de mille modèles, du jardinage à la construction de piscines. L'Europe et l'Amérique du Nord représentent soixante-quinze pour cent de ses exportations de mini-pelles sur les neuf premiers mois. Et la suite, selon l'article, c'est de passer de la vente de produits à l'implantation locale : service, équipes sur place. Et nous ? C'est précisément le segment des petites machines qui est visé, avec une offre très large. À surveiller : la qualité, le service et la conformité européenne, où se jouera la différence. Je le répète, ces chiffres ne sont pas vérifiés de façon indépendante."
+    },
+    {
+     "id": "bauma",
+     "title": "bauma CHINA : robots IA et flottes sans conducteur",
+     "kicker": "Salon · autonomie · perception",
+     "summary": "Zoomlion lance un robot d'excavation à IA incarnée (vue 3D à 540°, commande vocale, placement au centimètre). XCMG ouvre son plus grand stand (76 machines, flotte sans conducteur). SANY dédie un hall aux agents d'IA et machines robotisées. Démonstrations de salon : pas de données de fiabilité.",
+     "flag": "Chiffres et performances : déclarations des exposants. NetEase Lingdong (IA physique pour engins lourds) : titre seulement.",
+     "sources": [
+      {
+       "label": "Robotics Tomorrow, Zoomlion",
+       "url": "https://www.roboticstomorrow.com/news/2026/11/27/zoomlion-launches-industrys-first-ai-excavation-robot-powered-by-embodied-intelligence-at-bauma-china-2026/27440"
+      },
+      {
+       "label": "PR Newswire, XCMG",
+       "url": "https://kyodonewsprwire.jp/release/202611261126"
+      },
+      {
+       "label": "Antara, SANY",
+       "url": "https://en.antaranews.com/news/445775/sany-set-to-debut-ai-agents-and-robotic-machinery-at-its-largest-ever-bauma-china-showcase"
+      },
+      {
+       "label": "Construction Briefing",
+       "url": "https://www.constructionbriefing.com/news/bauma-china-2026-hails-21-increase-in-visitors/8137719.article"
+      }
+     ],
+     "script": "Sixième sujet : bauma CHINA, à Shanghai, du vingt-trois au vingt-sept novembre, qui ferme aujourd'hui. Le salon revendique plus de quatre mille entreprises de trente pays et plus de trois cent mille visiteurs, et Construction Briefing annonce vingt et un pour cent de visiteurs en plus. Le fil rouge : l'intelligence artificielle embarquée et l'électrique. Zoomlion a lancé ce qu'elle appelle le premier robot d'excavation à intelligence incarnée. Sur la démonstration en direct : chargement automatisé et opérations assistées. La machine combine interaction vocale, perception de l'environnement et exécution autonome. Dans la cabine, le conducteur peut demander à la voix l'état de la machine, accéder à des connaissances techniques, et commander vitres, éclairage et climatisation. Elle dispose d'une vue panoramique à trois cent soixante degrés, d'une vue trois D à cinq cent quarante degrés, d'alertes de collision et d'une clôture virtuelle. Un modèle vision, langage, action identifie les objets, leur position, leur orientation et leurs dimensions, pour une précision de placement au centimètre, avec un accessoire hydraulique Steelwrist et un retour visuel en temps réel. Zoomlion cite des tâches comme monter un mur ou aligner des tuyaux. Elle présente aussi des robots humanoïdes et affirme que sa plateforme connecte plus de un virgule huit million de machines dans plus de cent soixante-dix pays, avec plus de cinq pétaoctets de données. Ce sont des chiffres du constructeur. XCMG a ouvert son plus grand stand : douze mille trois cent cinquante mètres carrés, soixante-seize machines, soixante-dix composants, une démonstration de flotte sans conducteur, un chargeur sur pneus de soixante-quinze tonnes hybride électrique, et des accords commerciaux sur plusieurs continents. SANY, pour ses quarante ans, a dédié pour la première fois un hall entier aux technologies intelligentes, avec des agents d'IA et des machines robotisées, plus de quarante machines majoritairement électrifiées et une démonstration extérieure de machines autonomes qui travaillent de façon coordonnée. NetEase Lingdong présente de l'IA physique validée sur le terrain pour les engins lourds : je n'ai que le titre. Et nous ? Deux lectures. D'abord, la perception et la conduite assistée par IA ne sont plus seulement des prototypes de laboratoire : ce sont des démonstrations publiques, avec des vues à cinq cent quarante degrés et de la commande vocale. Ensuite, c'est une démonstration de salon : on ne sait rien de la fiabilité, de la sécurité fonctionnelle ni du coût. À surveiller : ce qui arrive en série, et ce qui reste du spectacle."
+    },
+    {
+     "id": "hydrau",
+     "title": "Hydraulique : les fournisseurs bougent",
+     "kicker": "Électro-hydraulique · chaîne d'approvisionnement",
+     "summary": "HD Hyundai Site Solution présente pour la première fois seul son activité composants (22 produits dont moteurs, vérins, distributeurs et pompe) et discute de fournir des vérins à des marques mondiales. HAWE Hydraulik rapatrie en Pennsylvanie la production de distributeurs aujourd'hui faite en Chine.",
+     "flag": "",
+     "sources": [
+      {
+       "label": "Herald Corp",
+       "url": "https://biz.heraldcorp.com/article/10951121"
+      },
+      {
+       "label": "WFMZ",
+       "url": "https://www.wfmz.com/news/area/lehighvalley/northampton-county/bethlehem-area/germany-based-manufacturer-moving-hydraulic-valve-production-from-china-to-facility-in-lehigh-valley/article_178d34c4-e9a5-11ef-b67b-b3271122d959.html"
+      }
+     ],
+     "script": "Septième sujet, un peu d'hydraulique côté fournisseurs. HD Hyundai Site Solution, la division construction du groupe, a fait pour la première fois une apparition à part de son activité composants, à bauma CHINA : vingt-deux produits, dont huit types de moteurs hydrauliques, quatre types de vérins, trois types de distributeurs principaux, une pompe principale, et six produits de transmission pour véhicules industriels : essieux, boîtes et unités d'entraînement. Les ventes de cette activité sont passées de deux cent douze virgule six milliards de wons en deux mille vingt-deux à deux cent quatre-vingt-quatorze virgule sept milliards en deux mille vingt-cinq, soit environ onze virgule cinq pour cent de croissance moyenne par an, avec une marge opérationnelle à deux chiffres. L'entreprise dit discuter de fourniture de vérins pour pelles moyennes et grandes avec des marques mondiales de premier plan. Autrement dit, un constructeur devient aussi fournisseur de ses concurrents. Autre mouvement : HAWE Hydraulik, entreprise allemande de composants et de systèmes hydrauliques, déplace la production de ses distributeurs de la Chine vers la vallée de la Lehigh, en Pennsylvanie, sur cinquante mille pieds carrés, pour renforcer sa chaîne d'approvisionnement et réduire ses délais de livraison. Et nous ? La chaîne d'approvisionnement hydraulique se régionalise et se diversifie : des constructeurs vendent leurs composants, des fournisseurs rapatrient. À surveiller : les sources et les délais de distributeurs et de vérins."
+    },
+    {
+     "id": "elec",
+     "title": "Électrique : le A40 sur chantier, Liebherr A 918 E",
+     "kicker": "Électrification · recharge · HMI",
+     "summary": "Quatre dumpers Volvo A40 Electric (39 t, 540 kWh) travaillent sur le Lower Thames Crossing, rechargés par des groupes à pile à combustible à hydrogène. Liebherr lance l'A 918 E Litronic, pelle sur pneus électrique de 18 à 20 t avec reconnaissance automatique des outils et réglage hydraulique associé.",
+     "flag": "Danfoss Editron (offre basse tension élargie) : titre seulement.",
+     "sources": [
+      {
+       "label": "Ingenieur.de",
+       "url": "https://www.ingenieur.de/weltpremiere-diese-73-t-baumaschinen-fahren-elektrisch-der-ladestrom-kommt-aus-wasserstoff-c63c6a20-986e-4d55-8cdf-4bb92963b542/"
+      },
+      {
+       "label": "Geomechanics.io, d'après The Construction Index",
+       "url": "https://www.geomechanics.io/news/article/liebherr-a-918-e-electric-wheeled-excavator-key-specs-and-site-impacts-for-engineers"
+      },
+      {
+       "label": "The Construction Index",
+       "url": "https://www.theconstructionindex.co.uk/news/view/liebherr-launches-new-electric-wheeled-excavator?amp=1"
+      }
+     ],
+     "script": "Huitième sujet : l'électrification, avec un chantier emblématique et un lancement. Sur le chantier du Lower Thames Crossing, à l'est de Londres, quatre dumpers articulés Volvo A40 Electric ont commencé à travailler. Selon le maître d'ouvrage britannique National Highways, ce sont les plus grands dumpers articulés électriques produits en série au monde. Les chiffres : trente-neuf tonnes de charge utile, trente-trois virgule neuf tonnes à vide, soixante-douze virgule neuf tonnes en charge, vingt-quatre mètres cubes de benne, un moteur de trois cent cinquante kilowatts, une batterie de cinq cent quarante kilowattheures, cinquante-sept kilomètres-heure en pointe et une charge rapide jusqu'à trois cent cinquante kilowatts en CCS deux. La charge utile est la même que sur le modèle diesel. Le point le plus intéressant pour la suite : l'énergie. Le chantier produit l'électricité de charge sur place avec des groupes à pile à combustible à hydrogène du britannique GeoPura, plutôt que de dépendre d'un raccordement fixe. Le chantier est mené par la coentreprise de Bouygues Travaux Publics et Murphy. Côté engins plus proches des tailles qui nous intéressent, Liebherr lance la pelle sur pneus électrique A 918 E Litronic, dans la classe dix-huit à vingt tonnes : un moteur de cent vingt kilowatts, une batterie de cent quatre-vingt-quatorze ou deux cent quatre-vingt-dix kilowattheures, aucune émission à l'échappement et un fonctionnement quasi silencieux pour les chantiers urbains. Elle vise les mêmes performances hydrauliques que ses pelles diesel de génération huit. À noter côté interface : une cabine INTUSI avec deux écrans personnalisables, et le système MiC quatre point zéro BUS qui reconnaît automatiquement l'outil attelé et charge les réglages hydrauliques correspondants, pour éviter les erreurs de paramétrage. Danfoss Power Solutions élargit aussi son offre d'électrification basse tension Editron : je n'ai que le titre. Et nous ? Deux enseignements. La recharge sur chantier devient un sujet d'architecture à part entière. Et la reconnaissance automatique d'outil avec réglage hydraulique est le genre de fonction qui relie électronique, hydraulique et confort. À surveiller."
+    },
+    {
+     "id": "soft",
+     "title": "Logiciel : ZF, Vector et la machine définie par logiciel",
+     "kicker": "Logiciel embarqué · SDV · cybersécurité",
+     "summary": "ZF lance Digital Toolbox, un abonnement pour gérer logiciels, diagnostics, cybersécurité et mises à jour à distance des véhicules utilitaires, compatible architectures distribuées et centralisées. Jungheinrich et Vector développent une plateforme pour chariots définis par logiciel. John Deere annonce une connectivité machine.",
+     "flag": "Jungheinrich et Vector, Vector FLOW, John Deere : titres ou extraits seulement.",
+     "sources": [
+      {
+       "label": "The Machine Maker, ZF",
+       "url": "https://themachinemaker.com/news/zf-launches-digital-toolbox-to-support-software-defined-commercial-vehicles/"
+      },
+      {
+       "label": "iVT, Jungheinrich et Vector",
+       "url": "https://www.ivtinternational.com/news/materials-handling/jungheinrich-and-vector-develop-electronics-platform.html"
+      },
+      {
+       "label": "MarkLines, Vector FLOW",
+       "url": "https://www.marklines.com/en/news/354654"
+      }
+     ],
+     "script": "Neuvième sujet : le logiciel et la machine définie par logiciel, côté poids lourds et engins. ZF Commercial Vehicle Solutions lance une boîte à outils numérique, Digital Toolbox, en abonnement : gestion des logiciels, diagnostic, cybersécurité, mises à jour à distance et suivi de l'état des composants sur tout le cycle de vie. L'idée est modulaire : un constructeur peut prendre un service, en combiner plusieurs ou les brancher à ses propres systèmes, avec les architectures distribuées d'aujourd'hui comme les architectures centralisées de demain. ZF cite des références : son système de gestion des mises à jour logicielles est utilisé par plus de cent cinquante clients européens de remorques pour gérer les mises à jour et respecter les exigences réglementaires, et ses services d'infrastructure à clés publiques servent des programmes en Europe, en Asie-Pacifique, en Amérique du Sud et en Chine. Un service de mise à jour à distance et un contrôle de santé viennent d'être ajoutés. Chez Jungheinrich et Vector, un développement commun d'une plateforme électronique pour de futures générations de chariots élévateurs connectés et définis par logiciel. Le détail de l'article était bloqué, je n'ai que l'annonce. Vector présente aussi sa plateforme FLOW d'ingénierie et d'exploitation pour systèmes définis par logiciel, d'après une brève : là encore, trop peu pour juger. John Deere annonce une nouvelle technologie de connectivité machine, JDLink Boost d'après l'adresse de l'article : titre seul. Et nous ? Le point commun : les mises à jour, la cybersécurité et le diagnostic deviennent des services vendus sur le cycle de vie, pas seulement des fonctions de la machine. À surveiller : qui fournit la couche logicielle de gestion, et quelles exigences réglementaires l'accompagnent."
+    },
+    {
+     "id": "brevet",
+     "title": "Brevet du jour : Hitachi calibre ses vannes tout seul",
+     "kicker": "Brevet · électro-hydraulique · rattrapage (publié le 18/11)",
+     "summary": "EP4841029 (Hitachi Construction Machinery) : le contrôleur ferme la vanne de débit, ouvre le distributeur, augmente le courant de l'électrovanne et relève le courant auquel la pression change : c'est le courant de début d'ouverture. Variantes : ligne de dérivation fermée, pompe à cylindrée réduite, vérin en butée, déclenchement depuis un appareil portable.",
+     "flag": "Publié il y a 9 jours, hors de la fenêtre de 7 jours : classé en rattrapage. Pas d'avis juridique. La nouveauté n'a pas été évaluée. La figure n'a pas été récupérée.",
+     "sources": [
+      {
+       "label": "Espacenet EP4841029",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4841029"
+      }
+     ],
+     "script": "Dixième sujet : le brevet du jour. C'est le brevet européen quatre-vingt-quatre quarante et un zéro vingt-neuf de Hitachi Construction Machinery, publié le dix-huit novembre. C'est un rattrapage, puisqu'il date d'avant notre fenêtre de sept jours, mais il vaut le détour. Titre : système d'entraînement hydraulique. Sous ce titre très général se cache une idée précise : faire calibrer automatiquement par le contrôleur le courant de commande d'une électrovanne. Le contexte : le circuit comprend une pompe, un vérin, un distributeur qui choisit le sens de circulation de l'huile et, en amont du distributeur, une vanne de régulation de débit pilotée par une électrovanne qui envoie une pression de pilotage. Un capteur de pression mesure la pression envoyée à l'actionneur. Le problème classique : chaque électrovanne a sa dispersion, et le courant à partir duquel la vanne commence vraiment à s'ouvrir n'est pas le même d'un exemplaire à l'autre. La solution revendiquée : une procédure de calibrage. Le contrôleur ferme la vanne de débit, ouvre le distributeur, puis fait varier le courant de commande dans le sens de l'ouverture de la vanne. Le courant auquel le capteur voit la pression changer est enregistré comme courant de début d'ouverture. Les revendications dépendantes ajoutent des conditions intéressantes : fermer une ligne de dérivation vers le réservoir pendant le calibrage ; mettre le vérin dans une posture où il ne bouge pas sous son propre poids ; réduire d'abord la cylindrée de la pompe, quand elle est à cylindrée variable ; amener le vérin en butée puis le ramener à une position donnée ; déclencher la procédure par un dispositif d'instruction, y compris un second contrôleur placé dans un appareil portable séparé de la machine. La vanne elle-même est décrite avec un clapet principal commandé par un tiroir pilote et une restriction variable, et le calibrage se fait dans la plage où l'ouverture du pilote reste sous un seuil. La priorité est japonaise, janvier deux mille vingt-quatre, puis janvier deux mille vingt-cinq. Verdict, sans avis juridique : attention, ça concerne tous ceux qui pilotent des distributeurs ou des vannes de façon électronique. L'intérêt, c'est de pouvoir calibrer en usine ou en service sans banc d'essai dédié, avec les capteurs déjà présents. Je ne juge pas de la nouveauté : ce qui est revendiqué, c'est cette mise en œuvre précise."
+    },
+    {
+     "id": "brevets2",
+     "title": "Brevets : Bosch, Volvo, Hitachi, Kubota, Yanmar",
+     "kicker": "Brevets · EPO · 13 au 27 novembre",
+     "summary": "26 publications des constructeurs concurrents sur les pelles en 14 jours. Bosch : empêcher la position flottante d'un distributeur selon la pression. Volvo CE : jumeau numérique d'un cycle de travail. Hitachi : architecture de boîtiers batterie onduleur. Kubota : protection de batterie et priorité d'écran en télécommande. Yanmar : caméras pour vue aérienne.",
+     "flag": "Dépôts américains illisibles sans clé USPTO. La base européenne se remplit avec du retard. Pas d'avis juridique.",
+     "sources": [
+      {
+       "label": "Espacenet GB2706241 (Bosch)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DGB2706241"
+      },
+      {
+       "label": "Espacenet EP4844646 (Volvo CE)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4844646"
+      },
+      {
+       "label": "Espacenet EP4844141 (Hitachi)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4844141"
+      },
+      {
+       "label": "Espacenet EP4836229 (Kubota)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4836229"
+      },
+      {
+       "label": "Espacenet EP4837400 (Yanmar)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4837400"
+      }
+     ],
+     "script": "Onzième sujet : le reste des brevets de la période. D'abord, les dépôts des constructeurs concurrents sur les pelles, publiés du treize au vingt-sept novembre : vingt-six publications. On y trouve Bosch, avec un brevet britannique qui empêche la position flottante d'un distributeur selon la pression. La position flottante relie les deux orifices de travail au réservoir. Elle n'est autorisée que si une condition est remplie, par exemple une faible charge, une pression côté tête sous un seuil, ou une force de vérin dans une plage calculée à partir des pressions et des surfaces de piston. Volvo Construction Equipment publie un jumeau numérique d'un cycle de travail : la machine parcourt une première fois le cycle, qui est découpé en segments, on relève l'état de la surface et le mouvement estimé pour chaque segment, puis on génère le jumeau. Hitachi, encore, avec un engin électrique : quatre batteries reliées à deux boîtiers de distribution, puis à un troisième relié à l'onduleur, avec connecteurs et câbles, pour changer facilement la puissance de sortie. Du côté de Kubota, une centaine de publications en novembre pour Kubota et Takeuchi. J'en ai lu deux. Un système de protection de batterie : quand une machine agricole reste à l'arrêt pendant une durée donnée, un contrôleur alerte l'utilisateur pour qu'il déconnecte électriquement les composants de la batterie, afin d'éviter la décharge. Et un dispositif de télécommande : l'écran donne la priorité à l'application de pilotage à distance sur les autres applications, pour que la télécommande ne soit pas gênée. Chez Yanmar, six publications ce mois-ci dans ma requête, dont un véhicule de travail avec des caméras latérales placées vers l'extérieur d'un dispositif de rangement exposé, pour que la vue aérienne reconstituée ne capte pas de parties inutiles. Limites : les dépôts américains ne sont pas lisibles ici, faute de clé USPTO. Et la base européenne se remplit avec du retard : sur sept jours, la requête par classe ne rend presque rien, c'est pourquoi j'ai élargi à quatorze jours. Aucun avis juridique."
+    },
+    {
+     "id": "normes",
+     "title": "Règlement Machines : J-54",
+     "kicker": "Normes · échéance 20 janvier 2027",
+     "summary": "Le règlement (UE) 2023/1230 s'applique le 20 janvier 2027. Les machines mises sur le marché avant restent sous la directive de 2006. Les normes harmonisées sont volontaires mais donnent la présomption de conformité. Aucune info trouvée sur l'état des normes pour les engins de chantier. Pas de date de salon vérifiée.",
+     "flag": "Dates des prochains salons non vérifiées sur les sites officiels : volontairement absentes.",
+     "sources": [
+      {
+       "label": "EU-OSHA",
+       "url": "https://osha.europa.eu/fr/legislation/directive/regulation-20231230eu-machinery"
+      },
+      {
+       "label": "Baker McKenzie",
+       "url": "https://www.bakermckenzie.com/en/insight/publications/resources/product-risk-radar-articles/machinery-regulation"
+      }
+     ],
+     "script": "Dernier sujet : l'échéance. Le règlement européen deux mille vingt-trois, mille deux cent trente, sur les machines s'applique à partir du vingt janvier deux mille vingt-sept : dans cinquante-quatre jours. Les machines mises sur le marché avant cette date relèvent encore de la directive de deux mille six. Les normes harmonisées restent volontaires, mais elles donnent la présomption de conformité. La Commission a demandé à CEN et CENELEC de réviser des normes existantes et d'en rédiger de nouvelles, avec un premier paquet de projets attendu avant le vingt janvier deux mille vingt-six. Là où il n'existe pas de norme, la Commission peut publier des spécifications communes. Ce que je n'ai pas trouvé : l'état de publication des normes pour les engins de chantier en particulier. Côté événements, bauma CHINA ferme aujourd'hui. Je n'ai pas vérifié les dates des prochains salons sur les sites officiels, donc je ne t'en donne pas, plutôt que de risquer une date fausse."
     }
-  ]
+   ],
+   "outro": "Voilà pour ce matin. Ce qui manque : l'interface opérateur, la télématique, les outils d'ingénierie et l'écoconception n'ont presque rien donné aujourd'hui, et plusieurs grands sites de presse spécialisée bloquent la lecture automatique, donc certaines infos ne sont que des titres. Si un sujet t'a accroché, les sources sont dans l'onglet notes. Bonne route."
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Synthé",
+   "tagline": "Le CS Mini de Behringer arrive, le Nymphes s'en va, un kit de réverb à construire soi-même, et Laurie Spiegel à une journée-lumière.",
+   "intro": "Bonjour. Voici la veille synthé et musique électronique du vendredi vingt-sept novembre. Journée de Black Friday, donc beaucoup de bruit, mais derrière le bruit il y a de vraies nouveautés : un synthé de poche à cent dix-neuf euros, un synthé qui prend sa retraite, un kit de réverb analogique à monter soi-même, de grosses mises à jour pour des modules et des synthés, et un peu de poésie spatiale pour finir.",
+   "chapters": [
+    {
+     "id": "csmini",
+     "title": "Behringer CS Mini : le CS-80 de poche arrive",
+     "kicker": "Hardware · analogique",
+     "summary": "Annoncé en mars 2022, le CS Mini est disponible à 119 euros (98 livres, 109 dollars) : un oscillateur, modulateur en anneau, filtres passe-bas et passe-haut analogiques, VCA, sous-oscillateur, alimentation USB-C, séquenceur intégré, MIDI 5 broches, entrée et sortie de synchro.",
+     "flag": "Le nombre de voix reste à confirmer : l'annonce de 2022 évoquait jusqu'à trois notes de polyphonie, l'article du jour décrit un seul oscillateur.",
+     "sources": [
+      {
+       "label": "Gearnews",
+       "url": "https://www.gearnews.com/behringer-cs-mini-its-a-cs-80-in-a-teeny-tiny-box/"
+      },
+      {
+       "label": "Synth Anatomy",
+       "url": "https://synthanatomy.com/2026/11/behringer-cs-mini-do-you-want-a-3-voice-cs-80-inspired-portable-analog-synth.html"
+      }
+     ],
+     "script": "On commence par la nouvelle du jour : le Behringer CS Mini est enfin disponible. Behringer l'avait annoncé en mars deux mille vingt-deux, soit quatre ans et demi plus tôt, comme une version de poche du mythique Yamaha CS-80, le synthé associé à Vangelis. Il est maintenant en vente à cent dix-neuf euros, quatre-vingt-dix-huit livres ou cent neuf dollars. Synth Anatomy parle d'une précommande à cent dix-neuf euros chez Thomann. Ce qu'il y a dedans, d'après Gearnews : un oscillateur, un modulateur en anneau, un filtre passe-bas et un filtre passe-haut analogiques, un VCA analogique et un sous-oscillateur. Tout est alimenté en USB-C, donc par une batterie externe, un téléphone ou un ordinateur. Il y a aussi un séquenceur intégré, une entrée et une sortie de synchronisation, et une vraie prise MIDI cinq broches en entrée. Gearnews remarque que c'est à peu près tout ce qui avait été annoncé en deux mille vingt-deux, et lance une blague : reste à voir si quelqu'un osera en acheter huit pour en chaîner une version budget du CS-80. Petite précision pour être honnête : en deux mille vingt-deux, Behringer évoquait jusqu'à trois notes de polyphonie, et l'adresse de l'article de Synth Anatomy parle de trois voix, alors que le texte d'aujourd'hui décrit un seul oscillateur. Je ne sais donc pas si un mode polyphonique existe dans la version finale. Gearnews notait aussi, en deux mille vingt-deux, que l'étrange enveloppe de filtre du CS-80 n'était pas là, et qu'il y avait des compromis dus à la taille. À surveiller : les premiers tests, et surtout ce que donne ce petit format pour ce prix."
+    },
+    {
+     "id": "nymphes",
+     "title": "Dreadbox arrête le Nymphes",
+     "kicker": "Hardware · fin de série",
+     "summary": "Dreadbox met fin au Nymphes, synthé analogique de six voix sorti au Superbooth 2021, avec une offre de départ pour le Black Friday. Style Juno, filtres passe-bas 24 dB et passe-haut 6 dB, MPE, 98 emplacements de sons. Critiqué pour son menu sans écran.",
+     "flag": "Prix de l'offre de départ non relevé.",
+     "sources": [
+      {
+       "label": "Synth Anatomy",
+       "url": "https://synthanatomy.com/2026/11/dreadbox-nymphes-a-compact-analog-polyphonic-synthesizer-says-goodbye.html"
+      }
+     ],
+     "script": "Autre nouvelle, plus mélancolique : Dreadbox arrête le Nymphes. Cette entreprise grecque l'avait sorti au Superbooth deux mille vingt et un : un petit synthé analogique polyphonique à six voix, à prix abordable. Il avait reçu en deux mille vingt-deux le support du MPE et d'autres fonctions. Après cinq ans, Dreadbox dit au revoir, avec une offre spéciale pour le Black Friday. Synth Anatomy le décrit comme un synthé polyphonique de style Juno. Chaque voix a un oscillateur avec morphing entre triangle, dent de scie et carré, plus un sous-oscillateur pour les basses profondes. Il y a un filtre passe-bas résonant à vingt-quatre décibels par octave et un filtre passe-haut à six décibels par octave, deux enveloppes ADSR, un LFO par voix et un LFO général, le MPE, la post-pression polyphonique, une réverbération numérique, et quatre-vingt-dix-huit emplacements de sons, dont quarante-neuf d'usine et quarante-neuf pour toi. Le point faible, que beaucoup d'utilisateurs lui reprochent et que l'auteur reconnaît : on le pilote avec des curseurs et une matrice pour naviguer dans les menus, sans écran. Un peu trop de menus pour une machine aussi petite. À surveiller si tu l'avais en tête : le stock et le prix de l'offre de départ, que je n'ai pas relevé."
+    },
+    {
+     "id": "kodamo",
+     "title": "Kodamo Essence FM 8.0 : mise à jour gratuite",
+     "kicker": "Synthé FM · France",
+     "summary": "L'Essence FM de Kodamo, synthé FM à six opérateurs, 16 parties et 300 voix, reçoit gratuitement le firmware 8.0 : écran à résolution doublée, feedback FM poussé plus loin sans bruit, formes d'onde de 1024 échantillons sans interpolation, quantification des formes d'onde, nouveaux effets.",
+     "flag": "",
+     "sources": [
+      {
+       "label": "Synth Anatomy",
+       "url": "https://synthanatomy.com/2026/11/kodamo-essence-fm-8-0-major-free-characterful-update-for-the-flagship-fm-synth.html"
+      }
+     ],
+     "script": "Côté mises à jour, la petite maison française Kodamo publie la version huit point zéro de son Essence FM, une fois de plus gratuite. L'Essence FM est un synthé FM à six opérateurs, seize parties multitimbrales et trois cents voix de polyphonie, avec des algorithmes configurables, des formes d'onde modifiables et des filtres résonants par voix. L'entreprise, présentée comme une entreprise à une seule personne, avait sorti en mai de l'an dernier la version sept avec un séquenceur multipiste et un second LFO. La huit, publiée pour le Black Friday, d'abord améliore l'écran : la résolution est doublée, pour des polices plus nettes et un aspect plus moderne. Ensuite, elle change le son. Le feedback FM est amélioré : comme sur le DX7 et beaucoup de synthés FM de Yamaha, on peut le pousser beaucoup plus loin dans des tons râpeux avant d'arriver à un bruit parasite. Cela ouvre des textures FM croustillantes et pleines de caractère. Les formes d'onde internes font maintenant mille vingt-quatre échantillons sans interpolation, au lieu de cinq cent douze avec interpolation, ce qui rapproche le cœur du son des puces FM traditionnelles. Il y a aussi une option pour quantifier l'opération sur les formes d'onde, autrement dit de la réduction de résolution, et une opération X au carré améliorée. À écouter : gratuit, donc rien à perdre pour les propriétaires."
+    },
+    {
+     "id": "erica",
+     "title": "Erica Synths et Moritz Klein : un kit de réverb à construire",
+     "kicker": "Eurorack · DIY · pédagogie",
+     "summary": "Le kit EDU DIY Reverb guide la construction d'une réverb analogique à deux puces BBD, de la maquette sur breadboard au module Eurorack de 10 HP : réglages de timbre, de durée et de taille de pièce, commandables en tension, du court ambiant à l'auto-oscillation. Compatible avec le système KONSTRUKT-8.",
+     "flag": "Prix et disponibilité non relevés dans l'extrait lu.",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/11/25/erica-synths-edu-diy-reverb-kit-uses-two-bbd-chips-to-build-an-analog-room-simulator/"
+      }
+     ],
+     "script": "Pour les bricoleurs : Erica Synths et Moritz Klein présentent l'EDU DIY Reverb, un kit éducatif pour concevoir et construire une réverbération entièrement analogique pour Eurorack, avec deux puces BBD, des lignes à retard à seaux. Le projet commence par une maquette sur breadboard qui simule une pièce, puis devient un module de dix HP. Le circuit utilise les deux puces pour créer une pièce simulée, sans ressorts, sans plaque et sans traitement numérique. Un manuel illustré explique le circuit et accompagne la construction, de la maquette au module terminé. Le module fini offre des réglages de timbre, de durée et de taille de pièce, avec une commande en tension pour la durée et la taille. Erica Synths dit qu'on peut obtenir de l'ambiance courte jusqu'à l'auto-oscillation. Il partage son encombrement de dix HP avec le module EDU DIY BBD, ce qui permet aux propriétaires du système KONSTRUKT-8 d'échanger le module BBD contre la réverbération. À surveiller : c'est un bon moyen de comprendre ce que fait vraiment un circuit, au-delà du simple branchement de câbles. Prix et disponibilité : je ne les ai pas relevés."
+    },
+    {
+     "id": "antigone",
+     "title": "Nanopolis Antigone : 49 nouveaux modèles de synthèse",
+     "kicker": "Eurorack · mise à jour gratuite",
+     "summary": "Le firmware 2.1 d'Antigone ajoute 16 algorithmes de Plaits et 7 types d'oscillateurs, porte le résonateur de 19 à 36 modèles et le moteur de batterie de 15 à 24, double la densité granulaire à 32 grains par voix, ajoute reverb à ressort, compression par sortie et sauvegarde automatique.",
+     "flag": "",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/11/25/nanopolis-antigone-eurorack-module-gets-massive-update-with-49-new-synthesis-models/"
+      }
+     ],
+     "script": "En Eurorack, Nanopolis publie le firmware deux point un pour Antigone, sa voix de synthèse multitimbrale à six voix. La mise à jour est gratuite et massive. Elle ajoute seize algorithmes issus de Plaits, de Mutable Instruments, et sept nouveaux types d'oscillateurs : Scan, Terrain, Fdbck, DSF, Polygon, Fractal et Neural. Cela fait vingt-trois nouvelles options d'oscillateur. Le moteur de résonateur passe de dix-neuf à trente-six modèles, avec dix-sept nouveautés comme le handpan, le steel pan, le piano électrique, le chœur, la guitare, les cordes frottées et le piano préparé. Les résonateurs peuvent maintenant utiliser deux excitateurs. Le moteur de batterie passe de quinze à vingt-quatre modèles, avec notamment le tabla, le tambour sur cadre, le ride, le crash, le shaker et un charleston acoustique, et le choke de charleston est ajouté. Le traitement granulaire monte jusqu'à trente-deux grains par voix, soit le double. Le firmware ajoute aussi une réverbération à ressort, de la compression et de la limitation par sortie, et la sauvegarde automatique des projets. Le total, annoncé dans le titre, est de quarante-neuf nouveaux modèles de synthèse. À surveiller : un module qui évolue autant par logiciel, c'est la logique du firmware gratuit qui prolonge la vie du matériel."
+    },
+    {
+     "id": "beat",
+     "title": "Noise Lab Beat Designer : un plan pour explorer les rythmes",
+     "kicker": "Eurorack · séquenceur",
+     "summary": "Séquenceur de batterie 12 HP organisé autour d'une carte de 17 par 17, soit 289 positions de rythmes issus de rock, hip-hop, drum and bass, jazz, funk et danse. Six sorties de déclenchement, deux entrées CV, 260 motifs et 40 chaînes en mémoire.",
+     "flag": "",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/11/25/noise-lab-beat-designer-map-based-eurorack-drum-sequencer/"
+      }
+     ],
+     "script": "Toujours en Eurorack, un séquenceur de batterie qui change la manière de programmer : le Beat Designer du fabricant suédois Noise Lab. Au lieu de programmer pas à pas, on explore une carte de rythmes. Elle fait dix-sept par dix-sept, soit deux cent quatre-vingt-neuf positions, tirées de boucles de batterie de rock, hip-hop, drum and bass, breakbeat, trip-hop, jazz, funk et danse. Chaque position est un groove, et les positions voisines proposent des variations proches. On ajuste ensuite la densité, l'équilibre, la variation et les breaks pendant la lecture. Le module a six sorties de déclenchement pour des voix de batterie externes, deux entrées de tension assignables, une entrée et une sortie d'horloge. Il mémorise deux cent soixante motifs et quarante chaînes de trente-deux cellules. Il ne produit pas de son : il envoie des déclencheurs à d'autres modules. Il fait douze HP. À écouter : l'idée d'explorer un espace de rythmes plutôt que de les écrire est séduisante pour jouer en direct."
+    },
+    {
+     "id": "unt02",
+     "title": "All The Machines UN/T-02 : boîte à rythmes FM semi-modulaire",
+     "kicker": "Plugin · FM · patch virtuel",
+     "summary": "Plugin Windows et macOS : six pistes FM (grosse caisse, caisse claire, charleston, percussion, tom, cymbale) à quatre opérateurs, jusqu'à 32 câbles de modulation par kit, séquenceur de 32 pas par piste avec probabilité, ratchets, rythmes euclidiens et longueurs indépendantes.",
+     "flag": "C'est un plugin, pas du matériel.",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/11/27/all-the-machines-releases-un-t-02-semi-modular-fm-drum-machine/"
+      }
+     ],
+     "script": "Côté logiciel, All The Machines sort l'UN/T-02, une boîte à rythmes FM semi-modulaire en plugin pour Windows et macOS. Six pistes de batterie : grosse caisse, caisse claire, charleston, percussion, tom et cymbale. Chacune a son moteur FM à quatre opérateurs, une source de bruit, un filtre et une saturation, avec quatre orientations de son et des macros. Le système de modulation fonctionne par câbles virtuels, jusqu'à trente-deux par kit. Les sources comprennent quatre LFO, deux générateurs aléatoires, une source en boucle, deux voies de modulation pas à pas par piste, et les signaux des voix de batterie elles-mêmes. On peut les envoyer sur la plupart des paramètres du son, mais aussi sur les déclenchements, la probabilité et la vélocité, ce qui permet à un élément de batterie d'en moduler ou d'en déclencher un autre. Le séquenceur offre jusqu'à trente-deux pas par piste, avec vélocité, durée, probabilité et ratchets sur chaque pas, des longueurs indépendantes par piste pour des motifs polymétriques, et aussi des rythmes euclidiens, du swing et de l'aléatoire. À écouter : l'idée du patch virtuel vaut le détour même si tu n'as pas de rack."
+    },
+    {
+     "id": "outils",
+     "title": "Logiciels et outils : Photophore 2, Korg phase8, OP-1 Field",
+     "kicker": "Logiciel · outils · communauté",
+     "summary": "Photophore 2 : 100 oscillateurs en nuée, désormais en AUv3 sur iOS et iPhone. Korg phase8 : application compagnon web (séquences de 8 à 32 pas, Euclidien, bibliothèque). OP-1 Field : firmware communautaire open-field. Synth Explorer : conversion de sons entre Sequential et Oberheim. Little Wave Machine : synthé soustractif à 3 oscillateurs.",
+     "flag": "Le firmware open-field de l'OP-1 Field est non officiel : à utiliser à ses risques.",
+     "sources": [
+      {
+       "label": "CDM, Photophore 2",
+       "url": "https://cdm.link/photophore-2-auv3/"
+      },
+      {
+       "label": "CDM, Korg phase8",
+       "url": "https://cdm.link/korgs-phase8-update-companion/"
+      },
+      {
+       "label": "Synth Anatomy, open-field",
+       "url": "https://synthanatomy.com/2026/11/open-field-cf-teenage-engineering-op-1-field-gets-a-massive-unofficial-feature-boost.html"
+      },
+      {
+       "label": "Synthtopia, Synth Explorer",
+       "url": "https://www.synthtopia.com/content/2026/11/25/synth-explorer-converts-presets-between-sequential-oberheim-synths/"
+      },
+      {
+       "label": "Synthtopia, Little Wave Machine",
+       "url": "https://www.synthtopia.com/content/2026/11/27/snorkel-audio-little-wave-machine-subtractive-synth/"
+      }
+     ],
+     "script": "Un tour des outils et des logiciels. D'abord Photophore deux, un synthé iOS de Taika Systems qui met en scène une nuée de cent oscillateurs comme un banc d'oiseaux dans un habitat en trois dimensions. Vu pour la première fois sur CDM en deux mille quatorze, il revient en version deux avec le support AUv3 sur iOS, un support de l'iPhone, des prédateurs qui chassent la nuée et perturbent l'accordage, et une réponse au toucher avec peur et récupération. Ensuite, Korg publie l'application compagnon du phase8, son synthé acoustique à résonateurs. C'est une application web compatible Chrome : on branche l'appareil en USB-C. Elle étend les séquences jusqu'à trente-deux pas, avec séquences de huit, seize et trente-deux pas, séquençage non quantifié, générateur de rythmes euclidiens, édition des voix et automation, et permet de ranger ses motifs et de mettre à jour le firmware. Du côté de Teenage Engineering, le projet communautaire open-field apporte des fonctions non officielles à l'OP-1 Field. Chaque fonction est un fichier à copier sur l'appareil, comme un échantillon : si le fichier est là, la fonction est là au prochain démarrage, et si on l'efface, elle disparaît. Il faut l'OS un point sept point trois d'origine. Premier paquet : quatre pistes de plus sur la bande, et de nombreux nouveaux moteurs de son. C'est non officiel, à tes risques. Pour les amateurs de Sequential et Oberheim, Synth Explorer est un éditeur et une bibliothèque dans le navigateur qui convertit des sons entre le Prophet cinq et dix, le Prophet six, l'OB six et le TEO cinq, avec mille quatre cent cinquante-six programmes d'usine. Enfin, Little Wave Machine, de Snorkel Audio, est un synthé soustractif pour macOS et Windows, avec trois oscillateurs qui morphent, deux filtres résonants, quatre LFO, quatre enveloppes de modulation et plus de cent presets."
+    },
+    {
+     "id": "bf",
+     "title": "Black Friday : trois bons plans",
+     "kicker": "Bons plans · à vérifier",
+     "summary": "Teenage Engineering : remises sur les modèles noirs jusqu'au 30 novembre (OP-XY, TP-7, TX-6, OB-4). Pittsburgh Modular : Taiga et Voltage Lab 2 en promotion. Arturia : MicroBrute UFO en retour limité à 179,99 euros.",
+     "flag": "Pourcentages contradictoires dans la source de Teenage Engineering (jusqu'à 25 % dans le titre, jusqu'à 20 % dans le texte). Prix et durées d'après les extraits : à vérifier avant d'acheter.",
+     "sources": [
+      {
+       "label": "Gearnews, Teenage Engineering",
+       "url": "https://www.gearnews.com/teenage-engineering-black-friday-deals/"
+      },
+      {
+       "label": "Synth Anatomy, Pittsburgh Modular",
+       "url": "https://synthanatomy.com/2026/11/pittsburgh-modular-deals-save-up-to-30-off-on-voltage-lab-2-and-taiga-keyboard.html"
+      },
+      {
+       "label": "Synth Anatomy, Arturia",
+       "url": "https://synthanatomy.com/2026/11/arturia-microbrute-ufo-a-limited-time-return-of-the-raw-sounding-analog-synth.html"
+      }
+     ],
+     "script": "Trois bons plans du Black Friday, avec prudence. Teenage Engineering applique des remises uniquement sur ses modèles noirs, jusqu'au trente novembre : l'OP-XY, à dix-sept pour cent chez Sweetwater, le TP-7 à vingt-trois pour cent, le TX-6 à douze pour cent. Gearnews annonce jusqu'à vingt-cinq pour cent dans son titre et jusqu'à vingt pour cent dans son texte : les deux chiffres ne concordent pas, donc vérifie avant d'acheter. Chez Pittsburgh Modular, le clavier Taiga passe à sept cent quatre-vingt-dix-neuf et le Voltage Lab deux à mille quatre cent quatre-vingt-dix-neuf, jusqu'à trente pour cent de remise d'après Synth Anatomy. Et chez Arturia, le MicroBrute UFO revient pour une durée limitée à cent soixante-dix-neuf euros quatre-vingt-dix-neuf, soit quarante-huit pour cent de moins. Prix et durées sont ceux des extraits que j'ai lus : à contrôler sur les pages marchands."
+    },
+    {
+     "id": "spiegel",
+     "title": "Laurie Spiegel et Voyager 1 à une journée-lumière",
+     "kicker": "Culture · histoire de la synthèse",
+     "summary": "Voyager 1 a dépassé 25,9 milliards de kilomètres de la Terre, la distance que parcourt la lumière en 24 heures. CDM invite à écouter la contribution de Laurie Spiegel au disque d'or : Kepler's Harmony of the Worlds, une expression sonore de la géométrie.",
+     "flag": "",
+     "sources": [
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/laurie-spiegel-in-space/"
+      }
+     ],
+     "script": "Pour finir, un peu de poésie. Ce mois-ci, la sonde Voyager 1 a dépassé les vingt-cinq virgule neuf cent deux milliards de kilomètres de la Terre : la distance que la lumière parcourt en vingt-quatre heures. Une journée-lumière. CDM en profite pour inviter à écouter la contribution de Laurie Spiegel au disque d'or de Voyager : une modélisation sonore vertigineuse de l'Harmonice Mundi de Kepler. Le texte rappelle que le projet était l'équivalent interstellaire d'une bouteille jetée à la mer, sans chance réelle de passer près d'une autre étoile, et cite Carl Sagan, qui disait que cela raconte quelque chose de très optimiste sur la vie sur cette planète. Le disque d'or paraîtrait un peu anachronique aux jeunes aujourd'hui, avec son aiguille et sa cellule fournies, un disque gravé sur du cuivre. La composition de Laurie Spiegel serait à la fois le détail le moins cité du disque et peut-être le plus tourné vers l'avenir. Seul un extrait y figure, et l'auteur se demande si elle a été pleinement appréciée à l'époque, tant beaucoup d'oreilles des années soixante-dix n'y entendaient pas vraiment de la musique. Kepler's Harmony of the Worlds est, dit-il, une expression hypnotique de la géométrie. La réédition physique est épuisée, mais elle existe en téléchargement. À écouter, ce week-end, au casque."
+    }
+   ],
+   "outro": "Voilà pour ce matin. Les sources de chaque chapitre sont dans l'onglet notes. Je n'ai pas pu lire certains sites, et les prix cités viennent d'extraits : vérifie avant d'acheter. Bonne écoute."
+  }
+ ]
 }

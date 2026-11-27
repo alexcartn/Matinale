@@ -20,3 +20,7 @@ deploy*.sh
 
 backup-weblocal.sh
 showlogs-weblocal.sh
+
+# veille : audio fabriqué au déploiement, jamais commité
+veille/app/audio/
+veille/.audio-cache/

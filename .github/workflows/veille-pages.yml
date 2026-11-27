@@ -2,7 +2,7 @@ name: veille-pages
 on:
   push:
     branches: [main]
-    paths: ["veille/app/**", ".github/workflows/veille-pages.yml"]
+    paths: ["veille/app/**", "veille/scripts/**", ".github/workflows/veille-pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -14,11 +14,26 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Voix neurales
+        run: pip install edge-tts
+      - name: Cache des phrases déjà synthétisées
+        uses: actions/cache@v4
+        with:
+          path: veille/.audio-cache
+          key: audio-${{ hashFiles('veille/app/notes/*.json', 'veille/scripts/build_audio.py') }}
+          restore-keys: audio-
+      - name: Fabriquer les épisodes audio
+        continue-on-error: true   # sans audio, le site se déploie quand même et l'appli le dit
+        run: python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 5
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

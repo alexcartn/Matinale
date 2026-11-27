@@ -1,0 +1,183 @@
+#!/usr/bin/env python3
+"""Collecte de la veille : flux RSS directs, Bing News, Google News et arXiv, puis texte complet.
+
+Usage : python3 harvest.py --days 7 --out /chemin/harvest [--topics eh,soft,synth] [--max-fulltext 14]
+Dépendances : pip install trafilatura googlenewsdecoder
+Sortie : un fichier JSON par thème, trié par pertinence, avec le texte complet quand le site l'autorise.
+Les sites qui bloquent les robots (Cloudflare) sont listés dans "blocked" : ne jamais citer leur contenu sans l'avoir lu.
+"""
+import argparse, concurrent.futures as cf, datetime as dt, email.utils, html, json, re, subprocess, sys, time
+import urllib.parse as up
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+PROMO = re.compile(r"black friday|cyber monday|\bsale\b|\bdeals?\b|save \d|% off|\bfree:|bundle|gift|coupon", re.I)
+ROOT = Path(__file__).resolve().parent.parent
+
+
+def curl(url, timeout=25):
+    r = subprocess.run(["curl", "-s", "-m", str(timeout), "-L", "-A", UA, "--compressed", url], capture_output=True)
+    return r.stdout.decode("utf-8", "replace")
+
+
+def strip(s):
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
+
+
+def parse_date(s):
+    if not s:
+        return None
+    try:
+        d = email.utils.parsedate_to_datetime(s)
+    except Exception:
+        try:
+            d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+        except Exception:
+            return None
+    if d.tzinfo is None:
+        d = d.replace(tzinfo=dt.timezone.utc)
+    return d.astimezone(dt.timezone.utc)
+
+
+def parse_feed(xml_text, source):
+    out = []
+    try:
+        root = ET.fromstring(xml_text.encode("utf-8"))
+    except Exception:
+        return out
+    ns = "{http://www.w3.org/2005/Atom}"
+    for it in root.iter("item"):
+        link = (it.findtext("link") or "").strip()
+        q = up.parse_qs(up.urlparse(link).query).get("url")  # Bing met l'URL réelle dans ?url=
+        if q:
+            link = q[0]
+        out.append({"title": strip(it.findtext("title")), "url": link, "source": source,
+                    "published": parse_date(it.findtext("pubDate")), "excerpt": strip(it.findtext("description"))[:500]})
+    for e in root.iter(ns + "entry"):
+        l = e.find(ns + "link")
+        out.append({"title": strip(e.findtext(ns + "title")), "url": (l.get("href") if l is not None else ""), "source": source,
+                    "published": parse_date(e.findtext(ns + "published") or e.findtext(ns + "updated")),
+                    "excerpt": strip(e.findtext(ns + "summary"))[:500]})
+    return out
+
+
+def sources_for(topic, days):
+    jobs = []
+    for u in topic.get("rss", []):
+        jobs.append((u, urlsource(u)))
+    for q in (topic.get("queries", []) if (topic.get("web", True) or not topic.get("rss")) else []):
+        qq = up.quote_plus(q)
+        jobs.append((f"https://www.bing.com/news/search?q={qq}&format=rss&setlang=en&qft=interval%3d%22{7 if days >= 7 else 4}%22", "Bing News"))
+        jobs.append((f"https://news.google.com/rss/search?q={qq}+when:{days}d&hl=en-US&gl=US&ceid=US:en", "Google News"))
+    if topic.get("arxiv"):
+        for q in topic["arxiv"]:
+            jobs.append((f"http://export.arxiv.org/api/query?search_query=all:{up.quote_plus(q)}&sortBy=submittedDate&max_results=8", "arXiv"))
+    return jobs
+
+
+def urlsource(u):
+    return up.urlparse(u).netloc.replace("www.", "")
+
+
+def fetch_job(job):
+    url, source = job
+    return parse_feed(curl(url), source)
+
+
+def resolve_google(url):
+    if "news.google.com/rss/articles" not in url:
+        return url
+    try:
+        from googlenewsdecoder import gnewsdecoder
+        r = gnewsdecoder(url, interval=1)
+        return r.get("decoded_url") or url if r.get("status") else url
+    except Exception:
+        return url
+
+
+def fulltext(url):
+    try:
+        import trafilatura
+    except ImportError:
+        return "", "trafilatura manquant"
+    h = curl(url)
+    if len(h) < 1500 or re.search(r"Performing security verification|Enable JavaScript and cookies|403 Forbidden|Just a moment", h[:3000]):
+        return "", "bloqué"
+    t = trafilatura.extract(h, include_comments=False, favor_recall=True) or ""
+    return (t[:9000], "ok") if len(t) > 400 else ("", "trop court")
+
+
+MUST = {
+    "travail": r"excavator|mini-pelle|loader|construction (equipment|machine)|compact equipment|off-highway|off-road|hydraulic|machine control|grade control|autonom|teleop|collision|software-defined|machinery regulation|cyber resilience|iso 1|iso 2|yanmar|kubota|takeuchi|bobcat|develon|jcb|volvo ce|komatsu|hitachi|kobelco|wacker|liebherr|mecalac|sany|xcmg|liugong|zoomlion|caterpillar|john deere|danfoss|rexroth|parker|walvoil|trimble|topcon|leica|bauma|conexpo|intermat|telematics|battery.electric|electric (excavator|machine)",
+    "synth": r"synth|modular|eurorack|drum machine|oscillator|sequencer|analog|analogue|moog|korg|roland|elektron|arturia|behringer|make noise|intellijel|erica|dreadbox|superbooth|namm|sampler|wavetable|patch",
+}
+
+
+def score(item, kw):
+    text = (item["title"] + " " + item["excerpt"]).lower()
+    s = sum(2 for k in kw if k.lower() in text)
+    if item["published"]:
+        age = (dt.datetime.now(dt.timezone.utc) - item["published"]).total_seconds() / 86400
+        s += max(0, 3 - age / 2)
+    return s
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--topics", default="")
+    ap.add_argument("--max-fulltext", type=int, default=14)
+    a = ap.parse_args()
+    cfg = json.load(open(ROOT / "config" / "topics.json"))
+    want = set(filter(None, a.topics.split(",")))
+    out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
+    now = dt.datetime.now(dt.timezone.utc)
+    for t in cfg["topics"]:
+        if want and t["id"] not in want:
+            continue
+        if not (t.get("rss") or t.get("queries") or t.get("arxiv")):
+            continue
+        jobs = sources_for(t, a.days)
+        with cf.ThreadPoolExecutor(8) as ex:
+            batches = list(ex.map(fetch_job, jobs))
+        items, seen = [], set()
+        for b in batches:
+            for it in b:
+                k = re.sub(r"\W+", "", it["title"].lower())[:70]
+                if not it["title"] or k in seen or not it["published"]:
+                    continue
+                if (now - it["published"]).days > a.days:
+                    continue
+                if t.get("filtre") and PROMO.search(it["title"]):
+                    continue
+                must = MUST.get(t.get("show", "travail"))
+                if must and not re.search(must, (it["title"] + " " + it["excerpt"]).lower()):
+                    continue
+                seen.add(k); items.append(it)
+        kw = t.get("queries", []) + t.get("actors", []) + t.get("mots", [])
+        items.sort(key=lambda i: score(i, kw), reverse=True)
+        top = items[: a.max_fulltext * 2]
+        for it in top:
+            it["url"] = resolve_google(it["url"]) if "news.google.com" in it["url"] else it["url"]
+        blocked, n_ok = [], 0
+        with cf.ThreadPoolExecutor(6) as ex:
+            res = list(ex.map(lambda i: fulltext(i["url"]) if i["url"] else ("", "sans url"), top))
+        for it, (txt, st) in zip(top, res):
+            it["text"], it["fulltext_status"] = txt, st
+            if st == "ok":
+                n_ok += 1
+            elif st == "bloqué":
+                blocked.append(urlsource(it["url"]))
+        keep = [i for i in top if i["text"]][: a.max_fulltext] + [i for i in top if not i["text"]][:20]
+        for i in keep:
+            i["published"] = i["published"].strftime("%Y-%m-%d %H:%M")
+        rec = {"topic": t["id"], "window_days": a.days, "collected": len(items), "fulltext_ok": n_ok,
+               "blocked": sorted(set(blocked)), "items": keep}
+        (out / f"{t['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
+        print(f"{t['id']:8} collectés {len(items):3}  texte complet {n_ok:2}  bloqués {sorted(set(blocked))}", file=sys.stderr)
+
+
+if __name__ == "__main__":
+    main()

@@ -1,90 +1,356 @@
 "use strict";
-const $ = s => document.querySelector(s);
+(() => {
+const $ = (s, r = document) => r.querySelector(s);
+const app = $("#app"), audio = $("#audio");
 const store = {
-  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
+  get(k, d = null) { try { const v = localStorage.getItem(k); return v === null ? d : v; } catch { return d; } },
   set(k, v) { try { localStorage.setItem(k, v); } catch {} }
 };
-let dates = [], idx = 0, note = null, topic = null, chunks = [], pos = 0, playing = false;
+const RATES = [0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
+const SHOWS = { travail: "Travail", synth: "Synthé" };
+const MONTHS = ["JAN", "FÉV", "MAR", "AVR", "MAI", "JUN", "JUL", "AOÛ", "SEP", "OCT", "NOV", "DÉC"];
 
-async function j(url) { const r = await fetch(url, { cache: "no-cache" }); if (!r.ok) throw new Error(url); return r.json(); }
+const I = {
+  play: '<path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/>',
+  pause: '<rect x="6" y="4.5" width="4.5" height="15" rx="1.2"/><rect x="13.5" y="4.5" width="4.5" height="15" rx="1.2"/>',
+  back: '<path d="M3.5 12a8.5 8.5 0 1 0 2.8-6.3"/><path d="M3.5 4v4.5H8"/>',
+  fwd: '<path d="M20.5 12a8.5 8.5 0 1 1-2.8-6.3"/><path d="M20.5 4v4.5H16"/>',
+  prev: '<path d="M6 5v14"/><path d="M19 6v12l-9-6z"/>',
+  next: '<path d="M18 5v14"/><path d="M5 6v12l9-6z"/>',
+  down: '<path d="M6 9l6 6 6-6"/>',
+  sliders: '<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
+  moon: '<path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/>',
+  dl: '<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>',
+  check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+  car: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><path d="M3.5 10.5l6.3.9M20.5 10.5l-6.3.9M12 14.2V21"/>',
+  x: '<path d="M6 6l12 12M18 6L6 18"/>',
+  jump: '<path d="M7 5.5v13l11-6.5z"/>'
+};
+const ico = (n, cls = "") => `<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
-const safeUrl = u => /^https?:\/\//.test(u) ? u : "#";
+const fmt = t => { t = Math.max(0, Math.floor(t || 0)); const h = Math.floor(t / 3600), m = Math.floor(t % 3600 / 60), s = t % 60; return (h ? h + ":" + String(m).padStart(2, "0") : m) + ":" + String(s).padStart(2, "0"); };
+const mins = t => Math.max(1, Math.round(t / 60)) + " min";
+const safeUrl = u => /^https?:\/\//.test(u || "") ? u : "#";
+async function j(u) { const r = await fetch(u, { cache: "no-cache" }); if (!r.ok) throw new Error(u); return r.json(); }
 
-async function init() {
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-  try { dates = (await j("notes/index.json")).dates; } catch { $("#content").innerHTML = "<p class='muted'>Aucune note disponible.</p>"; return; }
-  $("#prev").onclick = () => load(idx + 1);
-  $("#next").onclick = () => load(idx - 1);
-  $("#play").onclick = toggle;
-  $("#stop").onclick = () => { stop(); pos = 0; save(); status(); };
-  $("#rate").onchange = () => { if (playing) { speechSynthesis.cancel(); speak(); } };
-  load(0);
-}
+const S = { dates: [], notes: {}, audioIdx: {}, eps: [], cur: null, rate: parseFloat(store.get("rate", "1")) || 1,
+  tab: "chap", sheet: false, car: false, sleepAt: 0, sleepEnd: false, sleepT: 0, dl: new Set(), wake: null, speaking: false, installEvt: null };
 
-async function load(i) {
-  if (i < 0 || i >= dates.length) return;
-  stop(); idx = i;
-  note = await j(`notes/${dates[i]}.json`);
-  $("#date").textContent = new Date(note.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
-  $("#prev").disabled = i >= dates.length - 1; $("#next").disabled = i <= 0;
-  const keep = note.topics.find(t => t.id === store.get("topic"));
-  select(keep || note.topics[0]);
-}
-
-function select(t) {
-  stop(); topic = t; store.set("topic", t.id);
-  $("#topics").innerHTML = note.topics.map(x => `<button data-id="${esc(x.id)}" class="${x.id === t.id ? "on" : ""}">${esc(x.title)}</button>`).join("");
-  document.querySelectorAll("#topics button").forEach(b => b.onclick = () => select(note.topics.find(x => x.id === b.dataset.id)));
-  $("#content").innerHTML = (t.summary ? `<p>${esc(t.summary)}</p>` : "") + t.sections.map(s =>
-    `<h2>${esc(s.heading)}</h2>` + s.items.map(it =>
-      `<div class="card"><div class="tag">${esc(it.kind === "patent" ? "Brevet" : "Actualité")}${it.source ? " · " + esc(it.source) : ""}${it.date ? " · " + esc(it.date) : ""}</div>
-       <h3>${esc(it.title)}</h3><p>${esc(it.summary)}</p>${it.url ? `<a href="${esc(safeUrl(it.url))}" target="_blank" rel="noopener">Source</a>` : ""}</div>`).join("")).join("");
-  chunks = split(t.script || "");
-  pos = parseInt(store.get(`pos:${note.date}:${t.id}`) || "0", 10) || 0;
-  if (pos >= chunks.length) pos = 0;
-  $("#player").hidden = !chunks.length; status();
+/* ---------- Pochette générée (date, thème) ---------- */
+function seeded(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 1000) / 1000; }; }
+function cover(date, show) {
+  const d = new Date(date + "T12:00:00"), r = seeded(date + show);
+  const bg = show === "synth" ? "var(--synth-bg)" : "var(--travail-bg)", fg = show === "synth" ? "var(--synth-ink)" : "var(--travail-ink)";
+  let ticks = ""; for (let i = 0; i < 31; i++) { const h = 6 + Math.floor(r() * 16); ticks += `<rect x="${14 + i * 5.6}" y="${186 - h}" width="2.2" height="${h}" rx="1" style="fill:${fg};opacity:${i % 5 === 0 ? 1 : .55}"/>`; }
+  const nx = 14 + Math.floor(r() * 30) * 5.6 + 1.1;
+  return `<svg viewBox="0 0 200 200" width="100%" height="100%" role="img" aria-label="${esc(SHOWS[show] || show)} du ${date}"><rect width="200" height="200" style="fill:${bg}"/>
+    <text x="14" y="26" style="fill:${fg};font:700 10px var(--f-body);letter-spacing:.2em">${esc((SHOWS[show] || show).toUpperCase())}</text>
+    <text x="10" y="138" style="fill:${fg};font:900 128px/1 var(--f-display)">${d.getDate()}</text>
+    <text x="14" y="160" style="fill:${fg};font:800 20px var(--f-display);letter-spacing:.12em">${MONTHS[d.getMonth()]}</text>
+    ${ticks}<rect x="${nx}" y="150" width="2.6" height="42" rx="1.3" style="fill:${fg}"/></svg>`;
 }
 
-// Découpe en phrases courtes : Chrome coupe les longs énoncés.
-function split(text) {
-  return (text.match(/[^.!?\n]+[.!?]?/g) || []).map(s => s.trim()).filter(Boolean)
-    .flatMap(s => s.length < 220 ? [s] : s.match(/.{1,200}(\s|$)/g).map(x => x.trim()));
+/* ---------- Données ---------- */
+function norm(n) {
+  if (n.version >= 2) return n;
+  n.topics.forEach(t => { t.chapters = (t.sections || []).flatMap(s => s.items.map((it, i) => ({ id: "c" + i, title: it.title, kicker: s.heading, summary: it.summary, sources: it.url ? [{ label: it.source || "Source", url: it.url }] : [] }))); });
+  return n;
 }
-function voice() {
-  const v = speechSynthesis.getVoices().filter(x => x.lang.toLowerCase().startsWith("fr"));
-  return v.find(x => /premium|enhanced|natural/i.test(x.name)) || v[0] || null;
+async function load() {
+  try { S.dates = (await j("notes/index.json")).dates || []; } catch { S.dates = []; }
+  try { S.audioIdx = await j("audio/index.json"); } catch { S.audioIdx = {}; }
+  const take = S.dates.slice(0, 7);
+  await Promise.all(take.map(async d => { try { S.notes[d] = norm(await j(`notes/${d}.json`)); } catch {} }));
+  S.eps = [];
+  for (const d of take) {
+    const n = S.notes[d]; if (!n) continue;
+    for (const t of n.topics) {
+      const ep = { key: `${d}/${t.id}`, date: d, id: t.id, topic: t, audio: null, dur: 0 };
+      if ((S.audioIdx[d] || []).includes(t.id)) { try { ep.audio = await j(`audio/${d}/${t.id}.json`); ep.dur = ep.audio.duration; } catch {} }
+      S.eps.push(ep);
+    }
+  }
+  try { const c = await caches.open("audio-v1"); (await c.keys()).forEach(r => S.dl.add(new URL(r.url).pathname)); } catch {}
 }
-function speak() {
-  if (pos >= chunks.length) { stop(); pos = 0; save(); status(); return; }
-  const u = new SpeechSynthesisUtterance(chunks[pos]);
-  u.lang = "fr-FR"; u.rate = parseFloat($("#rate").value); const v = voice(); if (v) u.voice = v;
-  u.onend = () => { if (!playing) return; pos++; save(); status(); speak(); };
-  u.onerror = e => { if (e.error !== "canceled" && e.error !== "interrupted") stop(); };
-  speechSynthesis.speak(u);
+const today = () => S.dates[0];
+const todayEps = () => S.eps.filter(e => e.date === today());
+const epByKey = k => S.eps.find(e => e.key === k);
+const audioUrl = ep => ep.audio ? `audio/${ep.date}/${ep.audio.file}` : "";
+const posOf = ep => parseFloat(store.get("pos:" + ep.key, "0")) || 0;
+const isDl = ep => ep.audio && [...S.dl].some(p => p.endsWith(audioUrl(ep)));
+const chapters = ep => {
+  if (!ep.audio) return [];
+  return ep.audio.chapters.map(c => ({ ...c, note: (ep.topic.chapters || []).find(x => x.id === c.id) }));
+};
+function chapAt(ep, t) { const cs = chapters(ep); let k = 0; cs.forEach((c, i) => { if (t >= c.start - 0.05) k = i; }); return k; }
+
+/* ---------- Accueil ---------- */
+function home() {
+  const eps = todayEps(), tot = eps.reduce((a, e) => a + e.dur, 0), withAudio = eps.filter(e => e.audio);
+  const d = S.dates[0] ? new Date(S.dates[0] + "T12:00:00") : new Date();
+  const dateTxt = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  const older = S.eps.filter(e => e.date !== today());
+  const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
+  const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
+  const row = e => {
+    const p = e.dur ? Math.min(1, posOf(e) / e.dur) : 0, done = p > .97;
+    return `<button class="row ${done ? "done" : ""}" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div>
+      <div><h3>${esc(e.topic.title)}</h3><div class="meta">${e.topic.tagline ? `<span class="tl">${esc(e.topic.tagline)}</span>` : ""}${e.audio ? mins(e.dur) + " · " + chapters(e).filter(c => c.note).length + " sujets" : '<span class="tag">Audio en préparation</span>'}${isDl(e) ? " · hors ligne" : ""}</div>
+      ${e.audio ? `<div class="prog"><i style="width:${(p * 100).toFixed(1)}%"></i></div>` : ""}</div>
+      <span class="play" data-play="${esc(e.key)}" aria-label="Écouter">${ico(done ? "check" : "play", done ? "" : "fill")}</span></button>`;
+  };
+  app.innerHTML = `<main class="home">
+    <div class="top"><span class="kicker">${esc(dateTxt)}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
+    <header><h1 class="title">Ma<br><span>matinée</span></h1>
+      <p class="lede">${withAudio.length ? `${eps.length} émission${eps.length > 1 ? "s" : ""}, ${mins(tot)} de veille.` : eps.length ? "Les notes sont là, l'audio est en préparation." : "Aucune note pour le moment."}</p>
+      ${withAudio.length ? `<div class="cta"><button class="btn primary" data-act="morning">${ico("play", "fill")}${posOf(withAudio[0]) > 5 ? "Reprendre" : "Lancer la matinée"}</button>
+      <button class="btn ghost" data-act="dlall" aria-label="Télécharger pour la route">${ico(withAudio.every(isDl) ? "check" : "dl")}${withAudio.every(isDl) ? "Hors ligne" : "Pour la route"}</button></div>` : ""}</header>
+    ${!standalone && (ios || S.installEvt) ? `<div class="install">${S.installEvt ? '<button class="btn ghost" data-act="install">Installer l\'application</button>' : "Pour l'avoir sur l'écran d'accueil : bouton Partager, puis « Sur l'écran d'accueil »."}</div>` : ""}
+    <section><div class="section-h">Aujourd'hui</div><div class="list">${eps.map(row).join("") || '<p class="empty">Rien à afficher.</p>'}</div></section>
+    ${older.length ? `<section><div class="section-h">Avant</div><div class="list">${older.map(e => `<button class="row" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div><div><h3>${esc(e.topic.title)}</h3><div class="meta">${new Date(e.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" })}${e.audio ? " · " + mins(e.dur) : ""}</div></div><span class="play">${ico("play", "fill")}</span></button>`).join("")}</div></section>` : ""}
+  </main>
+  <div class="mini" id="mini"></div><section class="sheet" id="sheet" aria-label="Lecteur"></section><section class="car" id="car" aria-label="Mode voiture"></section><div class="set" id="set"></div><div class="toast" id="toast" role="status"></div>`;
+  miniUpdate();
 }
-function toggle() {
-  if (!("speechSynthesis" in window)) return alert("Lecture vocale non supportée sur ce navigateur.");
-  if (playing) { stop(); return; }
-  playing = true; $("#play").textContent = "❚❚ Pause"; keepAwake(); media(); speak();
+
+/* ---------- Lecture ---------- */
+function setSrc(ep, from) {
+  const u = audioUrl(ep);
+  if (!u) return false;
+  if (S.cur !== ep || !audio.src || !audio.src.endsWith(u)) {
+    S.cur = ep; audio.src = u; audio.playbackRate = S.rate;
+    const start = from ?? posOf(ep);
+    audio.addEventListener("loadedmetadata", () => { audio.currentTime = start > ep.dur - 3 ? 0 : start; }, { once: true });
+  } else if (from != null) audio.currentTime = from;
+  setupMedia(ep);
+  return true;
 }
-function stop() { playing = false; release(); try { speechSynthesis.cancel(); } catch {} const p = $("#play"); if (p) p.textContent = pos > 0 ? "▶ Reprendre" : "▶ Écouter"; }
-function save() { if (note && topic) store.set(`pos:${note.date}:${topic.id}`, String(pos)); }
-function status() {
-  const words = chunks.slice(pos).join(" ").split(/\s+/).length;
-  $("#progress").textContent = chunks.length ? `≈ ${Math.max(1, Math.round(words / 150))} min restantes` : "";
-  if (!playing) $("#play").textContent = pos > 0 ? "▶ Reprendre" : "▶ Écouter";
+function playEp(ep, from) {
+  stopSpeech();
+  if (!ep.audio) { openSheet(ep, "notes"); return; }
+  setSrc(ep, from);
+  audio.playbackRate = S.rate;
+  audio.play().catch(() => toast("Appuie sur lecture pour démarrer"));
+  keepAwake(); miniUpdate();
 }
-// Écran allumé et fiche média : la lecture vocale s'arrête quand le téléphone se verrouille.
-let lock = null;
-async function keepAwake() { try { if (navigator.wakeLock) lock = await navigator.wakeLock.request("screen"); } catch {} }
-function release() { try { if (lock) lock.release(); } catch {} lock = null; }
-document.addEventListener("visibilitychange", () => { if (playing && document.visibilityState === "visible") keepAwake(); });
-function media() {
+const toggle = () => { if (!S.cur) return; if (audio.paused) { audio.play().catch(() => {}); keepAwake(); } else audio.pause(); };
+const skip = d => { if (S.cur) audio.currentTime = Math.min(Math.max(0, audio.currentTime + d), S.cur.dur || audio.duration || 1e9); };
+function gotoChap(delta) {
+  const ep = S.cur; if (!ep) return; const cs = chapters(ep), k = chapAt(ep, audio.currentTime);
+  if (delta < 0 && audio.currentTime - cs[k].start > 4) { audio.currentTime = cs[k].start; return; }
+  const n = Math.min(cs.length - 1, Math.max(0, k + delta)); audio.currentTime = cs[n].start + .01;
+}
+function setRate(r) { S.rate = r; store.set("rate", String(r)); audio.playbackRate = r; sheetTick(); }
+function cycleRate() { const i = RATES.indexOf(S.rate); setRate(RATES[(i + 1) % RATES.length]); }
+
+audio.addEventListener("timeupdate", () => { sheetTick(); miniTick(); savePos(); sleepCheck(); });
+audio.addEventListener("play", () => { sheetTick(); miniUpdate(); mediaState(); carTick(); });
+audio.addEventListener("pause", () => { sheetTick(); miniUpdate(); mediaState(); carTick(); savePos(true); releaseWake(); });
+audio.addEventListener("ended", () => {
+  const ep = S.cur; store.set("pos:" + ep.key, "0");
+  const q = todayEps().filter(e => e.audio), i = q.indexOf(ep);
+  if (i >= 0 && i < q.length - 1) { playEp(q[i + 1], 0); toast("Suite : " + q[i + 1].topic.title); }
+  else { releaseWake(); miniUpdate(); }
+});
+let lastSave = 0;
+function savePos(force) { const n = Date.now(); if (S.cur && (force || n - lastSave > 2500) && audio.currentTime) { lastSave = n; store.set("pos:" + S.cur.key, audio.currentTime.toFixed(1)); } }
+
+/* ---------- Voix du téléphone, secours si l'audio manque ---------- */
+function stopSpeech() { try { speechSynthesis.cancel(); } catch {} S.speaking = false; }
+function speakEp(ep) {
+  if (!("speechSynthesis" in window)) return toast("Lecture vocale non disponible");
+  audio.pause(); stopSpeech(); S.speaking = true;
+  const parts = [ep.topic.intro, ...(ep.topic.chapters || []).map(c => c.script), ep.topic.outro].filter(Boolean).join(" ").match(/[^.!?]+[.!?]?/g) || [];
+  const v = speechSynthesis.getVoices().find(x => /^fr/i.test(x.lang));
+  let i = 0; const next = () => { if (!S.speaking || i >= parts.length) { S.speaking = false; return; } const u = new SpeechSynthesisUtterance(parts[i++].trim()); u.lang = "fr-FR"; u.rate = S.rate; if (v) u.voice = v; u.onend = next; speechSynthesis.speak(u); };
+  next();
+}
+
+/* ---------- Mini lecteur ---------- */
+function miniUpdate() {
+  const m = $("#mini"); if (!m) return;
+  const ep = S.cur; m.classList.toggle("on", !!ep && !S.sheet && !S.car);
+  if (!ep) { m.innerHTML = ""; return; }
+  const c = chapters(ep)[chapAt(ep, audio.currentTime || 0)];
+  m.innerHTML = `<div class="mini-in" data-act="open-cur" role="button" tabindex="0" aria-label="Ouvrir le lecteur"><div class="cv">${cover(ep.date, ep.id)}</div>
+    <div class="txt"><b>${esc(ep.topic.title)}</b><small>${esc(c ? c.title : "")}</small></div>
+    <button class="pp" data-act="toggle" aria-label="${audio.paused ? "Lecture" : "Pause"}">${ico(audio.paused ? "play" : "pause", "fill")}</button>
+    <button class="iconbtn" data-act="skipf" aria-label="Avancer de 30 secondes">${ico("fwd")}</button><div class="bar" id="minibar"></div></div>`;
+  miniTick();
+}
+function miniTick() { const b = $("#minibar"); if (b && S.cur && S.cur.dur) b.style.width = (audio.currentTime / S.cur.dur * 100) + "%"; }
+
+/* ---------- Lecteur plein écran ---------- */
+function openSheet(ep, tab) {
+  if (ep && S.cur !== ep) { if (ep.audio) setSrc(ep); else S.cur = ep; }
+  S.tab = tab || S.tab || "chap"; S.sheet = true; renderSheet(); $("#sheet").classList.add("on"); miniUpdate();
+}
+function closeSheet() { S.sheet = false; $("#sheet").classList.remove("on"); miniUpdate(); }
+function renderSheet() {
+  const ep = S.cur, sh = $("#sheet"); if (!ep) return;
+  const cs = chapters(ep), has = !!ep.audio, dur = ep.dur || 0;
+  const list = has ? cs.map((c, i) => `<button class="chap" data-chap="${i}" id="ch${i}"><span class="n">${fmt(c.start)}</span><span class="t">${esc(c.title)}</span><span class="d">${fmt(c.end - c.start)}</span></button>`).join("") : '<p class="empty">Pas de chapitres : l\'audio est en préparation.</p>';
+  const notes = (ep.topic.chapters || []).map((c, i) => {
+    const ac = cs.findIndex(x => x.id === c.id);
+    return `<article id="nt${i}" data-nid="${esc(c.id)}"><div class="k">${esc(c.kicker || "")}</div><h3>${esc(c.title)}</h3><p>${esc(c.summary || "")}</p>
+      ${c.flag ? `<div class="flag"><span class="fl">À vérifier</span>${esc(c.flag)}</div>` : ""}
+      ${(c.sources || []).length ? `<div class="src">${c.sources.map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label || "Source")}</a>`).join("")}</div>` : ""}
+      ${ac >= 0 ? `<button class="jump" data-chap="${ac}">${ico("jump", "fill")}Écouter ce passage</button>` : ""}</article>`;
+  }).join("");
+  sh.innerHTML = `<div class="sheet-in"><div class="sheet-bar"><button class="iconbtn" data-act="close" aria-label="Réduire">${ico("down")}</button><span class="lbl">${esc(new Date(ep.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
+  <div class="scroll" id="scroll"><div class="art ${audio.paused ? "paused" : ""}" id="art">${cover(ep.date, ep.id)}</div>
+  <h2 class="np-title">${esc(ep.topic.title)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p>
+  ${has ? `<div class="scrub"><div class="track"><div class="rail"></div><div class="fill" id="fill"></div>${cs.slice(1).map(c => `<i class="tick" style="left:${(c.start / dur * 100).toFixed(2)}%"></i>`).join("")}<div class="knob" id="knob"></div><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position"></div>
+  <div class="times"><span id="tcur">0:00</span><span id="trem">-${fmt(dur)}</span></div></div>
+  <div class="ctl"><button data-act="prevc" aria-label="Chapitre précédent">${ico("prev")}</button><button class="skip" data-act="skipb" aria-label="Reculer de 15 secondes">${ico("back")}<span>15</span></button>
+  <button class="big" data-act="toggle" id="bigpp" aria-label="Lecture">${ico("play", "fill")}</button>
+  <button class="skip" data-act="skipf" aria-label="Avancer de 30 secondes">${ico("fwd")}<span>30</span></button><button data-act="nextc" aria-label="Chapitre suivant">${ico("next")}</button></div>
+  <div class="chips"><button class="chip" data-act="rate" id="chrate"></button><button class="chip" data-act="sleep" id="chsleep">${ico("moon")}<span>Minuteur</span></button>
+  <button class="chip" data-act="car">${ico("car")}Voiture</button><button class="chip" data-act="dl" id="chdl" aria-label="Télécharger pour écouter hors ligne"></button></div>`
+  : `<div class="noaudio">L'audio de cette émission n'est pas encore prêt. Tu peux lire les notes, ou écouter avec la voix du téléphone.</div><button class="btn ghost" data-act="speak">${ico("play", "fill")}Voix du téléphone</button>`}
+  <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="chap" aria-selected="${S.tab === "chap"}">Chapitres</button><button class="tab" role="tab" data-tab="notes" aria-selected="${S.tab === "notes"}">Notes et sources</button></div>
+  <div id="panel" class="${S.tab === "notes" ? "notes" : ""}">${S.tab === "notes" ? notes || '<p class="empty">Pas de notes.</p>' : list}</div></div></div>`;
+  const seek = $("#seek");
+  if (seek) { seek.addEventListener("input", () => { audio.currentTime = seek.value / 1000 * dur; sheetTick(); }); }
+  sheetTick(true);
+}
+function sheetTick(force) {
+  const ep = S.cur; if (!ep || !$("#sheet")) return;
+  const rate = $("#chrate"); if (rate) rate.textContent = (S.rate + "×").replace(".", ",");
+  const dl = $("#chdl"); if (dl) { dl.innerHTML = ico(isDl(ep) ? "check" : "dl"); dl.classList.toggle("on", isDl(ep)); }
+  const sl = $("#chsleep"); if (sl) { sl.classList.toggle("on", !!S.sleepAt || S.sleepEnd); sl.querySelector("span").textContent = S.sleepEnd ? "Fin du chapitre" : S.sleepAt ? Math.max(1, Math.ceil((S.sleepAt - Date.now()) / 60000)) + " min" : "Minuteur"; }
+  const pp = $("#bigpp"); if (pp) { pp.innerHTML = ico(audio.paused ? "play" : "pause", "fill"); pp.setAttribute("aria-label", audio.paused ? "Lecture" : "Pause"); }
+  const art = $("#art"); if (art) art.classList.toggle("paused", audio.paused);
+  if (!ep.audio) return;
+  const t = audio.currentTime || 0, dur = ep.dur, k = chapAt(ep, t), cs = chapters(ep);
+  const f = $("#fill"), kn = $("#knob"), seek = $("#seek");
+  if (f) f.style.width = (t / dur * 100) + "%"; if (kn) kn.style.left = (t / dur * 100) + "%";
+  if (seek && document.activeElement !== seek) seek.value = t / dur * 1000;
+  const tc = $("#tcur"), tr = $("#trem"); if (tc) tc.textContent = fmt(t); if (tr) tr.textContent = "-" + fmt((dur - t) / S.rate);
+  const nc = $("#npchap"); if (nc) nc.textContent = cs[k] ? cs[k].title : "";
+  if (force || S._lastChap !== k) {
+    S._lastChap = k;
+    document.querySelectorAll(".chap").forEach((e, i) => e.classList.toggle("now", i === k));
+    document.querySelectorAll(".notes article").forEach(e => e.classList.toggle("now", cs[k] && e.dataset.nid === cs[k].id));
+    mediaMeta(ep); carTick();
+  }
+  mediaPos();
+}
+
+/* ---------- Mode voiture ---------- */
+function openCar() {
+  if (!S.cur || !S.cur.audio) return;
+  S.car = true; const c = $("#car");
+  c.innerHTML = `<div class="head"><span>Mode voiture</span><button class="iconbtn" data-act="carclose" aria-label="Quitter">${ico("x")}</button></div>
+    <div class="now"><small id="carep"></small><h2 id="carchap"></h2></div><div class="bar"><i id="carbar"></i></div>
+    <div class="grid"><button data-act="prevc" aria-label="Chapitre précédent">${ico("prev")}</button><button class="mid" data-act="toggle" id="carpp" aria-label="Lecture">${ico("play", "fill")}</button><button data-act="nextc" aria-label="Chapitre suivant">${ico("next")}</button></div>
+    <div class="sub"><button data-act="skipb">${ico("back")}15 s</button><button data-act="skipf">${ico("fwd")}30 s</button></div>`;
+  c.classList.add("on"); miniUpdate(); carTick(); keepAwake();
+}
+function carTick() {
+  if (!S.car || !S.cur) return; const ep = S.cur, cs = chapters(ep), k = chapAt(ep, audio.currentTime || 0);
+  const a = $("#carep"), b = $("#carchap"), p = $("#carpp"), bar = $("#carbar");
+  if (a) a.textContent = ep.topic.title + " · " + (k + 1) + "/" + cs.length; if (b) b.textContent = cs[k] ? cs[k].title : "";
+  if (p) p.innerHTML = ico(audio.paused ? "play" : "pause", "fill"); if (bar) bar.style.width = (audio.currentTime / ep.dur * 100) + "%";
+}
+function closeCar() { S.car = false; $("#car").classList.remove("on"); miniUpdate(); }
+
+/* ---------- Minuteur, écran, hors ligne ---------- */
+function sleepCheck() {
+  if (S.sleepAt && Date.now() >= S.sleepAt) { fadeStop(); }
+  if (S.sleepEnd && S.cur) { const cs = chapters(S.cur), k = chapAt(S.cur, audio.currentTime); if (cs[k] && audio.currentTime >= cs[k].end - .4) fadeStop(); }
+}
+function fadeStop() { S.sleepAt = 0; S.sleepEnd = false; let v = 1; const id = setInterval(() => { v -= .1; audio.volume = Math.max(0, v); if (v <= 0) { clearInterval(id); audio.pause(); audio.volume = 1; } }, 120); }
+async function keepAwake() { try { if (navigator.wakeLock && !S.wake) { S.wake = await navigator.wakeLock.request("screen"); S.wake.addEventListener("release", () => S.wake = null); } } catch {} }
+function releaseWake() { if (S.car) return; try { S.wake && S.wake.release(); } catch {} S.wake = null; }
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && !audio.paused) keepAwake(); });
+
+async function download(ep, silent) {
+  if (!ep.audio) return;
+  const u = audioUrl(ep); if (isDl(ep)) return;
   try {
-    if (!("mediaSession" in navigator)) return;
-    navigator.mediaSession.metadata = new MediaMetadata({ title: "Veille du matin", artist: topic ? topic.title : "", album: note ? note.date : "" });
-    navigator.mediaSession.setActionHandler("pause", () => stop());
-    navigator.mediaSession.setActionHandler("play", () => toggle());
-  } catch {}
+    const c = await caches.open("audio-v1"), r = await fetch(u); if (!r.ok) throw 0;
+    const total = +r.headers.get("content-length") || ep.audio.bytes || 0, rd = r.body.getReader(), parts = []; let got = 0;
+    for (;;) { const { done, value } = await rd.read(); if (done) break; parts.push(value); got += value.length; if (!silent && total) { const ch = $("#chdl"); if (ch) ch.textContent = Math.round(got / total * 100) + " %"; } }
+    await c.put(new Request(new URL(u, location.href).href), new Response(new Blob(parts), { status: 200, headers: { "Content-Type": "audio/mpeg", "Content-Length": String(got) } }));
+    S.dl.add(new URL(u, location.href).pathname); if (!silent) toast("Disponible hors ligne");
+  } catch { toast("Téléchargement impossible, réessaie avec du réseau"); }
 }
-init();
+
+/* ---------- Média système (écran verrouillé, voiture) ---------- */
+function mediaMeta(ep) {
+  if (!("mediaSession" in navigator)) return;
+  const c = chapters(ep)[chapAt(ep, audio.currentTime || 0)];
+  try { navigator.mediaSession.metadata = new MediaMetadata({ title: c ? c.title : ep.topic.title, artist: ep.topic.title, album: "Ma matinée",
+    artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }, { src: "icons/icon-192.png", sizes: "192x192", type: "image/png" }] }); } catch {}
+}
+function mediaPos() { try { if (S.cur && S.cur.dur && isFinite(audio.duration)) navigator.mediaSession.setPositionState({ duration: audio.duration, playbackRate: audio.playbackRate, position: Math.min(audio.currentTime, audio.duration) }); } catch {} }
+function mediaState() { try { navigator.mediaSession.playbackState = audio.paused ? "paused" : "playing"; } catch {} }
+function setupMedia(ep) {
+  if (!("mediaSession" in navigator)) return; mediaMeta(ep);
+  const h = (a, f) => { try { navigator.mediaSession.setActionHandler(a, f); } catch {} };
+  h("play", () => { audio.play(); }); h("pause", () => audio.pause());
+  h("seekbackward", d => skip(-(d && d.seekOffset || 15))); h("seekforward", d => skip(d && d.seekOffset || 30));
+  h("previoustrack", () => gotoChap(-1)); h("nexttrack", () => gotoChap(1));
+  h("seekto", d => { audio.currentTime = d.seekTime; });
+}
+
+/* ---------- Réglages ---------- */
+function openSettings() {
+  const th = store.get("theme", "auto");
+  $("#set").innerHTML = `<div class="veil" data-act="setclose"></div><div class="pane" role="dialog" aria-label="Réglages"><h2>Réglages</h2>
+    <div class="lab">Vitesse de lecture</div><div class="opts">${RATES.map(r => `<button class="opt" data-rate="${r}" aria-pressed="${r === S.rate}">${String(r).replace(".", ",")}×</button>`).join("")}</div>
+    <div class="lab">Minuteur de sommeil</div><div class="opts"><button class="opt" data-sleep="0" aria-pressed="${!S.sleepAt && !S.sleepEnd}">Non</button>${[15, 30, 45, 60].map(m => `<button class="opt" data-sleep="${m}">${m} min</button>`).join("")}<button class="opt" data-sleep="end" aria-pressed="${S.sleepEnd}">Fin du chapitre</button></div>
+    <div class="lab">Thème</div><div class="opts">${[["auto", "Auto"], ["light", "Clair"], ["dark", "Sombre"]].map(([v, l]) => `<button class="opt" data-theme="${v}" aria-pressed="${th === v}">${l}</button>`).join("")}</div></div>`;
+  $("#set").classList.add("on");
+}
+function applyTheme() { const t = store.get("theme", "auto"); if (t === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", t); }
+function toast(msg) { const t = $("#toast"); if (!t) return; t.textContent = msg; t.classList.add("on"); clearTimeout(toast.id); toast.id = setTimeout(() => t.classList.remove("on"), 2600); }
+
+/* ---------- Événements ---------- */
+document.addEventListener("click", async e => {
+  const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme]"); if (!t) return;
+  const d = t.dataset;
+  if (d.play) { e.stopPropagation(); return playEp(epByKey(d.play)); }
+  if (d.open) { const ep = epByKey(d.open); if (ep.audio) { if (S.cur !== ep) setSrc(ep); openSheet(ep, "chap"); } else openSheet(ep, "notes"); return; }
+  if (d.chap != null) { const i = +d.chap, c = chapters(S.cur)[i]; if (!c) return; if (audio.paused) playEp(S.cur, c.start + .01); else audio.currentTime = c.start + .01; return; }
+  if (d.tab) { S.tab = d.tab; renderSheet(); const sc = $("#scroll"), tb = $(".tabs"); sc.scrollTo({ top: Math.max(sc.scrollTop, tb.offsetTop - 8) }); return; }
+  if (d.rate) { setRate(parseFloat(d.rate)); openSettings(); return; }
+  if (d.sleep != null) { clearTimeout(S.sleepT); S.sleepAt = 0; S.sleepEnd = false; if (d.sleep === "end") S.sleepEnd = true; else if (+d.sleep) S.sleepAt = Date.now() + d.sleep * 60000; openSettings(); sheetTick(); toast(d.sleep === "0" ? "Minuteur désactivé" : "Minuteur réglé"); return; }
+  if (d.theme) { store.set("theme", d.theme); applyTheme(); openSettings(); return; }
+  switch (d.act) {
+    case "morning": { const q = todayEps().filter(x => x.audio); const first = q.find(x => posOf(x) < x.dur - 5) || q[0]; playEp(first); break; }
+    case "toggle": e.stopPropagation(); toggle(); break;
+    case "open-cur": if (!e.target.closest("button")) openSheet(S.cur); break;
+    case "close": closeSheet(); break;
+    case "skipf": e.stopPropagation(); skip(30); break; case "skipb": skip(-15); break;
+    case "prevc": gotoChap(-1); break; case "nextc": gotoChap(1); break;
+    case "rate": cycleRate(); break;
+    case "sleep": openSettings(); break;
+    case "car": openCar(); break; case "carclose": closeCar(); break;
+    case "settings": openSettings(); break; case "setclose": $("#set").classList.remove("on"); break;
+    case "dl": await download(S.cur); sheetTick(); break;
+    case "dlall": toast("Téléchargement…"); for (const x of todayEps()) await download(x, true); home(); toast("Disponible hors ligne"); break;
+    case "speak": speakEp(S.cur); break;
+    case "install": if (S.installEvt) { S.installEvt.prompt(); S.installEvt = null; } break;
+  }
+});
+document.addEventListener("keydown", e => {
+  if (e.target.matches("input,textarea")) return;
+  if (e.code === "Space" && S.cur) { e.preventDefault(); toggle(); }
+  else if (e.key === "ArrowLeft") skip(-15); else if (e.key === "ArrowRight") skip(30);
+  else if (e.key === "Escape") { if (S.car) closeCar(); else if ($("#set") && $("#set").classList.contains("on")) $("#set").classList.remove("on"); else if (S.sheet) closeSheet(); }
+});
+window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); S.installEvt = e; if (!S.sheet) home(); });
+window.addEventListener("pagehide", () => savePos(true));
+
+/* ---------- Démarrage ---------- */
+(async function init() {
+  applyTheme();
+  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
+  await load(); home();
+  const last = store.get("last"); // reprise : rouvrir le mini lecteur sur le dernier épisode
+  const ep = last && epByKey(last); if (ep && ep.audio && posOf(ep) > 5) { setSrc(ep); miniUpdate(); }
+  audio.addEventListener("play", () => store.set("last", S.cur.key));
+})();
+})();

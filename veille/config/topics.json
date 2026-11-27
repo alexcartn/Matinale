@@ -8,6 +8,23 @@
   "scoring": "Pertinence (1-5) x Impact (1-5) x Urgence (1-5). Le meilleur score fait la Une. Distinguer fait vérifié, annonce, rumeur. Marquer 'rattrapage' une info plus ancienne importante jamais remontée.",
   "topics": [
     {
+      "id": "presse",
+      "show": "travail",
+      "title": "Presse engins (flux directs)",
+      "icon": "newspaper",
+      "rss": [
+        "https://www.equipmentworld.com/feed",
+        "https://www.oemoffhighway.com/rss",
+        "https://www.ivtinternational.com/feed"
+      ],
+      "queries": [
+        "compact excavator",
+        "mini excavator",
+        "construction equipment electric",
+        "off-highway software-defined"
+      ]
+    },
+    {
       "id": "eh",
       "title": "Électro-hydraulique",
       "icon": "droplet",
@@ -28,6 +45,10 @@
         "Hydac",
         "Nachi",
         "KYB"
+      ],
+      "show": "travail",
+      "arxiv": [
+        "electro-hydraulic excavator control"
       ]
     },
     {
@@ -47,7 +68,8 @@
         "TTControl",
         "CrossControl",
         "Epec"
-      ]
+      ],
+      "show": "travail"
     },
     {
       "id": "auto",
@@ -73,6 +95,11 @@
         "AIM Intelligent Machines",
         "Gravis Robotics",
         "Teleo"
+      ],
+      "show": "travail",
+      "arxiv": [
+        "excavator autonomous",
+        "excavator perception"
       ]
     },
     {
@@ -83,7 +110,8 @@
         "excavator cab display HMI",
         "operator ergonomics construction machine",
         "augmented reality excavator"
-      ]
+      ],
+      "show": "travail"
     },
     {
       "id": "elec",
@@ -93,8 +121,10 @@
         "electric mini excavator",
         "construction site charging",
         "hybrid excavator battery",
-        "HVO construction equipment"
-      ]
+        "HVO construction equipment",
+        "electric excavator battery charging site"
+      ],
+      "show": "travail"
     },
     {
       "id": "data",
@@ -103,6 +133,10 @@
       "queries": [
         "ISO 15143-3 telematics",
         "predictive maintenance construction equipment machine learning"
+      ],
+      "show": "travail",
+      "arxiv": [
+        "construction machinery predictive maintenance"
       ]
     },
     {
@@ -130,6 +164,26 @@
         "XCMG",
         "LiuGong",
         "Zoomlion"
+      ],
+      "show": "travail",
+      "queries": [
+        "Yanmar compact equipment",
+        "Kubota excavator",
+        "Takeuchi excavator",
+        "Bobcat excavator",
+        "Develon excavator",
+        "JCB excavator",
+        "Volvo CE excavator",
+        "Komatsu excavator",
+        "Hitachi Construction Machinery",
+        "Kobelco excavator",
+        "Wacker Neuson excavator",
+        "Liebherr excavator",
+        "Mecalac",
+        "Sany excavator",
+        "XCMG excavator",
+        "Caterpillar excavator",
+        "John Deere construction"
       ]
     },
     {
@@ -147,7 +201,8 @@
         "AI Act machinery",
         "ISO TC 127"
       ],
-      "echeance": "Règlement Machines (UE) 2023/1230 : application le 20 janvier 2027."
+      "echeance": "Règlement Machines (UE) 2023/1230 : application le 20 janvier 2027.",
+      "show": "travail"
     },
     {
       "id": "brevet",
@@ -161,7 +216,8 @@
         "cpc=E02F3/43 AND pd within \"{debut} {fin}\"",
         "cpc=F15B AND pd within \"{debut} {fin}\" AND (pa=Kubota OR pa=Takeuchi OR pa=Bobcat OR pa=Komatsu OR pa=Caterpillar OR pa=Volvo OR pa=Hitachi OR pa=Kobelco)"
       ],
-      "note": "Les dépôts US exigent une clé USPTO ODP, non configurée à ce jour. La figure du brevet se récupère avec l'outil d'images du connecteur."
+      "note": "Les dépôts US exigent une clé USPTO ODP, non configurée à ce jour. La figure du brevet se récupère avec l'outil d'images du connecteur.",
+      "show": "travail"
     },
     {
       "id": "outils",
@@ -174,7 +230,8 @@
         "Codebeamer",
         "SysML v2",
         "AI for engineering"
-      ]
+      ],
+      "show": "travail"
     },
     {
       "id": "eco",
@@ -184,7 +241,8 @@
         "life cycle assessment construction machinery",
         "ESPR construction equipment",
         "CSRD OEM construction"
-      ]
+      ],
+      "show": "travail"
     },
     {
       "id": "agenda",
@@ -198,7 +256,8 @@
         "IFK fluid power",
         "SAE COMVEC"
       ],
-      "regle": "Chaque date vérifiée sur le site officiel."
+      "regle": "Chaque date vérifiée sur le site officiel.",
+      "show": "travail"
     },
     {
       "id": "synth",
@@ -236,7 +295,9 @@
         "Musikmesse",
         "Sonar",
         "Moogfest"
-      ]
+      ],
+      "show": "synth",
+      "web": false
     }
   ],
   "sources": {
