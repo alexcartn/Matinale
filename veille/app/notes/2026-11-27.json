@@ -2,37 +2,152 @@
   "date": "2026-11-27",
   "topics": [
     {
-      "id": "yanmar-ce",
-      "title": "Yanmar CE",
-      "summary": "Première note : état des lieux 2026. Les prochaines ne contiendront que les nouveautés de la veille. BX4 n'est pas encore couvert, modèle à préciser.",
+      "id": "travail",
+      "title": "Travail",
+      "summary": "Test du 27 novembre. Sept axes sur douze couverts, presse limitée à trois flux, brevets EPO. Les points à vérifier sont indiqués dans chaque info.",
       "sections": [
         {
-          "heading": "Actualités produit",
+          "heading": "Signaux de la semaine",
           "items": [
-            { "kind": "news", "title": "SV10, mini-pelle ultra-compacte (0 à 2 t)", "date": "2026-04-29", "source": "yanmar.com",
-              "summary": "Moteur Yanmar 3TNV70, 9,2 kW nets, profondeur de fouille maximale 1 800 mm. Présentée à SMOPYC et SaMoTer, annonce étendue à la zone AOLA le 4 juin.",
-              "url": "https://www.yanmar.com/eu/construction/news/2026/04/29/164464.html" },
-            { "kind": "news", "title": "SV26-7 et ViO27-7, nouvelle génération", "date": "2026-06-02", "source": "yanmar.com",
-              "summary": "Profondeur de fouille jusqu'à 3 025 mm, efforts 21,4 kN au godet et 16,5 kN au bras. La ViO27-7 garde le rayon arrière nul, 750 mm. Hydraulique ViPPS pour les mouvements simultanés, y compris en translation.",
-              "url": "https://www.yanmar.com/eu/construction/news/2026/06/02/165571.html" },
-            { "kind": "news", "title": "ViO30-7 : lame à guidage 3D et téléopération", "date": "2026-09-03", "source": "yanmar.com",
-              "summary": "Démonstration au salon CSPI-EXPO de Chiba, au Japon, pas un lancement commercial. Signal sur la direction guidage et conduite à distance.",
-              "url": "https://www.yanmar.com/global/construction/news/2026/09/03/169172.html" }
+            {
+              "kind": "news",
+              "title": "Caterpillar veut la détection de personnes et le freinage d'urgence de série en 2027",
+              "date": "2026-11-24",
+              "source": "Equipment World",
+              "url": "https://www.equipmentworld.com/workforce/safety/article/16542185/cat-makes-collision-safety-tech-standard-on-new-machines-in-2027",
+              "summary": "Annonce : l'anticollision devient standard sur la plupart des machines neuves en 2027, avec détection de personnes et d'objets et freinage d'urgence automatique selon l'extrait. À vérifier : source primaire non retrouvée. Et nous ? La sécurité passe d'option à attente de base."
+            },
+            {
+              "kind": "news",
+              "title": "Règlement Machines : application le 20 janvier 2027, dans 54 jours",
+              "date": "2027-01-20",
+              "source": "EU-OSHA",
+              "url": "https://osha.europa.eu/fr/legislation/directive/regulation-20231230eu-machinery",
+              "summary": "Fait vérifié. Les machines mises sur le marché avant cette date restent sous la directive de 2006. Et nous ? À surveiller : l'état des normes harmonisées pour les engins de chantier, non trouvé."
+            },
+            {
+              "kind": "news",
+              "title": "Volvo CE et Trimble : le guidage Earthworks dans l'écran Co-Pilot des pelles série F",
+              "date": "2026-11-24",
+              "source": "iVT",
+              "url": "https://www.ivtinternational.com/news/construction/volvo-ce-and-trimble-integrate-grade-control.html",
+              "summary": "Annonce du 19 novembre, relayée le 24. Interface unique pour l'équipe. Et nous ? Le guidage intégré à l'écran constructeur devient la norme chez Volvo."
+            },
+            {
+              "kind": "news",
+              "title": "Jungheinrich et Vector : une plateforme électronique pour chariots définis par logiciel",
+              "date": "2026-11-24",
+              "source": "iVT",
+              "url": "https://www.ivtinternational.com/news/materials-handling/jungheinrich-and-vector-develop-electronics-platform.html",
+              "summary": "Annonce, hors chantier mais même logique d'architecture SDV. Et nous ? À surveiller côté architecture logicielle."
+            },
+            {
+              "kind": "news",
+              "title": "Doosan Bobcat : démonstration de conduite autonome avec Maum.AI",
+              "date": "2026-11-24",
+              "source": "iVT",
+              "url": "https://www.ivtinternational.com/news/agriculture/doosan-bobcat-trials-autonomous-manure-handling.html",
+              "summary": "Annonce. À vérifier : le titre parle de fumier, l'extrait d'engins de construction. Et nous ? Un concurrent direct montre un démonstrateur d'autonomie."
+            }
           ]
         },
         {
-          "heading": "Brevets (EPO, Yanmar, CPC E02F, publiés en 2026)",
+          "heading": "Brevets (EPO, concurrents, E02F et F15B)",
           "items": [
-            { "kind": "patent", "title": "CN122834046 : limitation du moteur électrique par basse température", "source": "CN",
-              "summary": "Engin à moteur électrique sur batterie et pompe hydraulique. Quand la température surveillée est basse, la vitesse maximale du moteur est limitée sous la vitesse nominale. Pertinent pour la gestion thermique de l'électrique." },
-            { "kind": "patent", "title": "EP4822095 : calculateur placé dans le socle du poste de conduite", "source": "EP",
-              "summary": "Pelle hydraulique avec le boîtier de commande dans la base, devant le siège : accès facilité depuis le poste et champ de vision de l'opérateur préservé." },
-            { "kind": "patent", "title": "Autres dépôts à lire", "source": "US/CN/EP",
-              "summary": "58 résultats au total pour cette requête. Titres vus : US20260337931 Construction Machine, US20260308876 Work Machine, US20260266024 Working Machine, CN122791852, CN122629903. Les US ne sont pas lisibles ici faute de clé USPTO." }
+            {
+              "kind": "patent",
+              "title": "EP4841029 Hitachi CM : calibrage automatique du courant d'ouverture d'une vanne de débit",
+              "date": "2026-11-18",
+              "source": "EPO",
+              "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4841029",
+              "summary": "Rattrapage, publié il y a 9 jours. Le contrôleur ferme la vanne de débit, ouvre le distributeur et augmente le courant de l'électrovanne jusqu'à ce que la pression change : ce courant est le courant de début d'ouverture. Ça concerne ceux qui pilotent des distributeurs électroniquement. Pas d'avis juridique."
+            },
+            {
+              "kind": "patent",
+              "title": "GB2706241 Bosch : empêcher la position flottante d'un distributeur selon la pression",
+              "date": "2026-11-18",
+              "source": "EPO",
+              "summary": "La position flottante n'est autorisée que sous condition de pression ou de force du vérin."
+            },
+            {
+              "kind": "patent",
+              "title": "EP4844141 Hitachi CM : engin électrique avec boîtiers de distribution batteries onduleur",
+              "date": "2026-11-25",
+              "source": "EPO",
+              "summary": "Quatre batteries, deux puis un boîtier, câbles et connecteurs, pour changer facilement la puissance de sortie."
+            },
+            {
+              "kind": "patent",
+              "title": "EP4844646 Volvo CE : jumeau numérique d'un cycle de travail",
+              "date": "2026-11-25",
+              "source": "EPO",
+              "summary": "Premier passage de la machine, découpage en segments, relevé de surface et de mouvement, puis génération du jumeau."
+            }
           ]
         }
       ],
-      "script": "Bonjour. Voici ta veille Yanmar construction du vendredi 27 novembre. C'est une première note d'état des lieux. Les prochaines ne contiendront que les nouveautés. Côté produit, trois annonces en 2026. D'abord la SV10, une mini-pelle ultra-compacte de zéro à deux tonnes, annoncée le 29 avril. Elle est animée par un moteur Yanmar trois T N V soixante-dix de neuf virgule deux kilowatts, pour une profondeur de fouille de un mètre quatre-vingts. Ensuite, le 2 juin, la nouvelle génération SV26-7 et ViO27-7. Jusqu'à trois mètres vingt-cinq de profondeur, vingt-et-un virgule quatre kilonewtons au godet. La ViO27-7 conserve le rayon arrière nul, sept cent cinquante millimètres, et l'hydraulique ViPPS qui permet des mouvements simultanés, même en translation. Enfin, en septembre, la ViO30-7 a été montrée au Japon avec une lame à guidage trois D et de la téléopération. C'était une démonstration, pas un lancement. Côté brevets, cinquante-huit publications Yanmar en classe E02F depuis janvier. Deux sortent du lot. Un brevet chinois sur le pilotage d'un engin électrique : quand la température est basse, on bride la vitesse du moteur électrique qui entraîne la pompe hydraulique. Et un brevet européen sur l'implantation du calculateur dans le socle du poste de conduite, devant le siège, pour garder l'accès et la visibilité. Voilà pour ce matin. Bonne journée."
+      "script": "Bonjour. Voici ta veille du vendredi 27 novembre. En ouverture, Caterpillar annonce que la détection de personnes et d'objets, avec freinage d'urgence automatique, devient de série sur la plupart de ses machines neuves en 2027. C'est une annonce : je n'ai pas retrouvé le communiqué d'origine. Pour le métier, la sécurité passe d'option à attente de base. Deuxième sujet, une échéance : le Règlement Machines s'applique le 20 janvier 2027, dans cinquante-quatre jours. À surveiller : où en sont les normes harmonisées pour les engins de chantier, je n'ai rien trouvé de précis. Chez Volvo CE, le guidage Trimble Earthworks entre dans l'écran Co-Pilot des pelles série F : un seul écran pour le chef d'équipe. Jungheinrich et Vector développent une plateforme électronique pour des chariots définis par logiciel : ce n'est pas du chantier, mais c'est la même logique d'architecture. Chez Doosan Bobcat, une démonstration de conduite autonome avec Maum.AI. Attention, le titre parle d'agriculture et l'extrait de construction : je vérifie avant de conclure. Côté brevets, Hitachi décrit un contrôleur qui calibre tout seul le courant d'ouverture d'une vanne de débit, en repérant à quel courant la pression bouge. Publié le 18 novembre, c'est un rattrapage. Bosch propose d'interdire la position flottante d'un distributeur selon la pression. Hitachi décrit aussi une architecture de boîtiers entre batteries et onduleur pour changer facilement la puissance. Et Volvo CE un jumeau numérique d'un cycle de travail. Pour finir : ce test ne couvre pas tout. Les axes interface opérateur, télématique, outils et écoconception n'ont pas été cherchés, et il n'y a pas d'agenda vérifié. Bonne journée."
+    },
+    {
+      "id": "synth",
+      "title": "Synthé",
+      "summary": "Test du 27 novembre. Extraits de flux seulement : prix et caractéristiques à confirmer.",
+      "sections": [
+        {
+          "heading": "À écouter, à surveiller",
+          "items": [
+            {
+              "kind": "news",
+              "title": "Behringer CS Mini : un clone de poche du Yamaha CS-80, en précommande",
+              "date": "2026-11-27",
+              "source": "Synth Anatomy, Gearnews",
+              "url": "https://synthanatomy.com/2026/11/behringer-cs-mini-do-you-want-a-3-voice-cs-80-inspired-portable-analog-synth.html",
+              "summary": "Précommande à 119 euros chez Thomann d'après Synth Anatomy. À vérifier : l'extrait parle d'un oscillateur, l'adresse de l'article de 3 voix. À surveiller."
+            },
+            {
+              "kind": "news",
+              "title": "Dreadbox arrête le Nymphes",
+              "date": "2026-11-27",
+              "source": "Synth Anatomy",
+              "url": "https://synthanatomy.com/2026/11/dreadbox-nymphes-a-compact-analog-polyphonic-synthesizer-says-goodbye.html",
+              "summary": "Synthé analogique à six voix sorti au Superbooth 2021, offre de départ. À surveiller."
+            },
+            {
+              "kind": "news",
+              "title": "Kodamo Essence FM 8.0 : grosse mise à jour gratuite",
+              "date": "2026-11-27",
+              "source": "Synth Anatomy",
+              "url": "https://synthanatomy.com/2026/11/kodamo-essence-fm-8-0-major-free-characterful-update-for-the-flagship-fm-synth.html",
+              "summary": "Feedback FM et filtre améliorés, nouveaux effets, par une entreprise française à une personne. À écouter."
+            },
+            {
+              "kind": "news",
+              "title": "Erica Synths et Moritz Klein : un kit de réverb DIY à deux puces BBD",
+              "date": "2026-11-25",
+              "source": "Synthtopia",
+              "url": "https://www.synthtopia.com/content/2026/11/25/erica-synths-edu-diy-reverb-kit-uses-two-bbd-chips-to-build-an-analog-room-simulator/",
+              "summary": "De la simulation sur breadboard au module Eurorack de 10 HP. À surveiller."
+            },
+            {
+              "kind": "news",
+              "title": "All The Machines UN/T-02 : boîte à rythmes FM semi-modulaire",
+              "date": "2026-11-27",
+              "source": "Synthtopia",
+              "url": "https://www.synthtopia.com/content/2026/11/27/all-the-machines-releases-un-t-02-semi-modular-fm-drum-machine/",
+              "summary": "Plugin Windows et macOS, six voix FM, modulation par câbles virtuels. À écouter."
+            },
+            {
+              "kind": "news",
+              "title": "Laurie Spiegel et Voyager 1 à une journée-lumière de la Terre",
+              "date": "2026-11-26",
+              "source": "CDM",
+              "url": "https://cdm.link/laurie-spiegel-in-space/",
+              "summary": "CDM propose d'écouter Laurie Spiegel pour l'occasion. À écouter."
+            }
+          ]
+        }
+      ],
+      "script": "Bonjour. Voici la veille synthé du vendredi 27 novembre. On commence par Behringer, qui ouvre les précommandes de son CS Mini, une petite version du mythique Yamaha CS-80, à cent dix-neuf euros chez Thomann d'après Synth Anatomy. Deux détails se contredisent entre l'extrait et l'adresse de l'article, je ne donne donc pas le nombre de voix. À surveiller. Autre nouvelle : Dreadbox arrête le Nymphes, son petit synthé analogique à six voix sorti au Superbooth 2021, avec une offre de départ. À surveiller si tu l'avais en tête. Côté logiciel, la petite maison française Kodamo publie la version huit point zéro de l'Essence FM, gratuite, avec un feedback FM et un filtre améliorés. À écouter. Pour les bricoleurs, Erica Synths et Moritz Klein proposent un kit de réverb à deux puces BBD, de la platine d'essai jusqu'à un module Eurorack de dix HP. À surveiller. All The Machines sort l'UN/T-02, une boîte à rythmes FM semi-modulaire en plugin, avec six voix et une modulation par câbles virtuels. À écouter. Pour finir, Voyager 1 est maintenant à plus d'une journée-lumière de la Terre, et CDM te conseille d'écouter Laurie Spiegel pour l'occasion. Bonne écoute."
     }
   ]
 }

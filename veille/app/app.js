@@ -65,13 +65,26 @@ function speak() {
 function toggle() {
   if (!("speechSynthesis" in window)) return alert("Lecture vocale non supportée sur ce navigateur.");
   if (playing) { stop(); return; }
-  playing = true; $("#play").textContent = "❚❚ Pause"; speak();
+  playing = true; $("#play").textContent = "❚❚ Pause"; keepAwake(); media(); speak();
 }
-function stop() { playing = false; try { speechSynthesis.cancel(); } catch {} const p = $("#play"); if (p) p.textContent = pos > 0 ? "▶ Reprendre" : "▶ Écouter"; }
+function stop() { playing = false; release(); try { speechSynthesis.cancel(); } catch {} const p = $("#play"); if (p) p.textContent = pos > 0 ? "▶ Reprendre" : "▶ Écouter"; }
 function save() { if (note && topic) store.set(`pos:${note.date}:${topic.id}`, String(pos)); }
 function status() {
   const words = chunks.slice(pos).join(" ").split(/\s+/).length;
   $("#progress").textContent = chunks.length ? `≈ ${Math.max(1, Math.round(words / 150))} min restantes` : "";
   if (!playing) $("#play").textContent = pos > 0 ? "▶ Reprendre" : "▶ Écouter";
+}
+// Écran allumé et fiche média : la lecture vocale s'arrête quand le téléphone se verrouille.
+let lock = null;
+async function keepAwake() { try { if (navigator.wakeLock) lock = await navigator.wakeLock.request("screen"); } catch {} }
+function release() { try { if (lock) lock.release(); } catch {} lock = null; }
+document.addEventListener("visibilitychange", () => { if (playing && document.visibilityState === "visible") keepAwake(); });
+function media() {
+  try {
+    if (!("mediaSession" in navigator)) return;
+    navigator.mediaSession.metadata = new MediaMetadata({ title: "Veille du matin", artist: topic ? topic.title : "", album: note ? note.date : "" });
+    navigator.mediaSession.setActionHandler("pause", () => stop());
+    navigator.mediaSession.setActionHandler("play", () => toggle());
+  } catch {}
 }
 init();

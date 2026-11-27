@@ -1,4 +1,4 @@
-const SHELL = "veille-shell-v1";
+const SHELL = "veille-shell-v2";
 const FILES = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", e => { e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n !== SHELL).map(n => caches.delete(n))))); self.clients.claim(); });
