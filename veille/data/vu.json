@@ -50,7 +50,18 @@
   "gearnews.com/teenage-engineering-black-friday-deals": "2026-11-27",
   "synthanatomy.com/2026/11/pittsburgh-modular-deals-save-up-to-30-off-on-voltage-lab-2-and-taiga-keyboard.html": "2026-11-27",
   "synthanatomy.com/2026/11/arturia-microbrute-ufo-a-limited-time-return-of-the-raw-sounding-analog-synth.html": "2026-11-27",
-  "cdm.link/laurie-spiegel-in-space": "2026-11-27"
+  "cdm.link/laurie-spiegel-in-space": "2026-11-27",
+  "numerama.com/cyberguerre/2386483-serie-noire-aux-etats-unis-des-pirates-se-sont-infiltres-dans-cloud-one-la-plateforme-cloud-geante-de-lus-air-force.html": "2026-11-27",
+  "next.ink/270556/la-faille-nfs2root-permet-de-prendre-le-controle-de-nas-et-noeuds-kubernetes": "2026-11-27",
+  "next.ink/269700/avec-shirudo-openai-et-cisco-veulent-proteger-linux-en-attendant-les-correctifs": "2026-11-27",
+  "korben.info/shirudo-openai-cisco-ebpf.html": "2026-11-27",
+  "next.ink/269535/panne-microsoft-plus-precis-le-rapport-final-nie-toute-cyberattaque-ou-usage-de-lia": "2026-11-27",
+  "next.ink/269118/hypothese-de-riemann-une-preuve-generee-par-ia-est-elle-utile-aux-mathematiciens": "2026-11-27",
+  "next.ink/270110/datacenter-spatial-spacex-veut-multiplier-par-50-le-nombre-de-satellites-en-orbite": "2026-11-27",
+  "lemonde.fr/sciences/article/2026/11/26/spacex-recoit-l-autorisation-de-lancer-jusqu-a-un-million-de-satellites-pour-ses-centres-de-donnees-spatiaux_6815331_1650684.html": "2026-11-27",
+  "next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage": "2026-11-27",
+  "korben.info/tidal-supprime-musique-ia.html": "2026-11-27",
+  "next.ink/brief-article/lansm-rappelle-que-les-chatbots-ia-ne-remplacent-pas-le-conseil-dun-medecin": "2026-11-27"
  },
  "titres": [
   {
@@ -172,6 +183,46 @@
    "d": "2026-11-27",
    "s": "synth",
    "t": "Laurie Spiegel et Voyager 1 à une journée-lumière"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "Cloud One : des pirates dans le cloud de l'armée de l'air américaine"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "NFS2ROOT : une faille de douze ans dans le noyau Linux"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "Shirudo : OpenAI et Cisco veulent des boucliers écrits par des agents"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "Panne Microsoft : le rapport final réécrit l'histoire"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "L'histoire de la semaine : la blague de Riemann"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "SpaceX : feu vert pour un million de satellites"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "Nvidia paie 290 millions de dollars pour solder l'affaire du minage"
+  },
+  {
+   "d": "2026-11-27",
+   "s": "tech",
+   "t": "Deux brèves : Tidal chasse la musique IA, l'ANSM alerte sur les chatbots"
   }
  ]
 }

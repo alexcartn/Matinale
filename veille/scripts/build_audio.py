@@ -83,6 +83,21 @@ async def synth(text, voice, dest):
     raise RuntimeError(f"synthèse impossible : {last}")
 
 
+def segments(text, topic, default_voice):
+    """Découpe un texte en (phrase, voix). Une émission à deux voix déclare "voices": {"A": voix, "B": voix}
+    et écrit ses répliques "A: ..." / "B: ..." (une par ligne)."""
+    voices = topic.get("voices")
+    if not voices:
+        return [(c, default_voice) for c in chunks(clean(text))]
+    first, out = next(iter(voices)), []
+    for line in text.split("\n"):
+        m = re.match(r"^\s*([A-Z]):\s*(.+)$", line)
+        spk, body = (m.group(1), m.group(2)) if m and m.group(1) in voices else (first, line)
+        if body.strip():
+            out += [(c, voices[spk]) for c in chunks(clean(body))]
+    return out
+
+
 def silence(path, seconds):
     if not path.exists():
         run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anullsrc=r=24000:cl=mono", "-t", str(seconds), *FMT, str(path)])
@@ -119,18 +134,19 @@ async def build_episode(note, topic, out_dir, cache, work):
     if not parts:
         return None
     gap_chunk, gap_chapter = silence(cache / "gap_chunk.mp3", 0.18), silence(cache / "gap_chapter.mp3", 0.9)
+    gap_turn = silence(cache / "gap_turn.mp3", 0.34)
     files, chapters, t = [], [], 0.0
     st = sting(cache / "sting.mp3")
     files.append(st); t += duration(st)
     # Les phrases de l'épisode sont synthétisées une à une (parallélisme réglable), puis assemblées dans l'ordre.
-    plan = [(pid, title, [(c, cache / (hashlib.sha1(f"{voice}|{RATE}|{c}".encode()).hexdigest()[:20] + ".mp3")) for c in chunks(clean(text))]) for pid, title, text in parts]
+    plan = [(pid, title, [(c, v, cache / (hashlib.sha1(f"{v}|{RATE}|{c}".encode()).hexdigest()[:20] + ".mp3")) for c, v in segments(text, topic, voice)]) for pid, title, text in parts]
     import os
     sem = asyncio.Semaphore(int(os.environ.get("EDGE_TTS_CONCURRENCY", "1")))  # le service refuse souvent les requêtes en parallèle
-    async def ensure(c, f):
+    async def ensure(c, v, f):
         async with sem:
             if not f.exists():
-                await synth(c, voice, f)
-    tasks = [asyncio.ensure_future(ensure(c, f)) for _, _, cs in plan for c, f in cs]
+                await synth(c, v, f)
+    tasks = [asyncio.ensure_future(ensure(c, v, f)) for _, _, cs in plan for c, v, f in cs]
     try:
         await asyncio.gather(*tasks)
     except BaseException:
@@ -139,10 +155,12 @@ async def build_episode(note, topic, out_dir, cache, work):
         raise
     for pid, title, cs in plan:
         seg = []
-        for c, f in cs:
-            seg += [f, gap_chunk]
+        for j, (c, v, f) in enumerate(cs):
+            seg.append(f)
+            if j < len(cs) - 1:
+                seg.append(gap_turn if cs[j + 1][1] != v else gap_chunk)   # pause plus longue quand l'autre voix prend la parole
         chap = work / f"{topic['id']}-{pid}.mp3"
-        concat(seg[:-1], chap, work)
+        concat(seg, chap, work)
         d = duration(chap)
         chapters.append({"id": pid, "title": title, "start": round(t, 2), "end": round(t + d, 2)})
         files += [chap, gap_chapter]; t += d + duration(gap_chapter)

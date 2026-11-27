@@ -489,6 +489,148 @@
     }
    ],
    "outro": "Voilà pour ce matin. Les sources de chaque chapitre sont dans l'onglet notes. Je n'ai pas pu lire certains sites, et les prix cités viennent d'extraits : vérifie avant d'acheter. Bonne écoute."
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Tech",
+   "tagline": "Cloud One piraté, une faille Linux vieille de douze ans, des boucliers écrits par des agents d'IA, la blague de Riemann et un million de satellites.",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "intro": "A: Bonjour, et bienvenue dans Tech, la matinale tech de Matinale. Moi, c'est Lia.\nB: Et moi, Hugo. Nous sommes deux voix de synthèse, et tout ce qu'on raconte vient d'articles réellement lus, avec les liens dans l'application. Quand c'est notre avis, on le dit.\nA: Nous sommes le vendredi vingt-sept novembre. Au programme : une intrusion dans le cloud de l'armée de l'air américaine, une faille vieille de douze ans dans Linux, des boucliers écrits par des agents d'IA, la panne de Microsoft vue par son rapport final.\nB: Puis l'histoire de la semaine, une blague à dix-sept millions de lignes autour de l'hypothèse de Riemann, un million de satellites, Nvidia qui passe à la caisse, et deux brèves. C'est parti.",
+   "chapters": [
+    {
+     "id": "cloudone",
+     "title": "Cloud One : des pirates dans le cloud de l'armée de l'air américaine",
+     "kicker": "Cybersécurité · révélation de Reuters",
+     "summary": "Selon Reuters (cinq sources anonymes), des pirates ont pénétré Cloud One, la plateforme cloud de l'US Air Force, en exploitant une vulnérabilité pour atteindre le plan de contrôle. Découverte il y a environ un mois, elle a suspendu des migrations et mobilisé le Cyber Command. On ignore qui, jusqu'où, et si des données ont été volées.",
+     "flag": "Tout repose sur des sources anonymes relayées par Reuters puis Numerama : rien n'est confirmé officiellement. L'Air Force ne commente pas.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2386483-serie-noire-aux-etats-unis-des-pirates-se-sont-infiltres-dans-cloud-one-la-plateforme-cloud-geante-de-lus-air-force.html"
+      }
+     ],
+     "script": "A: On commence par une intrusion qui fait froid dans le dos. D'après une dépêche de Reuters du vingt-sept novembre, reprise par Numerama, des pirates ont réussi à pénétrer Cloud One, la plateforme cloud de l'armée de l'air américaine.\nB: Cloud One, c'est quoi exactement ?\nA: Une plateforme lancée en deux mille dix-sept avec Microsoft, Amazon, Oracle et Alphabet. Elle fait tourner des dizaines d'applications, de la paie à la logistique, mais aussi des outils sensibles, comme celui qui rassemble les données radar de défense aérienne de toute l'Amérique du Nord.\nB: Et ils sont allés jusqu'où ?\nA: C'est justement ce qu'on ne sait pas. Reuters s'appuie sur cinq sources anonymes. On ne sait ni qui sont les pirates, ni jusqu'où ils sont allés, ni si des données ont été volées. L'Air Force a seulement répondu qu'elle ne commentait pas la posture de sécurité, les vulnérabilités ou l'état opérationnel de ses réseaux.\nB: Mais il y a un détail technique, quand même.\nA: Oui. D'après l'une des sources, les attaquants ont exploité une vulnérabilité logicielle pour atteindre le control plane, la couche d'administration du cloud. Elle la compare à une télécommande universelle. En théorie, un tel accès permettrait de consulter l'état opérationnel des avions militaires ou de suivre les mouvements de pièces détachées. Je dis bien en théorie : on ne sait pas si les pirates l'ont fait.\nB: Le control plane, c'est le cauchemar. Ce n'est pas une application qu'on compromet, c'est la couche qui gère toutes les autres. Et là, c'est mon avis : dans ce genre d'attaque, la question n'est pas seulement ce qu'ils ont volé, mais ce qu'ils auraient pu faire.\nA: L'intrusion a été repérée il y a environ un mois, pendant des travaux de mise à niveau du système. Le Cyber Command, le commandement militaire américain chargé du cyberespace, a été appelé pour évaluer les dégâts. La migration des applications administratives vers Cloud One a été suspendue, et les mises à jour de celles qui y tournaient déjà ont été bloquées.\nB: Et ce n'est pas un cas isolé cette semaine.\nA: Non. Selon Numerama, c'est une attaque de plus contre l'État fédéral américain en l'espace d'une semaine. Le vingt-quatre novembre, le New York Times révélait la compromission d'un système de renseignement de sources ouvertes de la CIA, qui aurait aussi touché le bureau du directeur du renseignement national et l'agence géospatiale. Le FinCEN, la cellule de renseignement financier du Trésor, enquête sur un accès non autorisé, et le fichier criminel national du FBI aurait lui aussi été piraté, d'après CNN.\nB: Donc, ce qu'on retient : une intrusion dans le cœur d'une plateforme cloud militaire, beaucoup de zones d'ombre, et une série noire.\nA: Avec la prudence d'usage : tout vient de sources anonymes relayées par Reuters. Rien n'est confirmé officiellement."
+    },
+    {
+     "id": "nfs2root",
+     "title": "NFS2ROOT : une faille de douze ans dans le noyau Linux",
+     "kicker": "Cybersécurité · faille critique corrigée le 19 novembre",
+     "summary": "CVE-2026-99362 (CVSS 9,8) : le serveur NFS du noyau Linux accepte qu'un client réserve zéro octet pour la copie de sa réponse, ce qui permet un débordement de mémoire avant toute authentification. Présente depuis mars 2014 (Linux 3.16), repérée par un chercheur de l'ANSSI, corrigée et rétroportée le 19 novembre. Aucune exploitation réelle signalée.",
+     "flag": "La fin de l'article n'a pas pu être lue : rien n'est dit ici sur une éventuelle reproduction indépendante. OpenSec ne publie pas son code d'exploitation.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/270556/la-faille-nfs2root-permet-de-prendre-le-controle-de-nas-et-noeuds-kubernetes/"
+      }
+     ],
+     "script": "A: Restons dans la sécurité, avec une faille qui porte un nom de film catastrophe : NFS2ROOT.\nB: Et un matricule : CVE deux mille vingt-six, quatre-vingt-dix-neuf mille trois cent soixante-deux. Corrigée le dix-neuf novembre, d'après Next.\nA: Elle touche le serveur NFS intégré au noyau Linux, très utilisé dans les NAS et dans les nœuds de stockage Kubernetes. Et le plus fou, c'est son âge : introduite en mars deux mille quatorze avec Linux trois point seize. Douze ans dans le noyau, sans que personne la voie.\nB: Repérée par qui ?\nA: D'après l'article, par un chercheur de l'ANSSI, Jérémy Jean. Score CVSS de neuf virgule huit sur dix, donc presque le maximum.\nB: Explique-moi le mécanisme, mais pour des humains.\nA: Le protocole NFS permet à un client de renvoyer une requête interrompue sans qu'elle soit exécutée deux fois. Pour ça, le serveur garde en mémoire une copie de sa dernière réponse, pour chaque session. Et c'est le client qui indique la place à réserver pour cette copie.\nB: Et rien n'empêche de demander zéro octet.\nA: Voilà. Il manque une vérification. En envoyant une requête d'une longueur bien précise, l'attaquant fait croire au serveur que sa réponse a été préparée sans erreur, alors qu'elle ne l'a pas été entièrement. Le serveur range ensuite la réponse complète dans l'espace de zéro octet réservé plus tôt. Elle déborde sur les zones voisines de la mémoire du noyau : quatre-vingts octets, dont soixante et un hors de l'espace prévu.\nB: Et tout ça avant d'avoir vérifié qui est le client.\nA: Exactement. Pas de compte, pas d'accès à un partage : il suffit d'atteindre le port deux mille quarante-neuf.\nB: OpenSec décrit une chaîne d'exploitation en cinq étapes. On corrompt des données voisines. On fait fuiter trois virgule huit kilo-octets de mémoire noyau, de quoi calculer le décalage de KASLR, la protection qui rend aléatoire l'emplacement du noyau. On fait libérer un objet choisi, on le remplit avec une fausse fonction de rappel, et quand on coupe la connexion, le noyau exécute un shell avec les droits root.\nA: Dans la courte vidéo publiée par OpenSec, la machine affiche root, puis s'éteint. Mais attention : OpenSec ne publie pas son code d'exploitation, et au moment de la rédaction, aucun éditeur ne signalait d'exploitation réelle. La fin de l'article n'est pas lisible de mon côté, donc je ne dis rien de plus sur une éventuelle reproduction indépendante.\nB: Résumé pratique : c'est corrigé, et le correctif a été rétroporté sur toutes les branches supportées. Si vous avez un NAS ou du stockage Kubernetes sous Linux, c'est le moment de vérifier vos mises à jour."
+    },
+    {
+     "id": "shirudo",
+     "title": "Shirudo : OpenAI et Cisco veulent des boucliers écrits par des agents",
+     "kicker": "Cybersécurité · IA · prototype",
+     "summary": "Le 23 novembre, OpenAI et Cisco (via Isovalent) présentent Shirudo, outil libre (BSD) basé sur eBPF : des agents d'IA (Codex) repèrent les systèmes vulnérables, reproduisent l'exploit et écrivent un bouclier temporaire, validé par un humain, signé, distribué en paquet et chargé sans redémarrer. Prototype qui doit encore prouver son efficacité.",
+     "flag": "Prototype : aucune preuve d'efficacité à grande échelle à ce stade.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/269700/avec-shirudo-openai-et-cisco-veulent-proteger-linux-en-attendant-les-correctifs/"
+      },
+      {
+       "label": "Korben",
+       "url": "https://korben.info/shirudo-openai-cisco-ebpf.html"
+      }
+     ],
+     "script": "A: Dans le même registre, une annonce qui mélange deux sujets qu'on adore : l'IA et Linux. Le vingt-trois novembre, OpenAI et Cisco ont présenté Shirudo.\nB: Qui veut dire bouclier en japonais, d'après Next.\nA: Un outil libre, sous licence BSD, développé avec Isovalent, une filiale de Cisco, pendant qu'OpenAI apporte son agent de programmation Codex. L'idée : combler le temps qui sépare la publication d'une faille de son correctif réellement déployé.\nB: Et là, il y a une ironie, que Next souligne. C'est un problème que l'IA a largement aggravé, et on propose une solution à base d'IA.\nA: Next rappelle qu'Anthropic et Google ont annoncé récemment réduire les délais de publication des détails sur les failles, jugeant que l'IA a rendu caduques les anciennes stratégies. Et même quand un correctif existe, le déployer prend du temps. Greg Brockman, de chez OpenAI, le dit ainsi : trouver un bogue aujourd'hui ne veut pas dire qu'on peut corriger tous les systèmes demain.\nB: Techniquement, ça fonctionne comment ?\nA: Ça repose sur eBPF, une technologie du noyau Linux qui exécute de petits programmes à des points précis du système, sans modifier son code et sans redémarrer. Un vérificateur du noyau rejette ceux qui pourraient ne jamais se terminer ou accéder à la mémoire de façon dangereuse. Le bouclier bloque le comportement exploité par l'attaque, en laissant passer les requêtes légitimes.\nB: Et c'est une réécriture de Tetragon, un outil qu'Isovalent avait libéré en deux mille vingt-deux, mais pensée pour des agents.\nA: La chaîne décrite : l'agent repère les systèmes vulnérables et reproduit l'exploit. Un opérateur humain valide le bouclier, qui est signé et publié dans un registre sous forme de paquet. Chaque serveur cible récupère le paquet, vérifie sa signature, et le charge sans redémarrer le service.\nB: Moi, je retiens surtout le garde-fou humain : l'agent propose, l'humain valide. Mon avis : c'est la seule façon raisonnable de laisser une IA toucher à des serveurs en production.\nA: Mais Next le dit aussi : pour l'instant, c'est un prototype, qui doit encore faire la preuve de son efficacité."
+    },
+    {
+     "id": "microsoft",
+     "title": "Panne Microsoft : le rapport final réécrit l'histoire",
+     "kicker": "Cloud · fiabilité · post-mortem",
+     "summary": "La panne mondiale des 12 et 13 novembre (environ 24 heures) vient d'un défaut latent dans une mise à jour de Windows Server déployée trois mois plus tôt. Le rapport final compte quatre facteurs au lieu de trois, requalifie la perte de capacité de 14 % en maintenance planifiée, et explique la propagation mondiale par la conception même du routage. Pas de cyberattaque ni d'IA.",
+     "flag": "",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/269535/panne-microsoft-plus-precis-le-rapport-final-nie-toute-cyberattaque-ou-usage-de-lia/"
+      }
+     ],
+     "script": "A: Puisqu'on parle de grosses pannes et de récits qui changent : le rapport final de Microsoft sur la panne mondiale des douze et treize novembre.\nB: Vingt-quatre heures de services coupés, quand même.\nA: Environ, oui. Et la version définitive donne une autre lecture de l'enchaînement que le rapport préliminaire du quinze novembre. D'abord, ce qu'il nie : toute cyberattaque et tout usage de l'IA.\nB: Alors, à l'origine ?\nA: Une mise à jour de Windows Server déployée trois mois plus tôt, pour les serveurs servant de passerelle. Elle avait passé tous les tests, y compris de charge, mais l'éditeur n'avait pas poussé assez loin. Le déclencheur est venu de Teams, dont une maintenance a basculé les communications de la passerelle secondaire vers la principale, où était déjà Exchange Online.\nB: Et ce qui change dans le rapport final ?\nA: Le nombre de facteurs : quatre au lieu de trois. La perte de capacité de quatorze pour cent, qui était présentée comme un incident séparé survenu la veille, devient une maintenance planifiée, une opération de routine pour déployer la dernière version du service. Le pic de trafic en Amérique du Nord devient un facteur à part entière.\nB: Et la propagation mondiale ?\nA: C'est le plus intéressant. Le rapport préliminaire laissait entendre que les cloisonnements entre régions auraient dû stopper la cascade. Le rapport final dit que non : quand une région épuise sa capacité saine, le système de gestion du trafic envoie le trafic vers d'autres régions. Or, ces régions avaient les mêmes problèmes, puisque les mises à jour concernaient l'ensemble des datacenters. Next résume : c'est la conception même du système qui a généralisé la panne, en environ deux heures après le début des défaillances en Amérique du Nord.\nB: Il y a aussi un détail horaire.\nA: Oui. Sur Teams, il n'est plus question d'opération normale mais d'un problème de routage sur la passerelle de la région US East, avec des dépassements de délai dès le douze novembre à une heure vingt-cinq, heure française, quarante-deux minutes avant le basculement entre passerelles à deux heures sept.\nB: Moi, ce que ça m'inspire, et c'est un avis : un post-mortem qui change d'une version à l'autre, c'est normal, on comprend mieux avec le temps. Mais la phrase la plus honnête, c'est que tout a fonctionné comme prévu. C'est la plus inquiétante."
+    },
+    {
+     "id": "riemann",
+     "title": "L'histoire de la semaine : la blague de Riemann",
+     "kicker": "Maths · IA · polémique",
+     "summary": "Le 20 novembre, deux propositions de preuve de l'hypothèse de Riemann sont mises en ligne : 940 pages sans IA (Masullo, 12 ans de travail), et 17 millions de lignes de code Lean générées avec Claude (Alpöge, chez Anthropic). Le 24 novembre, Alpöge dit que les « plus de 250 000 pages » étaient une blague et que le fichier, qui compile, est truffé de déchets. Aucune preuve n'est validée.",
+     "flag": "Aucune des deux propositions n'a fait l'objet d'une publication scientifique ni d'une validation. Les propos cités sont ceux rapportés par Next.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/269118/hypothese-de-riemann-une-preuve-generee-par-ia-est-elle-utile-aux-mathematiciens/"
+      }
+     ],
+     "script": "A: Maintenant, l'histoire de la semaine. Hugo, tu es prêt ?\nB: Prêt. Et je ne sais même pas si je dois rire ou me méfier.\nA: Vendredi vingt novembre au soir, deux propositions de preuve de l'hypothèse de Riemann, l'un des plus célèbres problèmes de mathématiques, sont mises en ligne. La première vient d'Alessandro Maria Masullo, sans l'aide de l'IA : un manuscrit de neuf cent quarante pages. Dans son brouillon publié à la hâte, il explique qu'il lui a fallu près de douze ans.\nB: Douze ans. Et la seconde ?\nA: Elle vient de Levent Alpöge, mathématicien chez Anthropic. Lui publie une preuve de dix-sept millions de lignes de code dans le langage Lean, générée avec Claude, accompagnée de quatre pages de remarques. Lean, c'est un assistant de preuve : si le fichier compile, la machine a vérifié la démonstration.\nB: Dix-sept millions de lignes.\nA: Et il choisit de ne publier que le code, pas l'explication en langage naturel, parce qu'il juge inapproprié de publier une sorte de slop, illisible et interminable. Dans ses remarques, il évoque un texte de plus de deux cent cinquante mille pages.\nB: Deux cent cinquante mille pages. Évidemment, internet s'enflamme.\nA: Aucune des deux preuves ne fait l'objet d'une publication scientifique en bonne et due forme. Mais l'effervescence est réelle. Next rappelle que l'IA générative bouscule la recherche en mathématiques, au point de démotiver de jeunes chercheurs.\nB: Et puis, dans la nuit du lundi vingt-trois au mardi vingt-quatre novembre, rebondissement.\nA: Levent Alpöge revient sur ses propos. Il ne retire pas le fait d'avoir publié une preuve, mais il dit que les deux cent cinquante mille pages, c'était une blague. Il trouve ce genre de chiffres énormes extrêmement hilarants, dit avoir bien ri des mèmes, et il s'excuse. Il confirme que le fichier Lean est manifestement truffé de déchets, ce qu'on pouvait deviner avec dix-sept millions de lignes. Mais, dit-il, il compile.\nB: Il compile. Donc vérifié par la machine, mais illisible pour un humain.\nA: C'est tout le problème, et c'est la conclusion de Next : il sera très difficile pour les mathématiciens de s'emparer de cette preuve et d'y voir une utilité.\nB: Mon avis, et c'est vraiment un avis : en mathématiques, une preuve n'est pas seulement un certificat, c'est une explication. Si personne ne peut en tirer une idée, on a un tampon, pas un savoir.\nA: Du côté de Masullo, ça doit être amer. Douze ans, neuf cent quarante pages, et l'attention part sur une plaisanterie à propos du nombre de pages. Next écrit qu'il a dû rire jaune.\nB: Précision importante : à ce stade, rien ne dit qu'une des deux preuves tienne, ni qu'elle soit fausse. Ce qui est établi, c'est la polémique. Pas la démonstration.\nA: En résumé : deux propositions, aucune validée, une blague sur une taille de texte, et une question qui reste : à quoi sert une preuve que personne ne peut lire ?"
+    },
+    {
+     "id": "spacex",
+     "title": "SpaceX : feu vert pour un million de satellites",
+     "kicker": "Espace · IA · régulation",
+     "summary": "Le 25 novembre, la FCC autorise partiellement et sous conditions la constellation Starmind de SpaceX : jusqu'à 1 million de satellites pour un datacenter spatial (19 770 satellites en orbite aujourd'hui selon l'ESA). Satellite Al1 de 30 m de haut, 250 kW de calcul en pointe, résultats renvoyés par laser via Starlink. Deux essais fin 2027, 100 000 satellites d'ici novembre 2035, constellation complète en 2040.",
+     "flag": "Autorisation partielle : la FCC a reporté sa décision sur le devenir des satellites en fin de vie au-delà de 600 km. Calendrier tiré de la présentation de SpaceX aux investisseurs, cité par Next.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/270110/datacenter-spatial-spacex-veut-multiplier-par-50-le-nombre-de-satellites-en-orbite/"
+      },
+      {
+       "label": "Le Monde (extrait)",
+       "url": "https://www.lemonde.fr/sciences/article/2026/11/26/spacex-recoit-l-autorisation-de-lancer-jusqu-a-un-million-de-satellites-pour-ses-centres-de-donnees-spatiaux_6815331_1650684.html"
+      }
+     ],
+     "script": "A: On change complètement d'échelle avec SpaceX. La FCC, le régulateur américain des communications, a donné son feu vert à un projet de constellation allant jusqu'à un million de satellites.\nB: Un million ?\nA: Selon le décompte de l'Agence spatiale européenne, environ dix-neuf mille sept cent soixante-dix satellites tournent actuellement autour de la Terre. Si SpaceX va au bout, on multiplie par cinquante, d'après Next.\nB: Pour faire quoi ?\nA: Un datacenter spatial, baptisé Starmind. Les satellites embarquent des puces d'IA chargées des calculs, et les résultats sont transmis par laser au réseau Starlink, qui les renvoie au sol. SpaceX présente ça comme un moyen d'augmenter ses capacités de calcul sans dépendre d'une alimentation électrique terrestre de plus en plus difficile à assurer.\nB: Les chiffres du satellite sont impressionnants.\nA: Le modèle, appelé Al1, mesure trente mètres de haut pour soixante-quinze mètres d'envergure une fois déployé. SpaceX annonce jusqu'à deux cent cinquante kilowatts en pointe et cent soixante-quinze en moyenne pour le calcul embarqué.\nB: Mais attention, ce n'est pas un blanc-seing.\nA: Non. La FCC a accordé le vingt-cinq novembre une permission partielle et sous conditions, qui autorise l'utilisation des fréquences radio pour le suivi et le pilotage de secours. Ça ouvre la voie à un déploiement progressif. Le calendrier présenté aux investisseurs, en amont de l'introduction en Bourse de SpaceX : deux satellites d'essai à la fin de l'année prochaine. La FCC donne jusqu'en novembre deux mille trente-cinq pour avoir cent mille satellites en service, et deux mille quarante pour la constellation complète.\nB: Et la fin de vie des satellites ?\nA: La FCC a posé des conditions. Pour ceux qui évolueraient à plus de six cents kilomètres d'altitude, SpaceX voudrait pouvoir les transférer sur une orbite de rebut, voire les placer en orbite autour du Soleil. La commission estime manquer d'informations pour évaluer ces options, et a reporté sa décision.\nB: Mon avis : le vrai sujet n'est pas la technique, c'est l'encombrement de l'orbite, et les astronomes qui vont s'en plaindre. Next le dit sans détour.\nA: Et la question de fond, que SpaceX pose elle-même : l'IA consomme tellement d'énergie qu'on envisage de la mettre au-dessus de nos têtes."
+    },
+    {
+     "id": "nvidia",
+     "title": "Nvidia paie 290 millions de dollars pour solder l'affaire du minage",
+     "kicker": "Puces · justice · crypto",
+     "summary": "Nvidia accepte de verser 290 millions de dollars, sans reconnaître de faute, pour solder une plainte d'investisseurs déposée fin 2018 : ils lui reprochaient d'avoir minimisé la part des ventes de GeForce destinées au minage de cryptomonnaies en 2017 et 2018.",
+     "flag": "Un autre article (Le Monde) évoque un réseau de détournement de puces d'IA : seul l'extrait a été lu, donc il n'est pas traité ici.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage/"
+      }
+     ],
+     "script": "A: Autre histoire de gros chèque : Nvidia accepte de verser deux cent quatre-vingt-dix millions de dollars pour solder un litige, sans reconnaître de faute.\nB: Un litige sur quoi ?\nA: Sur le minage de cryptomonnaies, il y a presque dix ans. Des investisseurs avaient déposé plainte fin deux mille dix-huit. Ils reprochaient à Nvidia d'avoir minimisé la part des ventes de cartes graphiques GeForce destinées au minage, alors que ces ventes soutenaient la division gaming.\nB: Replaçons le contexte.\nA: En deux mille dix-sept et deux mille dix-huit, les cartes de Nvidia étaient aussi difficiles à trouver à des prix décents qu'aujourd'hui, mais l'IA générative n'y était pour rien. Les GPU étaient prisés des mineurs, jusqu'au crash de fin deux mille dix-huit : l'Ether avait perdu quatre-vingt-quatorze pour cent de sa valeur, le Bitcoin quatre-vingts pour cent.\nB: Et Nvidia avait lancé des cartes dédiées au minage.\nA: Début deux mille dix-sept, une gamme basée sur les Pascal, avec par exemple la P106-100, dérivée de la GeForce GTX mille soixante. Ces ventes étaient comptées dans la catégorie OEM, mais les mineurs se ruaient aussi sur les cartes de jeu, dont les ventes entraient dans le chiffre d'affaires du gaming.\nB: Le cœur du litige, c'est donc ce qu'on a dit aux investisseurs.\nA: Oui : les plaignants estiment que Nvidia a laissé croire que la contribution du minage était marginale. En novembre deux mille dix-sept, Jensen Huang admettait dans une interview qu'elle était faible, mais pas nulle.\nB: Mon avis : c'est typique d'un marché où la demande d'une industrie voisine est mal comprise. Et ça fait un écho amusant avec l'IA d'aujourd'hui.\nA: Un article du Monde évoque aussi un réseau de détournement de puces d'IA, mais je n'ai pu lire que l'extrait, donc je n'en dis rien."
+    },
+    {
+     "id": "breves",
+     "title": "Deux brèves : Tidal chasse la musique IA, l'ANSM alerte sur les chatbots",
+     "kicker": "Brèves · IA · société",
+     "summary": "Tidal supprimera de son catalogue, à partir du 9 décembre, tous les morceaux entièrement générés par IA (27 millions tagués, 6,3 % du catalogue ; 43 % des livraisons des 90 derniers jours ; 96 % sans aucune écoute). L'ANSM recense 8 cas de réponses d'IA erronées ayant conduit à des erreurs médicamenteuses entre 2024 et 2026.",
+     "flag": "Chiffres de Tidal rapportés par Korben, dont l'avis est personnel. Chiffres de l'ANSM probablement sous-estimés selon l'agence elle-même.",
+     "sources": [
+      {
+       "label": "Korben, Tidal",
+       "url": "https://korben.info/tidal-supprime-musique-ia.html"
+      },
+      {
+       "label": "Next, ANSM",
+       "url": "https://next.ink/brief-article/lansm-rappelle-que-les-chatbots-ia-ne-remplacent-pas-le-conseil-dun-medecin/"
+      }
+     ],
+     "script": "A: Deux brèves pour finir. D'abord Tidal, le service de musique, qui annonce supprimer de son catalogue tous les morceaux entièrement générés par IA à partir du neuf décembre, et refuser ceux que les distributeurs continueraient d'envoyer, d'après Korben.\nB: Ça représente combien ?\nA: Environ vingt-sept millions de morceaux tagués, soit six virgule trois pour cent de la musique disponible. Jusqu'ici, Tidal les repérait, leur collait un tag et les sortait de la cagnotte des droits d'auteur. Sur les quatre-vingt-dix derniers jours, quarante-trois pour cent des titres livrés ont été détectés comme entièrement générés par IA, plus de soixante pour cent certains jours, presque tous avec Suno. Et, selon Tidal, quatre-vingt-seize pour cent de ces titres n'ont eu aucune écoute ces trois derniers mois.\nB: Korben, lui, trouve que c'est une bonne idée. C'est son avis, pas un fait.\nA: Seconde brève : l'ANSM, l'agence française du médicament, rappelle que les chatbots d'IA ne remplacent pas le conseil d'un médecin. Elle a recensé, entre deux mille vingt-quatre et deux mille vingt-six, huit cas de réponses erronées ou inadaptées d'une IA ayant conduit à des erreurs médicamenteuses, dont une personne hospitalisée.\nB: Les patients concernés ont quel âge ?\nA: Entre dix-sept et quatre-vingt-neuf ans, dont la moitié ont dix-huit ans ou moins. Parmi les cas, deux surdosages en paracétamol après des échanges avec une IA. Et l'agence précise que le nombre peut sembler faible, mais qu'il ne reflète pas l'ampleur du phénomène, à cause d'une probable sous-déclaration.\nB: Et ça arrive après le lancement, en début d'année, de chatbots spécialisés dans la santé par OpenAI puis Anthropic, après un relâchement de la surveillance américaine.\nA: La conclusion de l'agence française est beaucoup plus prudente que celle des États-Unis. Et la nôtre : pour un médicament, on demande à un pharmacien."
+    }
+   ],
+   "outro": "A: Voilà pour aujourd'hui. Un mot sur ce qui manque : plusieurs grands sites anglophones sont bloqués à la lecture, donc la sélection penche vers la presse francophone et quelques sources ouvertes.\nB: Si un sujet vous a accroché, tout est dans l'onglet sources, et si vous avez envie de plus ou de moins de ça, il y a les pouces dans le lecteur.\nA: Bonne journée.\nB: Et soyez prudents avec vos mises à jour."
   }
  ]
 }

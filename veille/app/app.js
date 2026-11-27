@@ -7,7 +7,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, v); } catch {} }
 };
 const RATES = [0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
-const SHOWS = { travail: "Travail", synth: "Synthé" };
+const SHOWS = { travail: "Travail", synth: "Synthé", tech: "Tech" };
 const MONTHS = ["JAN", "FÉV", "MAR", "AVR", "MAI", "JUN", "JUL", "AOÛ", "SEP", "OCT", "NOV", "DÉC"];
 
 const I = {
@@ -42,7 +42,8 @@ const S = { dates: [], notes: {}, audioIdx: {}, eps: [], cur: null, rate: parseF
 function seeded(str) { let h = 2166136261; for (const c of str) { h ^= c.charCodeAt(0); h = Math.imul(h, 16777619); } return () => { h ^= h << 13; h ^= h >>> 17; h ^= h << 5; return ((h >>> 0) % 1000) / 1000; }; }
 function cover(date, show) {
   const d = new Date(date + "T12:00:00"), r = seeded(date + show);
-  const bg = show === "synth" ? "var(--synth-bg)" : "var(--travail-bg)", fg = show === "synth" ? "var(--synth-ink)" : "var(--travail-ink)";
+  let bg = `var(--${show}-bg)`, fg = `var(--${show}-ink)`;
+  if (!["travail", "synth", "tech"].includes(show)) { const h = Math.floor(r() * 360); bg = `oklch(0.52 0.1 ${h})`; fg = `oklch(0.97 0.01 ${h})`; }   // émission ajoutée plus tard : couleur dérivée
   let ticks = ""; for (let i = 0; i < 31; i++) { const h = 6 + Math.floor(r() * 16); ticks += `<rect x="${14 + i * 5.6}" y="${186 - h}" width="2.2" height="${h}" rx="1" style="fill:${fg};opacity:${i % 5 === 0 ? 1 : .55}"/>`; }
   const nx = 14 + Math.floor(r() * 30) * 5.6 + 1.1;
   return `<svg viewBox="0 0 200 200" width="100%" height="100%" role="img" aria-label="${esc(SHOWS[show] || show)} du ${date}"><rect width="200" height="200" style="fill:${bg}"/>
@@ -192,7 +193,7 @@ function stopSpeech() { try { speechSynthesis.cancel(); } catch {} S.speaking = 
 function speakEp(ep) {
   if (!("speechSynthesis" in window)) return toast("Lecture vocale non disponible");
   audio.pause(); stopSpeech(); S.speaking = true;
-  const parts = [ep.topic.intro, ...(ep.topic.chapters || []).map(c => c.script), ep.topic.outro].filter(Boolean).join(" ").match(/[^.!?]+[.!?]?/g) || [];
+  const parts = [ep.topic.intro, ...(ep.topic.chapters || []).map(c => c.script), ep.topic.outro].filter(Boolean).map(plain).join(" ").match(/[^.!?]+[.!?]?/g) || [];
   const v = speechSynthesis.getVoices().find(x => /^fr/i.test(x.lang));
   let i = 0; const next = () => { if (!S.speaking || i >= parts.length) { S.speaking = false; return; } const u = new SpeechSynthesisUtterance(parts[i++].trim()); u.lang = "fr-FR"; u.rate = S.rate; if (v) u.voice = v; u.onend = next; speechSynthesis.speak(u); };
   next();
@@ -248,14 +249,22 @@ function renderSheet() {
   sheetTick(true);
 }
 const domain = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+// Émission à deux voix : lignes "A: ..." / "B: ..." ; les noms viennent de topic.hosts.
+function dlines(text, topic) {
+  if (!topic.voices) return [{ who: "", t: text }];
+  const first = Object.keys(topic.voices)[0];
+  return (text || "").split("\n").filter(x => x.trim()).map(line => { const m = line.match(/^\s*([A-Z]):\s*(.+)$/); const k = m && topic.voices[m[1]] ? m[1] : first; return { who: (topic.hosts || {})[k] || k, t: m ? m[2] : line }; });
+}
+function plain(text) { return (text || "").replace(/^\s*[A-Z]:\s*/gm, ""); }
 function sentences(text) { return (text || "").match(/[^.!?]+[.!?]+["»)]*\s*|[^.!?]+$/g) || []; }
 // Transcript : chaque chapitre est découpé en phrases ; la phrase en cours est estimée au prorata des caractères.
 function transcript(ep, cs) {
   const parts = ep.audio ? cs.map((c, i) => ({ i, title: c.title, start: c.start, end: c.end, text: c.id === "intro" ? ep.topic.intro : c.id === "outro" ? ep.topic.outro : (c.note && c.note.script) || "", srcs: c.note ? c.note.sources || [] : [] }))
     : [{ i: 0, title: "Introduction", text: ep.topic.intro, srcs: [] }, ...(ep.topic.chapters || []).map((c, i) => ({ i: i + 1, title: c.title, text: c.script, srcs: c.sources || [] })), { i: 99, title: "Pour finir", text: ep.topic.outro, srcs: [] }];
   return parts.filter(p => p.text).map(p => {
-    const ss = sentences(p.text), total = ss.reduce((a, x) => a + x.length, 0); let acc = 0;
-    return `<section class="tc" id="tc${p.i}"><h3>${p.start != null ? `<button class="tcj" data-chap="${p.i}"><span>${fmt(p.start)}</span>${esc(p.title)}</button>` : esc(p.title)}</h3><p>${ss.map(x => { const a = acc; acc += x.length; return `<span class="sn" data-ch="${p.i}" data-f="${total ? (a / total).toFixed(4) : 0}">${esc(x)}</span>`; }).join("")}</p>
+    const L = dlines(p.text, ep.topic), total = L.reduce((a, l) => a + sentences(l.t).reduce((b, x) => b + x.length, 0), 0); let acc = 0;
+    const body = L.map(l => `<p class="${l.who ? "tl" : ""}">${l.who ? `<b class="spk">${esc(l.who)}</b>` : ""}${sentences(l.t).map(x => { const a = acc; acc += x.length; return `<span class="sn" data-ch="${p.i}" data-f="${total ? (a / total).toFixed(4) : 0}">${esc(x)}</span>`; }).join("")}</p>`).join("");
+    return `<section class="tc" id="tc${p.i}"><h3>${p.start != null ? `<button class="tcj" data-chap="${p.i}"><span>${fmt(p.start)}</span>${esc(p.title)}</button>` : esc(p.title)}</h3>${body}
       ${p.srcs.length ? `<div class="src">${p.srcs.map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label || domain(s.url))}</a>`).join("")}</div>` : ""}</section>`;
   }).join("") || '<p class="empty">Pas de transcript.</p>';
 }

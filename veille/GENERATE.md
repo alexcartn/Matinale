@@ -21,6 +21,14 @@ Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déplo
 5. Rédiger la note, puis valider le JSON avec un parseur.
 6. Publier : commit et push direct sur `main`, uniquement dans `veille/app/notes/`. Le workflow fabrique l'audio et déploie.
 
+## Émission tech (à deux voix)
+
+Troisième émission, `tech`, dans l'esprit de Tech Café, Underscore_, Darknet Diaries, The Vergecast et Hard Fork : deux animateurs qui discutent, avec de la complicité, de l'humour léger et des avis assumés, plus un gros sujet raconté comme une histoire.
+- Forme : ouverture, 3 à 5 actualités commentées (cybersécurité et incidents, IA, régulation du numérique, puces et infrastructure, logiciel libre, vie privée), UN sujet de la semaine raconté en récit (chronologie, tension, rebondissements, ce qu'on ignore), brèves, conclusion. 15 à 30 minutes.
+- Écriture : le thème déclare `"hosts": {"A": "Lia", "B": "Hugo"}` et `"voices": {"A": voix, "B": voix}` ; `intro`, `outro` et chaque `script` sont des répliques, une par ligne, préfixées `A:` ou `B:`. Répliques courtes, pas de monologue de plus de 120 mots, une idée par réplique, questions et relances.
+- Honnêteté : les animateurs sont des voix de synthèse et le disent à l'ouverture. Tout fait vient d'un texte lu. Jamais de scène, de dialogue, de personnage, de chiffre ou de citation inventés pour faire plus vivant. Les opinions sont étiquetées ("mon avis", "c'est un avis") et distinguées des faits. Les incertitudes et les sources anonymes sont dites. Un article non lu en entier est signalé.
+- Sources : voir `topics.json` (flux francophones et anglophones à texte complet de préférence : Next, Korben, MIT Technology Review, 404 Media, Ars Technica, Krebs ; titres seulement pour les autres).
+
 ## Non-répétition (filet automatique)
 
 La mémoire du déjà traité est `veille/data/vu.json` (adresses canoniques et titres des chapitres, 120 jours).
@@ -49,7 +57,7 @@ Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres 
 ```
 { "version": 2, "date": "AAAA-MM-JJ",
   "topics": [ { "id": "travail", "show": "travail", "title": "Travail", "tagline": "phrase d'accroche",
-      "intro": "texte parlé", "outro": "texte parlé",
+      "intro": "texte parlé", "outro": "texte parlé",   // émission tech : + "hosts" et "voices", répliques "A: ..." / "B: ..."
       "chapters": [ { "id": "cat", "title": "court", "kicker": "Axe · statut", "summary": "affiché",
          "script": "texte parlé", "flag": "ce qui est à vérifier, sinon vide",
          "sources": [ { "label": "Média", "url": "https://..." } ] } ] } ] }
