@@ -199,7 +199,7 @@ function renderSheet() {
   }).join("");
   sh.innerHTML = `<div class="sheet-in"><div class="sheet-bar"><button class="iconbtn" data-act="close" aria-label="Réduire">${ico("down")}</button><span class="lbl">${esc(new Date(ep.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
   <div class="scroll" id="scroll"><div class="art ${audio.paused ? "paused" : ""}" id="art">${cover(ep.date, ep.id)}</div>
-  <h2 class="np-title">${esc(ep.topic.title)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p>
+  <h2 class="np-title">${esc(ep.topic.title)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p><div class="np-src" id="npsrc"></div>
   ${has ? `<div class="scrub"><div class="track"><div class="rail"></div><div class="fill" id="fill"></div>${cs.slice(1).map(c => `<i class="tick" style="left:${(c.start / dur * 100).toFixed(2)}%"></i>`).join("")}<div class="knob" id="knob"></div><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position"></div>
   <div class="times"><span id="tcur">0:00</span><span id="trem">-${fmt(dur)}</span></div></div>
   <div class="ctl"><button data-act="prevc" aria-label="Chapitre précédent">${ico("prev")}</button><button class="skip" data-act="skipb" aria-label="Reculer de 15 secondes">${ico("back")}<span>15</span></button>
@@ -208,11 +208,28 @@ function renderSheet() {
   <div class="chips"><button class="chip" data-act="rate" id="chrate"></button><button class="chip" data-act="sleep" id="chsleep">${ico("moon")}<span>Minuteur</span></button>
   <button class="chip" data-act="car">${ico("car")}Voiture</button><button class="chip" data-act="dl" id="chdl" aria-label="Télécharger pour écouter hors ligne"></button></div>`
   : `<div class="noaudio">L'audio de cette émission n'est pas encore prêt. Tu peux lire les notes, ou écouter avec la voix du téléphone.</div><button class="btn ghost" data-act="speak">${ico("play", "fill")}Voix du téléphone</button>`}
-  <div class="tabs" role="tablist"><button class="tab" role="tab" data-tab="chap" aria-selected="${S.tab === "chap"}">Chapitres</button><button class="tab" role="tab" data-tab="notes" aria-selected="${S.tab === "notes"}">Notes et sources</button></div>
-  <div id="panel" class="${S.tab === "notes" ? "notes" : ""}">${S.tab === "notes" ? notes || '<p class="empty">Pas de notes.</p>' : list}</div></div></div>`;
+  <div class="tabs" role="tablist">${[["chap", "Chapitres"], ["trans", "Transcript"], ["notes", "Notes"], ["src", "Sources"]].map(([k, l]) => `<button class="tab" role="tab" data-tab="${k}" aria-selected="${S.tab === k}">${l}</button>`).join("")}</div>
+  <div id="panel" class="${S.tab === "notes" ? "notes" : S.tab === "trans" ? "trans" : S.tab === "src" ? "srcs" : ""}">${S.tab === "notes" ? notes || '<p class="empty">Pas de notes.</p>' : S.tab === "trans" ? transcript(ep, cs) : S.tab === "src" ? sources(ep) : list}</div></div></div>`;
+  const sc = $("#scroll"); if (sc) sc.addEventListener("scroll", () => { if (!S.prog) S.lastScroll = Date.now(); }, { passive: true });
   const seek = $("#seek");
   if (seek) { seek.addEventListener("input", () => { audio.currentTime = seek.value / 1000 * dur; sheetTick(); }); }
   sheetTick(true);
+}
+const domain = u => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
+function sentences(text) { return (text || "").match(/[^.!?]+[.!?]+["»)]*\s*|[^.!?]+$/g) || []; }
+// Transcript : chaque chapitre est découpé en phrases ; la phrase en cours est estimée au prorata des caractères.
+function transcript(ep, cs) {
+  const parts = ep.audio ? cs.map((c, i) => ({ i, title: c.title, start: c.start, end: c.end, text: c.id === "intro" ? ep.topic.intro : c.id === "outro" ? ep.topic.outro : (c.note && c.note.script) || "", srcs: c.note ? c.note.sources || [] : [] }))
+    : [{ i: 0, title: "Introduction", text: ep.topic.intro, srcs: [] }, ...(ep.topic.chapters || []).map((c, i) => ({ i: i + 1, title: c.title, text: c.script, srcs: c.sources || [] })), { i: 99, title: "Pour finir", text: ep.topic.outro, srcs: [] }];
+  return parts.filter(p => p.text).map(p => {
+    const ss = sentences(p.text), total = ss.reduce((a, x) => a + x.length, 0); let acc = 0;
+    return `<section class="tc" id="tc${p.i}"><h3>${p.start != null ? `<button class="tcj" data-chap="${p.i}"><span>${fmt(p.start)}</span>${esc(p.title)}</button>` : esc(p.title)}</h3><p>${ss.map(x => { const a = acc; acc += x.length; return `<span class="sn" data-ch="${p.i}" data-f="${total ? (a / total).toFixed(4) : 0}">${esc(x)}</span>`; }).join("")}</p>
+      ${p.srcs.length ? `<div class="src">${p.srcs.map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label || domain(s.url))}</a>`).join("")}</div>` : ""}</section>`;
+  }).join("") || '<p class="empty">Pas de transcript.</p>';
+}
+function sources(ep) {
+  const rows = (ep.topic.chapters || []).filter(c => (c.sources || []).length).map(c => `<div class="sg"><h3>${esc(c.title)}</h3>${c.flag ? `<p class="sgflag">${esc(c.flag)}</p>` : ""}<ul>${c.sources.map(s => `<li><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label || domain(s.url))}</a><small>${esc(domain(s.url))}</small></li>`).join("")}</ul></div>`).join("");
+  return rows || '<p class="empty">Pas de sources.</p>';
 }
 function sheetTick(force) {
   const ep = S.cur; if (!ep || !$("#sheet")) return;
@@ -228,6 +245,15 @@ function sheetTick(force) {
   if (seek && document.activeElement !== seek) seek.value = t / dur * 1000;
   const tc = $("#tcur"), tr = $("#trem"); if (tc) tc.textContent = fmt(t); if (tr) tr.textContent = "-" + fmt((dur - t) / S.rate);
   const nc = $("#npchap"); if (nc) nc.textContent = cs[k] ? cs[k].title : "";
+  const ns = $("#npsrc"); if (ns && (force || S._srcChap !== k)) { S._srcChap = k; const L = cs[k] && cs[k].note ? (cs[k].note.sources || []).slice(0, 3) : []; ns.innerHTML = L.map(x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label || domain(x.url))}</a>`).join(""); }
+  if (S.tab === "trans") {
+    const c = cs[k]; if (c) {
+      const f = Math.min(1, Math.max(0, (t - c.start) / Math.max(1, c.end - c.start)));
+      const spans = [...document.querySelectorAll(`.sn[data-ch="${k}"]`)]; let cur = null;
+      spans.forEach(sp => { if (+sp.dataset.f <= f) cur = sp; });
+      if (S._cur !== cur) { document.querySelectorAll(".sn.now").forEach(e => e.classList.remove("now")); if (cur) { cur.classList.add("now"); if (Date.now() - (S.lastScroll || 0) > 5000) { S.prog = true; cur.scrollIntoView({ block: "center", behavior: "smooth" }); setTimeout(() => S.prog = false, 700); } } S._cur = cur; }
+    }
+  }
   if (force || S._lastChap !== k) {
     S._lastChap = k;
     document.querySelectorAll(".chap").forEach((e, i) => e.classList.toggle("now", i === k));
@@ -322,6 +348,8 @@ function toast(msg) { const t = $("#toast"); if (!t) return; t.textContent = msg
 
 /* ---------- Événements ---------- */
 document.addEventListener("click", async e => {
+  const sn = e.target.closest(".sn");
+  if (sn && S.cur && S.cur.audio) { const c = chapters(S.cur)[+sn.dataset.ch]; if (c) { const tt = c.start + parseFloat(sn.dataset.f) * (c.end - c.start); if (audio.paused) playEp(S.cur, tt); else audio.currentTime = tt; } return; }
   const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme],[data-autodl]"); if (!t) return;
   const d = t.dataset;
   if (d.play) { e.stopPropagation(); return playEp(epByKey(d.play)); }
