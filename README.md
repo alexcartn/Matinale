@@ -14,6 +14,7 @@ Application : https://alexcartn.github.io/Matinale/
 - Mode voiture : très gros boutons, écran maintenu allumé.
 - Hors ligne : les épisodes téléchargés se lisent sans réseau.
 - Commandes sur l'écran verrouillé et dans la voiture, grâce à un vrai fichier audio.
+- Mises à jour : une bannière "Recharger" apparaît quand une nouvelle version de l'appli ou de nouveaux épisodes sont disponibles (la recharge n'a lieu que quand tu la demandes, pour ne pas couper une écoute).
 - Thème clair et sombre selon le système.
 
 ## Comment ça marche

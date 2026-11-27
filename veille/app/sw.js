@@ -1,6 +1,8 @@
-const SHELL = "matinale-shell-v7", AUDIO = "audio-v1", FONTS = "matinale-fonts-v1", DATA = "matinale-data-v1";
+const SHELL = "matinale-shell-v8", AUDIO = "audio-v1", FONTS = "matinale-fonts-v1", DATA = "matinale-data-v1";
 const FILES = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
-self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES))); self.skipWaiting(); });
+// La nouvelle version attend que l'utilisateur touche "Recharger" (message SKIP_WAITING) : on ne coupe pas une écoute en cours.
+self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" }))))); });
+self.addEventListener("message", e => { if (e.data && e.data.type === "SKIP_WAITING") self.skipWaiting(); });
 self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => ![SHELL, AUDIO, FONTS, DATA].includes(n)).map(n => caches.delete(n)))).then(() => self.clients.claim()));
 });
@@ -30,5 +32,5 @@ self.addEventListener("fetch", e => {
     e.respondWith(fetch(req).then(r => { const cp = r.clone(); caches.open(DATA).then(c => c.put(req, cp)); return r; }).catch(() => caches.match(req)));
     return;
   }
-  e.respondWith(fetch(req).then(r => { const cp = r.clone(); caches.open(SHELL).then(c => c.put(req, cp)); return r; }).catch(() => caches.match(req).then(r => r || caches.match("index.html"))));
+  e.respondWith(fetch(req, { cache: "no-cache" }).then(r => { const cp = r.clone(); caches.open(SHELL).then(c => c.put(req, cp)); return r; }).catch(() => caches.match(req).then(r => r || caches.match("index.html"))));
 });

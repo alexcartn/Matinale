@@ -229,3 +229,11 @@ svg{display:block}
 .feed .opt{height:40px;min-width:0;padding:0 var(--s3);display:inline-flex;align-items:center;font-size:var(--t-s);text-decoration:none;color:var(--ink)}
 .feed{grid-template-columns:1fr 1fr}
 .feed span{grid-column:1/-1}
+
+/* ---------- Bannière de mise à jour ---------- */
+.upd{position:fixed;left:var(--s3);right:var(--s3);top:calc(env(safe-area-inset-top,0px) + var(--s2));max-width:616px;margin:0 auto;z-index:70;display:flex;align-items:center;gap:var(--s3);background:var(--ink);color:var(--bg);border-radius:16px;padding:var(--s2) var(--s2) var(--s2) var(--s4);box-shadow:var(--shadow);transform:translateY(-140%);opacity:0;pointer-events:none;transition:transform .45s var(--ease),opacity .3s}
+.upd.on{transform:none;opacity:1;pointer-events:auto}
+.upd span{flex:1;font-size:var(--t-s);font-weight:600}
+.upd .go{height:40px;padding:0 var(--s4);border-radius:20px;background:var(--accent);color:var(--on-accent);font-weight:700;font-size:var(--t-s)}
+.upd .x{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;color:var(--bg)}
+.upd .x .ico{width:18px;height:18px}

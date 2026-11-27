@@ -143,8 +143,8 @@ function home() {
     <section><div class="section-h">Aujourd'hui</div><div class="list">${eps.map(row).join("") || '<p class="empty">Rien à afficher.</p>'}</div></section>
     ${older.length ? `<section><div class="section-h">Avant</div><div class="list">${older.map(e => `<button class="row" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div><div><h3>${esc(e.topic.title)}</h3><div class="meta">${new Date(e.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" })}${e.audio ? " · " + mins(e.dur) : ""}</div></div><span class="play">${ico("play", "fill")}</span></button>`).join("")}</div></section>` : ""}
   </main>
-  <div class="mini" id="mini"></div><section class="sheet" id="sheet" aria-label="Lecteur"></section><section class="car" id="car" aria-label="Mode voiture"></section><div class="set" id="set"></div><div class="toast" id="toast" role="status"></div>`;
-  miniUpdate();
+  <div class="mini" id="mini"></div><section class="sheet" id="sheet" aria-label="Lecteur"></section><section class="car" id="car" aria-label="Mode voiture"></section><div class="set" id="set"></div><div class="toast" id="toast" role="status"></div><div class="upd" id="upd" role="status"></div>`;
+  miniUpdate(); renderUpd();
 }
 
 /* ---------- Lecture ---------- */
@@ -323,7 +323,7 @@ function carTick() {
   if (a) a.textContent = ep.topic.title + " · " + (k + 1) + "/" + cs.length; if (b) b.textContent = cs[k] ? cs[k].title : "";
   if (p) p.innerHTML = ico(audio.paused ? "play" : "pause", "fill"); if (bar) bar.style.width = (audio.currentTime / ep.dur * 100) + "%";
 }
-function closeCar() { S.car = false; $("#car").classList.remove("on"); miniUpdate(); }
+function closeCar() { S.car = false; $("#car").classList.remove("on"); miniUpdate(); renderUpd(); }
 
 /* ---------- Minuteur, écran, hors ligne ---------- */
 function sleepCheck() {
@@ -424,6 +424,8 @@ document.addEventListener("click", async e => {
     case "dlall": toast("Téléchargement…"); for (const x of todayEps()) await download(x, true); home(); toast("Disponible hors ligne"); break;
     case "speak": speakEp(S.cur); break;
     case "sendfb": sendFb(); break;
+    case "doupdate": if (S.upd) S.upd.fn(); break;
+    case "updclose": S.updDismissed = S.upd && S.upd.msg; S.upd = null; renderUpd(); break;
     case "install": if (S.installEvt) { S.installEvt.prompt(); S.installEvt = null; } break;
   }
 });
@@ -436,11 +438,41 @@ document.addEventListener("keydown", e => {
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); S.installEvt = e; if (!S.sheet) home(); });
 window.addEventListener("pagehide", () => savePos(true));
 
+/* ---------- Mises à jour : nouvelle version de l'appli ou nouveaux épisodes ---------- */
+const signature = () => JSON.stringify([S.dates[0], S.audioIdx]);
+function showUpdate(msg, fn) { if (S.updDismissed === msg) return; S.upd = { msg, fn }; renderUpd(); }
+function renderUpd() {
+  const u = $("#upd"); if (!u) return;
+  if (!S.upd || S.car) { u.classList.remove("on"); return; }
+  u.innerHTML = `<span>${esc(S.upd.msg)}</span><button class="go" data-act="doupdate">Recharger</button><button class="x" data-act="updclose" aria-label="Plus tard">${ico("x")}</button>`;
+  u.classList.add("on");
+}
+async function contentCheck() {
+  try {
+    const d = (await j("notes/index.json")).dates || []; let a = {}; try { a = await j("audio/index.json"); } catch {}
+    if (JSON.stringify([d[0], a]) !== S.sig) showUpdate("Nouveaux épisodes disponibles", () => location.reload());
+  } catch {}
+}
+function watchUpdates() {
+  if (!("serviceWorker" in navigator)) return;
+  const had = !!navigator.serviceWorker.controller; let reloading = false;
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (had && !reloading) { reloading = true; location.reload(); } });
+  const apply = reg => () => { if (reg.waiting) reg.waiting.postMessage({ type: "SKIP_WAITING" }); else location.reload(); };
+  navigator.serviceWorker.register("sw.js", { updateViaCache: "none" }).then(reg => {
+    const msg = "Nouvelle version de Matinale disponible";
+    if (reg.waiting && navigator.serviceWorker.controller) showUpdate(msg, apply(reg));
+    reg.addEventListener("updatefound", () => { const w = reg.installing; if (w) w.addEventListener("statechange", () => { if (w.state === "installed" && navigator.serviceWorker.controller) showUpdate(msg, apply(reg)); }); });
+    const check = () => { try { reg.update(); } catch {} contentCheck(); };
+    document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") check(); });
+    setInterval(check, 30 * 60 * 1000);
+  }).catch(() => {});
+}
+
 /* ---------- Démarrage ---------- */
 (async function init() {
   applyTheme();
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});
-  await load(); home();
+  await load(); S.sig = signature(); home();
+  watchUpdates();
   autoDownload();
   const last = store.get("last"); // reprise : rouvrir le mini lecteur sur le dernier épisode
   const ep = last && epByKey(last); if (ep && ep.audio && posOf(ep) > 5) { setSrc(ep); miniUpdate(); }
