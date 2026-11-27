@@ -231,6 +231,48 @@ def concat(files, dest, work):
     run(["ffmpeg", "-y", "-f", "concat", "-safe", "0", "-i", str(lst), "-c", "copy", str(dest)])
 
 
+BACKCHANNEL = re.compile(r"^(ah|oh|mm+|hum|exact|voilà|ok|oui|ouais|carrément|évidemment|clairement|bien sûr|d'accord|aïe|classique|logique|forcément|tout à fait|absolument)\b", re.I)
+SILENCES = [0.10, 0.14, 0.18, 0.22, 0.26, 0.30]
+
+
+def dlines(text, topic):
+    """Répliques d'une émission à deux voix : [{spk, v, t}]. Une réplique = une ligne "A: ..." ou "B: ..."."""
+    voices = topic["voices"]; first = next(iter(voices)); out = []
+    for line in text.split("\n"):
+        m = re.match(r"^\s*([A-Z]):\s*(.+)$", line)
+        spk, body = (m.group(1), m.group(2)) if m and m.group(1) in voices else (first, line)
+        if body.strip():
+            out.append({"spk": spk, "v": voices[spk], "t": body.strip()})
+    return out
+
+
+def prosody(t, son):
+    """Légère variation de débit et de hauteur d'une réplique à l'autre (déterministe), réactions brèves un peu plus vives."""
+    h = int(hashlib.sha1(t.encode()).hexdigest()[:6], 16)
+    base = int(son["rate"].replace("%", "").replace("+", "") or 0)
+    r = base + (h % 7) - 3 + (4 if len(t.split()) <= 4 else 0)
+    return f"{r:+d}%", f"{(h >> 3) % 5 - 2:+d}Hz"
+
+
+def overlay(a, b, work, name):
+    """Pose la réaction b sur la fin de la réplique a (chevauchement, comme dans une vraie conversation)."""
+    da = duration(a); off = int(max(da - 0.30, da * 0.6) * 1000)
+    out = work / f"{name}.mp3"
+    run(["ffmpeg", "-y", "-i", str(a), "-i", str(b), "-filter_complex",
+         f"[1:a]adelay={off}|{off},volume=0.9[b];[0:a][b]amix=inputs=2:duration=longest:dropout_transition=0:normalize=0", *FMT, str(out)])
+    return out
+
+
+def gap_after(text, cache):
+    """Pause après une réplique : courte après une question ou une réponse brève, variable sinon."""
+    h = int(hashlib.sha1(text.encode()).hexdigest()[:6], 16)
+    if text.rstrip().endswith("?"): want = 0.14
+    elif len(text.split()) <= 5: want = 0.10
+    else: want = 0.19 + ((h % 5) - 2) * 0.025
+    d = min(SILENCES, key=lambda x: abs(x - want))
+    return silence(cache / f"gap_{int(d * 100)}.mp3", d)
+
+
 async def build_episode(note, topic, out_dir, cache, work):
     voice = VOICES.get(topic["id"], VOICES.get(topic.get("show", ""), DEFAULT_VOICE))
     parts = []  # (id, titre, texte)
@@ -244,6 +286,7 @@ async def build_episode(note, topic, out_dir, cache, work):
     if not parts:
         return None
     son = son_of(topic)
+    dialogue = bool(topic.get("voices"))
     gap_chunk, gap_chapter = silence(cache / "gap_chunk.mp3", 0.18), silence(cache / "gap_chapter.mp3", 0.9)
     gap_turn = silence(cache / "gap_turn.mp3", 0.34)
     if son["ambiance"]:
@@ -257,37 +300,70 @@ async def build_episode(note, topic, out_dir, cache, work):
     except Exception:
         st = sting(cache / "sting.mp3")
     files.append(st); t += duration(st)
-    # Les phrases de l'épisode sont synthétisées une à une (parallélisme réglable), puis assemblées dans l'ordre.
-    rate, pitch = son["rate"], son["pitch"]
-    plan = [(pid, title, [(c, v, cache / (hashlib.sha1(f"{v}|{rate}|{pitch}|{c}".encode()).hexdigest()[:20] + ".mp3")) for c, v in segments(text, topic, voice, son["chunk"])]) for pid, title, text in parts]
+    rate0, pitch0 = son["rate"], son["pitch"]
+    key = lambda v, r, p, c: cache / (hashlib.sha1(f"{v}|{r}|{p}|{c}".encode()).hexdigest()[:20] + ".mp3")
+    # plan : pour chaque partie, soit une liste de phrases (monologue), soit des répliques avec leurs phrases (dialogue)
+    plan = []
+    for pid, title, text in parts:
+        if dialogue:
+            lines = []
+            for L in dlines(text, topic):
+                r, p = prosody(L["t"], son)
+                L["chunks"] = [(c, L["v"], key(L["v"], r, p, c), r, p) for c in chunks(clean(L["t"]), son["chunk"])]
+                lines.append(L)
+            plan.append((pid, title, "dlg", lines))
+        else:
+            plan.append((pid, title, "mono", [(c, v, key(v, rate0, pitch0, c), rate0, pitch0) for c, v in segments(text, topic, voice, son["chunk"])]))
+    all_chunks = [x for _, _, k, d in plan for x in ([y for L in d for y in L["chunks"]] if k == "dlg" else d)]
     global SERIE
     SERIE = asyncio.Lock()
     sem = asyncio.Semaphore(int(os.environ.get("EDGE_TTS_CONCURRENCY", "1")))  # parallèle seulement si demandé ; repli automatique en série
-    async def ensure(c, v, f):
+    async def ensure(c, v, f, r, p):
         async with sem:
             if f.exists():
                 return
             if STATE["serie"]:
                 async with SERIE:
                     if not f.exists():
-                        await synth(c, v, f, rate, pitch)
+                        await synth(c, v, f, r, p)
             else:
-                await synth(c, v, f, rate, pitch)
-    tasks = [asyncio.ensure_future(ensure(c, v, f)) for _, _, cs in plan for c, v, f in cs]
+                await synth(c, v, f, r, p)
+    tasks = [asyncio.ensure_future(ensure(*x)) for x in all_chunks]
     try:
         await asyncio.gather(*tasks)
     except BaseException:
-        for t in tasks:        # au premier échec définitif on arrête tout : inutile d'insister
-            t.cancel()
+        for tk in tasks:        # au premier échec définitif on arrête tout : inutile d'insister
+            tk.cancel()
         raise
-    for pid, title, cs in plan:
-        seg = []
-        for j, (c, v, f) in enumerate(cs):
-            seg.append(f)
-            if j < len(cs) - 1:
-                seg.append(gap_turn if cs[j + 1][1] != v else gap_chunk)   # pause plus longue quand l'autre voix prend la parole
+    for pid, title, kind, data in plan:
         chap = work / f"{topic['id']}-{pid}.mp3"
-        concat(seg, chap, work)
+        if kind == "mono":
+            seg = []
+            for j, (c, v, f, r, p) in enumerate(data):
+                seg.append(f)
+                if j < len(data) - 1:
+                    seg.append(gap_turn if data[j + 1][1] != v else gap_chunk)
+            concat(seg, chap, work)
+        else:
+            items = []   # répliques assemblées ; une courte réaction de l'autre voix est posée sur la fin de la précédente
+            for n, L in enumerate(data):
+                seg = []
+                for j, (c, v, f, r, p) in enumerate(L["chunks"]):
+                    seg.append(f)
+                    if j < len(L["chunks"]) - 1:
+                        seg.append(gap_chunk)
+                lf = work / f"{topic['id']}-{pid}-L{n}.mp3"
+                concat(seg, lf, work)
+                if items and items[-1]["spk"] != L["spk"] and BACKCHANNEL.match(L["t"]) and len(L["t"].split()) <= 4 and not L["t"].rstrip().endswith("?"):
+                    items[-1]["file"] = overlay(items[-1]["file"], lf, work, f"{topic['id']}-{pid}-O{n}")
+                    continue
+                items.append({"file": lf, "spk": L["spk"], "t": L["t"]})
+            seg = []
+            for k, it in enumerate(items):
+                seg.append(it["file"])
+                if k < len(items) - 1:
+                    seg.append(gap_after(it["t"], cache))
+            concat(seg, chap, work)
         if son["ambiance"] and pid in ("intro", "outro"):
             try:
                 chap = with_bed(chap, work, f"{topic['id']}-{pid}")
