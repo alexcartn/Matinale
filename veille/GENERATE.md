@@ -71,6 +71,19 @@ Voix orale, phrases courtes, pas de listes, pas de tirets cadratins. Les nombres
 
 `veille/scripts/build_feed.py` (lancé par le workflow après l'audio) fabrique `feeds/<émission>.xml` et `feeds/matinale.xml` (toutes les émissions) avec, pour chaque épisode : titre daté, notes (chapitres, résumés, sources), mp3 en pièce jointe, durée, chapitres (ID3 dans le mp3 et fichier Podcasting 2.0 `audio/AAAA-MM-JJ/<émission>.chapters.json`), et pochette (`covers/<émission>.png`). Les titres et descriptions des émissions sont dans `topics.json` (clé `emissions`) : y ajouter toute nouvelle émission. Les flux sont publics (adresse non secrète). Pour s'abonner : Réglages de l'appli, ou ajouter l'adresse du flux dans Apple Podcasts, Overcast, Pocket Casts (CarPlay lit les abonnements d'Apple Podcasts).
 
+## Écrire pour l'oreille
+
+Le texte est lu par une voix de synthèse : c'est lui, plus que le moteur, qui fait que ça sonne naturel.
+- Phrases courtes : en moyenne une quinzaine de mots, jamais plus de 35 (le contrôle `vu.py check` avertit). Une idée par phrase. Une énumération longue se découpe en deux ou trois phrases.
+- La ponctuation règle les pauses : le point pour une vraie pause, la virgule pour une respiration, les deux-points pour annoncer. Pas de parenthèses (elles sont transformées en incises), pas de points de suspension, pas de tirets cadratins, pas de listes à puces.
+- Verbes d'action, sujet en début de phrase, chiffres un à la fois. Les nombres courts s'écrivent en lettres ; un chiffre difficile est reformulé ("environ vingt pour cent").
+- Varier le rythme : une phrase courte après une longue, une question, une relance. Dans les dialogues, répliques brèves et réactions ("Ah.", "Attends.", "Exact.").
+- Les sigles, noms de marques et mots anglais mal lus sont ajoutés au lexique `veille/config/prononciation.json` (liste `[motif, remplacement]`) : pas besoin de toucher au code.
+
+## Son et ambiance
+
+Réglages dans `veille/config/topics.json`, clé `emissions.<id>.son` : `rate` (débit, par exemple "+4%"), `pitch` ("+0Hz"), `chunk` (taille des blocs synthétisés, plus grand = intonation plus continue), `ambiance` (jingle d'ouverture propre à l'émission, souffle entre les chapitres, lit sonore très discret sous l'ouverture et la conclusion), `chaine` (traitement "voix de radio" : filtre grave, chaleur et présence légères, compression douce, atténuation des sifflantes) et `jingle` (`warm` pour Travail, `electro` pour Synthé, `tech` pour Tech). Tout est fabriqué par ffmpeg, sans musique sous licence. Mettre `ambiance` et `chaine` à `false` revient au son brut.
+
 ## Audio
 
 `scripts/build_audio.py` fabrique `audio/AAAA-MM-JJ/<thème>.mp3` et `.json` (durée, chapitres avec temps de début). Voix : `fr-FR-RemyMultilingualNeural` (travail), `fr-FR-VivienneMultilingualNeural` (synth), débit +4 %, normalisation du volume. Les phrases déjà synthétisées sont réutilisées (cache). Les 5 derniers jours sont conservés. Un échec de synthèse n'arrête pas le déploiement.

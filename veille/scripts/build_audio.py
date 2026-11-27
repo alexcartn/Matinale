@@ -9,8 +9,10 @@ Un échec de synthèse n'arrête pas le déploiement : l'épisode est simplement
 Usage : python3 build_audio.py --notes app/notes --out app/audio --cache .audio-cache --keep 5
 Dépendances : pip install edge-tts ; ffmpeg et ffprobe dans le PATH.
 """
-import argparse, asyncio, hashlib, json, re, shutil, subprocess, sys
+import argparse, asyncio, hashlib, json, os, re, shutil, subprocess, sys
 from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
 
 VOICES = {"travail": "fr-FR-RemyMultilingualNeural", "synth": "fr-FR-VivienneMultilingualNeural"}
 DEFAULT_VOICE = "fr-FR-VivienneMultilingualNeural"
@@ -33,9 +35,31 @@ PRONOUNCE = [
 ]
 
 
+def load_lexicon():
+    """Lexique de prononciation modifiable sans toucher au code : veille/config/prononciation.json = [[motif, remplacement], ...]."""
+    try:
+        return [tuple(x) for x in json.loads((ROOT / "config" / "prononciation.json").read_text())]
+    except Exception:
+        return []
+
+
+LEXICON = load_lexicon()
+
+# Réglages du son par émission (veille/config/topics.json, clé emissions.<id>.son). Valeurs par défaut :
+SON_DEFAUT = {"rate": "+4%", "pitch": "+0Hz", "chunk": 1000, "ambiance": True, "chaine": True, "jingle": "warm"}
+JINGLES = {"travail": "warm", "synth": "electro", "tech": "tech"}
+CONF = {}
+
+
+def son_of(topic):
+    sid = topic.get("show") or topic["id"]
+    return {**SON_DEFAUT, "jingle": JINGLES.get(sid, "warm"), **CONF.get(sid, {}).get("son", {}), **CONF.get(topic["id"], {}).get("son", {})}
+
+
 def clean(text):
-    t = text.replace("’", "'").replace("—", ":").replace("–", "-").replace(" ", " ")
-    for pat, rep in PRONOUNCE:
+    t = text.replace("\u2019", "'").replace("\u2014", ":").replace("\u2013", "-").replace("\u00a0", " ")
+    t = re.sub(r"\s*\(([^)]{1,80})\)", r", \1,", t)   # une parenthèse devient une incise : la voix lit mieux
+    for pat, rep in PRONOUNCE + LEXICON:
         t = re.sub(pat, rep, t)
     return re.sub(r"[ \t]+", " ", t).strip()
 
@@ -63,8 +87,11 @@ def duration(p):
     return float(r.stdout.strip())
 
 
-async def synth(text, voice, dest):
-    import os
+STATE = {"serie": False}
+SERIE = None
+
+
+async def synth(text, voice, dest, rate="+4%", pitch="+0Hz"):
     ca = os.environ.get("EDGE_TTS_CA")  # environnement derrière un proxy TLS : faire confiance à son bundle d'autorité
     if ca:
         import certifi
@@ -74,27 +101,28 @@ async def synth(text, voice, dest):
     for attempt in range(4):
         try:
             tmp = dest.with_suffix(".part")
-            await edge_tts.Communicate(text, voice, rate=RATE, proxy=os.environ.get("EDGE_TTS_PROXY")).save(str(tmp))
+            await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=os.environ.get("EDGE_TTS_PROXY")).save(str(tmp))
             tmp.rename(dest)
             return
         except Exception as e:  # réseau, limite, voix indisponible
             last = e
+            STATE["serie"] = True   # le service refuse : les prochaines phrases passent une par une
             await asyncio.sleep(3 + 4 * attempt)
     raise RuntimeError(f"synthèse impossible : {last}")
 
 
-def segments(text, topic, default_voice):
+def segments(text, topic, default_voice, limit=1000):
     """Découpe un texte en (phrase, voix). Une émission à deux voix déclare "voices": {"A": voix, "B": voix}
     et écrit ses répliques "A: ..." / "B: ..." (une par ligne)."""
     voices = topic.get("voices")
     if not voices:
-        return [(c, default_voice) for c in chunks(clean(text))]
+        return [(c, default_voice) for c in chunks(clean(text), limit)]
     first, out = next(iter(voices)), []
     for line in text.split("\n"):
         m = re.match(r"^\s*([A-Z]):\s*(.+)$", line)
         spk, body = (m.group(1), m.group(2)) if m and m.group(1) in voices else (first, line)
         if body.strip():
-            out += [(c, voices[spk]) for c in chunks(clean(body))]
+            out += [(c, voices[spk]) for c in chunks(clean(body), limit)]
     return out
 
 
@@ -105,7 +133,7 @@ def silence(path, seconds):
 
 
 def sting(path):
-    """Petit son d'ouverture : trois notes douces, créé par ffmpeg, aucune licence."""
+    """Ancien son d'ouverture, très simple : sert de secours si le jingle ne se fabrique pas."""
     if path.exists():
         return path
     fc = ("[0]afade=t=out:st=0.05:d=0.7,volume=0.22[a];[1]afade=t=out:st=0.05:d=0.7,adelay=260|260,volume=0.22[b];"
@@ -113,6 +141,62 @@ def sting(path):
     run(["ffmpeg", "-y", "-f", "lavfi", "-i", "sine=f=392:d=0.8", "-f", "lavfi", "-i", "sine=f=494:d=0.8",
          "-f", "lavfi", "-i", "sine=f=587:d=1.3", "-filter_complex", fc, "-t", "2.0", *FMT, str(path)])
     return path
+
+
+def jingle(cache, kind):
+    """Jingle d'ouverture de l'émission, synthétisé par ffmpeg (aucune licence) : warm = accord ambre, electro = arpège synthé, tech = pulsations."""
+    path = cache / f"jingle-{kind}-v2.mp3"
+    if path.exists():
+        return path
+    sw = lambda f, d: f"sine=f={f}:d={d}"
+    saw = lambda f, d: f"aevalsrc=0.30*(2*mod(t*{f}\\,1)-1):d={d}:s=24000"
+    if kind == "electro":
+        ins = [saw(220, 3.4), saw(277.18, 3.2), saw(329.63, 3.0), saw(440, 2.8), sw(55, 3.6)]
+        fc = ("[0]lowpass=f=2200,afade=t=out:st=0.05:d=0.6[a];[1]lowpass=f=2200,adelay=200|200,afade=t=out:st=0.25:d=0.6[b];"
+              "[2]lowpass=f=2200,adelay=400|400,afade=t=out:st=0.45:d=0.7[c];[3]lowpass=f=2600,adelay=600|600,afade=t=out:st=0.7:d=2.0[d];"
+              "[4]afade=t=in:d=0.3,afade=t=out:st=1.6:d=1.8[e];[a][b][c][d][e]amix=inputs=5:normalize=0,aecho=0.7:0.5:120|240:0.35|0.2,volume=1.1")
+    elif kind == "tech":
+        ins = [sw(330, 3.4), sw(495, 3.2), sw(82.41, 3.6)]
+        fc = ("[0]tremolo=f=8:d=0.9,afade=t=out:st=1.2:d=2.0[a];[1]adelay=250|250,tremolo=f=8:d=0.9,afade=t=out:st=1.4:d=1.8[b];"
+              "[2]afade=t=in:d=0.4,afade=t=out:st=1.8:d=1.8[c];[a][b][c]amix=inputs=3:normalize=0,aecho=0.7:0.5:90|180:0.35|0.2,highpass=f=60,volume=2.2")
+    else:  # warm
+        ins = [sw(220, 3.6), sw(329.63, 3.4), sw(440, 3.2), sw(554.37, 3.0), sw(110, 3.6)]
+        fc = ("[0]afade=t=in:d=0.04,afade=t=out:st=0.3:d=3.2[a];[1]adelay=240|240,afade=t=out:st=0.6:d=2.8[b];"
+              "[2]adelay=480|480,afade=t=out:st=0.9:d=2.4[c];[3]adelay=720|720,afade=t=out:st=1.2:d=1.8[d];"
+              "[4]afade=t=in:d=0.6,afade=t=out:st=1.5:d=2.0[e];[a][b][c][d][e]amix=inputs=5:normalize=0,aecho=0.8:0.6:80|160:0.3|0.18,lowpass=f=4500,volume=1.0")
+    cmd = ["ffmpeg", "-y"]
+    for i in ins:
+        cmd += ["-f", "lavfi", "-i", i]
+    run(cmd + ["-filter_complex", fc, "-t", "3.4", *FMT, str(path)])
+    return path
+
+
+def transition(cache):
+    """Petit souffle entre deux chapitres (bruit rose filtré et note brève), 1 seconde."""
+    path = cache / "transition-v1.mp3"
+    if not path.exists():
+        fc = ("[0]highpass=f=500,lowpass=f=3800,afade=t=in:d=0.35,afade=t=out:st=0.45:d=0.45,volume=0.8[n];"
+              "[1]afade=t=out:st=0.02:d=0.1,adelay=330|330,volume=1.5[b];[n][b]amix=inputs=2:normalize=0")
+        run(["ffmpeg", "-y", "-f", "lavfi", "-i", "anoisesrc=d=0.9:c=pink:a=0.5:r=24000", "-f", "lavfi", "-i", "sine=f=740:d=0.12",
+             "-filter_complex", fc, "-t", "1.0", *FMT, str(path)])
+    return path
+
+
+def with_bed(chap, work, name):
+    """Lit sonore très discret (accord grave) sous l'ouverture ou la conclusion."""
+    d = duration(chap)
+    pad, out = work / f"{name}-pad.mp3", work / f"{name}-bed.mp3"
+    fc = (f"[0][1][2]amix=inputs=3:normalize=0,tremolo=f=0.25:d=0.4,lowpass=f=900,afade=t=in:d=1.2,afade=t=out:st={max(d - 2.5, 0.5):.2f}:d=2.4,volume=0.6")
+    run(["ffmpeg", "-y", "-f", "lavfi", "-i", f"sine=f=110:d={d + 1:.2f}", "-f", "lavfi", "-i", f"sine=f=164.81:d={d + 1:.2f}",
+         "-f", "lavfi", "-i", f"sine=f=220:d={d + 1:.2f}", "-filter_complex", fc, *FMT, str(pad)])
+    run(["ffmpeg", "-y", "-i", str(chap), "-i", str(pad), "-filter_complex",
+         "[1:a]volume=0.10[b];[0:a][b]amix=inputs=2:duration=first:dropout_transition=0:normalize=0", *FMT, str(out)])
+    return out
+
+
+# Chaîne "voix de radio", douce : filtre grave, un peu de chaleur et de présence, compression légère, atténuation des sifflantes.
+CHAINE = "highpass=f=70,equalizer=f=200:t=q:w=1:g=1.5,equalizer=f=3000:t=q:w=1:g=1.5,acompressor=threshold=0.1:ratio=2.5:attack=15:release=250:makeup=1.5,deesser=i=0.3"
+LOUDNORM = "loudnorm=I=-16:TP=-1.5:LRA=11"
 
 
 def _esc(t):
@@ -159,19 +243,36 @@ async def build_episode(note, topic, out_dir, cache, work):
         parts.append(("outro", "Pour finir", topic["outro"]))
     if not parts:
         return None
+    son = son_of(topic)
     gap_chunk, gap_chapter = silence(cache / "gap_chunk.mp3", 0.18), silence(cache / "gap_chapter.mp3", 0.9)
     gap_turn = silence(cache / "gap_turn.mp3", 0.34)
+    if son["ambiance"]:
+        try:
+            gap_chapter = transition(cache)
+        except Exception:
+            pass
     files, chapters, t = [], [], 0.0
-    st = sting(cache / "sting.mp3")
+    try:
+        st = jingle(cache, son["jingle"]) if son["ambiance"] else sting(cache / "sting.mp3")
+    except Exception:
+        st = sting(cache / "sting.mp3")
     files.append(st); t += duration(st)
     # Les phrases de l'épisode sont synthétisées une à une (parallélisme réglable), puis assemblées dans l'ordre.
-    plan = [(pid, title, [(c, v, cache / (hashlib.sha1(f"{v}|{RATE}|{c}".encode()).hexdigest()[:20] + ".mp3")) for c, v in segments(text, topic, voice)]) for pid, title, text in parts]
-    import os
-    sem = asyncio.Semaphore(int(os.environ.get("EDGE_TTS_CONCURRENCY", "1")))  # le service refuse souvent les requêtes en parallèle
+    rate, pitch = son["rate"], son["pitch"]
+    plan = [(pid, title, [(c, v, cache / (hashlib.sha1(f"{v}|{rate}|{pitch}|{c}".encode()).hexdigest()[:20] + ".mp3")) for c, v in segments(text, topic, voice, son["chunk"])]) for pid, title, text in parts]
+    global SERIE
+    SERIE = asyncio.Lock()
+    sem = asyncio.Semaphore(int(os.environ.get("EDGE_TTS_CONCURRENCY", "1")))  # parallèle seulement si demandé ; repli automatique en série
     async def ensure(c, v, f):
         async with sem:
-            if not f.exists():
-                await synth(c, v, f)
+            if f.exists():
+                return
+            if STATE["serie"]:
+                async with SERIE:
+                    if not f.exists():
+                        await synth(c, v, f, rate, pitch)
+            else:
+                await synth(c, v, f, rate, pitch)
     tasks = [asyncio.ensure_future(ensure(c, v, f)) for _, _, cs in plan for c, v, f in cs]
     try:
         await asyncio.gather(*tasks)
@@ -187,13 +288,21 @@ async def build_episode(note, topic, out_dir, cache, work):
                 seg.append(gap_turn if cs[j + 1][1] != v else gap_chunk)   # pause plus longue quand l'autre voix prend la parole
         chap = work / f"{topic['id']}-{pid}.mp3"
         concat(seg, chap, work)
+        if son["ambiance"] and pid in ("intro", "outro"):
+            try:
+                chap = with_bed(chap, work, f"{topic['id']}-{pid}")
+            except Exception:
+                pass
         d = duration(chap)
         chapters.append({"id": pid, "title": title, "start": round(t, 2), "end": round(t + d, 2)})
         files += [chap, gap_chapter]; t += d + duration(gap_chapter)
     raw = work / f"{topic['id']}-raw.mp3"
     concat(files[:-1], raw, work)
     final = out_dir / f"{topic['id']}.mp3"
-    run(["ffmpeg", "-y", "-i", str(raw), "-af", "loudnorm=I=-16:TP=-1.5:LRA=11", *FMT, str(final)])
+    try:
+        run(["ffmpeg", "-y", "-i", str(raw), "-af", (CHAINE + "," if son["chaine"] else "") + LOUDNORM, *FMT, str(final)])
+    except Exception:   # filtre indisponible dans cette version de ffmpeg : normalisation seule
+        run(["ffmpeg", "-y", "-i", str(raw), "-af", LOUDNORM, *FMT, str(final)])
     tag_mp3(final, topic, chapters, note.get("date", ""), work)
     meta = {"file": f"{topic['id']}.mp3", "voice": voice, "duration": round(duration(final), 1), "chapters": chapters,
             "bytes": final.stat().st_size}
@@ -206,7 +315,12 @@ async def main():
     ap.add_argument("--notes", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cache", required=True); ap.add_argument("--keep", type=int, default=5)
     ap.add_argument("--only", default="", help="date AAAA-MM-JJ à fabriquer seulement")
+    ap.add_argument("--config", default=str(ROOT / "config" / "topics.json"))
     a = ap.parse_args()
+    try:
+        CONF.update(json.loads(Path(a.config).read_text()).get("emissions", {}))
+    except Exception:
+        pass
     notes, out, cache = Path(a.notes), Path(a.out), Path(a.cache)
     out.mkdir(parents=True, exist_ok=True); cache.mkdir(parents=True, exist_ok=True)
     work = cache / "work"; work.mkdir(exist_ok=True)

@@ -1,0 +1,158 @@
+[
+ [
+  "\\bCVE\\b",
+  "C V E"
+ ],
+ [
+  "\\bNAS\\b",
+  "N A S"
+ ],
+ [
+  "\\beBPF\\b",
+  "e B P F"
+ ],
+ [
+  "\\bKASLR\\b",
+  "K A S L R"
+ ],
+ [
+  "\\bFCC\\b",
+  "F C C"
+ ],
+ [
+  "\\bESA\\b",
+  "E S A"
+ ],
+ [
+  "\\bANSM\\b",
+  "A N S M"
+ ],
+ [
+  "\\bANSSI\\b",
+  "Anssi"
+ ],
+ [
+  "\\bCIA\\b",
+  "C I A"
+ ],
+ [
+  "\\bFBI\\b",
+  "F B I"
+ ],
+ [
+  "\\bNSA\\b",
+  "N S A"
+ ],
+ [
+  "\\bOSINT\\b",
+  "ossint"
+ ],
+ [
+  "\\bGPU\\b",
+  "G P U"
+ ],
+ [
+  "\\bOEM\\b",
+  "O E M"
+ ],
+ [
+  "\\bLLM\\b",
+  "L L M"
+ ],
+ [
+  "\\bGPS\\b",
+  "G P S"
+ ],
+ [
+  "\\bkWh\\b",
+  "kilowattheures"
+ ],
+ [
+  "\\bMWh\\b",
+  "mégawattheures"
+ ],
+ [
+  "\\bCCS2\\b",
+  "C C S deux"
+ ],
+ [
+  "\\bFinCEN\\b",
+  "Fin sène"
+ ],
+ [
+  "\\bNCIC\\b",
+  "N C I C"
+ ],
+ [
+  "\\bODNI\\b",
+  "O D N I"
+ ],
+ [
+  "\\bCVSS\\b",
+  "C V S S"
+ ],
+ [
+  "\\bAL1\\b",
+  "A L un"
+ ],
+ [
+  "\\bAl1\\b",
+  "A L un"
+ ],
+ [
+  "\\bGTX\\b",
+  "G T X"
+ ],
+ [
+  "\\bP106-100\\b",
+  "P cent six, cent"
+ ],
+ [
+  "\\bIPO\\b",
+  "I P O"
+ ],
+ [
+  "\\bAPI\\b",
+  "A P I"
+ ],
+ [
+  "\\bSaaS\\b",
+  "S a a S"
+ ],
+ [
+  "\\bPDF\\b",
+  "P D F"
+ ],
+ [
+  "\\bPLM\\b",
+  "P L M"
+ ],
+ [
+  "\\bALM\\b",
+  "A L M"
+ ],
+ [
+  "\\bMBD\\b",
+  "M B D"
+ ],
+ [
+  "\\bMIL\\b",
+  "M I L"
+ ],
+ [
+  "\\bPIL\\b",
+  "P I L"
+ ],
+ [
+  "\\bVIL\\b",
+  "V I L"
+ ],
+ [
+  "\\bCRA\\b",
+  "C R A"
+ ],
+ [
+  "\\bCEO\\b",
+  "C E O"
+ ]
+]

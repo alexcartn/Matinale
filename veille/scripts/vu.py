@@ -105,6 +105,18 @@ def check(path):
         for x in d["titres"]:
             if x["d"] != day and sim(c.get("title", ""), x["t"]) >= 0.7:
                 (warns if allowed_suite else errs).append(f"{ref} : titre proche d'un chapitre du {x['d']} : « {x['t']} »")
+    # Écriture pour l'oreille : phrases trop longues et parenthèses (avertissements, pas d'erreur)
+    longues, parent = [], 0
+    for t, c in chapters(note):
+        for line in (c.get("script") or "").split("\n"):
+            txt = re.sub(r"^\s*[A-Z]:\s*", "", line)
+            parent += txt.count("(")
+            for ph in re.split(r"(?<=[.!?:;])\s+", txt):
+                if len(ph.split()) > 35: longues.append((len(ph.split()), f"{t['id']}/{c.get('id')}", ph[:70]))
+    if longues:
+        warns.append(f"{len(longues)} phrase(s) de plus de 35 mots, à couper pour la voix (la plus longue : {max(longues)[0]} mots dans {max(longues)[1]} : « {max(longues)[2]}… »)")
+    if parent:
+        warns.append(f"{parent} parenthèse(s) dans les scripts : mieux vaut une phrase ou une incise")
     for w in warns: print("avertissement :", w)
     for e in errs: print("ERREUR :", e)
     print("note valide" if not errs else f"{len(errs)} erreur(s) à corriger avant de publier")

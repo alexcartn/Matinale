@@ -14,7 +14,7 @@ concurrency:
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 75
     environment:
       name: github-pages
       url: ${{ steps.deploy.outputs.page_url }}
@@ -36,7 +36,9 @@ jobs:
           restore-keys: audio-
       - name: Fabriquer les épisodes audio
         continue-on-error: true   # sans audio, le site se déploie quand même et l'appli le dit
-        timeout-minutes: 20
+        env:
+          EDGE_TTS_CONCURRENCY: "3"   # essai en parallèle, repli automatique en série si le service refuse
+        timeout-minutes: 55
         run: |
           python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 5
           ls -la veille/app/audio veille/app/audio/* || true

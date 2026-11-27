@@ -377,17 +377,41 @@
     "travail": {
       "title": "Matinale · Travail",
       "description": "Engins compacts, électro-hydraulique, logiciel embarqué, sécurité, normes et brevets : la veille du matin, avec ses sources.",
-      "category": "Technology"
+      "category": "Technology",
+      "son": {
+        "rate": "+4%",
+        "pitch": "+0Hz",
+        "chunk": 1000,
+        "ambiance": true,
+        "chaine": true,
+        "jingle": "warm"
+      }
     },
     "synth": {
       "title": "Matinale · Synthé",
       "description": "Synthé modulaire et musique électronique : nouveautés, fins de série, outils et culture, chaque matin.",
-      "category": "Music"
+      "category": "Music",
+      "son": {
+        "rate": "+4%",
+        "pitch": "+0Hz",
+        "chunk": 1000,
+        "ambiance": true,
+        "chaine": true,
+        "jingle": "electro"
+      }
     },
     "tech": {
       "title": "Matinale · Tech",
       "description": "Deux voix de synthèse commentent la tech du jour : cybersécurité, IA, puces, logiciel libre, et un sujet de la semaine raconté.",
-      "category": "Technology"
+      "category": "Technology",
+      "son": {
+        "rate": "+4%",
+        "pitch": "+0Hz",
+        "chunk": 1000,
+        "ambiance": true,
+        "chaine": true,
+        "jingle": "tech"
+      }
     }
   }
 }
