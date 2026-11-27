@@ -71,7 +71,7 @@ async def synth(text, voice, dest):
         certifi.where = lambda: ca
     import edge_tts
     last = None
-    for attempt in range(6):
+    for attempt in range(4):
         try:
             tmp = dest.with_suffix(".part")
             await edge_tts.Communicate(text, voice, rate=RATE, proxy=os.environ.get("EDGE_TTS_PROXY")).save(str(tmp))
@@ -79,7 +79,7 @@ async def synth(text, voice, dest):
             return
         except Exception as e:  # réseau, limite, voix indisponible
             last = e
-            await asyncio.sleep(4 + 5 * attempt)
+            await asyncio.sleep(3 + 4 * attempt)
     raise RuntimeError(f"synthèse impossible : {last}")
 
 
@@ -130,7 +130,13 @@ async def build_episode(note, topic, out_dir, cache, work):
         async with sem:
             if not f.exists():
                 await synth(c, voice, f)
-    await asyncio.gather(*[ensure(c, f) for _, _, cs in plan for c, f in cs])
+    tasks = [asyncio.ensure_future(ensure(c, f)) for _, _, cs in plan for c, f in cs]
+    try:
+        await asyncio.gather(*tasks)
+    except BaseException:
+        for t in tasks:        # au premier échec définitif on arrête tout : inutile d'insister
+            t.cancel()
+        raise
     for pid, title, cs in plan:
         seg = []
         for c, f in cs:
@@ -178,6 +184,10 @@ async def main():
                     print(f"{d} {tp['id']}: {meta['duration']/60:.1f} min, {meta['bytes']/1e6:.1f} Mo, {len(meta['chapters'])} chapitres")
             except Exception as e:
                 print(f"{d} {tp['id']}: ÉCHEC {e}", file=sys.stderr)
+                if "synthèse impossible" in str(e):   # le service vocal refuse : pas la peine d'essayer les autres émissions
+                    print("Service vocal indisponible : épisodes non fabriqués, le site sera publié sans audio.", file=sys.stderr)
+                    (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
+                    return
     for old in out.iterdir():
         if old.is_dir() and old.name not in dates:
             shutil.rmtree(old)

@@ -36,6 +36,7 @@ jobs:
           restore-keys: audio-
       - name: Fabriquer les épisodes audio
         continue-on-error: true   # sans audio, le site se déploie quand même et l'appli le dit
+        timeout-minutes: 20
         run: |
           python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 5
           ls -la veille/app/audio veille/app/audio/* || true
