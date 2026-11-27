@@ -1,0 +1,38 @@
+{
+  "date": "2026-11-27",
+  "topics": [
+    {
+      "id": "yanmar-ce",
+      "title": "Yanmar CE",
+      "summary": "Première note : état des lieux 2026. Les prochaines ne contiendront que les nouveautés de la veille. BX4 n'est pas encore couvert, modèle à préciser.",
+      "sections": [
+        {
+          "heading": "Actualités produit",
+          "items": [
+            { "kind": "news", "title": "SV10, mini-pelle ultra-compacte (0 à 2 t)", "date": "2026-04-29", "source": "yanmar.com",
+              "summary": "Moteur Yanmar 3TNV70, 9,2 kW nets, profondeur de fouille maximale 1 800 mm. Présentée à SMOPYC et SaMoTer, annonce étendue à la zone AOLA le 4 juin.",
+              "url": "https://www.yanmar.com/eu/construction/news/2026/04/29/164464.html" },
+            { "kind": "news", "title": "SV26-7 et ViO27-7, nouvelle génération", "date": "2026-06-02", "source": "yanmar.com",
+              "summary": "Profondeur de fouille jusqu'à 3 025 mm, efforts 21,4 kN au godet et 16,5 kN au bras. La ViO27-7 garde le rayon arrière nul, 750 mm. Hydraulique ViPPS pour les mouvements simultanés, y compris en translation.",
+              "url": "https://www.yanmar.com/eu/construction/news/2026/06/02/165571.html" },
+            { "kind": "news", "title": "ViO30-7 : lame à guidage 3D et téléopération", "date": "2026-09-03", "source": "yanmar.com",
+              "summary": "Démonstration au salon CSPI-EXPO de Chiba, au Japon, pas un lancement commercial. Signal sur la direction guidage et conduite à distance.",
+              "url": "https://www.yanmar.com/global/construction/news/2026/09/03/169172.html" }
+          ]
+        },
+        {
+          "heading": "Brevets (EPO, Yanmar, CPC E02F, publiés en 2026)",
+          "items": [
+            { "kind": "patent", "title": "CN122834046 : limitation du moteur électrique par basse température", "source": "CN",
+              "summary": "Engin à moteur électrique sur batterie et pompe hydraulique. Quand la température surveillée est basse, la vitesse maximale du moteur est limitée sous la vitesse nominale. Pertinent pour la gestion thermique de l'électrique." },
+            { "kind": "patent", "title": "EP4822095 : calculateur placé dans le socle du poste de conduite", "source": "EP",
+              "summary": "Pelle hydraulique avec le boîtier de commande dans la base, devant le siège : accès facilité depuis le poste et champ de vision de l'opérateur préservé." },
+            { "kind": "patent", "title": "Autres dépôts à lire", "source": "US/CN/EP",
+              "summary": "58 résultats au total pour cette requête. Titres vus : US20260337931 Construction Machine, US20260308876 Work Machine, US20260266024 Working Machine, CN122791852, CN122629903. Les US ne sont pas lisibles ici faute de clé USPTO." }
+          ]
+        }
+      ],
+      "script": "Bonjour. Voici ta veille Yanmar construction du vendredi 27 novembre. C'est une première note d'état des lieux. Les prochaines ne contiendront que les nouveautés. Côté produit, trois annonces en 2026. D'abord la SV10, une mini-pelle ultra-compacte de zéro à deux tonnes, annoncée le 29 avril. Elle est animée par un moteur Yanmar trois T N V soixante-dix de neuf virgule deux kilowatts, pour une profondeur de fouille de un mètre quatre-vingts. Ensuite, le 2 juin, la nouvelle génération SV26-7 et ViO27-7. Jusqu'à trois mètres vingt-cinq de profondeur, vingt-et-un virgule quatre kilonewtons au godet. La ViO27-7 conserve le rayon arrière nul, sept cent cinquante millimètres, et l'hydraulique ViPPS qui permet des mouvements simultanés, même en translation. Enfin, en septembre, la ViO30-7 a été montrée au Japon avec une lame à guidage trois D et de la téléopération. C'était une démonstration, pas un lancement. Côté brevets, cinquante-huit publications Yanmar en classe E02F depuis janvier. Deux sortent du lot. Un brevet chinois sur le pilotage d'un engin électrique : quand la température est basse, on bride la vitesse du moteur électrique qui entraîne la pompe hydraulique. Et un brevet européen sur l'implantation du calculateur dans le socle du poste de conduite, devant le siège, pour garder l'accès et la visibilité. Voilà pour ce matin. Bonne journée."
+    }
+  ]
+}

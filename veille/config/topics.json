@@ -1,0 +1,18 @@
+{
+  "language": "fr",
+  "podcast_minutes": 45,
+  "topics": [
+    {
+      "id": "yanmar-ce",
+      "title": "Yanmar CE et BX4 (travail)",
+      "note": "BX4 : préciser le modèle ou le constructeur visé, la recherche brevets en dépend.",
+      "news_queries": ["Yanmar Construction Equipment", "Yanmar mini-pelle", "Yanmar BX4"],
+      "news_sources": ["yanmar.com/fr/construction/news", "Le Moniteur", "Construction Europe"],
+      "patent_queries": [
+        "pa=Yanmar AND cpc=E02F AND pd>=2026",
+        "ta=\"BX4\" AND cpc=E02F"
+      ],
+      "competitors": ["Kubota", "Takeuchi", "Bobcat", "Volvo CE", "Caterpillar"]
+    }
+  ]
+}

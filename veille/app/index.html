@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Ma veille</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg">
+<meta name="theme-color" content="#101418">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Ma veille</h1>
+  <div class="row"><button id="prev" aria-label="Jour précédent">‹</button><span id="date"></span><button id="next" aria-label="Jour suivant">›</button></div>
+</header>
+<nav id="topics"></nav>
+<main id="content"><p class="muted">Chargement…</p></main>
+<footer id="player" hidden>
+  <button id="play">▶ Écouter</button>
+  <button id="stop" aria-label="Arrêter">■</button>
+  <label>Vitesse <select id="rate"><option>0.9</option><option selected>1</option><option>1.1</option><option>1.25</option><option>1.5</option></select></label>
+  <span id="progress" class="muted"></span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
