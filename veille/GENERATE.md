@@ -12,6 +12,10 @@ Sortie unique : une note quotidienne `app/notes/AAAA-MM-JJ.json`, lue dans la PW
 6. Jamais de lien, chiffre, date ou citation inventés. Tout reformulé.
 7. Journée pauvre : raccourcir plutôt que remplir. Dire les axes où la recherche n'a rien donné.
 
+## Flux RSS (thèmes avec une liste `rss`)
+
+La recherche web générique ne trie pas par date. Pour ces thèmes : télécharger chaque flux, ne garder que les articles de moins de 48 h (`pubDate`), écarter les promos et soldes, noter les restants. Les extraits RSS ne suffisent pas pour affirmer un détail : ouvrir l'article avant de citer un prix ou une date de sortie, et signaler quand deux sources divergent. Thème `synth` : ton passionné, chaque info finit par "À écouter" ou "À surveiller" au lieu de "Et nous ?".
+
 ## Brevets
 
 Outil `search_patents` (provider `epo_ops`, CQL), requêtes de `topics.json` avec `{debut}` et `{fin}` au format AAAAMMJJ, puis `get_abstract` sur les nouveautés. Les dépôts US exigent une clé USPTO, non configurée : le dire plutôt que de les ignorer en silence. Pas d'avis juridique.
