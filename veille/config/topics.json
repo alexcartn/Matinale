@@ -1,18 +1,49 @@
 {
   "language": "fr",
-  "podcast_minutes": 45,
+  "confidentialite": "Requêtes de recherche : uniquement des sujets publics génériques. Jamais de nom de projet, de collègue ou de détail technique interne, ni ici ni dans les notes publiées.",
+  "fenetre_jours": { "quotidienne": 2, "hebdo": 7 },
+  "scoring": "Pertinence (1-5) x Impact (1-5) x Urgence (1-5). Le meilleur score fait la Une. Distinguer fait vérifié, annonce, rumeur. Marquer 'rattrapage' une info plus ancienne importante jamais remontée.",
   "topics": [
-    {
-      "id": "yanmar-ce",
-      "title": "Yanmar CE et BX4 (travail)",
-      "note": "BX4 : préciser le modèle ou le constructeur visé, la recherche brevets en dépend.",
-      "news_queries": ["Yanmar Construction Equipment", "Yanmar mini-pelle", "Yanmar BX4"],
-      "news_sources": ["yanmar.com/fr/construction/news", "Le Moniteur", "Construction Europe"],
+    { "id": "eh", "title": "Électro-hydraulique", "icon": "droplet",
+      "queries": ["electro-proportional pump excavator", "electro-hydraulic valve mobile machinery", "load sensing flow sharing", "electronic joystick excavator"],
+      "actors": ["Walvoil", "Bosch Rexroth", "Danfoss Power Solutions", "Kawasaki Precision Machinery", "Parker", "Husco", "Bucher Hydraulics", "Hydac", "Nachi", "KYB"] },
+    { "id": "soft", "title": "Électronique, logiciel embarqué, SDV", "icon": "cpu",
+      "queries": ["mobile machine controller software-defined", "zonal architecture off-highway", "OTA update construction machinery", "AUTOSAR model-based design off-highway"],
+      "actors": ["ACTIA", "Danfoss PLUS+1", "Rexroth BODAS", "TTControl", "CrossControl", "Epec"] },
+    { "id": "auto", "title": "Automatisation et perception", "icon": "bot",
+      "queries": ["excavator machine guidance", "excavator autonomy retrofit kit", "pedestrian detection construction machine", "teleoperation excavator"],
+      "actors": ["Trimble", "Leica", "Topcon", "Unicontrol", "Xsite", "Blaxtair", "Brigade", "Bedrock Robotics", "Built Robotics", "SafeAI", "AIM Intelligent Machines", "Gravis Robotics", "Teleo"] },
+    { "id": "hmi", "title": "HMI et UX opérateur", "icon": "monitor",
+      "queries": ["excavator cab display HMI", "operator ergonomics construction machine", "augmented reality excavator"] },
+    { "id": "elec", "title": "Électrification et énergie", "icon": "battery-charging",
+      "queries": ["electric mini excavator", "construction site charging", "hybrid excavator battery", "HVO construction equipment"] },
+    { "id": "data", "title": "Télématique, données, maintenance prédictive", "icon": "database",
+      "queries": ["ISO 15143-3 telematics", "predictive maintenance construction equipment machine learning"] },
+    { "id": "conc", "title": "Concurrence (0 à 12 t)", "icon": "radar",
+      "actors": ["Kubota", "Takeuchi", "Bobcat", "Develon", "JCB", "Volvo CE", "Caterpillar", "John Deere", "Komatsu", "Hitachi", "Kobelco", "Wacker Neuson", "Liebherr", "Hyundai CE", "Case", "Mecalac", "Sany", "XCMG", "LiuGong", "Zoomlion"] },
+    { "id": "norm", "title": "Normes et réglementation", "icon": "scale",
+      "queries": ["ISO 13849", "ISO 19014", "ISO 26262 off-highway", "ISO 21434", "ISO 25119", "Machinery Regulation 2023/1230", "Cyber Resilience Act machinery", "AI Act machinery", "ISO TC 127"],
+      "echeance": "Règlement Machines (UE) 2023/1230 : application le 20 janvier 2027." },
+    { "id": "brevet", "title": "Brevets", "icon": "file-text",
+      "provider": "epo_ops",
       "patent_queries": [
-        "pa=Yanmar AND cpc=E02F AND pd>=2026",
-        "ta=\"BX4\" AND cpc=E02F"
+        "cpc=E02F9/20 AND pd within \"{debut} {fin}\"",
+        "cpc=E02F9/22 AND pd within \"{debut} {fin}\"",
+        "cpc=E02F9/26 AND pd within \"{debut} {fin}\"",
+        "cpc=E02F3/43 AND pd within \"{debut} {fin}\"",
+        "cpc=F15B AND pd within \"{debut} {fin}\" AND (pa=Kubota OR pa=Takeuchi OR pa=Bobcat OR pa=Komatsu OR pa=Caterpillar OR pa=Volvo OR pa=Hitachi OR pa=Kobelco)"
       ],
-      "competitors": ["Kubota", "Takeuchi", "Bobcat", "Volvo CE", "Caterpillar"]
-    }
-  ]
+      "note": "Les dépôts US exigent une clé USPTO ODP, non configurée à ce jour. La figure du brevet se récupère avec l'outil d'images du connecteur." },
+    { "id": "outils", "title": "Outils et méthodes", "icon": "wrench",
+      "queries": ["Simulink Simscape", "Simcenter Amesim", "Vector CANoe", "Codebeamer", "SysML v2", "AI for engineering"] },
+    { "id": "eco", "title": "Écoconception", "icon": "leaf",
+      "queries": ["life cycle assessment construction machinery", "ESPR construction equipment", "CSRD OEM construction"] },
+    { "id": "agenda", "title": "Événements", "icon": "calendar",
+      "queries": ["Bauma 2028", "Intermat", "ConExpo", "bauma CHINA", "IFK fluid power", "SAE COMVEC"],
+      "regle": "Chaque date vérifiée sur le site officiel." }
+  ],
+  "sources": {
+    "priorite": "Newsrooms officielles des OEM et fournisseurs, puis presse spécialisée, normes (ISO, CEN, EUR-Lex, CECE, VDMA, AEM), brevets (EPO OPS). Éviter agrégateurs et communiqués recyclés.",
+    "presse": ["KHL International Construction", "Construction Equipment", "Equipment World", "OEM Off-Highway", "Power & Motion", "Fluid Power World", "iVT International", "Off-Highway Research", "Le Moniteur Matériels", "Chantiers de France"]
+  }
 }
