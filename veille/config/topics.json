@@ -15,7 +15,9 @@
       "rss": [
         "https://www.equipmentworld.com/feed",
         "https://www.oemoffhighway.com/rss",
-        "https://www.ivtinternational.com/feed"
+        "https://www.ivtinternational.com/feed",
+        "https://www.forconstructionpros.com/rss",
+        "https://im-mining.com/feed/"
       ],
       "queries": [
         "compact excavator",
@@ -314,6 +316,6 @@
       "Le Moniteur Matériels",
       "Chantiers de France"
     ],
-    "rss_note": "Pour les thèmes qui ont une liste 'rss', lire les flux directement (curl, filtre 48 h sur pubDate) : la recherche web remonte surtout du vieux. Un flux illisible (403, XML cassé) est signalé dans la note, jamais ignoré en silence."
+    "rss_note": "Beaucoup de flux RSS contiennent le texte complet de l'article (balise content:encoded) même quand le site bloque les robots : Equipment World, OEM Off-Highway, ForConstructionPros, International Mining. iVT ne donne que des extraits. harvest.py utilise ce texte en priorité. Un flux illisible (403, XML cassé) est signalé dans la note, jamais ignoré en silence."
   }
 }

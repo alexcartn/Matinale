@@ -101,7 +101,7 @@ function home() {
   };
   app.innerHTML = `<main class="home">
     <div class="top"><span class="kicker">${esc(dateTxt)}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
-    <header><h1 class="title">Ma<br><span>matinée</span></h1>
+    <header><h1 class="title"><span>Matinale</span></h1>
       <p class="lede">${withAudio.length ? `${eps.length} émission${eps.length > 1 ? "s" : ""}, ${mins(tot)} de veille.` : eps.length ? "Les notes sont là, l'audio est en préparation." : "Aucune note pour le moment."}</p>
       ${withAudio.length ? `<div class="cta"><button class="btn primary" data-act="morning">${ico("play", "fill")}${posOf(withAudio[0]) > 5 ? "Reprendre" : "Lancer la matinée"}</button>
       <button class="btn ghost" data-act="dlall" aria-label="Télécharger pour la route">${ico(withAudio.every(isDl) ? "check" : "dl")}${withAudio.every(isDl) ? "Hors ligne" : "Pour la route"}</button></div>` : ""}</header>
@@ -281,7 +281,7 @@ async function download(ep, silent) {
 function mediaMeta(ep) {
   if (!("mediaSession" in navigator)) return;
   const c = chapters(ep)[chapAt(ep, audio.currentTime || 0)];
-  try { navigator.mediaSession.metadata = new MediaMetadata({ title: c ? c.title : ep.topic.title, artist: ep.topic.title, album: "Ma matinée",
+  try { navigator.mediaSession.metadata = new MediaMetadata({ title: c ? c.title : ep.topic.title, artist: ep.topic.title, album: "Matinale",
     artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }, { src: "icons/icon-192.png", sizes: "192x192", type: "image/png" }] }); } catch {}
 }
 function mediaPos() { try { if (S.cur && S.cur.dur && isFinite(audio.duration)) navigator.mediaSession.setPositionState({ duration: audio.duration, playbackRate: audio.playbackRate, position: Math.min(audio.currentTime, audio.duration) }); } catch {} }

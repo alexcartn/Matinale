@@ -52,8 +52,11 @@ def parse_feed(xml_text, source):
         q = up.parse_qs(up.urlparse(link).query).get("url")  # Bing met l'URL réelle dans ?url=
         if q:
             link = q[0]
+        enc = it.find("{http://purl.org/rss/1.0/modules/content/}encoded")
+        full = strip(enc.text) if enc is not None and enc.text else ""   # beaucoup de flux donnent l'article entier
         out.append({"title": strip(it.findtext("title")), "url": link, "source": source,
-                    "published": parse_date(it.findtext("pubDate")), "excerpt": strip(it.findtext("description"))[:500]})
+                    "published": parse_date(it.findtext("pubDate")), "excerpt": strip(it.findtext("description"))[:500],
+                    "feed_text": full[:9000] if len(full) > 600 else ""})
     for e in root.iter(ns + "entry"):
         l = e.find(ns + "link")
         out.append({"title": strip(e.findtext(ns + "title")), "url": (l.get("href") if l is not None else ""), "source": source,
@@ -162,8 +165,12 @@ def main():
         for it in top:
             it["url"] = resolve_google(it["url"]) if "news.google.com" in it["url"] else it["url"]
         blocked, n_ok = [], 0
+        def get_text(i):
+            if i.get("feed_text"):
+                return i["feed_text"], "ok"          # déjà dans le flux : pas besoin d'ouvrir le site
+            return fulltext(i["url"]) if i["url"] else ("", "sans url")
         with cf.ThreadPoolExecutor(6) as ex:
-            res = list(ex.map(lambda i: fulltext(i["url"]) if i["url"] else ("", "sans url"), top))
+            res = list(ex.map(get_text, top))
         for it, (txt, st) in zip(top, res):
             it["text"], it["fulltext_status"] = txt, st
             if st == "ok":
@@ -172,6 +179,7 @@ def main():
                 blocked.append(urlsource(it["url"]))
         keep = [i for i in top if i["text"]][: a.max_fulltext] + [i for i in top if not i["text"]][:20]
         for i in keep:
+            i.pop("feed_text", None)
             i["published"] = i["published"].strftime("%Y-%m-%d %H:%M")
         rec = {"topic": t["id"], "window_days": a.days, "collected": len(items), "fulltext_ok": n_ok,
                "blocked": sorted(set(blocked)), "items": keep}

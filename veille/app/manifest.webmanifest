@@ -1,6 +1,6 @@
 {
-  "name": "Ma matinée",
-  "short_name": "Ma matinée",
+  "name": "Matinale",
+  "short_name": "Matinale",
   "description": "Veille du matin à écouter et à lire.",
   "start_url": "./",
   "scope": "./",

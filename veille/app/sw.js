@@ -1,4 +1,4 @@
-const SHELL = "matinee-shell-v3", AUDIO = "audio-v1", FONTS = "matinee-fonts-v1", DATA = "matinee-data-v1";
+const SHELL = "matinale-shell-v4", AUDIO = "audio-v1", FONTS = "matinale-fonts-v1", DATA = "matinale-data-v1";
 const FILES = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES))); self.skipWaiting(); });
 self.addEventListener("activate", e => {

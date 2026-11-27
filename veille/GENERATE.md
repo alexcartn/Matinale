@@ -1,4 +1,4 @@
-# Génération de la veille du matin
+# Génération de la veille de Matinale
 
 Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déploiement, le workflow transforme chaque thème en épisode audio (voix neurale, chapitres) et publie l'appli. Les thèmes de la note sont des "émissions" : `travail` (axes industriels) et `synth` (synthé modulaire et musique électronique).
 

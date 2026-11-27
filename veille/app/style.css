@@ -1,4 +1,4 @@
-/* Ma matinée : lecteur de veille. Ambre sur graphite chaud, signalétique condensée, cadran. */
+/* Matinale : lecteur de veille. Ambre sur graphite chaud, signalétique condensée, cadran. */
 :root{
   --f-display:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;
   --f-body:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -48,7 +48,7 @@ svg{display:block}
 .kicker{font-size:var(--t-s);color:var(--ink-3);letter-spacing:.02em}
 .iconbtn{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:var(--ink-2)}
 .iconbtn:hover{background:var(--surface-2)}
-.title{font:800 clamp(3.4rem,17vw,5.6rem)/.86 var(--f-display);text-transform:uppercase;letter-spacing:-.005em;margin-top:var(--s2)}
+.title{font:800 clamp(3.6rem,19vw,6.4rem)/.86 var(--f-display);text-transform:uppercase;letter-spacing:-.005em;margin-top:var(--s2)}
 .title span{color:var(--accent-ink)}
 .lede{color:var(--ink-2);margin-top:var(--s3);max-width:34ch}
 .cta{display:flex;gap:var(--s3);margin-top:var(--s5);flex-wrap:wrap}

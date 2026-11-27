@@ -1,4 +1,4 @@
-# Ma matinée
+# Matinale
 
 Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, synthé modulaire et musique électronique), rédige deux émissions avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
 
