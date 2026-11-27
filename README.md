@@ -40,6 +40,8 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 | `veille/config/topics.json` | thèmes, requêtes de recherche, flux, acteurs |
 | `veille/scripts/harvest.py` | collecte et extraction du texte complet |
 | `veille/scripts/build_audio.py` | fabrication des épisodes audio |
+| `veille/scripts/vu.py` | contrôle de la note et mémoire du déjà traité (pas de répétition) |
+| `veille/data/vu.json` | adresses et titres déjà traités |
 | `veille/GENERATE.md` | procédure de rédaction de la note |
 | `.github/workflows/veille-pages.yml` | fabrication de l'audio et déploiement |
 | `.impeccable.md` | contexte de conception de l'interface |

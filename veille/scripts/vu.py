@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""Mémoire du déjà traité : évite qu'une info revienne d'un jour à l'autre.
+
+  vu.py mark  veille/app/notes/AAAA-MM-JJ.json   enregistre les sources et titres de la note
+  vu.py check veille/app/notes/AAAA-MM-JJ.json   contrôle la note (forme, répétitions) ; code 1 si erreur
+  vu.py recent [--days 14]                       liste les chapitres récents, à relire avant d'écrire
+
+Le fichier de mémoire est veille/data/vu.json. Il garde 120 jours.
+Garantie : une même adresse n'est jamais reprise, et un titre quasi identique est signalé.
+Limite : le même événement raconté ailleurs avec d'autres mots n'est détecté que par la relecture de `recent`.
+"""
+import datetime as dt, json, re, sys, unicodedata
+from pathlib import Path
+from urllib.parse import urlparse, parse_qsl, urlencode
+
+ROOT = Path(__file__).resolve().parent.parent
+VU = ROOT / "data" / "vu.json"
+NOTES = ROOT / "app" / "notes"
+TRACK = re.compile(r"^(utm_|fbclid|gclid|mc_|ref$|amp$|output$|cmp|src$)")
+STOP = set("le la les un une des de du d l et en au aux pour par sur avec dans qui que est son sa ses the a an of to in for on and is at as by with from vers chez plus nouveau nouvelle".split())
+KEEP_DAYS = 120
+
+
+def canon(u):
+    p = urlparse((u or "").strip())
+    host = p.netloc.lower().replace("www.", "")
+    path = re.sub(r"/(amp|index\.html?)$", "", p.path.rstrip("/"))
+    q = [(k, v) for k, v in parse_qsl(p.query) if not TRACK.match(k)]
+    return host + path + ("?" + urlencode(q) if q else "")
+
+
+def words(t):
+    t = unicodedata.normalize("NFKD", (t or "").lower())
+    t = "".join(c for c in t if not unicodedata.combining(c))
+    return {w for w in re.findall(r"[a-z0-9]+", t) if w not in STOP and len(w) > 2}
+
+
+def sim(a, b):
+    A, B = words(a), words(b)
+    if len(A & B) < 3:
+        return 0.0
+    return len(A & B) / max(1, min(len(A), len(B)))
+
+
+def load():
+    try:
+        return json.loads(VU.read_text())
+    except Exception:
+        return {"urls": {}, "titres": []}
+
+
+def save(d):
+    VU.parent.mkdir(parents=True, exist_ok=True)
+    VU.write_text(json.dumps(d, ensure_ascii=False, indent=1))
+
+
+def prune(d, today):
+    lim = (today - dt.timedelta(days=KEEP_DAYS)).isoformat()
+    d["urls"] = {u: v for u, v in d["urls"].items() if v >= lim}
+    d["titres"] = [t for t in d["titres"] if t["d"] >= lim]
+
+
+def chapters(note):
+    for t in note.get("topics", []):
+        for c in t.get("chapters", []):
+            yield t, c
+
+
+def mark(path):
+    note = json.loads(Path(path).read_text()); day = note["date"]; d = load()
+    for t, c in chapters(note):
+        for s in c.get("sources", []):
+            if s.get("url", "").startswith("http") and "espacenet" not in s["url"]:
+                d["urls"][canon(s["url"])] = day
+        d["titres"] = [x for x in d["titres"] if not (x["d"] == day and x["t"] == c["title"] and x["s"] == t["id"])]
+        d["titres"].append({"d": day, "s": t["id"], "t": c["title"]})
+    prune(d, dt.date.fromisoformat(day)); save(d)
+    print(f"{day} : {len(d['urls'])} adresses et {len(d['titres'])} titres en mémoire")
+
+
+def check(path):
+    note = json.loads(Path(path).read_text()); day = note.get("date", ""); d = load()
+    errs, warns = [], []
+    if note.get("version") != 2: errs.append("version doit valoir 2")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", day): errs.append("date invalide")
+    if not note.get("topics"): errs.append("aucun thème")
+    for t in note.get("topics", []):
+        if not t.get("intro") or not t.get("outro"): errs.append(f"{t.get('id')} : intro ou outro manquant")
+        if not t.get("chapters"): errs.append(f"{t.get('id')} : aucun chapitre")
+    for t, c in chapters(note):
+        ref = f"{t['id']}/{c.get('id')}"
+        for k in ("id", "title", "kicker", "summary", "script", "sources"):
+            if not c.get(k) and k != "sources": errs.append(f"{ref} : champ {k} vide")
+        n = len((c.get("script") or "").split())
+        if n < 120: warns.append(f"{ref} : script court ({n} mots)")
+        txt = (c.get("script") or "") + (c.get("summary") or "")
+        if "—" in txt or "**" in txt: errs.append(f"{ref} : tiret cadratin ou gras interdits")
+        allowed_suite = "suite" in ((c.get("kicker") or "") + (c.get("flag") or "")).lower()
+        for s in c.get("sources", []):
+            u = s.get("url", "")
+            if not u.startswith("http"): errs.append(f"{ref} : lien invalide {u[:40]}"); continue
+            old = d["urls"].get(canon(u))
+            if old and old != day:
+                (warns if allowed_suite else errs).append(f"{ref} : adresse déjà traitée le {old} : {u[:80]}")
+        for x in d["titres"]:
+            if x["d"] != day and sim(c.get("title", ""), x["t"]) >= 0.7:
+                (warns if allowed_suite else errs).append(f"{ref} : titre proche d'un chapitre du {x['d']} : « {x['t']} »")
+    for w in warns: print("avertissement :", w)
+    for e in errs: print("ERREUR :", e)
+    print("note valide" if not errs else f"{len(errs)} erreur(s) à corriger avant de publier")
+    sys.exit(1 if errs else 0)
+
+
+def recent(days=14):
+    lim = (dt.date.today() - dt.timedelta(days=days)).isoformat()
+    for p in sorted(NOTES.glob("2*.json"), reverse=True):
+        if p.stem < lim: continue
+        n = json.loads(p.read_text())
+        for t, c in chapters(n):
+            print(f"{p.stem} [{t['id']}] {c['title']} : {(c.get('summary') or '')[:140]}")
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    if a[:1] == ["mark"]: mark(a[1])
+    elif a[:1] == ["check"]: check(a[1])
+    elif a[:1] == ["recent"]: recent(int(a[a.index("--days") + 1]) if "--days" in a else 14)
+    else: print(__doc__)

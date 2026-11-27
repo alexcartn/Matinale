@@ -14,6 +14,8 @@ from pathlib import Path
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 PROMO = re.compile(r"black friday|cyber monday|\bsale\b|\bdeals?\b|save \d|% off|\bfree:|bundle|gift|coupon", re.I)
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import vu  # mémoire du déjà traité
 
 
 def curl(url, timeout=25):
@@ -160,10 +162,20 @@ def main():
                     continue
                 seen.add(k); items.append(it)
         kw = t.get("queries", []) + t.get("actors", []) + t.get("mots", [])
+        seen = vu.load()
+        for it in items:   # un titre proche d'un chapitre déjà traité est signalé (ne reprendre que s'il y a du nouveau : "suite")
+            for x in seen["titres"]:
+                if vu.sim(it["title"], x["t"]) >= 0.7:
+                    it["deja_vu_titre"] = f'{x["d"]} : {x["t"]}'
+                    break
         items.sort(key=lambda i: score(i, kw), reverse=True)
-        top = items[: a.max_fulltext * 2]
+        top = items[: a.max_fulltext * 3]
         for it in top:
             it["url"] = resolve_google(it["url"]) if "news.google.com" in it["url"] else it["url"]
+        n_before = len(top)
+        top = [i for i in top if vu.canon(i["url"]) not in seen["urls"]]   # même adresse déjà traitée : écartée
+        ecartes = n_before - len(top)
+        top = top[: a.max_fulltext * 2]
         blocked, n_ok = [], 0
         def get_text(i):
             if i.get("feed_text"):
@@ -182,9 +194,9 @@ def main():
             i.pop("feed_text", None)
             i["published"] = i["published"].strftime("%Y-%m-%d %H:%M")
         rec = {"topic": t["id"], "window_days": a.days, "collected": len(items), "fulltext_ok": n_ok,
-               "blocked": sorted(set(blocked)), "items": keep}
+               "blocked": sorted(set(blocked)), "ecartes_deja_traites": ecartes, "items": keep}
         (out / f"{t['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
-        print(f"{t['id']:8} collectés {len(items):3}  texte complet {n_ok:2}  bloqués {sorted(set(blocked))}", file=sys.stderr)
+        print(f"{t['id']:8} collectés {len(items):3}  texte complet {n_ok:2}  déjà traités écartés {ecartes}  bloqués {sorted(set(blocked))}", file=sys.stderr)
 
 
 if __name__ == "__main__":

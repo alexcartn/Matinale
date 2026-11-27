@@ -21,6 +21,15 @@ Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déplo
 5. Rédiger la note, puis valider le JSON avec un parseur.
 6. Publier : commit et push direct sur `main`, uniquement dans `veille/app/notes/`. Le workflow fabrique l'audio et déploie.
 
+## Non-répétition (filet automatique)
+
+La mémoire du déjà traité est `veille/data/vu.json` (adresses canoniques et titres des chapitres, 120 jours).
+1. Avant d'écrire : `python3 veille/scripts/vu.py recent --days 14` et relire la liste : ne pas raconter à nouveau un événement déjà couvert, même vu par un autre média ou avec d'autres mots.
+2. `harvest.py` écarte tout article dont l'adresse a déjà été traitée et signale (`deja_vu_titre`) ceux dont le titre ressemble à un chapitre passé. Un tel article ne revient que s'il apporte des faits nouveaux et importants : le dire dans le kicker avec le mot "suite" et résumer seulement ce qui change.
+3. Après avoir écrit la note : `python3 veille/scripts/vu.py check veille/app/notes/AAAA-MM-JJ.json`. Une erreur (adresse déjà traitée, titre quasi identique sans "suite", champ manquant, tiret cadratin, gras) bloque la publication : corriger, puis relancer.
+4. Une fois la note valide : `python3 veille/scripts/vu.py mark veille/app/notes/AAAA-MM-JJ.json`, et pousser `veille/data/vu.json` avec la note.
+Garantie : une même adresse n'est jamais reprise. Limite : le même événement raconté ailleurs avec d'autres mots ne se détecte que par la relecture de l'étape 1.
+
 ## Retours d'Alexandre (pouces dans l'appli)
 
 Dans le lecteur, chaque chapitre a "Plus de ça" et "Moins". Les retours restent sur le téléphone jusqu'à ce qu'Alexandre touche "Envoyer mes retours" (réglages) : l'appli ouvre alors une demande GitHub (issue) intitulée "Retours AAAA-MM-JJ", étiquette `retours`, avec un bloc JSON de lignes `{d, s, c, t, k, u, v}` : date, émission, chapitre, titre, rubrique, domaines des sources, `v` = 1 (plus de ça) ou -1 (moins).
