@@ -8,7 +8,8 @@ Application : https://alexcartn.github.io/Matinale/
 
 - Un bouton pour lancer la matinée : les émissions s'enchaînent.
 - Lecteur complet : chapitres, saut de chapitre, retour de 15 secondes, avance de 30 secondes, vitesse, minuteur de sommeil, reprise de la lecture.
-- Notes et sources : chaque chapitre a son résumé, ses liens et, quand il y en a, ce qu'il reste à vérifier.
+- Transcript synchronisé avec la lecture (toucher une phrase pour y sauter), notes et onglet Sources : chaque chapitre a son résumé, ses liens et, quand il y en a, ce qu'il reste à vérifier.
+- Retours : pouces "Plus de ça" et "Moins" par chapitre, envoyés en un geste au dépôt pour orienter le choix des sujets.
 - Mode voiture : très gros boutons, écran maintenu allumé.
 - Hors ligne : les épisodes téléchargés se lisent sans réseau.
 - Commandes sur l'écran verrouillé et dans la voiture, grâce à un vrai fichier audio.

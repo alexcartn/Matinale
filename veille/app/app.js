@@ -24,7 +24,9 @@ const I = {
   check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
   car: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2"/><path d="M3.5 10.5l6.3.9M20.5 10.5l-6.3.9M12 14.2V21"/>',
   x: '<path d="M6 6l12 12M18 6L6 18"/>',
-  jump: '<path d="M7 5.5v13l11-6.5z"/>'
+  jump: '<path d="M7 5.5v13l11-6.5z"/>',
+  up: '<path d="M7 11v9H4v-9z"/><path d="M7 11l4-7a2 2 0 0 1 3 1.7L13.5 9H19a2 2 0 0 1 2 2.3l-1.2 6.5A2 2 0 0 1 17.8 19H7"/>',
+  send: '<path d="M4 12l16-8-6 16-3-7z"/>'
 };
 const ico = (n, cls = "") => `<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -72,6 +74,35 @@ async function load() {
   }
   try { const c = await caches.open("audio-v1"); (await c.keys()).forEach(r => S.dl.add(new URL(r.url).pathname)); } catch {}
 }
+/* ---------- Retours (pouces) : mémorisés ici, envoyés au dépôt en un geste ---------- */
+const FBQ = "fbq";
+const fbAll = () => { try { return JSON.parse(store.get(FBQ, "[]")) || []; } catch { return []; } };
+const fbSave = a => store.set(FBQ, JSON.stringify(a.slice(-300)));
+const fbId = (ep, id) => `${ep.key}/${id}`;
+const fbGet = (ep, id) => { const r = fbAll().find(x => x.id === fbId(ep, id)); return r ? r.v : 0; };
+const fbPending = () => fbAll().filter(x => !x.sent);
+function fbSet(ep, id, v) {
+  const c = (ep.topic.chapters || []).find(x => x.id === id); if (!c) return;
+  const cur = fbGet(ep, id), nv = cur === v ? 0 : v, a = fbAll().filter(x => x.id !== fbId(ep, id));
+  if (nv) a.push({ id: fbId(ep, id), d: ep.date, s: ep.id, c: id, t: c.title, k: c.kicker || "", u: [...new Set((c.sources || []).map(x => domain(x.url)).filter(Boolean))].slice(0, 4), v: nv, ts: Date.now(), sent: false });
+  fbSave(a);
+  if (nv) toast(nv > 0 ? "Noté : plus de ça" : "Noté : moins de ça");
+}
+const fbBtns = (ep, id, big) => `<div class="fbp ${big ? "big" : ""}" data-fbwrap="${esc(id)}"><button class="fbb" data-fb="1" data-fbch="${esc(id)}" aria-pressed="${fbGet(ep, id) > 0}" aria-label="Plus de ça">${ico("up")}<span>Plus de ça</span></button><button class="fbb down" data-fb="-1" data-fbch="${esc(id)}" aria-pressed="${fbGet(ep, id) < 0}" aria-label="Moins de ça">${ico("up")}<span>Moins</span></button></div>`;
+function refreshFb() {
+  const ep = S.cur; if (!ep) return;
+  document.querySelectorAll("[data-fbwrap]").forEach(w => { const id = w.dataset.fbwrap; const v = fbGet(ep, id); w.querySelectorAll(".fbb").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.fb === v))); });
+  const cf = $("#carfb"); if (cf && S._carChapId) cf.setAttribute("aria-pressed", String(fbGet(ep, S._carChapId) > 0));
+  const n = fbPending().length, el = $("#fbcount"); if (el) el.textContent = n ? `${n} retour${n > 1 ? "s" : ""} à envoyer` : "Aucun retour en attente";
+}
+function sendFb() {
+  const q = fbPending().slice(0, 20); if (!q.length) return toast("Rien à envoyer");
+  const repo = location.pathname.split("/")[1] || "Matinale", owner = location.hostname.split(".")[0];
+  const body = "Retours de lecture, envoyés depuis l'appli. Ne pas modifier : la tâche du matin les lit puis ferme cette demande.\n\n```json\n" + JSON.stringify(q.map(({ d, s, c, t, k, u, v }) => ({ d, s, c, t, k, u, v }))) + "\n```\n";
+  const url = `https://github.com/${owner}/${repo}/issues/new?labels=retours&title=${encodeURIComponent("Retours " + new Date().toISOString().slice(0, 10))}&body=${encodeURIComponent(body)}`;
+  const ids = new Set(q.map(x => x.id)); fbSave(fbAll().map(x => ids.has(x.id) ? { ...x, sent: true } : x));
+  window.open(url, "_blank", "noopener"); refreshFb(); toast("Valide la demande sur GitHub pour envoyer");
+}
 const today = () => S.dates[0];
 const todayEps = () => S.eps.filter(e => e.date === today());
 const epByKey = k => S.eps.find(e => e.key === k);
@@ -102,6 +133,7 @@ function home() {
   app.innerHTML = `<main class="home">
     <div class="top"><span class="kicker">${esc(dateTxt)}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
     <header><h1 class="title"><span>Matinale</span></h1>
+      ${fbPending().length >= 3 ? `<p class="small" style="margin-top:var(--s2)">${fbPending().length} retours en attente. <a href="#" data-act="sendfb">Envoyer</a></p>` : ""}
       <p class="lede">${withAudio.length ? `${eps.length} émission${eps.length > 1 ? "s" : ""}, ${mins(tot)} de veille.` : eps.length ? "Les notes sont là, l'audio est en préparation." : "Aucune note pour le moment."}</p>
       ${withAudio.length ? `<div class="cta"><button class="btn primary" data-act="morning">${ico("play", "fill")}${posOf(withAudio[0]) > 5 ? "Reprendre" : "Lancer la matinée"}</button>
       <button class="btn ghost" data-act="dlall" aria-label="Télécharger pour la route">${ico(withAudio.every(isDl) ? "check" : "dl")}${withAudio.every(isDl) ? "Hors ligne" : "Pour la route"}</button></div>` : ""}</header>
@@ -195,11 +227,11 @@ function renderSheet() {
     return `<article id="nt${i}" data-nid="${esc(c.id)}"><div class="k">${esc(c.kicker || "")}</div><h3>${esc(c.title)}</h3><p>${esc(c.summary || "")}</p>
       ${c.flag ? `<div class="flag"><span class="fl">À vérifier</span>${esc(c.flag)}</div>` : ""}
       ${(c.sources || []).length ? `<div class="src">${c.sources.map(s => `<a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label || "Source")}</a>`).join("")}</div>` : ""}
-      ${ac >= 0 ? `<button class="jump" data-chap="${ac}">${ico("jump", "fill")}Écouter ce passage</button>` : ""}</article>`;
+      ${ac >= 0 ? `<button class="jump" data-chap="${ac}">${ico("jump", "fill")}Écouter ce passage</button>` : ""}${fbBtns(ep, c.id)}</article>`;
   }).join("");
   sh.innerHTML = `<div class="sheet-in"><div class="sheet-bar"><button class="iconbtn" data-act="close" aria-label="Réduire">${ico("down")}</button><span class="lbl">${esc(new Date(ep.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
   <div class="scroll" id="scroll"><div class="art ${audio.paused ? "paused" : ""}" id="art">${cover(ep.date, ep.id)}</div>
-  <h2 class="np-title">${esc(ep.topic.title)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p><div class="np-src" id="npsrc"></div>
+  <h2 class="np-title">${esc(ep.topic.title)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p><div class="np-src" id="npsrc"></div><div id="fb"></div>
   ${has ? `<div class="scrub"><div class="track"><div class="rail"></div><div class="fill" id="fill"></div>${cs.slice(1).map(c => `<i class="tick" style="left:${(c.start / dur * 100).toFixed(2)}%"></i>`).join("")}<div class="knob" id="knob"></div><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position"></div>
   <div class="times"><span id="tcur">0:00</span><span id="trem">-${fmt(dur)}</span></div></div>
   <div class="ctl"><button data-act="prevc" aria-label="Chapitre précédent">${ico("prev")}</button><button class="skip" data-act="skipb" aria-label="Reculer de 15 secondes">${ico("back")}<span>15</span></button>
@@ -245,6 +277,8 @@ function sheetTick(force) {
   if (seek && document.activeElement !== seek) seek.value = t / dur * 1000;
   const tc = $("#tcur"), tr = $("#trem"); if (tc) tc.textContent = fmt(t); if (tr) tr.textContent = "-" + fmt((dur - t) / S.rate);
   const nc = $("#npchap"); if (nc) nc.textContent = cs[k] ? cs[k].title : "";
+  const fbx = $("#fb"); if (fbx && (force || S._fbChap !== k)) { S._fbChap = k; const cid = cs[k] && cs[k].note ? cs[k].id : ""; fbx.innerHTML = cid ? fbBtns(ep, cid) : ""; }
+  S._carChapId = cs[k] && cs[k].note ? cs[k].id : "";
   const ns = $("#npsrc"); if (ns && (force || S._srcChap !== k)) { S._srcChap = k; const L = cs[k] && cs[k].note ? (cs[k].note.sources || []).slice(0, 3) : []; ns.innerHTML = L.map(x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label || domain(x.url))}</a>`).join(""); }
   if (S.tab === "trans") {
     const c = cs[k]; if (c) {
@@ -270,7 +304,7 @@ function openCar() {
   c.innerHTML = `<div class="head"><span>Mode voiture</span><button class="iconbtn" data-act="carclose" aria-label="Quitter">${ico("x")}</button></div>
     <div class="now"><small id="carep"></small><h2 id="carchap"></h2></div><div class="bar"><i id="carbar"></i></div>
     <div class="grid"><button data-act="prevc" aria-label="Chapitre précédent">${ico("prev")}</button><button class="mid" data-act="toggle" id="carpp" aria-label="Lecture">${ico("play", "fill")}</button><button data-act="nextc" aria-label="Chapitre suivant">${ico("next")}</button></div>
-    <div class="sub"><button data-act="skipb">${ico("back")}15 s</button><button data-act="skipf">${ico("fwd")}30 s</button></div>`;
+    <div class="sub"><button data-act="skipb">${ico("back")}15 s</button><button id="carfb" data-fb="1" data-fbcar="1" aria-label="Plus de ça" aria-pressed="false">${ico("up")}</button><button data-act="skipf">${ico("fwd")}30 s</button></div>`;
   c.classList.add("on"); miniUpdate(); carTick(); keepAwake();
 }
 function carTick() {
@@ -340,8 +374,9 @@ function openSettings() {
     <div class="lab">Vitesse de lecture</div><div class="opts">${RATES.map(r => `<button class="opt" data-rate="${r}" aria-pressed="${r === S.rate}">${String(r).replace(".", ",")}×</button>`).join("")}</div>
     <div class="lab">Minuteur de sommeil</div><div class="opts"><button class="opt" data-sleep="0" aria-pressed="${!S.sleepAt && !S.sleepEnd}">Non</button>${[15, 30, 45, 60].map(m => `<button class="opt" data-sleep="${m}">${m} min</button>`).join("")}<button class="opt" data-sleep="end" aria-pressed="${S.sleepEnd}">Fin du chapitre</button></div>
     <div class="lab">Téléchargement automatique (hors données mobiles)</div><div class="opts"><button class="opt" data-autodl="1" aria-pressed="${store.get("autodl", "1") === "1"}">Oui</button><button class="opt" data-autodl="0" aria-pressed="${store.get("autodl", "1") === "0"}">Non</button></div>
+    <div class="lab">Retours de lecture</div><p class="small" id="fbcount" style="margin-bottom:var(--s2)"></p><div class="opts"><button class="opt" data-act="sendfb">Envoyer mes retours</button></div>
     <div class="lab">Thème</div><div class="opts">${[["auto", "Auto"], ["light", "Clair"], ["dark", "Sombre"]].map(([v, l]) => `<button class="opt" data-theme="${v}" aria-pressed="${th === v}">${l}</button>`).join("")}</div></div>`;
-  $("#set").classList.add("on");
+  $("#set").classList.add("on"); refreshFb();
 }
 function applyTheme() { const t = store.get("theme", "auto"); if (t === "auto") document.documentElement.removeAttribute("data-theme"); else document.documentElement.setAttribute("data-theme", t); }
 function toast(msg) { const t = $("#toast"); if (!t) return; t.textContent = msg; t.classList.add("on"); clearTimeout(toast.id); toast.id = setTimeout(() => t.classList.remove("on"), 2600); }
@@ -350,6 +385,8 @@ function toast(msg) { const t = $("#toast"); if (!t) return; t.textContent = msg
 document.addEventListener("click", async e => {
   const sn = e.target.closest(".sn");
   if (sn && S.cur && S.cur.audio) { const c = chapters(S.cur)[+sn.dataset.ch]; if (c) { const tt = c.start + parseFloat(sn.dataset.f) * (c.end - c.start); if (audio.paused) playEp(S.cur, tt); else audio.currentTime = tt; } return; }
+  const fbb = e.target.closest("[data-fb]");
+  if (fbb && S.cur) { const id = fbb.dataset.fbcar ? S._carChapId : fbb.dataset.fbch; if (id) { fbSet(S.cur, id, +fbb.dataset.fb); refreshFb(); } return; }
   const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme],[data-autodl]"); if (!t) return;
   const d = t.dataset;
   if (d.play) { e.stopPropagation(); return playEp(epByKey(d.play)); }
@@ -374,6 +411,7 @@ document.addEventListener("click", async e => {
     case "dl": await download(S.cur); sheetTick(); break;
     case "dlall": toast("Téléchargement…"); for (const x of todayEps()) await download(x, true); home(); toast("Disponible hors ligne"); break;
     case "speak": speakEp(S.cur); break;
+    case "sendfb": sendFb(); break;
     case "install": if (S.installEvt) { S.installEvt.prompt(); S.installEvt = null; } break;
   }
 });

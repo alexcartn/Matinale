@@ -196,3 +196,23 @@ svg{display:block}
 .srcs li a{overflow-wrap:anywhere}
 .srcs small{color:var(--ink-3);font-size:var(--t-xs);white-space:nowrap}
 .srcs .sgflag{color:var(--warn);font-size:var(--t-s);margin-bottom:var(--s2)}
+
+/* ---------- Retours ---------- */
+.fbp{display:flex;gap:var(--s2);margin-top:var(--s3)}
+.fbb{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 var(--s4);border-radius:20px;background:var(--surface-2);font-size:var(--t-s);font-weight:600;color:var(--ink-2)}
+.fbb .ico{width:18px;height:18px}
+.fbb.down .ico{transform:rotate(180deg)}
+.fbb[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.fbb[aria-pressed="true"] .ico{fill:currentColor}
+.fbp.big .fbb{height:52px}
+#fb .fbp{margin-top:var(--s3)}
+.car .sub{grid-template-columns:1fr 1fr 1fr}
+.car .sub #carfb{font-size:0}
+.car .sub #carfb .ico{width:40px;height:40px}
+.car .sub #carfb[aria-pressed="true"]{background:var(--accent);color:var(--on-accent)}
+.car .sub #carfb[aria-pressed="true"] .ico{fill:currentColor}
+.notes .fbp{margin-top:var(--s3)}
+/* lecteur plus compact : les commandes restent visibles sans défiler */
+.art{width:min(100%,32vh,300px);margin-bottom:var(--s4)}
+.np-sub{display:none}
+.np-title{font-size:clamp(1.6rem,7vw,2.2rem)}

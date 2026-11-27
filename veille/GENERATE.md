@@ -21,6 +21,16 @@ Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déplo
 5. Rédiger la note, puis valider le JSON avec un parseur.
 6. Publier : commit et push direct sur `main`, uniquement dans `veille/app/notes/`. Le workflow fabrique l'audio et déploie.
 
+## Retours d'Alexandre (pouces dans l'appli)
+
+Dans le lecteur, chaque chapitre a "Plus de ça" et "Moins". Les retours restent sur le téléphone jusqu'à ce qu'Alexandre touche "Envoyer mes retours" (réglages) : l'appli ouvre alors une demande GitHub (issue) intitulée "Retours AAAA-MM-JJ", étiquette `retours`, avec un bloc JSON de lignes `{d, s, c, t, k, u, v}` : date, émission, chapitre, titre, rubrique, domaines des sources, `v` = 1 (plus de ça) ou -1 (moins).
+
+Au début de chaque passage :
+1. Lister les issues ouvertes dont le titre commence par "Retours", lire le JSON, fusionner dans `veille/config/preferences.json` (clé `signaux`, dédupliquer sur d+s+c, garder les 300 derniers), puis commenter "Pris en compte" et fermer l'issue. Aucun retour : ne rien changer.
+2. Réécrire `tendances` (3 à 10 phrases en langage naturel) : sujets, acteurs, formats et sources qu'il aime ou aime moins.
+3. S'en servir pour choisir et doser : plus de place et de profondeur pour ce qu'il aime, moins (jamais zéro) pour ce qu'il aime moins. Ne jamais écarter une échéance réglementaire ou un point de sécurité important. Ne pas citer les retours dans l'épisode.
+4. Pousser `veille/config/preferences.json` avec la note (même commit).
+
 ## Profondeur attendue
 
 Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres lus, les citations reformulées, ce qui est confirmé, ce qui ne l'est pas, puis "Et nous ?" (travail) ou "À écouter" / "À surveiller" (synth). Viser 350 à 500 mots parlés par chapitre important, 8 à 12 chapitres par émission, soit 25 à 45 minutes. Ne jamais remplir avec de l'info faible : raccourcir plutôt.
