@@ -2,7 +2,7 @@ name: veille-pages
 on:
   push:
     branches: [main]
-    paths: ["veille/app/**", "veille/scripts/**", ".github/workflows/veille-pages.yml"]
+    paths: ["veille/app/**", "veille/scripts/**", "veille/config/**", ".github/workflows/veille-pages.yml"]
   workflow_dispatch:
 permissions:
   contents: read

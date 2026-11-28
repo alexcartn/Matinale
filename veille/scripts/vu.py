@@ -71,7 +71,7 @@ def mark(path):
     for t, c in chapters(note):
         for s in c.get("sources", []):
             if s.get("url", "").startswith("http") and "espacenet" not in s["url"]:
-                d["urls"][canon(s["url"])] = day
+                d["urls"].setdefault(canon(s["url"]), day)   # garder la première date : une note déjà publiée doit rester valide
         d["titres"] = [x for x in d["titres"] if not (x["d"] == day and x["t"] == c["title"] and x["s"] == t["id"])]
         d["titres"].append({"d": day, "s": t["id"], "t": c["title"]})
     prune(d, dt.date.fromisoformat(day)); save(d)

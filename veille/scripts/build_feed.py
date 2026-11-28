@@ -5,7 +5,7 @@
 Podcasting 2.0 ; les notes d'épisode listent les chapitres et leurs sources.
 Usage : python3 build_feed.py --app veille/app --base https://alexcartn.github.io/Matinale/ --config veille/config/topics.json
 """
-import argparse, datetime as dt, html, json
+import argparse, datetime as dt, html, json, re
 from email.utils import format_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -23,21 +23,74 @@ def mmss(t):
     t = int(t); return f"{t // 60}:{t % 60:02d}"
 
 
-def episode(app, base, date, sid, em, note, prefix=""):
+def vtt_time(t):
+    ms = int(round(t * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s, ms = divmod(ms, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d}.{ms:03d}"
+
+
+def lines_of(text, topic):
+    """Répliques (nom de l'animateur, texte) ; une émission à une voix donne une seule réplique sans nom."""
+    voices, hosts = topic.get("voices"), topic.get("hosts") or {}
+    if not voices:
+        return [("", (text or "").strip())] if (text or "").strip() else []
+    first, out = next(iter(voices)), []
+    for line in (text or "").split("\n"):
+        m = re.match(r"^\s*([A-Z]):\s*(.+)$", line)
+        k, body = (m.group(1), m.group(2)) if m and m.group(1) in voices else (first, line)
+        if body.strip():
+            out.append((hosts.get(k, k), body.strip()))
+    return out
+
+
+def sentences(text):
+    return [s.strip() for s in re.findall(r"[^.!?]+[.!?]+[\"»)]*\s*|[^.!?]+$", text) if s.strip()]
+
+
+def write_vtt(path, meta, topic):
+    """Transcript WebVTT (podcast:transcript) : chaque phrase est datée au prorata des caractères dans son chapitre,
+    comme le transcript synchronisé de l'appli. Les animateurs sont nommés (balise <v>)."""
+    chaps = {c["id"]: c for c in topic.get("chapters", [])}
+    cues = ["WEBVTT", ""]
+    for c in meta["chapters"]:
+        text = topic.get("intro") if c["id"] == "intro" else topic.get("outro") if c["id"] == "outro" else (chaps.get(c["id"]) or {}).get("script")
+        sents = [(who, s) for who, t in lines_of(text, topic) for s in sentences(t)]
+        total = sum(len(s) for _, s in sents)
+        if not total:
+            continue
+        start, span, acc = c["start"], max(c.get("end", c["start"]) - c["start"], 0.1), 0
+        for who, s in sents:
+            a, acc = acc, acc + len(s)
+            t0, t1 = start + span * a / total, start + span * acc / total
+            body = (f"<v {who}>" if who else "") + s.replace("-->", "->")
+            cues += [f"{vtt_time(t0)} --> {vtt_time(max(t1, t0 + 0.2))}", body, ""]
+    path.write_text("\n".join(cues), encoding="utf-8")
+
+
+def episode(app, base, date, sid, em, note, prefix="", rang=0):
     meta = json.loads((app / "audio" / date / f"{sid}.json").read_text())
     d = dt.date.fromisoformat(date)
-    pub = dt.datetime(d.year, d.month, d.day, 5, 30, tzinfo=ZoneInfo("Europe/Paris"))
+    pub = dt.datetime(d.year, d.month, d.day, 5, 30 + rang, tzinfo=ZoneInfo("Europe/Paris"))   # une minute d'écart : ordre stable dans le flux global
     topic = next((t for t in note["topics"] if t["id"] == sid), {})
     chaps = {c["id"]: c for c in topic.get("chapters", [])}
     li, plain = [], []
     for c in meta["chapters"]:
         n = chaps.get(c["id"])
         src = " · ".join(f'<a href="{x(s["url"])}">{x(s.get("label") or "Source")}</a>' for s in (n or {}).get("sources", []))
-        li.append(f"<li>{mmss(c['start'])} {x(c['title'])}" + (f" : {x(n['summary'])}" if n else "") + (f"<br/>{src}" if src else "") + "</li>")
+        flag = (n or {}).get("flag")
+        li.append(f"<li>{mmss(c['start'])} {x(c['title'])}" + (f" : {x(n['summary'])}" if n else "") + (f"<br/>{src}" if src else "")
+                  + (f"<br/><em>À vérifier : {x(flag)}</em>" if flag else "") + "</li>")
         plain.append(f"{mmss(c['start'])} {c['title']}")
     desc = f"<p>{x(topic.get('tagline', ''))}</p><ul>{''.join(li)}</ul><p>Transcript, notes et sources : <a href=\"{x(base)}\">{x(base)}</a></p>"
     title = f"{prefix}{fr(d).capitalize()}"
     url = base + f"audio/{date}/{sid}.mp3"
+    vtt = app / "audio" / date / f"{sid}.vtt"
+    try:
+        if not vtt.exists():
+            write_vtt(vtt, meta, topic)
+        transcript = f'\n      <podcast:transcript url="{x(base)}audio/{date}/{sid}.vtt" type="text/vtt" language="fr"/>'
+    except Exception as e:
+        print(f"transcript {date} {sid} : {e}"); transcript = ""
+    persons = "".join(f'\n      <podcast:person role="host">{x(h)}</podcast:person>' for h in (topic.get("hosts") or {}).values())
     return pub, f"""    <item>
       <title>{x(title)}</title>
       <description><![CDATA[{desc}]]></description>
@@ -50,7 +103,7 @@ def episode(app, base, date, sid, em, note, prefix=""):
       <itunes:duration>{int(meta['duration'])}</itunes:duration>
       <itunes:episodeType>full</itunes:episodeType>
       <itunes:explicit>false</itunes:explicit>
-      <podcast:chapters url="{x(base)}audio/{date}/{sid}.chapters.json" type="application/json+chapters"/>
+      <podcast:chapters url="{x(base)}audio/{date}/{sid}.chapters.json" type="application/json+chapters"/>{transcript}{persons}
     </item>"""
 
 
@@ -96,8 +149,9 @@ def main():
         note = json.loads((app / "notes" / f"{date}.json").read_text())
         for sid in ids:
             em = ems.get(sid, {"title": sid.capitalize(), "description": f"Veille : {sid}", "category": "News"})
-            per.setdefault(sid, []).append(episode(app, base, date, sid, em, note))
-            allitems.append(episode(app, base, date, sid, em, note, prefix=f"{em['title'].replace('Matinale · ', '')} : "))
+            rang = list(ems).index(sid) if sid in ems else len(ems)
+            per.setdefault(sid, []).append(episode(app, base, date, sid, em, note, rang=rang))
+            allitems.append(episode(app, base, date, sid, em, note, prefix=f"{em['title'].replace('Matinale · ', '')} : ", rang=rang))
     listing = []
     for sid, items in per.items():
         em = ems.get(sid, {"title": sid.capitalize(), "description": f"Veille : {sid}", "category": "News"})

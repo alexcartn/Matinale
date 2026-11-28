@@ -43,11 +43,19 @@ def parse_date(s):
 
 
 def parse_feed(xml_text, source):
+    """Renvoie la liste des articles, ou lève ValueError si le flux est illisible (vide, bloqué, XML cassé)."""
     out = []
+    if not xml_text.strip():
+        raise ValueError("réponse vide")
     try:
         root = ET.fromstring(xml_text.encode("utf-8"))
     except Exception:
-        return out
+        head = xml_text[:3000]
+        if re.search(r"Just a moment|Performing security verification|Enable JavaScript and cookies|403 Forbidden|Access Denied", head):
+            raise ValueError("bloqué")
+        raise ValueError("XML illisible")
+    if root.tag.split("}")[-1].lower() not in ("rss", "feed", "rdf"):
+        raise ValueError(f"pas un flux ({root.tag})")   # page HTML bien formée, souvent une page anti-robot
     ns = "{http://www.w3.org/2005/Atom}"
     for it in root.iter("item"):
         link = (it.findtext("link") or "").strip()
@@ -60,10 +68,13 @@ def parse_feed(xml_text, source):
                     "published": parse_date(it.findtext("pubDate")), "excerpt": strip(it.findtext("description"))[:500],
                     "feed_text": full[:9000] if len(full) > 600 else ""})
     for e in root.iter(ns + "entry"):
-        l = e.find(ns + "link")
+        links = e.findall(ns + "link")
+        l = next((x for x in links if x.get("rel", "alternate") == "alternate"), links[0] if links else None)
+        full = strip(e.findtext(ns + "content"))   # Atom : l'article entier est souvent dans <content> (The Verge...)
         out.append({"title": strip(e.findtext(ns + "title")), "url": (l.get("href") if l is not None else ""), "source": source,
                     "published": parse_date(e.findtext(ns + "published") or e.findtext(ns + "updated")),
-                    "excerpt": strip(e.findtext(ns + "summary"))[:500]})
+                    "excerpt": strip(e.findtext(ns + "summary") or full)[:500],
+                    "feed_text": full[:9000] if len(full) > 600 else ""})
     return out
 
 
@@ -86,8 +97,12 @@ def urlsource(u):
 
 
 def fetch_job(job):
+    """(articles, erreur) : un flux en panne est signalé, jamais ignoré en silence."""
     url, source = job
-    return parse_feed(curl(url), source)
+    try:
+        return parse_feed(curl(url), source), None
+    except ValueError as e:
+        return [], f"{url} : {e}"
 
 
 def resolve_google(url):
@@ -121,7 +136,8 @@ MUST = {
 
 def score(item, kw):
     text = (item["title"] + " " + item["excerpt"]).lower()
-    s = sum(2 for k in kw if k.lower() in text)
+    # mot entier : "ai" ne doit pas compter dans "said" ou "main"
+    s = sum(2 for k in kw if re.search(r"(?<!\w)" + re.escape(k.lower()) + r"(?!\w)", text))
     if item["published"]:
         age = (dt.datetime.now(dt.timezone.utc) - item["published"]).total_seconds() / 86400
         s += max(0, 3 - age / 2)
@@ -139,6 +155,7 @@ def main():
     want = set(filter(None, a.topics.split(",")))
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     now = dt.datetime.now(dt.timezone.utc)
+    pris_ailleurs = set()   # adresses déjà retenues par un thème précédent : pas de doublon entre thèmes
     for t in cfg["topics"]:
         if want and t["id"] not in want:
             continue
@@ -146,12 +163,15 @@ def main():
             continue
         jobs = sources_for(t, a.days)
         with cf.ThreadPoolExecutor(8) as ex:
-            batches = list(ex.map(fetch_job, jobs))
+            res = list(ex.map(fetch_job, jobs))
+        batches = [b for b, _ in res]
+        flux_en_panne = [err for _, err in res if err]
         items, seen = [], set()
         for b in batches:
             for it in b:
                 k = re.sub(r"\W+", "", it["title"].lower())[:70]
-                if not it["title"] or k in seen or not it["published"]:
+                cu = vu.canon(it["url"]) if it["url"] else ""
+                if not it["title"] or k in seen or not it["published"] or (cu and cu in pris_ailleurs):   # déjà retenu par un autre thème
                     continue
                 if (now - it["published"]).days > a.days:
                     continue
@@ -169,12 +189,14 @@ def main():
                     it["deja_vu_titre"] = f'{x["d"]} : {x["t"]}'
                     break
         items.sort(key=lambda i: score(i, kw), reverse=True)
+        # adresses déjà traitées écartées AVANT de couper : sinon elles prennent la place des nouveautés
+        n_before = len(items)
+        items = [i for i in items if vu.canon(i["url"]) not in seen["urls"]]
         top = items[: a.max_fulltext * 3]
         for it in top:
             it["url"] = resolve_google(it["url"]) if "news.google.com" in it["url"] else it["url"]
-        n_before = len(top)
-        top = [i for i in top if vu.canon(i["url"]) not in seen["urls"]]   # même adresse déjà traitée : écartée
-        ecartes = n_before - len(top)
+        top = [i for i in top if vu.canon(i["url"]) not in seen["urls"]]   # liens Google News, une fois décodés
+        ecartes = n_before - len(items) + (min(len(items), a.max_fulltext * 3) - len(top))
         top = top[: a.max_fulltext * 2]
         blocked, n_ok = [], 0
         def get_text(i):
@@ -193,10 +215,16 @@ def main():
         for i in keep:
             i.pop("feed_text", None)
             i["published"] = i["published"].strftime("%Y-%m-%d %H:%M")
+        for i in keep:
+            if i["url"]:
+                pris_ailleurs.add(vu.canon(i["url"]))
         rec = {"topic": t["id"], "window_days": a.days, "collected": len(items), "fulltext_ok": n_ok,
-               "blocked": sorted(set(blocked)), "ecartes_deja_traites": ecartes, "items": keep}
+               "blocked": sorted(set(blocked)), "flux_en_panne": flux_en_panne, "ecartes_deja_traites": ecartes, "items": keep}
         (out / f"{t['id']}.json").write_text(json.dumps(rec, ensure_ascii=False, indent=1))
-        print(f"{t['id']:8} collectés {len(items):3}  texte complet {n_ok:2}  déjà traités écartés {ecartes}  bloqués {sorted(set(blocked))}", file=sys.stderr)
+        print(f"{t['id']:8} collectés {len(items):3}  texte complet {n_ok:2}  déjà traités écartés {ecartes}  bloqués {sorted(set(blocked))}"
+              + (f"  flux en panne {len(flux_en_panne)}" if flux_en_panne else ""), file=sys.stderr)
+        for err in flux_en_panne:
+            print(f"   flux en panne : {err}", file=sys.stderr)
 
 
 if __name__ == "__main__":
