@@ -46,6 +46,7 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 | `veille/config/lecture.json` | profil de lecteur et bibliothèque (émission Littérature) |
 | `veille/scripts/build_feed.py` | fabrication des flux podcast RSS |
 | `veille/app/covers/` | pochettes des émissions (PNG 1600 px) |
+| `veille/scripts/calendrier.py` | programme du jour (calendrier éditorial) |
 | `veille/scripts/vu.py` | contrôle de la note et mémoire du déjà traité (pas de répétition) |
 | `veille/data/vu.json` | adresses et titres déjà traités |
 | `veille/GENERATE.md` | procédure de rédaction de la note |

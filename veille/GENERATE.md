@@ -2,6 +2,12 @@
 
 Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déploiement, le workflow transforme chaque thème en épisode audio (voix neurale, chapitres) et publie l'appli. Les thèmes de la note sont des "émissions" : `travail` (axes industriels), `synth` (affichée "Musique" : création musicale, Ableton, génératif, synthés, guitare), `tech` (à deux voix), `fitness` (CrossFit, force, endurance, science de l'entraînement) et `litterature` (fantasy, médiéval, SF, philosophie, d'après `config/lecture.json`). Chaque émission a sa ligne éditoriale, plus bas : la lire avant d'écrire.
 
+## Calendrier éditorial
+
+Du lundi au vendredi seulement. Le matin, l'actu : Travail et Tech se partagent environ 45 minutes (25/20 en général, plus pour celle qui a de la matière ce jour-là). Le soir, un magazine de 35 à 45 minutes : lundi Fitness (compétitions du week-end), mardi Musique, mercredi Littérature, jeudi Fitness, vendredi Musique ou Littérature une semaine sur deux. Le vendredi, Tech raconte l'histoire de la semaine. Rien le samedi ni le dimanche : le lundi, l'actu couvre les trois derniers jours.
+
+Au début de chaque passage : `python3 veille/scripts/calendrier.py`. Il donne les émissions du jour, leur durée cible, la fenêtre de collecte et la commande `harvest.py` de chacune. Code 2 = week-end : ne rien produire. La note du jour ne contient que les émissions prévues, les émissions du matin d'abord. Le réglage est dans `topics.json`, clé `calendrier`.
+
 ## Règles
 
 1. Le dépôt et l'appli sont publics : aucune information interne, aucun nom de projet ou de collègue, ni dans les requêtes ni dans la note. Les "Et nous ?" restent génériques et ne révèlent aucun état d'avancement interne.

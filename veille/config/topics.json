@@ -635,5 +635,95 @@
         "voix": "fr-FR-DeniseNeural"
       }
     }
+  },
+  "calendrier": {
+    "note": "Du lundi au vendredi : le matin l'actu (Travail et Tech se partagent environ 45 minutes), le soir un magazine de 35 à 45 minutes. Rien le samedi ni le dimanche : la note du lundi couvre le week-end.",
+    "jours": {
+      "lundi": {
+        "matin": [
+          "travail",
+          "tech"
+        ],
+        "soir": [
+          "fitness"
+        ]
+      },
+      "mardi": {
+        "matin": [
+          "travail",
+          "tech"
+        ],
+        "soir": [
+          "synth"
+        ]
+      },
+      "mercredi": {
+        "matin": [
+          "travail",
+          "tech"
+        ],
+        "soir": [
+          "litterature"
+        ]
+      },
+      "jeudi": {
+        "matin": [
+          "travail",
+          "tech"
+        ],
+        "soir": [
+          "fitness"
+        ]
+      },
+      "vendredi": {
+        "matin": [
+          "travail",
+          "tech"
+        ],
+        "soir": {
+          "semaine_paire": [
+            "synth"
+          ],
+          "semaine_impaire": [
+            "litterature"
+          ]
+        }
+      }
+    },
+    "durees_minutes": {
+      "travail": [
+        15,
+        30
+      ],
+      "tech": [
+        15,
+        30
+      ],
+      "matin_total": 45,
+      "fitness": [
+        35,
+        45
+      ],
+      "synth": [
+        35,
+        45
+      ],
+      "litterature": [
+        35,
+        45
+      ]
+    },
+    "fenetre_jours": {
+      "travail": 2,
+      "tech": 2,
+      "fitness": 4,
+      "synth": 7,
+      "litterature": 14,
+      "lundi_actu": 3
+    },
+    "temps_forts": {
+      "vendredi": "Tech : l'histoire de la semaine",
+      "lundi": "Fitness : les compétitions du week-end"
+    }
   }
 }
