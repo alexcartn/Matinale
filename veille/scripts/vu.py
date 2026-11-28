@@ -101,7 +101,7 @@ def forme(note):
     return errs
 
 
-MOTS_PAR_MINUTE = 150   # débit observé des voix, débit +4 % compris : sert à estimer la durée d'une émission
+MOTS_PAR_MINUTE = 190   # mesuré sur les pilotes du 28 novembre (188 à 199 mots par minute, jingles et transitions compris) : sert à estimer la durée d'une émission
 
 
 def calendrier_ok(note):
