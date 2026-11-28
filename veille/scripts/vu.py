@@ -2,7 +2,8 @@
 """Mémoire du déjà traité : évite qu'une info revienne d'un jour à l'autre.
 
   vu.py mark  veille/app/notes/AAAA-MM-JJ.json   enregistre les sources et titres de la note
-  vu.py check veille/app/notes/AAAA-MM-JJ.json   contrôle la note (forme, répétitions) ; code 1 si erreur
+  vu.py check veille/app/notes/AAAA-MM-JJ.json   contrôle la note (forme, calendrier, répétitions, style) ; code 1 si erreur
+  vu.py forme veille/app/notes/*.json            contrôle la forme seule (lancé par le workflow avant l'audio) ; code 1 si erreur
   vu.py recent [--days 14]                       liste les chapitres récents, à relire avant d'écrire
 
 Le fichier de mémoire est veille/data/vu.json. Il garde 120 jours.
@@ -14,6 +15,7 @@ from pathlib import Path
 from urllib.parse import urlparse, parse_qsl, urlencode
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 VU = ROOT / "data" / "vu.json"
 NOTES = ROOT / "app" / "notes"
 TRACK = re.compile(r"^(utm_|fbclid|gclid|mc_|ref$|amp$|output$|cmp|src$)")
@@ -78,19 +80,68 @@ def mark(path):
     print(f"{day} : {len(d['urls'])} adresses et {len(d['titres'])} titres en mémoire")
 
 
+def forme(note):
+    """Erreurs de structure : ce qui casserait l'appli, l'audio ou les flux."""
+    errs, day = [], note.get("date", "")
+    if note.get("version") != 2: errs.append("version doit valoir 2")
+    if not re.fullmatch(r"\d{4}-\d\d-\d\d", str(day)): errs.append("date invalide")
+    if not isinstance(note.get("topics"), list) or not note.get("topics"): return errs + ["aucun thème"]
+    for t in note["topics"]:
+        if not isinstance(t, dict) or not t.get("id"): errs.append("thème sans id"); continue
+        if not t.get("intro") or not t.get("outro"): errs.append(f"{t['id']} : intro ou outro manquant")
+        if not isinstance(t.get("chapters"), list) or not t["chapters"]: errs.append(f"{t['id']} : aucun chapitre"); continue
+        if t.get("voices") and not isinstance(t["voices"], dict): errs.append(f"{t['id']} : voices doit être un objet")
+        for c in t["chapters"]:
+            ref = f"{t['id']}/{c.get('id')}"
+            for k in ("id", "title", "kicker", "summary", "script"):
+                if not isinstance(c.get(k), str) or not c[k].strip(): errs.append(f"{ref} : champ {k} vide")
+            if not isinstance(c.get("sources", []), list): errs.append(f"{ref} : sources doit être une liste")
+            for src in c.get("sources") or []:
+                if not isinstance(src, dict) or not str(src.get("url", "")).startswith("http"): errs.append(f"{ref} : lien invalide {str(src)[:40]}")
+    return errs
+
+
+MOTS_PAR_MINUTE = 150   # débit observé des voix, débit +4 % compris : sert à estimer la durée d'une émission
+
+
+def calendrier_ok(note):
+    """Le programme du jour : émissions prévues (erreur sinon) et durée estimée (avertissement)."""
+    import calendrier
+    errs, warns = [], []
+    try:
+        p = calendrier.plan(dt.date.fromisoformat(note["date"]))
+    except Exception as e:
+        return [f"calendrier illisible : {e}"], []
+    prevues = {e["show"]: e for e in p["emissions"]}
+    if not prevues:
+        return [f"{p['jour']} {p['date']} : rien n'est prévu ce jour-là (week-end), pas de note"], []
+    vues = []
+    for t in note.get("topics", []):
+        sid = t.get("show") or t.get("id"); vues.append(sid)
+        if sid not in prevues:
+            errs.append(f"{t.get('id')} : émission non prévue le {p['jour']} (prévues : {', '.join(prevues)})"); continue
+        mots = sum(len((x or "").split()) for x in [t.get("intro"), t.get("outro")] + [c.get("script") for c in t.get("chapters", [])])
+        mn, cible = mots / MOTS_PAR_MINUTE, prevues[sid]["minutes"]
+        if isinstance(cible, list) and not cible[0] <= mn <= cible[1]:
+            warns.append(f"{t.get('id')} : environ {mn:.0f} min ({mots} mots) pour {cible[0]} à {cible[1]} prévues : " + ("raccourcir" if mn > cible[1] else "étoffer ou assumer un épisode court"))
+    manquent = [s for s in prevues if s not in vues]
+    if manquent:
+        warns.append(f"émission(s) prévue(s) absente(s) : {', '.join(manquent)} (le dire dans l'outro si c'est voulu)")
+    ordre = [prevues[s]["moment"] for s in vues if s in prevues]
+    if ordre != sorted(ordre, key=lambda m: m != "matin"):
+        warns.append("les émissions du matin doivent venir en premier dans la note")
+    return errs, warns
+
+
 def check(path):
     note = json.loads(Path(path).read_text()); day = note.get("date", ""); d = load()
-    errs, warns = [], []
-    if note.get("version") != 2: errs.append("version doit valoir 2")
-    if not re.fullmatch(r"\d{4}-\d\d-\d\d", day): errs.append("date invalide")
-    if not note.get("topics"): errs.append("aucun thème")
-    for t in note.get("topics", []):
-        if not t.get("intro") or not t.get("outro"): errs.append(f"{t.get('id')} : intro ou outro manquant")
-        if not t.get("chapters"): errs.append(f"{t.get('id')} : aucun chapitre")
+    errs, warns = forme(note), []
+    if errs:
+        for e in errs: print("ERREUR :", e)
+        print(f"{len(errs)} erreur(s) de forme à corriger avant de publier"); sys.exit(1)
+    e2, w2 = calendrier_ok(note); errs += e2; warns += w2
     for t, c in chapters(note):
         ref = f"{t['id']}/{c.get('id')}"
-        for k in ("id", "title", "kicker", "summary", "script", "sources"):
-            if not c.get(k) and k != "sources": errs.append(f"{ref} : champ {k} vide")
         n = len((c.get("script") or "").split())
         if n < 120: warns.append(f"{ref} : script court ({n} mots)")
         txt = (c.get("script") or "") + (c.get("summary") or "")
@@ -98,7 +149,6 @@ def check(path):
         allowed_suite = "suite" in ((c.get("kicker") or "") + (c.get("flag") or "")).lower()
         for s in c.get("sources", []):
             u = s.get("url", "")
-            if not u.startswith("http"): errs.append(f"{ref} : lien invalide {u[:40]}"); continue
             old = d["urls"].get(canon(u))
             if old and old != day:
                 (warns if allowed_suite else errs).append(f"{ref} : adresse déjà traitée le {old} : {u[:80]}")
@@ -117,7 +167,7 @@ def check(path):
         warns.append(f"{len(longues)} phrase(s) de plus de 35 mots, à couper pour la voix (la plus longue : {max(longues)[0]} mots dans {max(longues)[1]} : « {max(longues)[2]}… »)")
     if parent:
         warns.append(f"{parent} parenthèse(s) dans les scripts : mieux vaut une phrase ou une incise")
-    warns += style(note)
+    e3, w3 = style(note); errs += e3; warns += w3
     for w in warns: print("avertissement :", w)
     for e in errs: print("ERREUR :", e)
     print("note valide" if not errs else f"{len(errs)} erreur(s) à corriger avant de publier")
@@ -134,24 +184,39 @@ NOMBRES = r"(?:zéro|un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|d
 
 
 def style(note):
-    """Avertissements d'écriture : clichés, formules répétées à chaque chapitre, chiffres trop précis pour l'oreille."""
-    out = []
+    """Écriture : clichés et formules répétées à chaque chapitre (erreurs : ils se corrigent avant de publier),
+    chiffres trop précis pour l'oreille (avertissement)."""
+    errs, out = [], []
     for t in note.get("topics", []):
         texts = [t.get("intro", ""), t.get("outro", "")] + [c.get("script") or "" for c in t.get("chapters", [])]
         low = " ".join(texts).lower()
         found = sorted({c for c in CLICHES if c in low})
         if found:
-            out.append(f"{t['id']} : clichés à remplacer par un fait ou à supprimer : {', '.join(found)}")
+            errs.append(f"{t['id']} : clichés à remplacer par un fait ou à supprimer : {', '.join(found)}")
         n = len(t.get("chapters", []))
         for f in ("ce qui est confirmé", "ce qui ne l'est pas", "à écouter :", "à surveiller :", "mon avis"):
             k = low.count(f)
             if n >= 4 and k > max(2, n // 2):
-                out.append(f"{t['id']} : « {f} » revient {k} fois sur {n} chapitres : varier, ne le dire que quand ça compte")
+                errs.append(f"{t['id']} : « {f} » revient {k} fois sur {n} chapitres : varier, ne le dire que quand ça compte")
         longs = [m for m in re.findall(rf"\b{NOMBRES}(?:[ -]+{NOMBRES}){{5,}}\b", low)
                  if not re.match(r"\s*(mille neuf cent|deux mille)\b", m) or len(re.split(r"[ -]+", m.strip())) > 8]   # une année se dit en entier
         if longs:
             out.append(f"{t['id']} : {len(longs)} nombre(s) trop précis pour l'oreille (ex. « {max(longs, key=len).strip()[:60]} ») : arrondir")
-    return out
+    return errs, out
+
+
+def valide(paths):
+    """Forme de plusieurs notes, sans la mémoire ni le calendrier : une note publiée reste publiable."""
+    bad = 0
+    for p in paths:
+        try:
+            errs = forme(json.loads(Path(p).read_text()))
+        except Exception as e:
+            errs = [f"JSON illisible : {e}"]
+        for e in errs: print(f"ERREUR {Path(p).name} : {e}")
+        bad += bool(errs)
+    print(f"{len(paths)} note(s) contrôlée(s), {bad} en erreur")
+    sys.exit(1 if bad else 0)
 
 
 def recent(days=14):
@@ -167,5 +232,6 @@ if __name__ == "__main__":
     a = sys.argv[1:]
     if a[:1] == ["mark"]: mark(a[1])
     elif a[:1] == ["check"]: check(a[1])
+    elif a[:1] == ["forme"]: valide(a[1:])
     elif a[:1] == ["recent"]: recent(int(a[a.index("--days") + 1]) if "--days" in a else 14)
     else: print(__doc__)

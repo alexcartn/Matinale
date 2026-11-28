@@ -7,10 +7,10 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, v); } catch {} }
 };
 const RATES = [0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
-const SHOWS = { travail: "Pression Pilote", synth: "Patch Bay", tech: "Ctrl+Café", fitness: "WOD Lab", litterature: "Parchemin & Plasma" };
-// Calendrier éditorial : l'actu le matin, les magazines le soir (veille/config/topics.json, clé "calendrier").
-const MORNING = ["travail", "tech"];
-const momentOf = id => MORNING.includes(id) ? "matin" : "soir";
+// Noms des émissions et moment de la journée : emissions.json, fabriqué depuis veille/config/topics.json (scripts/emissions.py).
+let EMS = {};
+const showName = (id, fallback) => (EMS[id] && EMS[id].nom) || fallback || id;
+const momentOf = id => (EMS[id] && EMS[id].moment) || "soir";
 const MOMENTS = { matin: "Le matin", soir: "Le soir" };
 const MONTHS = ["JAN", "FÉV", "MAR", "AVR", "MAI", "JUN", "JUL", "AOÛ", "SEP", "OCT", "NOV", "DÉC"];
 
@@ -48,11 +48,11 @@ function seeded(str) { let h = 2166136261; for (const c of str) { h ^= c.charCod
 function cover(date, show) {
   const d = new Date(date + "T12:00:00"), r = seeded(date + show);
   let bg = `var(--${show}-bg)`, fg = `var(--${show}-ink)`;
-  if (!["travail", "synth", "tech", "fitness", "litterature"].includes(show)) { const h = Math.floor(r() * 360); bg = `oklch(0.52 0.1 ${h})`; fg = `oklch(0.97 0.01 ${h})`; }   // émission ajoutée plus tard : couleur dérivée
+  if (!getComputedStyle(document.documentElement).getPropertyValue(`--${show}-bg`).trim()) { const h = Math.floor(r() * 360); bg = `oklch(0.52 0.1 ${h})`; fg = `oklch(0.97 0.01 ${h})`; }   // émission ajoutée plus tard : couleur dérivée
   let ticks = ""; for (let i = 0; i < 31; i++) { const h = 6 + Math.floor(r() * 16); ticks += `<rect x="${14 + i * 5.6}" y="${186 - h}" width="2.2" height="${h}" rx="1" style="fill:${fg};opacity:${i % 5 === 0 ? 1 : .55}"/>`; }
   const nx = 14 + Math.floor(r() * 30) * 5.6 + 1.1;
-  return `<svg viewBox="0 0 200 200" width="100%" height="100%" role="img" aria-label="${esc(SHOWS[show] || show)} du ${date}"><rect width="200" height="200" style="fill:${bg}"/>
-    <text x="14" y="26" style="fill:${fg};font:700 10px var(--f-body);letter-spacing:.2em">${esc((SHOWS[show] || show).toUpperCase())}</text>
+  return `<svg viewBox="0 0 200 200" width="100%" height="100%" role="img" aria-label="${esc(showName(show))} du ${date}"><rect width="200" height="200" style="fill:${bg}"/>
+    <text x="14" y="26" style="fill:${fg};font:700 10px var(--f-body);letter-spacing:.2em">${esc(showName(show).toUpperCase())}</text>
     <text x="10" y="138" style="fill:${fg};font:900 128px/1 var(--f-display)">${d.getDate()}</text>
     <text x="14" y="160" style="fill:${fg};font:800 20px var(--f-display);letter-spacing:.12em">${MONTHS[d.getMonth()]}</text>
     ${ticks}<rect x="${nx}" y="150" width="2.6" height="42" rx="1.3" style="fill:${fg}"/></svg>`;
@@ -65,6 +65,7 @@ function norm(n) {
   return n;
 }
 async function load() {
+  try { EMS = await j("emissions.json"); } catch { EMS = {}; }
   try { S.dates = (await j("notes/index.json")).dates || []; } catch { S.dates = []; }
   try { S.audioIdx = await j("audio/index.json"); } catch { S.audioIdx = {}; }
   try { S.feeds = await j("feeds/index.json"); } catch { S.feeds = []; }
@@ -74,7 +75,7 @@ async function load() {
   for (const d of take) {
     const n = S.notes[d]; if (!n) continue;
     for (const t of n.topics) {
-      const ep = { key: `${d}/${t.id}`, date: d, id: t.id, topic: t, name: SHOWS[t.id] || t.title, moment: momentOf(t.id), audio: null, dur: 0 };
+      const ep = { key: `${d}/${t.id}`, date: d, id: t.id, topic: t, name: showName(t.id, t.title), moment: momentOf(t.id), audio: null, dur: 0 };
       if ((S.audioIdx[d] || []).includes(t.id)) { try { ep.audio = await j(`audio/${d}/${t.id}.json`); ep.dur = ep.audio.duration; } catch {} }
       S.eps.push(ep);
     }

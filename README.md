@@ -27,7 +27,8 @@ tâche planifiée (chaque matin)
   4. commit sur main             uniquement dans veille/app/notes/
 
 GitHub Actions (à chaque push dans veille/)
-  5. veille/scripts/build_audio.py   voix neurales + ffmpeg : un mp3 par émission, avec chapitres
+  5. veille/scripts/vu.py forme      contrôle des notes (une note cassée arrête le déploiement)
+     veille/scripts/build_audio.py   voix neurales + ffmpeg : un mp3 par émission, avec chapitres
   6. GitHub Pages                    déploie veille/app/
 ```
 
@@ -39,7 +40,7 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 | --- | --- |
 | `veille/app/` | l'application (HTML, CSS, JS, service worker, icônes) |
 | `veille/app/notes/` | une note JSON par jour, et `index.json` |
-| `veille/config/topics.json` | thèmes, requêtes de recherche, flux, acteurs |
+| `veille/config/topics.json` | thèmes, requêtes, flux, acteurs, vocabulaire, émissions (noms, voix, son), calendrier |
 | `veille/scripts/harvest.py` | collecte et extraction du texte complet |
 | `veille/scripts/build_audio.py` | fabrication des épisodes audio (voix, jingles, chaîne radio, chapitres) |
 | `veille/config/prononciation.json` | lexique de prononciation modifiable |
@@ -47,7 +48,8 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 | `veille/scripts/build_feed.py` | fabrication des flux podcast RSS |
 | `veille/app/covers/` | pochettes des émissions (PNG 1600 px) |
 | `veille/scripts/calendrier.py` | programme du jour (calendrier éditorial) |
-| `veille/scripts/vu.py` | contrôle de la note et mémoire du déjà traité (pas de répétition) |
+| `veille/scripts/emissions.py` | noms et moments des émissions pour l'appli (`emissions.json`, fabriqué au déploiement) |
+| `veille/scripts/vu.py` | contrôle de la note (forme, calendrier, style) et mémoire du déjà traité (pas de répétition) |
 | `veille/data/vu.json` | adresses et titres déjà traités |
 | `veille/GENERATE.md` | procédure de rédaction de la note |
 | `.github/workflows/veille-pages.yml` | fabrication de l'audio et déploiement |
@@ -56,6 +58,7 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 ## Essayer en local
 
 ```bash
+python3 veille/scripts/emissions.py                    # noms des émissions pour l'appli
 python3 -m http.server 8777 --directory veille/app   # ouvrir http://localhost:8777
 ```
 

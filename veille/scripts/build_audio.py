@@ -9,30 +9,15 @@ Un échec de synthèse n'arrête pas le déploiement : l'épisode est simplement
 Usage : python3 build_audio.py --notes app/notes --out app/audio --cache .audio-cache --keep 10
 Dépendances : pip install edge-tts ; ffmpeg et ffprobe dans le PATH.
 """
-import argparse, asyncio, hashlib, json, os, re, shutil, subprocess, sys
+import argparse, asyncio, hashlib, json, os, re, shutil, subprocess, sys, tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-VOICES = {"travail": "fr-FR-RemyMultilingualNeural", "synth": "fr-FR-VivienneMultilingualNeural"}
 DEFAULT_VOICE = "fr-FR-VivienneMultilingualNeural"
 RATE = "+4%"
 FMT = ["-ar", "24000", "-ac", "1", "-c:a", "libmp3lame", "-b:a", "64k"]
 
-# Mots que la voix lit mal : on écrit comment les prononcer.
-PRONOUNCE = [
-    (r"\bEH\b", "E H"), (r"\bSDV\b", "S D V"), (r"\bOTA\b", "O T A"), (r"\bHIL\b", "H I L"), (r"\bHMI\b", "H M I"),
-    (r"\bCAN\b", "can"), (r"\bGNSS\b", "G N S S"), (r"\bEPO\b", "E P O"), (r"\bCPC\b", "C P C"), (r"\bUE\b", "U E"),
-    (r"\bTRL\b", "T R L"), (r"\bBBD\b", "B B D"), (r"\bFM\b", "F M"), (r"\bVCF\b", "V C F"), (r"\bkW\b", "kilowatts"),
-    (r"\bkN\b", "kilonewtons"), (r"\bHP\b", "H P"), (r"\bUSB\b", "U S B"), (r"\bLiDAR\b", "lidar"), (r"\bAI\b", "I A"),
-    (r"\bIA\b", "I A"), (r"\bISO\b", "I S O"), (r"\bCEN\b", "sène"), (r"\bUSPTO\b", "U S P T O"), (r"\bE02F\b", "E zéro deux F"),
-    (r"\bLANDCROS\b", "Landcros"), (r"\bWIXIM\b", "Wixim"), (r"\bXCMG\b", "X C M G"), (r"\bSANY\b", "Sani"), (r"\bCNH\b", "C N H"),
-    (r"\bVINCI\b", "Vinci"), (r"\bbauma\b", "baouma"), (r"\bHAWE\b", "Havé"), (r"\bMPE\b", "M P E"), (r"\bADSR\b", "A D S R"),
-    (r"\bLFO\b", "L F O"), (r"\bLFOs\b", "L F O"), (r"\bVCA\b", "V C A"), (r"\bVCO\b", "V C O"), (r"\bDX7\b", "D X sept"), (r"\bHD\b", "H D"),
-    (r"\bCCS\b", "C C S"), (r"\bZF\b", "Z F"), (r"\bPKI\b", "P K I"), (r"\bUSB-C\b", "U S B C"), (r"\bCV\b", "C V"), (r"\bDSF\b", "D S F"),
-    (r"\bAUv3\b", "A U v trois"), (r"\bVLA\b", "V L A"), (r"\bGB\b", "G B"),
-    (r"\bF15B\b", "F quinze B"), (r"\bCS-80\b", "C S quatre-vingts"), (r"\bYanmar\b", "Yanmar"),
-]
 
 
 def load_lexicon():
@@ -45,21 +30,20 @@ def load_lexicon():
 
 LEXICON = load_lexicon()
 
-# Réglages du son par émission (veille/config/topics.json, clé emissions.<id>.son). Valeurs par défaut :
+# Réglages du son par émission (veille/config/topics.json, clé emissions.<id>.son : voix, jingle, débit...). Valeurs par défaut :
 SON_DEFAUT = {"rate": "+4%", "pitch": "+0Hz", "chunk": 1000, "ambiance": True, "chaine": True, "jingle": "warm"}
-JINGLES = {"travail": "warm", "synth": "electro", "tech": "tech", "fitness": "sport", "litterature": "livre"}
 CONF = {}
 
 
 def son_of(topic):
     sid = topic.get("show") or topic["id"]
-    return {**SON_DEFAUT, "jingle": JINGLES.get(sid, "warm"), **CONF.get(sid, {}).get("son", {}), **CONF.get(topic["id"], {}).get("son", {})}
+    return {**SON_DEFAUT, **CONF.get(sid, {}).get("son", {}), **CONF.get(topic["id"], {}).get("son", {})}
 
 
 def clean(text):
     t = text.replace("\u2019", "'").replace("\u2014", ":").replace("\u2013", "-").replace("\u00a0", " ")
     t = re.sub(r"\s*\(([^)]{1,80})\)", r", \1,", t)   # une parenthèse devient une incise : la voix lit mieux
-    for pat, rep in PRONOUNCE + LEXICON:
+    for pat, rep in LEXICON:
         t = re.sub(pat, rep, t)
     return re.sub(r"[ \t]+", " ", t).strip()
 
@@ -87,8 +71,13 @@ def duration(p):
     return float(r.stdout.strip())
 
 
-STATE = {"serie": False}
+STATE = {"serie": False, "hors_service": False}
 SERIE = None
+UTILISES = set()   # phrases du cache servies pendant ce passage : les autres sont supprimées à la fin
+
+
+class PhraseManquante(Exception):
+    """Le service vocal est hors service et la phrase n'est pas en cache : l'épisode est sauté, pas les suivants."""
 
 
 async def synth(text, voice, dest, rate="+4%", pitch="+0Hz"):
@@ -108,6 +97,7 @@ async def synth(text, voice, dest, rate="+4%", pitch="+0Hz"):
             last = e
             STATE["serie"] = True   # le service refuse : les prochaines phrases passent une par une
             await asyncio.sleep(3 + 4 * attempt)
+    STATE["hors_service"] = True   # plus aucune synthèse pendant ce passage : on se contente du cache
     raise RuntimeError(f"synthèse impossible : {last}")
 
 
@@ -287,7 +277,7 @@ def gap_after(text, cache):
 
 async def build_episode(note, topic, out_dir, cache, work):
     son = son_of(topic)
-    voice = son.get("voix") or VOICES.get(topic["id"], VOICES.get(topic.get("show", ""), DEFAULT_VOICE))   # emissions.<id>.son.voix l'emporte
+    voice = son.get("voix") or DEFAULT_VOICE   # emissions.<id>.son.voix dans topics.json
     parts = []  # (id, titre, texte)
     if topic.get("intro"):
         parts.append(("intro", "Introduction", topic["intro"]))
@@ -298,7 +288,6 @@ async def build_episode(note, topic, out_dir, cache, work):
         parts.append(("outro", "Pour finir", topic["outro"]))
     if not parts:
         return None
-    son = son_of(topic)
     dialogue = bool(topic.get("voices"))
     gap_chunk, gap_chapter = silence(cache / "gap_chunk.mp3", 0.18), silence(cache / "gap_chapter.mp3", 0.9)
     gap_turn = silence(cache / "gap_turn.mp3", 0.34)
@@ -328,6 +317,7 @@ async def build_episode(note, topic, out_dir, cache, work):
         else:
             plan.append((pid, title, "mono", [(c, v, key(v, rate0, pitch0, c), rate0, pitch0) for c, v in segments(text, topic, voice, son["chunk"])]))
     all_chunks = [x for _, _, k, d in plan for x in ([y for L in d for y in L["chunks"]] if k == "dlg" else d)]
+    UTILISES.update(x[2].name for x in all_chunks)
     global SERIE
     SERIE = asyncio.Lock()
     sem = asyncio.Semaphore(int(os.environ.get("EDGE_TTS_CONCURRENCY", "1")))  # parallèle seulement si demandé ; repli automatique en série
@@ -335,6 +325,8 @@ async def build_episode(note, topic, out_dir, cache, work):
         async with sem:
             if f.exists():
                 return
+            if STATE["hors_service"]:
+                raise PhraseManquante(c[:60])
             if STATE["serie"]:
                 async with SERIE:
                     if not f.exists():
@@ -412,7 +404,9 @@ async def main():
         pass
     notes, out, cache = Path(a.notes), Path(a.out), Path(a.cache)
     out.mkdir(parents=True, exist_ok=True); cache.mkdir(parents=True, exist_ok=True)
-    work = cache / "work"; work.mkdir(exist_ok=True)
+    work = Path(tempfile.mkdtemp(prefix="matinale-audio-"))   # fichiers intermédiaires hors du cache : ils ne sont jamais sauvegardés
+    shutil.rmtree(cache / "work", ignore_errors=True)            # ancien emplacement, gonflait le cache
+    complet, deja_faits = True, False
     dates = json.loads((notes / "index.json").read_text())["dates"][: a.keep]
     if a.only:
         dates = [d for d in dates if d == a.only]
@@ -424,22 +418,34 @@ async def main():
         od = out / d; od.mkdir(exist_ok=True)
         for tp in note["topics"]:
             if (od / f"{tp['id']}.json").exists() and not a.only:
+                deja_faits = True   # épisode déjà là (passage local) : ses phrases ne sont pas recensées, pas de ménage
                 index.setdefault(d, []).append(tp["id"]); continue
             try:
                 meta = await build_episode(note, tp, od, cache, work)
                 if meta:
                     index.setdefault(d, []).append(tp["id"])
                     print(f"{d} {tp['id']}: {meta['duration']/60:.1f} min, {meta['bytes']/1e6:.1f} Mo, {len(meta['chapters'])} chapitres")
+            except PhraseManquante:
+                complet = False
+                print(f"{d} {tp['id']}: sauté, service vocal indisponible et phrases absentes du cache", file=sys.stderr)
             except Exception as e:
+                complet = False
                 print(f"{d} {tp['id']}: ÉCHEC {e}", file=sys.stderr)
-                if "synthèse impossible" in str(e):   # le service vocal refuse : pas la peine d'essayer les autres émissions
-                    print("Service vocal indisponible : épisodes non fabriqués, le site sera publié sans audio.", file=sys.stderr)
-                    (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
-                    return
+                if STATE["hors_service"]:   # les épisodes suivants seront fabriqués avec le cache seul, s'il suffit
+                    print("Service vocal indisponible : les autres épisodes sont fabriqués depuis le cache quand c'est possible.", file=sys.stderr)
     for old in out.iterdir():
         if old.is_dir() and old.name not in dates:
             shutil.rmtree(old)
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
+    shutil.rmtree(work, ignore_errors=True)
+    # Ménage : sans lui, le cache garde toutes les phrases depuis le début et finit par saturer.
+    # Seulement après un passage complet : sinon on pourrait jeter des phrases dont un épisode raté aura besoin.
+    if complet and not deja_faits and not a.only:
+        phrase = re.compile(r"^[0-9a-f]{20}\.mp3$")
+        vieilles = [f for f in cache.iterdir() if phrase.match(f.name) and f.name not in UTILISES]
+        for f in vieilles:
+            f.unlink()
+        print(f"cache : {len(UTILISES)} phrases gardées, {len(vieilles)} supprimées")
 
 
 if __name__ == "__main__":

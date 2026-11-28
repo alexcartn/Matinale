@@ -6,6 +6,13 @@
     "hebdo": 7
   },
   "scoring": "Pertinence (1-5) x Impact (1-5) x Urgence (1-5). Le meilleur score fait la Une. Distinguer fait vérifié, annonce, rumeur. Marquer 'rattrapage' une info plus ancienne importante jamais remontée.",
+  "vocabulaire": {
+    "note": "Expression régulière par émission : un article n'est gardé que si son titre ou son extrait contient l'un de ces mots (harvest.py). Une émission absente n'est pas filtrée.",
+    "travail": "excavator|mini-pelle|loader|construction (equipment|machine)|compact equipment|off-highway|off-road|hydraulic|machine control|grade control|autonom|teleop|collision|software-defined|machinery regulation|cyber resilience|iso 1|iso 2|yanmar|kubota|takeuchi|bobcat|develon|jcb|volvo ce|komatsu|hitachi|kobelco|wacker|liebherr|mecalac|sany|xcmg|liugong|zoomlion|caterpillar|john deere|danfoss|rexroth|parker|walvoil|trimble|topcon|leica|bauma|conexpo|intermat|telematics|battery.electric|electric (excavator|machine)",
+    "synth": "synth|modular|eurorack|drum machine|oscillator|sequencer|analog|analogue|moog|korg|roland|elektron|arturia|behringer|make noise|intellijel|erica|dreadbox|superbooth|namm|sampler|wavetable|patch|ableton|max for live|push 3|bitwig|vcv rack|norns|monome|generative|génératif|générative|ambient|eno|guitar|guitare|amp model|neural amp|\\bnam\\b|tone3000|tonex|quad cortex|pedal|pédale|riff|songwriting|composition|producer|producteur|production|mixing|mixage|sound design|field recording|album|interview|studio|loop|looper|musique électronique|electronic music|techno|house",
+    "litterature": "fantasy|science.fiction|\\bsf\\b|sci-fi|novel|roman|livre|book|author|auteur|écrivain|writer|poem|poème|poésie|medieval|médiév|middle ages|moyen âge|saga|epic|épopée|myth|mytho|legend|légende|tolkien|pratchett|philosoph|stoï|stoic|biograph|histor|literature|littérature",
+    "fitness": "crossfit|hyrox|functional fitness|\\bwod\\b|powerlifting|weightlifting|haltéro|squat|deadlift|snatch|clean and jerk|hypertroph|strength training|resistance training|musculation|force athlétique|vo2|lactate|zone 2|interval training|\\bhiit\\b|marathon|ultra-?trail|ultramarathon|utmb|trail running|running economy|endurance (training|performance|athlete)|concurrent training|creatine|créatine|enduraw|mestrallet|exercise|sports? (science|medicine|performance)|training load|athletes"
+  },
   "topics": [
     {
       "id": "presse",
@@ -578,7 +585,8 @@
         "chunk": 1000,
         "ambiance": true,
         "chaine": true,
-        "jingle": "warm"
+        "jingle": "warm",
+        "voix": "fr-FR-RemyMultilingualNeural"
       }
     },
     "synth": {
@@ -591,7 +599,8 @@
         "chunk": 1000,
         "ambiance": true,
         "chaine": true,
-        "jingle": "electro"
+        "jingle": "electro",
+        "voix": "fr-FR-VivienneMultilingualNeural"
       }
     },
     "tech": {
@@ -604,7 +613,8 @@
         "chunk": 1000,
         "ambiance": true,
         "chaine": true,
-        "jingle": "tech"
+        "jingle": "tech",
+        "voix": "fr-FR-VivienneMultilingualNeural"
       }
     },
     "fitness": {
@@ -712,7 +722,7 @@
         15,
         25
       ],
-      "soir_total": 45
+      "soir_total": 40
     },
     "fenetre_jours": {
       "travail": 2,

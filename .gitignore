@@ -7,3 +7,7 @@ __pycache__/
 # audio fabriqué au déploiement, jamais commité
 veille/app/audio/
 veille/.audio-cache/
+
+# fabriqués au déploiement depuis veille/config/topics.json
+veille/app/emissions.json
+veille/app/feeds/

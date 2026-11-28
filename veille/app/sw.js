@@ -1,4 +1,4 @@
-const SHELL = "matinale-shell-v13", AUDIO = "audio-v1", FONTS = "matinale-fonts-v1", DATA = "matinale-data-v1";
+const SHELL = "matinale-shell-v14", AUDIO = "audio-v1", FONTS = "matinale-fonts-v1", DATA = "matinale-data-v1";
 const FILES = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 // La nouvelle version attend que l'utilisateur touche "Recharger" (message SKIP_WAITING) : on ne coupe pas une écoute en cours.
 self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" }))))); });
@@ -7,11 +7,13 @@ self.addEventListener("activate", e => {
   e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => ![SHELL, AUDIO, FONTS, DATA].includes(n)).map(n => caches.delete(n)))).then(() => self.clients.claim()));
 });
 // Les audios téléchargés doivent répondre aux requêtes d'intervalle (Range), sinon le lecteur ne peut pas avancer.
+// Un Blob se découpe sans être chargé en mémoire en entier (un épisode fait plusieurs dizaines de Mo).
 async function ranged(req, full) {
-  const h = req.headers.get("range"); if (!h) return full;
-  const buf = await full.arrayBuffer(), m = /bytes=(\d+)-(\d*)/.exec(h); if (!m) return full;
-  const start = +m[1], end = m[2] ? Math.min(+m[2], buf.byteLength - 1) : buf.byteLength - 1;
-  return new Response(buf.slice(start, end + 1), { status: 206, headers: { "Content-Type": "audio/mpeg", "Accept-Ranges": "bytes", "Content-Length": String(end - start + 1), "Content-Range": `bytes ${start}-${end}/${buf.byteLength}` } });
+  const h = req.headers.get("range"), m = h && /bytes=(\d+)-(\d*)/.exec(h); if (!m) return full;
+  const blob = await full.blob(), size = blob.size;
+  const start = +m[1], end = m[2] ? Math.min(+m[2], size - 1) : size - 1;
+  if (start >= size) return new Response(null, { status: 416, headers: { "Content-Range": `bytes */${size}` } });
+  return new Response(blob.slice(start, end + 1, "audio/mpeg"), { status: 206, headers: { "Content-Type": "audio/mpeg", "Accept-Ranges": "bytes", "Content-Length": String(end - start + 1), "Content-Range": `bytes ${start}-${end}/${size}` } });
 }
 self.addEventListener("fetch", e => {
   const req = e.request, url = new URL(req.url);

@@ -168,12 +168,6 @@ def fulltext(url):
     return (t[:9000], "ok") if len(t) > 400 else ("", "trop court")
 
 
-MUST = {
-    "travail": r"excavator|mini-pelle|loader|construction (equipment|machine)|compact equipment|off-highway|off-road|hydraulic|machine control|grade control|autonom|teleop|collision|software-defined|machinery regulation|cyber resilience|iso 1|iso 2|yanmar|kubota|takeuchi|bobcat|develon|jcb|volvo ce|komatsu|hitachi|kobelco|wacker|liebherr|mecalac|sany|xcmg|liugong|zoomlion|caterpillar|john deere|danfoss|rexroth|parker|walvoil|trimble|topcon|leica|bauma|conexpo|intermat|telematics|battery.electric|electric (excavator|machine)",
-    "synth": r"synth|modular|eurorack|drum machine|oscillator|sequencer|analog|analogue|moog|korg|roland|elektron|arturia|behringer|make noise|intellijel|erica|dreadbox|superbooth|namm|sampler|wavetable|patch|ableton|max for live|push 3|bitwig|vcv rack|norns|monome|generative|génératif|générative|ambient|eno|guitar|guitare|amp model|neural amp|\bnam\b|tone3000|tonex|quad cortex|pedal|pédale|riff|songwriting|composition|producer|producteur|production|mixing|mixage|sound design|field recording|album|interview|studio|loop|looper|musique électronique|electronic music|techno|house",
-    "litterature": r"fantasy|science.fiction|\bsf\b|sci-fi|novel|roman|livre|book|author|auteur|écrivain|writer|poem|poème|poésie|medieval|médiév|middle ages|moyen âge|saga|epic|épopée|myth|mytho|legend|légende|tolkien|pratchett|philosoph|stoï|stoic|biograph|histor|literature|littérature",
-    "fitness": r"crossfit|hyrox|functional fitness|\bwod\b|powerlifting|weightlifting|haltéro|squat|deadlift|snatch|clean and jerk|hypertroph|strength training|resistance training|musculation|force athlétique|vo2|lactate|zone 2|interval training|\bhiit\b|marathon|ultra-?trail|ultramarathon|utmb|trail running|running economy|endurance (training|performance|athlete)|concurrent training|creatine|créatine|enduraw|mestrallet|exercise|sports? (science|medicine|performance)|training load|athletes",
-}
 
 
 def score(item, kw):
@@ -198,6 +192,8 @@ def main():
     want = set(filter(None, a.topics.split(",")))
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
     now = dt.datetime.now(dt.timezone.utc)
+    vocab = {k: v for k, v in cfg.get("vocabulaire", {}).items() if k != "note"}   # mots du métier par émission
+    memoire = vu.load()     # adresses et titres déjà traités (veille/data/vu.json)
     pris_ailleurs = set()   # adresses déjà retenues par un thème précédent : pas de doublon entre thèmes
     for t in cfg["topics"]:
         if want and t["id"] not in want:
@@ -209,36 +205,35 @@ def main():
             res = list(ex.map(fetch_job, jobs))
         batches = [b for b, _ in res]
         flux_en_panne = [err for _, err in res if err]
-        items, seen = [], set()
+        items, titres_vus = [], set()
         for b in batches:
             for it in b:
                 k = re.sub(r"\W+", "", it["title"].lower())[:70]
                 cu = vu.canon(it["url"]) if it["url"] else ""
-                if not it["title"] or k in seen or not it["published"] or (cu and cu in pris_ailleurs):   # déjà retenu par un autre thème
+                if not it["title"] or k in titres_vus or not it["published"] or (cu and cu in pris_ailleurs):   # déjà retenu par un autre thème
                     continue
                 if (now - it["published"]).days > a.days:
                     continue
                 if t.get("filtre") and PROMO.search(it["title"]):
                     continue
-                must = MUST.get(t.get("show", "travail"))
+                must = vocab.get(t.get("show", "travail"))
                 if must and not re.search(must, (it["title"] + " " + it["excerpt"]).lower()):
                     continue
-                seen.add(k); items.append(it)
+                titres_vus.add(k); items.append(it)
         kw = t.get("queries", []) + t.get("actors", []) + t.get("mots", [])
-        seen = vu.load()
         for it in items:   # un titre proche d'un chapitre déjà traité est signalé (ne reprendre que s'il y a du nouveau : "suite")
-            for x in seen["titres"]:
+            for x in memoire["titres"]:
                 if vu.sim(it["title"], x["t"]) >= 0.7:
                     it["deja_vu_titre"] = f'{x["d"]} : {x["t"]}'
                     break
         items.sort(key=lambda i: score(i, kw), reverse=True)
         # adresses déjà traitées écartées AVANT de couper : sinon elles prennent la place des nouveautés
         n_before = len(items)
-        items = [i for i in items if vu.canon(i["url"]) not in seen["urls"]]
+        items = [i for i in items if vu.canon(i["url"]) not in memoire["urls"]]
         top = items[: a.max_fulltext * 3]
         for it in top:
             it["url"] = resolve_google(it["url"]) if "news.google.com" in it["url"] else it["url"]
-        top = [i for i in top if vu.canon(i["url"]) not in seen["urls"]]   # liens Google News, une fois décodés
+        top = [i for i in top if vu.canon(i["url"]) not in memoire["urls"]]   # liens Google News, une fois décodés
         ecartes = n_before - len(items) + (min(len(items), a.max_fulltext * 3) - len(top))
         top = top[: a.max_fulltext * 2]
         blocked, n_ok = [], 0

@@ -9,6 +9,14 @@ import argparse, datetime as dt, html, json, re
 from email.utils import format_datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import emissions  # noms et moments des émissions, d'après topics.json
+
+
+def liste(noms):
+    """« A », « A et B », « A, B et C »."""
+    return " et ".join(filter(None, [", ".join(noms[:-1]), noms[-1]])) if noms else ""
 
 MOIS = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"]
 JOURS = ["lundi", "mardi", "mercredi", "jeudi", "vendredi", "samedi", "dimanche"]
@@ -144,11 +152,7 @@ def main():
     except Exception:
         print("pas d'audio : aucun flux"); return
     out = app / "feeds"; out.mkdir(exist_ok=True)
-    cal = cfg.get("calendrier", {}).get("jours", {})
-    matin = []   # émissions du matin d'après le calendrier éditorial (les autres sont du soir)
-    for j in cal.values():
-        for sid in j.get("matin", []):
-            if sid not in matin: matin.append(sid)
+    matin = emissions.matin(cfg)   # émissions du matin d'après le calendrier éditorial (les autres sont du soir)
     moment = lambda sid: "matin" if sid in matin else "soir"
     per, allitems, moments = {}, [], {"matin": [], "soir": []}
     for date, ids in idx.items():
@@ -166,8 +170,8 @@ def main():
         (out / f"{sid}.xml").write_text(feed(base, sid, em["title"], em["description"], em["category"], sid, items))
         listing.append({"id": sid, "title": em["title"], "url": f"{base}feeds/{sid}.xml", "episodes": len(items)})
     (out / "matinale.xml").write_text(feed(base, "matinale", "Matinale", "La veille du matin : travail, musique, tech, fitness et littérature, à écouter et à lire.", "Technology", "matinale", allitems))
-    desc = {"matin": "L'actu du matin : Pression Pilote (engins compacts, hydraulique, logiciel embarqué) et Ctrl+Café (la tech à deux voix).",
-            "soir": "Les magazines du soir : Patch Bay (musique), WOD Lab (fitness) et Parchemin & Plasma (littérature)."}
+    desc = {"matin": f"L'actu du matin : {liste([emissions.nom(cfg, s) for s in ems if moment(s) == 'matin'])}.",
+            "soir": f"Les magazines du soir : {liste([emissions.nom(cfg, s) for s in ems if moment(s) == 'soir'])}."}
     for i, (m, items) in enumerate(moments.items()):
         if items:
             (out / f"{m}.xml").write_text(feed(base, m, f"Matinale · {m.capitalize()}", desc[m], "Technology" if m == "matin" else "Arts", "matinale", items))

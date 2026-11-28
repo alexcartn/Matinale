@@ -1,5 +1,213 @@
 [
  [
+  "\\bEH\\b",
+  "E H"
+ ],
+ [
+  "\\bSDV\\b",
+  "S D V"
+ ],
+ [
+  "\\bOTA\\b",
+  "O T A"
+ ],
+ [
+  "\\bHIL\\b",
+  "H I L"
+ ],
+ [
+  "\\bHMI\\b",
+  "H M I"
+ ],
+ [
+  "\\bCAN\\b",
+  "can"
+ ],
+ [
+  "\\bGNSS\\b",
+  "G N S S"
+ ],
+ [
+  "\\bEPO\\b",
+  "E P O"
+ ],
+ [
+  "\\bCPC\\b",
+  "C P C"
+ ],
+ [
+  "\\bUE\\b",
+  "U E"
+ ],
+ [
+  "\\bTRL\\b",
+  "T R L"
+ ],
+ [
+  "\\bBBD\\b",
+  "B B D"
+ ],
+ [
+  "\\bFM\\b",
+  "F M"
+ ],
+ [
+  "\\bVCF\\b",
+  "V C F"
+ ],
+ [
+  "\\bkW\\b",
+  "kilowatts"
+ ],
+ [
+  "\\bkN\\b",
+  "kilonewtons"
+ ],
+ [
+  "\\bHP\\b",
+  "H P"
+ ],
+ [
+  "\\bUSB\\b",
+  "U S B"
+ ],
+ [
+  "\\bLiDAR\\b",
+  "lidar"
+ ],
+ [
+  "\\bAI\\b",
+  "I A"
+ ],
+ [
+  "\\bIA\\b",
+  "I A"
+ ],
+ [
+  "\\bISO\\b",
+  "I S O"
+ ],
+ [
+  "\\bCEN\\b",
+  "sène"
+ ],
+ [
+  "\\bUSPTO\\b",
+  "U S P T O"
+ ],
+ [
+  "\\bE02F\\b",
+  "E zéro deux F"
+ ],
+ [
+  "\\bLANDCROS\\b",
+  "Landcros"
+ ],
+ [
+  "\\bWIXIM\\b",
+  "Wixim"
+ ],
+ [
+  "\\bXCMG\\b",
+  "X C M G"
+ ],
+ [
+  "\\bSANY\\b",
+  "Sani"
+ ],
+ [
+  "\\bCNH\\b",
+  "C N H"
+ ],
+ [
+  "\\bVINCI\\b",
+  "Vinci"
+ ],
+ [
+  "\\bbauma\\b",
+  "baouma"
+ ],
+ [
+  "\\bHAWE\\b",
+  "Havé"
+ ],
+ [
+  "\\bMPE\\b",
+  "M P E"
+ ],
+ [
+  "\\bADSR\\b",
+  "A D S R"
+ ],
+ [
+  "\\bLFO\\b",
+  "L F O"
+ ],
+ [
+  "\\bLFOs\\b",
+  "L F O"
+ ],
+ [
+  "\\bVCA\\b",
+  "V C A"
+ ],
+ [
+  "\\bVCO\\b",
+  "V C O"
+ ],
+ [
+  "\\bDX7\\b",
+  "D X sept"
+ ],
+ [
+  "\\bHD\\b",
+  "H D"
+ ],
+ [
+  "\\bCCS\\b",
+  "C C S"
+ ],
+ [
+  "\\bZF\\b",
+  "Z F"
+ ],
+ [
+  "\\bPKI\\b",
+  "P K I"
+ ],
+ [
+  "\\bUSB-C\\b",
+  "U S B C"
+ ],
+ [
+  "\\bCV\\b",
+  "C V"
+ ],
+ [
+  "\\bDSF\\b",
+  "D S F"
+ ],
+ [
+  "\\bAUv3\\b",
+  "A U v trois"
+ ],
+ [
+  "\\bVLA\\b",
+  "V L A"
+ ],
+ [
+  "\\bGB\\b",
+  "G B"
+ ],
+ [
+  "\\bF15B\\b",
+  "F quinze B"
+ ],
+ [
+  "\\bCS-80\\b",
+  "C S quatre-vingts"
+ ],
+ [
   "\\bCVE\\b",
   "C V E"
  ],

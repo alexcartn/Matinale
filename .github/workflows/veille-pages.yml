@@ -20,12 +20,16 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - name: Contrôle des notes   # une note mal formée arrête tout : le site en ligne reste celui d'avant
+        run: python veille/scripts/vu.py forme veille/app/notes/2*.json
+      - name: Émissions de l'appli (noms, matin ou soir, d'après topics.json)
+        run: python veille/scripts/emissions.py --app veille/app
       - name: Voix neurales et ffmpeg
         run: |
           pip install edge-tts
           command -v ffmpeg >/dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
           ffmpeg -version | head -1
-      - name: Cache des phrases déjà synthétisées
+      - name: Cache des phrases déjà synthétisées   # build_audio.py n'y garde que les phrases des épisodes conservés
         uses: actions/cache@v4
         with:
           path: veille/.audio-cache
