@@ -40,7 +40,7 @@ jobs:
           EDGE_TTS_CONCURRENCY: "3"   # essai en parallèle, repli automatique en série si le service refuse
         timeout-minutes: 55
         run: |
-          python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 5
+          python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 10
           ls -la veille/app/audio veille/app/audio/* || true
       - name: Flux podcast (RSS)
         continue-on-error: true

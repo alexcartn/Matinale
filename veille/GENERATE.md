@@ -86,4 +86,4 @@ Réglages dans `veille/config/topics.json`, clé `emissions.<id>.son` : `rate` (
 
 ## Audio
 
-`scripts/build_audio.py` fabrique `audio/AAAA-MM-JJ/<thème>.mp3` et `.json` (durée, chapitres avec temps de début). Voix : `fr-FR-RemyMultilingualNeural` (travail), `fr-FR-VivienneMultilingualNeural` (synth), débit +4 %, normalisation du volume. Les phrases déjà synthétisées sont réutilisées (cache). Les 5 derniers jours sont conservés. Un échec de synthèse n'arrête pas le déploiement.
+`scripts/build_audio.py` fabrique `audio/AAAA-MM-JJ/<thème>.mp3` et `.json` (durée, chapitres avec temps de début). Voix : `fr-FR-RemyMultilingualNeural` (travail), `fr-FR-VivienneMultilingualNeural` (synth), débit +4 %, normalisation du volume. Les phrases déjà synthétisées sont réutilisées (cache). Les 10 derniers jours sont conservés. Un échec de synthèse n'arrête pas le déploiement.

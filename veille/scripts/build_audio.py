@@ -6,7 +6,7 @@ Sortie par épisode : audio/AAAA-MM-JJ/<thème>.mp3 et .json (durée, chapitres 
 Les phrases déjà synthétisées sont réutilisées depuis le cache (clé = voix + débit + texte).
 Un échec de synthèse n'arrête pas le déploiement : l'épisode est simplement absent et l'appli le dit.
 
-Usage : python3 build_audio.py --notes app/notes --out app/audio --cache .audio-cache --keep 5
+Usage : python3 build_audio.py --notes app/notes --out app/audio --cache .audio-cache --keep 10
 Dépendances : pip install edge-tts ; ffmpeg et ffprobe dans le PATH.
 """
 import argparse, asyncio, hashlib, json, os, re, shutil, subprocess, sys
@@ -389,7 +389,7 @@ async def build_episode(note, topic, out_dir, cache, work):
 async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--notes", required=True); ap.add_argument("--out", required=True)
-    ap.add_argument("--cache", required=True); ap.add_argument("--keep", type=int, default=5)
+    ap.add_argument("--cache", required=True); ap.add_argument("--keep", type=int, default=10)
     ap.add_argument("--only", default="", help="date AAAA-MM-JJ à fabriquer seulement")
     ap.add_argument("--config", default=str(ROOT / "config" / "topics.json"))
     a = ap.parse_args()
