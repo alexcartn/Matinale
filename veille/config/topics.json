@@ -650,7 +650,7 @@
         "ambiance": true,
         "chaine": true,
         "jingle": "sport",
-        "voix": "fr-FR-HenriNeural"
+        "voix": "fr-FR-RemyMultilingualNeural"
       },
       "fond": {
         "priorite": "mixte",
