@@ -12,15 +12,12 @@ concurrency:
   group: pages
   cancel-in-progress: false
 jobs:
-  deploy:
+  build:   # fabrique l'audio, les flux et le paquet du site
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
       - name: Voix neurales et ffmpeg
@@ -49,8 +46,23 @@ jobs:
           python veille/scripts/build_feed.py --app veille/app --base "https://${owner,,}.github.io/${repo}/" --config veille/config/topics.json
           ls -la veille/app/feeds || true
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: veille/app
+  deploy:   # publication dans un job à part : le paquet est enregistré côté GitHub avant qu'on le demande
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.retry.outputs.page_url }}
+    steps:
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Attendre avant une seconde tentative
+        if: steps.deploy.outcome == 'failure'
+        run: sleep 45
+      - id: retry   # GitHub ne trouve parfois pas le paquet tout juste déposé : on réessaie une fois
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
