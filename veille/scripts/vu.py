@@ -181,6 +181,7 @@ def check(path):
     if parent:
         warns.append(f"{parent} parenthèse(s) dans les scripts : mieux vaut une phrase ou une incise")
     e3, w3 = style(note); errs += e3; warns += w3
+    e4, w4 = conducteur(note); errs += e4; warns += w4
     for w in warns: print("avertissement :", w)
     for e in errs: print("ERREUR :", e)
     print("note valide" if not errs else f"{len(errs)} erreur(s) à corriger avant de publier")
@@ -230,6 +231,49 @@ def valide(paths):
         bad += bool(errs)
     print(f"{len(paths)} note(s) contrôlée(s), {bad} en erreur")
     sys.exit(1 if bad else 0)
+
+
+# Conducteur : chaque chapitre déclare sa forme, son ouverture et sa chute (voir GENERATE.md, « Conducteur »).
+FORMES = {"récit", "portrait", "explication", "débat", "mode d'emploi", "brèves", "analyse", "entretien"}
+OUVERTURES = {"scène", "chiffre", "question", "citation", "fait", "personnage", "annonce"}
+CHUTES = {"conseil", "question", "rappel", "ouverture", "image", "verdict", "transition"}
+ADRESSE = re.compile(r"\b(pour toi|toi qui|ce que tu|tu peux|si tu|ce que j'en retiens|ce que ça change pour toi|à toi de|pour ta|pour ton|ta prochaine|ton prochain|tes étagères|ce que .{0,25} emprunter)\b")
+ATTRIB = re.compile(r"\b(selon|d'après|rappelle|cité par|cite|raconte|explique|précise|dit-il|dit-elle|écrit-il|écrit-elle|note que|souligne|(il|elle|ils|elles) (dit|disent|écrit|écrivent|explique|expliquent|raconte|racontent|ajoute|ajoutent))\b")
+
+
+def phrases(t):
+    return [x for x in re.split(r"(?<=[.!?])\s+", re.sub(r"(?m)^\s*[A-Z]:\s*", "", t or "").strip()) if x]
+
+
+def conducteur(note):
+    """Variété de la forme d'un épisode : le moule caché (même ouverture, même chute adressée à l'auditeur,
+    source citée à chaque phrase) ne se voit pas mot à mot, il se voit chapitre après chapitre."""
+    errs, warns = [], []
+    for t in note.get("topics", []):
+        cs = t.get("chapters", [])
+        manque = [c.get("id") for c in cs if not all(c.get(k) for k in ("forme", "ouverture", "chute"))]
+        if manque:
+            errs.append(f"{t['id']} : conducteur incomplet (forme, ouverture, chute) pour {', '.join(map(str, manque))}")
+        for c in cs:
+            for k, ok in (("forme", FORMES), ("ouverture", OUVERTURES), ("chute", CHUTES)):
+                if c.get(k) and c[k] not in ok:
+                    errs.append(f"{t['id']}/{c.get('id')} : {k} « {c[k]} » inconnue (choisir parmi : {', '.join(sorted(ok))})")
+        for a, b in zip(cs, cs[1:]):
+            for k in ("ouverture", "chute"):
+                if a.get(k) and a.get(k) == b.get(k):
+                    errs.append(f"{t['id']} : {a.get('id')} et {b.get('id')} se suivent avec la même {k} (« {a[k]} ») : varier")
+        formes = {c.get("forme") for c in cs if c.get("forme")}
+        if len(cs) >= 4 and len(formes) < 3:
+            errs.append(f"{t['id']} : {len(cs)} chapitres mais seulement {len(formes)} forme(s) : au moins trois formes différentes")
+        # chutes adressées à l'auditeur, déclarées ou repérées dans les trois dernières phrases
+        adresses = [c.get("id") for c in cs if c.get("chute") == "conseil" or ADRESSE.search(" ".join(phrases(c.get("script"))[-3:]).lower())]
+        if len(adresses) > 2:
+            errs.append(f"{t['id']} : {len(adresses)} chapitres finissent en s'adressant à l'auditeur ({', '.join(map(str, adresses))}) : deux au plus par épisode")
+        for c in cs:   # « selon », « d'après », « rappelle »... : la source se nomme une fois, puis on raconte
+            txt = (c.get("script") or "").lower(); n = len(ATTRIB.findall(txt)); mots = len(txt.split())
+            if n >= 4 and n > mots / 70:
+                warns.append(f"{t['id']}/{c.get('id')} : {n} attributions (selon, d'après, rappelle...) pour {mots} mots : nommer la source une fois, puis raconter ; les réserves vont dans flag")
+    return errs, warns
 
 
 def recent(days=14):

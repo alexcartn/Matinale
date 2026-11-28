@@ -72,6 +72,36 @@ Le but : des émissions qu'on reconnaît à l'oreille, vivantes sans être bavar
 - Les fiches techniques lues : la caractéristique n'entre que si elle change ce qu'on peut faire.
 - La méta en audio : un article non lu reste dans `flag` et dans les notes ; à l'oral, une phrase dans l'outro suffit. Pas de chapitre fait de titres non lus.
 
+### Conducteur (avant d'écrire)
+
+Le défaut le plus fréquent n'est pas un mot, c'est un moule : chaque chapitre ouvre sur une petite scène, déroule le contexte, puis finit par « ce que tu peux en retenir ». Les mots changent, la forme reste, et l'oreille le repère au troisième chapitre. Avant d'écrire les scripts, on fixe donc le conducteur de l'épisode, et on l'écrit dans la note, chapitre par chapitre :
+- `forme` : récit, portrait, explication, débat, mode d'emploi, brèves, analyse, entretien.
+- `ouverture` : scène, chiffre, question, citation, fait, personnage, annonce.
+- `chute` : conseil, question, rappel, ouverture, image, verdict, transition.
+
+Règles, contrôlées par `vu.py check` (erreurs) :
+- Deux chapitres qui se suivent n'ont ni la même ouverture ni la même chute.
+- À partir de quatre chapitres, au moins trois formes différentes.
+- Deux chapitres au plus finissent en s'adressant à l'auditeur (« pour toi », « ce que tu peux », « si tu... ») : un conseil qui revient à chaque chapitre n'en est plus un.
+
+Le conducteur décrit ce que fait vraiment le texte : un chapitre déclaré « verdict » qui finit sur « pour toi qui... » est repéré quand même.
+
+### Le fil et les transitions
+
+- Quand le sujet s'y prête, l'intro annonce un fil rouge qui relie les chapitres (« ce soir, les livres qui viennent de loin »). Sinon, pas de fil forcé.
+- Chaque chapitre, sauf le premier, s'ouvre par une phrase qui fait le pont avec le précédent, puis entre dans son sujet. Une phrase, pas un paragraphe.
+
+### Citer sans hacher
+
+L'honnêteté ne doit pas tourner au tic. La source se nomme une fois, au moment où elle entre dans le récit (« Rick Jeffs raconte au magazine Attack... »), puis on raconte. On ne revient à « selon » ou « d'après » que là où ça change le sens : un chiffre d'un organisateur, une thèse discutée, un résumé seul. Les autres réserves vont dans `flag` et dans l'onglet Sources. `vu.py check` avertit au-delà d'environ une attribution pour 70 mots.
+
+### Écrire pour quelqu'un qui ne peut pas revenir en arrière
+
+L'auditeur n'a pas de page à relire. Ce que l'écrit chasse, l'oral le demande :
+- Dire où l'on va quand c'est utile (« deux règles, pas plus »).
+- Redire l'idée clé à la fin d'un chapitre dense, en une phrase et avec d'autres mots.
+- Un seul chiffre important par chapitre, et le répéter s'il compte.
+
 ### Identité des émissions
 
 Chaque émission se présente par son nom à l'ouverture ("Ici Pression Pilote", "Bienvenue dans Ctrl+Café"...) ; le champ `title` du thème dans la note reprend ce nom. Le nom n'est jamais décliné en jeu de mots.
@@ -107,7 +137,7 @@ Littérature, émission "Parchemin & Plasma" (la bibliothèque). Une voix (Vivie
 Règles : pas de spoiler sur un livre absent de `lus`, au-delà du point de départ, sauf s'il est annoncé à l'oral avant ("attention, je dévoile la fin"). Une analyse s'appuie sur la critique lue (Reactor, Locus, JSTOR Daily, Medievalists, Aeon, Elbakin...) ou sur le texte lui-même quand il est du domaine public ; dire d'où vient une lecture ("pour le critique de Locus..."). Pas de longues citations d'une œuvre sous droits. 15 à 25 minutes, trois fois par semaine.
 
 ### Contrôle
-`vu.py check` refuse les clichés et les formules répétées dans plus de la moitié des chapitres : la note ne part pas tant qu'ils restent. Il avertit sur les nombres trop précis pour l'oreille et les phrases trop longues : un avertissement n'empêche pas de publier, mais il se corrige avant.
+`vu.py check` refuse les conducteurs incomplets ou monotones (voir « Conducteur »), les clichés et les formules répétées dans plus de la moitié des chapitres : la note ne part pas tant qu'ils restent. Il avertit sur les nombres trop précis pour l'oreille et les phrases trop longues : un avertissement n'empêche pas de publier, mais il se corrige avant.
 
 ## Non-répétition (filet automatique)
 
@@ -138,7 +168,9 @@ Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres 
 { "version": 2, "date": "AAAA-MM-JJ",
   "topics": [ { "id": "travail", "show": "travail", "title": "Travail", "tagline": "phrase d'accroche",
       "intro": "texte parlé", "outro": "texte parlé",   // émission tech : + "hosts" et "voices", répliques "A: ..." / "B: ..."
+      "pilote": true,   // facultatif : épisode d'essai publié hors calendrier
       "chapters": [ { "id": "cat", "title": "court", "kicker": "Axe · statut", "summary": "affiché",
+         "forme": "récit", "ouverture": "scène", "chute": "verdict",   // conducteur, voir plus haut
          "script": "texte parlé", "flag": "ce qui est à vérifier, sinon vide",
          "sources": [ { "label": "Média", "url": "https://..." } ] } ] } ] }
 ```
