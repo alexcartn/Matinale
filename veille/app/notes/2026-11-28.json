@@ -131,98 +131,6 @@
    ]
   },
   {
-   "id": "synth",
-   "show": "synth",
-   "title": "Synthé",
-   "tagline": "Le Matrix-1000 par son vrai firmware, Beads gratuit et des puces jouables dans le navigateur",
-   "intro": "Bonjour. Voici la veille synthé et musique électronique du samedi vingt-huit novembre. Matinée plutôt logicielle. On commence par un clone open source d'un classique d'Oberheim, puis un granulateur gratuit tiré d'un module Mutable Instruments, un simulateur de circuits dans le navigateur, et quelques brèves. J'ai écarté les promos du Black Friday. Tu n'en as pas besoin pour rêver.",
-   "outro": "Voilà pour ce matin. Les sources de chaque chapitre sont dans l'onglet notes. Aujourd'hui, peu de matériel neuf lu en détail : j'ai surtout trouvé des logiciels. Rien de neuf sur les fins de série ni sur les événements. Les articles viennent de Synthtopia et de Gearnews, lus en texte complet. Bon week-end, et bonne écoute.",
-   "chapters": [
-    {
-     "id": "mtrx",
-     "title": "MTRX-1K : le Matrix-1000 par son vrai logiciel",
-     "kicker": "Logiciel · open source",
-     "summary": "GPR Music Project publie MTRX-1K, qui fait tourner le firmware d'origine du Matrix-1000 sur un processeur 6809 émulé, avec six voix de puces CEM3396 modélisées. Code sous licence GPL version trois, paquet complet à trente-neuf euros.",
-     "script": "Voilà une idée que j'adore. Au lieu d'imiter le son d'un vieux synthé, on fait tourner son cerveau.\n\nGPR Music Project a publié MTRX-1K, un instrument logiciel qui recrée l'Oberheim Matrix-1000. Il exécute le firmware d'origine, version un point deux zéro, sur une carte processeur six mille huit cent neuf émulée. Ce processeur pilote six puces de voix CEM trois trois neuf six, elles aussi modélisées. On a des oscillateurs à bande limitée, trois modes de synchronisation et un suréchantillonnage.\n\nLe projet repose sur Retromulator de discoDSP. Il est publié sous licence libre GPL version trois. Et il ajoute ce que l'original n'avait pas. Un éditeur de patchs complet, avec les dix bus de la matrice de modulation. Une polyphonie de six, douze ou vingt-quatre voix. Trois racks d'effets : chorus, flanger, phaser, ensemble, delay façon bande, réverbération à ressort et shimmer.\n\nIl lit les huit cents sons d'usine, à condition de fournir la mémoire de patchs d'origine. Le paquet avec installateur, manuel et soutien du développeur coûte trente-neuf euros. Le code, lui, est libre.\n\nCe qui est confirmé : les caractéristiques. Ce qui ne l'est pas : la fidélité face à une vraie machine, car l'article ne rapporte aucune comparaison.\n\nÀ écouter : pour qui aime la modulation du Matrix, ça vaut la curiosité. À surveiller : les premiers retours de comparaison à l'oreille.",
-     "flag": "Le texte de Synthtopia ne dit pas si le son a été comparé à l'original. La compatibilité documentée concerne les systèmes soixante-quatre bits.",
-     "sources": [
-      {
-       "label": "Synthtopia",
-       "url": "https://www.synthtopia.com/content/2026/11/27/open-source-mtrx-1k-recreates-the-classic-oberheim-matrix-1000/"
-      }
-     ]
-    },
-    {
-     "id": "beadscape",
-     "title": "Beadscape Core : Beads gratuit dans votre séquenceur",
-     "kicker": "Logiciel · granulaire",
-     "summary": "Push and Groove publie un plugin granulaire gratuit fondé sur le code libre du module Beads de Mutable Instruments. Une version Pro ajoute import de fichiers, deux LFO et cent vingt-huit presets.",
-     "script": "Le code libre de Mutable Instruments continue de fabriquer des enfants. Cette fois, c'est Beads, le granulateur Eurorack, qui devient un plugin.\n\nPush and Groove publie Beadscape Core, gratuit. En mode Live, il enregistre le son entrant dans une mémoire que l'on parcourt avec le réglage Time, puis que l'on remodèle avec Size, Shape et Pitch. En mode Wave Oscillator, il utilise des banques d'ondes internes comme source. Le réglage Density fait passer des grains réguliers à des grains aléatoires.\n\nOn peut synchroniser l'horloge des grains au tempo, ou déclencher sur les transitoires. Freeze fige la mémoire, Reverse inverse la lecture. Quatre textures : numérique, numérique vintage, bande propre et bande sale. Plus réverbération, feedback, tonalité, amortissement et largeur stéréo.\n\nIl existe aussi une version Pro. Elle ajoute l'import de fichiers audio, deux LFO, un séquenceur de modulation de seize pas, une matrice de cinq emplacements et cent vingt-huit presets.\n\nCe qui est confirmé : le plugin est gratuit, fondé sur le code libre de Beads. Ce qui ne l'est pas : sa ressemblance sonore avec le module.\n\nÀ écouter : si tu aimes les nappes granulaires, c'est gratuit, donc sans risque. À surveiller : les prochains projets tirés du code de Mutable Instruments.",
-     "flag": "Le développeur précise ne pas être affilié à Mutable Instruments.",
-     "sources": [
-      {
-       "label": "Synthtopia",
-       "url": "https://www.synthtopia.com/content/2026/11/27/push-groove-releases-beadscape-core-free-granular-plugin-based-on-mutable-instruments-beads/"
-      }
-     ]
-    },
-    {
-     "id": "synthmaker",
-     "title": "SynthMaker : des puces classiques jouables dans le navigateur",
-     "kicker": "Logiciel · circuits",
-     "summary": "SynthMaker ajoute des circuits intégrés classiques : 555, 4017, 3340, 2164, PT2399 et d'autres. Chaque composant est modélisé d'après sa fiche technique, et une console Atari Punk est jouable en ligne.",
-     "script": "Pour ceux qui rêvent de souder sans fer à souder. SynthMaker, un simulateur de circuits et logiciel musical qui tourne dans le navigateur, ajoute des circuits intégrés classiques.\n\nIl y a des portes logiques, des bascules, des compteurs, et le fameux temporisateur cinq cent cinquante-cinq. Exemples donnés : un modulateur en anneau avec un quatre mille soixante-dix, un circuit sous-octave avec un quatre mille treize, un séquenceur avec un quatre mille dix-sept, un bourdon à six voix avec un quarante mille cent six. Côté synthé, on trouve le VCA deux mille cent soixante-quatre et l'oscillateur trois mille trois cent quarante. Aussi les filtres trois mille trois cent vingt et deux mille cent quarante. Et la boucle à verrouillage de phase quatre mille quarante-six.\n\nIl y a aussi des puces d'écho et de chorus à mémoire à seau : le trois mille deux cent sept et le PT deux mille trois cent quatre-vingt-dix-neuf. On saisit le circuit par numéro de pièce, les broches suivent la fiche technique, et on entend le résultat en changeant les valeurs des composants.\n\nPour la démonstration, une page Atari Punk Console jouable sans installation, avec deux boutons, hauteur et pas. Les sons créés s'exportent vers le plugin SynthMaker Player, en VST trois et CLAP, sur macOS, Windows et Linux.\n\nCe qui est confirmé : les composants ajoutés et la démo. Ce qui ne l'est pas : la précision de chaque modèle face au vrai circuit.\n\nÀ écouter : la page Atari Punk, trois minutes pour comprendre un circuit. À surveiller : la suite de la bibliothèque de puces.",
-     "flag": "Le prix de SynthMaker n'apparaît pas dans le texte lu.",
-     "sources": [
-      {
-       "label": "Synthtopia",
-       "url": "https://www.synthtopia.com/content/2026/11/26/synthmaker-adds-classic-ics-circuit-components-atari-punk-console/"
-      }
-     ]
-    },
-    {
-     "id": "cher",
-     "title": "Gearnews : cinq synthés parmi les plus chers",
-     "kicker": "Culture · hardware haut de gamme",
-     "summary": "Gearnews dresse une liste de synthés à clavier neufs parmi les plus chers : Xerxes MK2 de Black Corporation à environ quatre mille huit cent soixante-dix-neuf dollars, 3rd Wave de Groove Synthesis à environ cinq mille deux cent vingt-deux dollars, et trois autres.",
-     "script": "Un peu de rêve, pour un samedi matin. Gearnews liste cinq des synthés à clavier les plus chers du marché, neufs, sans modulaires ni vintage.\n\nJe n'ai lu en détail que les deux premiers. Le premier, c'est le Xerxes MK2 de Black Corporation, société de Tokyo connue pour ses recréations de classiques. Le Xerxes s'inspire de l'Elka Synthex. Huit voix, deux oscillateurs, filtre multimode, deux LFO, aftertouch polyphonique, MPE, micro-accord et chorus analogique. La nouveauté du MK2 est un réglage de dérive, Drift, qui introduit des variations. Prix indiqué : environ quatre mille huit cent soixante-dix-neuf dollars, ou cinq mille deux cent quatre-vingt-dix-neuf euros.\n\nLe deuxième, c'est le 3rd Wave de Groove Synthesis, rebaptisé 24K Keyboard. Vingt-quatre voix, deux moteurs de tables d'ondes, l'un qui recrée le PPG Wave, l'autre plus moderne. Échantillonnage, formes d'onde analogiques, FM linéaire, deux filtres, l'un analogique et l'autre numérique. Prix indiqué : environ cinq mille deux cent vingt-deux dollars.\n\nL'article cite aussi le Slim Continuum de Haken Audio, le Schmidt Eightvoice et le Maximus 8V d'Analogue Solutions. Je n'ai pas lu leurs détails.\n\nC'est un article de rêve plus que d'information, mais il pose une vraie question : jusqu'où paie-t-on pour un son ? À écouter : les démos du Xerxes, par curiosité. À surveiller : les prix, qui varient selon les pays.",
-     "flag": "Texte lu en partie seulement : j'ai les deux premiers instruments en détail, pas les prix des trois derniers. Les liens du site sont affiliés.",
-     "sources": [
-      {
-       "label": "Gearnews",
-       "url": "https://www.gearnews.com/5-of-the-most-expensive-synths/"
-      }
-     ]
-    },
-    {
-     "id": "brevesw",
-     "title": "Brèves : Shy 80s, Avenger 2.5, ChanceBloom et une Nintendo 3DS",
-     "kicker": "Logiciels · en bref",
-     "summary": "Shy Audio recrée le sampler Akai S612 en deux plugins. Avenger passe en version deux point cinq avec séquenceur et filtre type 303. ChanceBloom découpe des boucles. Ocarina 3DS transforme une console en instrument à vent.",
-     "script": "Quatre brèves.\n\nShy Audio sort deux plugins inspirés de l'Akai S612, sampler douze bits de mille neuf cent quatre-vingt-cinq. Shy 80s Samplez reprend six voix, douze bits, trente-deux kilohertz, avec scanner d'échantillon, filtre, et en bonus un moteur de déformation temporelle jusqu'à seize fois. Shy 80s Mini offre la même chaîne en effet d'insertion. Formats VST trois, AU et AAX, sur macOS, Windows et Linux.\n\nVengeance Sound passe son synthé Avenger en version deux point cinq. Il gagne un séquenceur intégré, une piste par oscillateur, avec arrangement et piano roll. La version deux point cinq point un ajoute un filtre à diodes en échelle, façon acid, avec trois modes d'accent. Mise à jour gratuite pour les utilisateurs de deux point quatre, selon un commentaire de lecteur, donc à vérifier. Prix de l'Avenger deux : deux cent vingt-cinq euros.\n\nChanceBloom, de touski, est un échantillonneur à découpe générative pour macOS et Windows. Il tranche des boucles sur les transitoires ou sur une grille, et un pad d'humeur règle le caractère des motifs. Un système de graine permet de rappeler un motif.\n\nEnfin, Ocarina 3DS, de Little Machines. Appli gratuite pour Nintendo 3DS et 2DS, les boutons jouent les notes, le micro capte le souffle. Vingt-trois voix, trois loopers. Son auteur a travaillé sur le firmware des Syntakt, Digitakt et Digitone d'Elektron. Il faut une console avec micrologiciel modifié.\n\nÀ écouter : Ocarina 3DS, pour le charme. À surveiller : la méthode de licence de l'Avenger.",
-     "flag": "Prix non précisés pour Shy et ChanceBloom dans les passages lus.",
-     "sources": [
-      {
-       "label": "Synthtopia, Shy Audio",
-       "url": "https://www.synthtopia.com/content/2026/11/25/shy-audio-releases-s612-inspired-12-bit-sampler-and-effect-plugins/"
-      },
-      {
-       "label": "Synthtopia, Avenger 2.5",
-       "url": "https://www.synthtopia.com/content/2026/11/25/vengeance-sound-avenger-2-5-midi-sequencer-303-filter/"
-      },
-      {
-       "label": "Synthtopia, ChanceBloom",
-       "url": "https://www.synthtopia.com/content/2026/11/26/touski-chancebloom-generative-slice-sampler/"
-      },
-      {
-       "label": "Synthtopia, Ocarina 3DS",
-       "url": "https://www.synthtopia.com/content/2026/11/26/little-machines-ocarina-3ds-wind-synth/"
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "tech",
    "show": "tech",
    "title": "Tech",
@@ -371,6 +279,269 @@
       {
        "label": "Le Monde, cyberincident britannique",
        "url": "https://www.lemonde.fr/pixels/article/2026/11/27/royaume-uni-le-ministere-du-travail-declare-un-cyberincident-et-met-plusieurs-de-ses-services-hors-ligne_6815850_4408996.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "pilote": true,
+   "tagline": "Pilote : le cardio mange-t-il la force, HYROX en famille, Sam Kwant raccroche",
+   "intro": "Bonsoir, ici WOD Lab, le carnet d'entraînement. Je suis Henri, une voix de synthèse. Ce soir, c'est un épisode pilote : le format est neuf, et tes retours vont le régler. On commence par une vieille peur de salle de sport. Est-ce que le cardio mange la force ? On regarde ce que disent les études, et ce que ça change à l'ordre de ta séance. Ensuite, le phénomène HYROX, vu de Séoul et de Madrid. Puis la retraite de Sam Kwant, sept fois qualifié aux CrossFit Games. Et pour finir, une idée simple à tester dès lundi.",
+   "outro": "Voilà pour ce pilote. Ce qui manque ce soir : rien de lu sur Joseph Mestrallet ni sur Enduraw cette semaine, la recherche n'a rien donné. Côté force athlétique et haltérophilie, je n'avais que des résultats en quelques lignes, pas de quoi faire un chapitre. Et l'étude sur l'ordre des exercices chez les femmes, je n'en ai lu que le résumé. Dis-moi avec les pouces ce qui t'a servi et ce qui t'a ennuyé. Bonne soirée, et bonne séance.",
+   "chapters": [
+    {
+     "id": "interference",
+     "title": "Le cardio mange-t-il la force ?",
+     "kicker": "L'étude · méta-analyse, fond",
+     "summary": "L'effet d'interférence décrit par Hickson en 1980 ne tient pas sur le long terme selon trois méta-analyses récentes, sauf peut-être pour la force explosive. Une méta-analyse de 10 études montre que la force avant l'endurance donne environ 7 % de force dynamique en plus aux jambes ; rien d'autre ne change. Un essai récent chez des femmes de 40 à 64 ans va dans le même sens pour le tour de taille.",
+     "script": "Mille neuf cent quatre-vingt. Un chercheur américain, Robert Hickson, compare deux groupes d'hommes non entraînés. Les uns font de la musculation seule. Les autres y ajoutent de l'endurance. Ceux qui font les deux progressent moins en force. Hickson appelle ça l'effet d'interférence. Quarante-cinq ans plus tard, l'idée traîne encore dans toutes les salles : le cardio ruinerait tes gains.\nQu'en dit la recherche depuis ? Barbell Medicine, un groupe américain de médecins et de coachs, a fait le tour de la question l'an dernier. Ils citent trois méta-analyses récentes. Aucune ne trouve que l'entraînement combiné freine nettement la force maximale ou la prise de muscle, comparé à la musculation seule. Une nuance revient quand même, dans le travail de l'équipe de Schumann. La force explosive, elle, peut souffrir, surtout quand le cardio et la force sont dans la même séance.\nEt c'est là que ça te concerne. Dans une séance de CrossFit, tout tient souvent dans la même heure. Alors, l'ordre compte-t-il ?\nUne méta-analyse parue en deux mille dix-sept dans Sports Medicine s'est posé exactement cette question. Elle réunit dix études. Que des adultes en bonne santé, et des programmes d'au moins cinq semaines. Le résultat tient en une phrase. Faire la force avant l'endurance donne plus de force dynamique au bas du corps : environ sept pour cent de progression en plus que l'ordre inverse. Pour le reste, l'ordre ne change rien de mesurable. Ni la prise de muscle des jambes, ni la force statique, ni la VO2 max, ni le taux de masse grasse.\nMon verdict : solide, mais étroit. Solide, parce que ce sont des programmes de plusieurs semaines, pas une mesure au lendemain d'une séance. Étroit, parce que dix études, c'est peu, et que l'effet ne porte que sur une chose : la force des jambes dans le mouvement, ton squat, ton soulevé de terre. Les auteurs le disent eux-mêmes : cet ordre est surtout utile à ceux qui ne peuvent pas séparer les deux séances.\nUne étude toute fraîche ajoute une pièce, et je n'en ai lu que le résumé. C'est un essai randomisé, paru cette semaine dans une revue de soins infirmiers. Les participantes sont des femmes de quarante à soixante-quatre ans, avec au moins trente pour cent de masse grasse. Trois séances par semaine, pendant seize semaines. Un groupe fait quinze minutes de renforcement, puis trente minutes d'aérobie. Un autre fait l'inverse. Un troisième ne fait rien. Les deux groupes actifs s'améliorent par rapport au groupe témoin. Mais la force en premier fait baisser davantage le tour de taille que l'ordre inverse.\nLa limite est évidente : une trentaine de personnes par groupe, et un public très loin du tien. Le critère mesuré, c'est le tour de taille, pas la performance. Ça ne dit donc rien de ton prochain WOD. Mais la direction est la même que la méta-analyse. Quand on ne peut pas tout séparer, la barre d'abord ne coûte rien, et rapporte parfois.",
+     "flag": "Méta-analyse lue en entier sur PubMed Central. Article de Barbell Medicine lu en entier : les trois méta-analyses qu'il cite n'ont pas été relues une à une. Essai chez les femmes de 40 à 64 ans : résumé seul.",
+     "sources": [
+      {
+       "label": "Sports Medicine, méta-analyse sur l'ordre des exercices (PMC)",
+       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5752732/"
+      },
+      {
+       "label": "Barbell Medicine, l'effet d'interférence",
+       "url": "https://www.barbellmedicine.com/blog/concurrent-training-and-the-interference-effect/"
+      },
+      {
+       "label": "Journal of Nursing Research (PubMed, résumé)",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43102467/"
+      }
+     ]
+    },
+    {
+     "id": "hyrox",
+     "title": "HYROX : la ligne d'arrivée à deux",
+     "kicker": "La compète · HYROX",
+     "summary": "À HYROX Séoul, près de 7 arrivées sur 10 se font en double. En Espagne et au Portugal, le nombre d'athlètes a été multiplié par plus de cinq en deux saisons, à 100 655. Revers de la croissance : la marque interdit désormais les photographes indépendants, au profit de son prestataire officiel.",
+     "script": "Cent lancers de wall ball derrière eux. Hwang Hyun-jung et son père de soixante-huit ans courent main dans la main vers la ligne d'arrivée. Elle a quarante ans, elle est coach de CrossFit depuis treize ans, elle tient une salle réservée aux femmes à Séoul. Lui a de mauvais genoux. Elle raconte au Korea Herald l'avoir regardé faire des fentes avec un sac de sable de vingt kilos, et peiner à se relever. Et elle s'est demandé si c'était ça, ce que ressentent les parents quand leurs enfants souffrent.\nC'était à HYROX Séoul, mi-novembre. Pour mémoire, HYROX, c'est huit kilomètres de course, coupés par huit ateliers : ski, traîneau lourd à pousser, burpees sautés, rameur, fentes lestées, wall balls. La marque est née en Allemagne en deux mille dix-sept. Parmi ses fondateurs, Moritz Fürste, double champion olympique de hockey sur gazon.\nLe détail qui m'intéresse, c'est le format en double. Les deux partenaires font les huit kilomètres ensemble, mais se partagent les ateliers comme ils veulent. À Séoul, d'après les chiffres cités par le journal, près de sept arrivées sur dix se sont faites en double. Le journal y voit un nouveau temps passé en famille, et une façon de se rencontrer pour les jeunes Coréens.\nC'est aussi ce qui distingue HYROX du CrossFit, toujours selon le Korea Herald. Les mouvements demandent peu de technique. Des gens de tous âges et de tous niveaux peuvent la finir.\nLa croissance suit. En Espagne et au Portugal, l'organisateur annonce un peu plus de cent mille athlètes sur la dernière saison. Deux saisons plus tôt, ils étaient moins de dix-huit mille. HYROX Madrid, en mars prochain, prévoit trente mille participants, et quatre-vingts pour cent des places seraient déjà vendues. Ce sont des chiffres de l'organisateur, publiés par communiqué.\nEt puis il y a le revers. Pour la saison en cours, HYROX interdit la photo et la vidéo professionnelles non accréditées sur ses épreuves. Seul le prestataire officiel, Sportograf, peut vendre des photos. Les packs coûtent entre trente-cinq et quarante-cinq dollars. Les proches peuvent toujours filmer depuis les tribunes, avec leur téléphone. Des athlètes et des créateurs de contenu protestent. Une course qui se vend comme un moment partagé verrouille l'image de ce moment.\nCe que j'en retiens pour toi : la force de HYROX, c'est sa simplicité. Ce n'est pas un défaut. Une épreuve que ton père peut finir à côté de toi, le CrossFit ne l'offre pas souvent.",
+     "flag": "Chiffres de participation espagnols et madrilènes : communiqué de l'organisateur, repris par 20 minutos. Chiffre de Séoul : « selon des articles de presse », cité par le Korea Herald. Interdiction des photographes : article de Wisevoter, règlement HYROX non lu directement.",
+     "sources": [
+      {
+       "label": "The Korea Herald",
+       "url": "https://www.koreaherald.com/article/10949832"
+      },
+      {
+       "label": "20 minutos",
+       "url": "https://www.20minutos.es/deportes/fiebre-por-hyrox-nuevo-deporte-que-se-ha-multiplicado-por-cinco-espana-que-tiene-mas-100-000-seguidores_7066534_0.html"
+      },
+      {
+       "label": "Wisevoter",
+       "url": "https://wisevoter.com/world/2026/11/27/hyrox-bans-independent-event-photographers"
+      }
+     ]
+    },
+    {
+     "id": "kwant",
+     "title": "Sam Kwant raccroche, sans bruit",
+     "kicker": "La compète · CrossFit, portrait",
+     "summary": "Sept fois qualifié aux CrossFit Games, deuxième en 2020 derrière Mat Fraser, Sam Kwant arrête la compétition individuelle à 30 ans. Une blessure au tendon d'Achille a pesé, mais surtout ses deux enfants. Il devient secouriste.",
+     "script": "Il avait vingt ans à ses premiers Games, en deux mille seize. Le plus jeune homme en individuel cette année-là. Dix ans et sept qualifications plus tard, Sam Kwant arrête. Il l'a annoncé ce mois-ci sur Instagram, et il en parle au Morning Chalk Up.\nLe point haut de sa carrière, c'est deux mille vingt : deuxième, derrière Mat Fraser. Il dit qu'on ne peut pas vraiment battre un moment pareil. Il a ensuite fini quatrième en deux mille vingt-deux. Le reste du palmarès, c'est de la régularité : des podiums à Wodapalooza et en demi-finale, plusieurs Rogue Invitational.\nPourquoi maintenant ? Il y a une blessure au tendon d'Achille, au Rogue Invitational de deux mille vingt-cinq. Il dit que ça a joué un peu, mais que ce n'est pas toute l'histoire. Le vrai sujet, ce sont ses deux enfants, trois et six ans. Il explique s'être beaucoup impliqué, mais que pendant au moins quatre mois par an, sa femme portait l'essentiel de la charge. Il était temps de raccrocher, dit-il.\nCe qui me frappe, c'est la sortie. Pas de tournée d'adieu, pas de reconversion sur une autre épreuve. Il ne prévoit ni HYROX ni autre chose, même s'il ne jure de rien. Il continue le CrossFit et la musculation. Et il part vers un métier de secouriste, dans les services médicaux d'urgence. Un métier qui l'enthousiasme bien plus, dit-il, que l'idée de concourir à nouveau.\nLe Morning Chalk Up le décrit comme un assassin discret. Un des athlètes les moins tape-à-l'œil du circuit, connu pour glisser jusqu'à la ligne d'arrivée sans qu'on le remarque. Lui résume sa carrière en une phrase : il est fier de l'avoir faite de la bonne façon.\nPour toi qui t'entraînes à côté d'un travail et d'une famille, la leçon est simple. Même au plus haut niveau, la limite n'est pas toujours le corps. C'est l'agenda, et les gens qui le portent avec toi.",
+     "flag": "Source unique : entretien du Morning Chalk Up, lu en entier.",
+     "sources": [
+      {
+       "label": "Morning Chalk Up",
+       "url": "https://morningchalkup.com/2026/11/23/until-the-wheels-fall-off-sam-kwant-reflects-on-crossfit-career-why-its-time-to-move-on/"
+      }
+     ]
+    },
+    {
+     "id": "tester",
+     "title": "À tester : la barre d'abord, le cardio par paliers",
+     "kicker": "À tester · programmation",
+     "summary": "Si l'objectif du cycle est la force des jambes : la barre avant le metcon. Pour ajouter du cardio à un programme de force, Barbell Medicine propose de monter par paliers de deux semaines : 60, puis 90, puis 150 minutes par semaine en zone 1 et 2.",
+     "script": "Une idée à tester, tirée de ce qu'on vient de voir. Deux règles, pas plus.\nPremière règle. Si ton objectif du moment, c'est de monter ton squat ou ton soulevé de terre, place la barre avant le metcon dans la même séance. C'est l'ordre qui a donné le plus de force aux jambes dans la méta-analyse de tout à l'heure. Attention au public : des adultes en bonne santé, sur au moins cinq semaines. Pas des athlètes de compétition. Si ton objectif est la condition physique, l'ordre compte peu, d'après les mêmes données. Fais comme tu préfères.\nDeuxième règle, pour le volume. Barbell Medicine part d'un constat simple : l'interférence vient peut-être moins d'une bataille entre deux voies cellulaires que de la charge totale. Si tu ajoutes d'un coup deux heures et demie de cardio à cinq séances de force, tu dépasses ta capacité de récupération. C'est la fatigue qui coûte, pas le cardio en soi.\nLeur proposition, pour quelqu'un qui fait surtout de la force et veut ajouter du cardio : y aller par paliers de deux semaines. Une heure par semaine, en deux séances, en zone un ou deux. Puis une heure et demie, en trois séances. Puis deux heures et demie. C'est une recommandation de coachs, pas le résultat d'une étude. Mais elle est prudente, et facile à suivre.\nEt pour ceux qui préparent une compétition de force, ils conseillent l'inverse : réduire le cardio pendant les quatre à six dernières semaines.\nUn dernier chiffre, pour te rassurer. Aux CrossFit Games de deux mille vingt-cinq, il y avait un squat arrière à une répétition maximale, au milieu de neuf autres épreuves. Le meilleur homme a soulevé deux cent cinquante-six kilos. Le cardio n'a pas tout mangé.",
+     "flag": "La progression par paliers est une recommandation de Barbell Medicine, pas un protocole testé. Le chiffre des Games 2025 vient du même article.",
+     "sources": [
+      {
+       "label": "Barbell Medicine",
+       "url": "https://www.barbellmedicine.com/blog/concurrent-training-and-the-interference-effect/"
+      },
+      {
+       "label": "Sports Medicine, méta-analyse (PMC)",
+       "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5752732/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "pilote": true,
+   "tagline": "Pilote : un mixer né dans le Bronx, une pédale NAM à souder, les bandes d'Eno et l'exercice qui va avec",
+   "intro": "Bonsoir, ici Patch Bay, l'atelier. Je suis Vivienne, une voix de synthèse. Ce soir, c'est un épisode pilote, alors dis-moi ce qui marche. Au programme, quatre choses. Des ingénieurs qui ont appris à écouter des DJ dans un appartement du Bronx. Une pédale d'amplis que tu soudes toi-même, et dont tous les plans sont libres. Comment Brian Eno a laissé des bandes jouer à sa place. Et un exercice dans Ableton pour faire pareil, dès ce soir si tu veux.",
+   "outro": "Voilà pour ce pilote. Je n'ai pas gardé les nouveautés de la semaine, surtout des promotions et des plugins sans histoire. Rien de lu non plus sur le modulaire ou sur norns qui méritait un chapitre. Les sources sont dans l'onglet notes, avec le lien vers les loops de Reverb Machine, à écouter une par une. Dis-moi avec les pouces quelle rubrique tu veux revoir. Bonne soirée, et bon patch.",
+   "chapters": [
+    {
+     "id": "rane",
+     "title": "Rane : le mixer dessiné dans le Bronx",
+     "kicker": "Le geste · entretien",
+     "summary": "Rick Jeffs, ingénieur chez Rane, raconte la rencontre avec le collectif Steelworkerz à New York, d'où sont nés le TTM 54 puis le premier crossfader magnétique sans contact. Le choix de l'aimant : robuste, insensible à la saleté, plus simple que l'optique.",
+     "script": "Une ruelle sombre de Manhattan. Un taxi dépose deux ingénieurs devant une grande porte en acier. Ils frappent. Un videur immense ouvre, les regarde de haut en bas, et lâche : « Vous n'avez rien à faire ici. »\nL'un des deux s'appelle Rick Jeffs. Il est aujourd'hui ingénieur principal chez Rane, la marque de tables de mixage, qui fête ses quarante-cinq ans. Il raconte cette nuit-là au magazine Attack.\nRane, à l'époque, c'est surtout de l'audio professionnel. Leur premier mixer pour DJ, en mille neuf cent quatre-vingt-six, était une commande de Richard Long, le concepteur du son du Studio cinquante-quatre. Du tout analogique : des amplis opérationnels, des résistances, des condensateurs. Pas une ligne de code.\nPuis un collectif de New York les contacte. Les Steelworkerz, des platinistes. Leur idée : construire la table de scratch ultime. Rane prend l'avion. Une fois les présentations faites, le videur change de tête, et on les fait entrer. C'est une soirée Tableturns, une compétition ouverte entre DJ.\nJeffs dit qu'il n'avait jamais rien vu de pareil. Les DJ jouaient des platines comme d'un instrument. Précision technique, invention, spectacle. Le lendemain soir, l'équipe se retrouve dans un appartement du South Bronx. On dessine, on discute de ce que devrait être la table de bataille idéale.\nDe là sort le TTM cinquante-quatre. Puis le TTM cinquante-six, avec une première dans l'industrie : un crossfader magnétique, sans contact. Le problème de départ était la fiabilité. En compétition, les faders classiques s'usaient et s'encrassaient.\nJeffs explique son choix comme un ingénieur. Il a comparé quatre technologies : résistive, inductive, optique, magnétique. Il a pris l'aimant pour trois raisons. C'est robuste. C'est presque insensible à la poussière et aux saletés. Et c'est plus simple qu'un système optique. Ce qui partait d'un problème de fiabilité est devenu la signature de la gamme.\nCe que tu peux en emprunter, toi qui conçois des machines et qui joues de la musique : le meilleur cahier des charges ne s'est pas écrit au bureau. Il s'est écrit dans une ruelle, devant une porte fermée, en allant voir l'instrument joué pour de vrai. Et la question de Jeffs n'était pas « qu'est-ce qui est le plus moderne ? », mais « qu'est-ce qui survit à une bataille ? ».",
+     "flag": "Entretien publié par Attack, édité pour la longueur selon le magazine : ce sont les souvenirs de Rick Jeffs, sans autre source.",
+     "sources": [
+      {
+       "label": "Attack Magazine",
+       "url": "https://www.attackmagazine.com/features/interview/you-dont-belong-here-how-rane-got-into-turntablism/"
+      }
+     ]
+    },
+    {
+     "id": "nam-diy",
+     "title": "Une pédale NAM à souder soi-même",
+     "kicker": "Le son · guitare, open source",
+     "summary": "TONE3000 et Daisy publient un kit de pédale qui lit les captures NAM A2 et les réponses impulsionnelles : environ 150 soudures traversantes, quatre presets, tout le matériel et le logiciel sous licence MIT. Environ 78 dollars de pièces. Une capture prend environ 40 % du processeur, deux en série environ 83 %.",
+     "script": "Cent cinquante soudures, quatorze fils, et au bout, un ampli de ton choix dans une boîte en aluminium. C'est le kit que TONE3000 vient de publier avec Daisy, un fabricant de cartes audio pour bricoleurs.\nLe principe : une pédale qui joue les captures NAM A2. NAM, c'est le Neural Amp Modeler, le format libre qui copie le son d'un ampli ou d'une pédale par apprentissage. Guitar World rappelle qu'il y en a des centaines de milliers en ligne, gratuites. La pédale peut aussi charger une réponse impulsionnelle de baffle.\nCe qui rend le projet intéressant, c'est que tout est ouvert. Le logiciel interne, l'application compagnon, le schéma, le circuit imprimé, le gabarit de perçage, la liste des pièces. Tout est publié sous licence MIT. Le cofondateur de TONE3000, Woodbury Shortridge, le dit simplement : un amateur peut le modifier, une entreprise peut s'en servir comme base de produit.\nCôté jeu, c'est sobre. Six potentiomètres : entrée, sortie, noise gate, et un égaliseur trois bandes. Pas d'écran. Quatre presets, choisis avec un sélecteur rotatif. Chaque preset peut lancer une capture seule, une capture suivie d'un baffle, ou deux captures en série. Mixdown donne l'exemple d'une Tube Screamer qui attaque un JCM800. Les sons se chargent en USB-C, depuis une application dans le navigateur.\nUn détail d'ingénieur que j'aime bien : la marge de calcul. Le cerveau de la pédale est une carte Daisy Seed3. Une capture en occupe environ quarante pour cent. Deux en série, environ quatre-vingt-trois. Autrement dit, la chaîne de deux est presque au plafond. C'est le genre de chiffre qui dit honnêtement où s'arrête l'objet.\nPour le budget, Guitar World compte environ soixante-dix-huit dollars de pièces, carte comprise. Le boîtier est volontairement grand, en clin d'œil aux vieilles boîtes MXR, pour laisser de la place aux modifications.\nDeux mises en garde. TONE3000 conseille d'avoir déjà monté deux ou trois pédales avant celle-ci. Et ce n'est pas un produit : personne ne vend, n'assemble ni ne garantit la pédale finie. L'aide passe par Discord, le forum Daisy et GitHub.\nSi tu cherches un projet d'hiver qui mêle soudure, logiciel et son de guitare, celui-là coche les trois cases.",
+     "flag": "Deux articles lus (Guitar World, Mixdown), tous deux fondés sur l'annonce de TONE3000. Prix en dollars américains, hors frais de port. La comparaison d'écoute à l'aveugle évoquée par Guitar World n'a pas été lue.",
+     "sources": [
+      {
+       "label": "Mixdown",
+       "url": "https://mixdownmag.com.au/news/tone3000-and-daisy-audio-launch-an-open-source-diy-nam-pedal-kit/"
+      },
+      {
+       "label": "Guitar World",
+       "url": "https://www.guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit"
+      }
+     ]
+    },
+    {
+     "id": "eno",
+     "title": "Music for Airports : laisser les bandes jouer",
+     "kicker": "Génératif · fond",
+     "summary": "Pour Music for Airports, Eno a fait tourner des boucles de bande de longueurs différentes, dont une enroulée autour de chaises dans le studio de Conny Plank. Durées « incommensurables » : les boucles ne se recalent presque jamais, et la musique se renouvelle seule.",
+     "script": "Le studio du producteur Conny Plank, figure du krautrock. Une boucle de bande magnétique fait le tour de plusieurs chaises en aluminium tubulaire. Sur la bande, une seule note chantée.\nC'est ainsi que Brian Eno a fabriqué une partie de Music for Airports, sorti en mille neuf cent soixante-dix-neuf. Le site Reverb Machine a décortiqué l'album, et cite Eno lui-même, lors d'une conférence en mille neuf cent quatre-vingt-seize. Une note revient toutes les vingt-trois secondes et demie. La suivante, toutes les vingt-cinq secondes et quelques. La troisième, à peu près toutes les trente secondes. Eno dit que ces durées sont incommensurables : elles n'ont presque aucune chance de se recaler.\nC'est toute l'idée. Il n'écrit pas une mélodie. Il installe un système, puis il le laisse jouer. Dans un autre entretien cité par l'article, il décrit une pièce faite de vingt-deux boucles. Quatorze de piano, huit de voix. Certaines ne portent qu'une note, d'autres deux. Il les a lancées, et laissées s'agencer comme elles voulaient. Ce qui le surprend, c'est le résultat. Ça ne sonne pas mécanique, dit-il. On dirait quelqu'un assis au piano, qui joue avec beaucoup d'émotion. Il appelle ça « ne presque pas intervenir ».\nReverb Machine reconstitue le morceau deux sur un. Sept boucles, chacune une note chantée. Deux d'entre elles ont des durées très proches, autour de vingt secondes. Au début elles sonnent séparément, puis se rapprochent, jusqu'à tomber ensemble, presque comme un accord. La boucle la plus longue porte la note la plus dissonante, un ré bémol contre le do. Choix délibéré ou hasard ? L'auteur ne tranche pas.\nAutre détail : Eno ne lit pas la musique. La partition de l'album est graphique : des rectangles, plus ou moins espacés, un par boucle.\nEt ça ne date pas de l'album. Dès mille neuf cent soixante-quinze, pour Discreet Music, il faisait tourner deux boucles d'environ une minute, de longueurs légèrement différentes. Chaque passage produisait une nouvelle combinaison.\nCe qui me plaît, pour toi qui travailles le modulaire : c'est exactement la logique de deux LFO non synchronisés. La musique ne vient pas des notes. Elle vient des rapports entre les durées.",
+     "flag": "Article de fond de Reverb Machine, lu en entier ; les durées des boucles de 2/1 sont des estimations de l'auteur, qui précise qu'elles varient au fil du morceau. Citations d'Eno reprises de l'article, pas des sources originales.",
+     "sources": [
+      {
+       "label": "Reverb Machine",
+       "url": "https://reverbmachine.com/blog/deconstructing-brian-eno-music-for-airports/"
+      }
+     ]
+    },
+    {
+     "id": "essayer",
+     "title": "À essayer : des boucles sans grille dans Ableton",
+     "kicker": "À essayer · Ableton Live",
+     "summary": "Couper la grille (Cmd+4 ou Ctrl+4), créer plusieurs clips d'une note ou d'une courte phrase, de durées différentes en secondes et non en mesures, les lancer ensemble et enregistrer longtemps.",
+     "script": "Le système d'Eno se refait dans Ableton en quatre gestes. C'est Reverb Machine qui le propose, et c'est simple à retenir.\nUn. Coupe la grille. Commande quatre sur Mac, contrôle quatre sur Windows. Tes boucles ne sont plus calées sur les mesures.\nDeux. Crée plusieurs clips très courts. Une seule note tenue, ou une phrase de trois ou quatre notes. Pas plus. Une voix, un piano, une nappe, ce que tu veux.\nTrois. Donne à chaque clip une longueur différente, pensée en secondes, pas en temps. Le plus simple : des durées qui ne tombent pas juste entre elles. Par exemple, autour de vingt secondes pour l'un, vingt-trois pour un autre, un peu moins de trente pour le troisième. Comme les boucles d'Eno.\nQuatre. Lance tout en même temps, et enregistre le résultat. Longtemps. Le morceau un sur deux de l'album dure plus de onze minutes, justement pour laisser les combinaisons apparaître.\nDeux pistes pour aller plus loin. D'abord la bande. Reverb Machine rappelle qu'une bande lue à demi-vitesse descend d'une octave, et que c'est ce qui donne au premier morceau de l'album son piano flou et grave. Ensuite, la cassette, si tu veux le vrai grain : l'auteur cite des ressources comme Hainbach pour apprendre les boucles sur cassette.\nEt une écoute pour finir : The Disintegration Loops, de William Basinski. Même principe que chez Eno, mais ses bandes s'abîmaient à chaque passage. La musique se défait pendant qu'on l'écoute.",
+     "flag": "Méthode décrite par Reverb Machine, pas testée ici. Les durées données en exemple sont arrondies d'après celles de l'album.",
+     "sources": [
+      {
+       "label": "Reverb Machine",
+       "url": "https://reverbmachine.com/blog/deconstructing-brian-eno-music-for-airports/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "pilote": true,
+   "tagline": "Pilote : Gene Wolfe et L'Ombre du bourreau, la Terre mourante, des livres maudits et un roi qui vivait comme dans un roman",
+   "intro": "Bonsoir, ici Parchemin & Plasma, la bibliothèque. Je suis Vivienne, une voix de synthèse. Ce soir, c'est un épisode pilote, et tes retours décideront de la suite. Le fil du soir, ce sont les livres qui viennent de très loin. D'abord une œuvre qui est sur tes étagères : L'Ombre du bourreau, de Gene Wolfe. Pas de révélation au-delà du point de départ, promis. Ensuite, l'idée qui la porte : la Terre mourante. Puis des moines du Moyen Âge qui maudissaient les voleurs de livres. Et la vie d'un roi de Chypre qui avait trop lu de romans de chevalerie.",
+   "outro": "Voilà pour ce pilote. Toutes les lectures de ce soir viennent de textes lus en entier : l'encyclopédie de la science-fiction, les essais de Reactor, et deux articles de Medievalists. Je n'ai pas trouvé de critique francophone de fond sur Wolfe à lire cette fois. Dis-moi avec les pouces si tu veux plus d'œuvres, plus de racines, ou plus de vies. Bonne soirée, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "wolfe",
+     "title": "L'Ombre du bourreau : un livre qui en sait plus qu'il n'en dit",
+     "kicker": "L'œuvre · Gene Wolfe, fond",
+     "summary": "Premier tome du Livre du Nouveau Soleil (1980), prix World Fantasy. Wolfe, ingénieur en mécanique devenu écrivain, y raconte un apprenti bourreau sur Urth, une Terre si lointaine qu'elle semble médiévale. Les critiques conseillent de lire vite, sans dictionnaire, et de surveiller les silences du narrateur. Sans révélation au-delà du point de départ.",
+     "script": "Avant d'être un écrivain, Gene Wolfe était ingénieur. Diplômé en génie mécanique à Houston, il a travaillé dans l'industrie, puis été rédacteur d'une revue professionnelle, Plant Engineering, jusqu'en mille neuf cent quatre-vingt-quatre. C'est l'encyclopédie de la science-fiction qui le rappelle. Il a aussi fait la guerre de Corée, qui hante ses livres. Pour cette même encyclopédie, il est peut-être l'auteur le plus important de toute la science-fiction.\nL'Ombre du bourreau, c'est le premier des quatre tomes du Livre du Nouveau Soleil, paru en mille neuf cent quatre-vingt. L'encyclopédie le décrit comme un seul long roman, coupé en quatre pour des raisons commerciales. Ce premier tome a reçu le prix World Fantasy.\nLe point de départ. Severian est apprenti dans un ordre au nom pompeux : les Chercheurs de vérité et de pénitence. Autrement dit, les bourreaux. Wolfe lui-même demandait qu'on ne les appelle pas la guilde des bourreaux, parce que ce n'est pas leur vrai nom. Le monde s'appelle Urth. Un critique de Rio, sur Reactor, note que c'est simplement une façon phonétique d'écrire Earth, la Terre. Une Terre si lointaine dans le futur qu'elle a l'air médiévale : des nobles, une plèbe, des guildes.\nDès les premières pages, on comprend que Severian écrit bien plus tard, vieux, et devenu le maître de ce monde. Il n'y a donc pas de suspense sur où il arrive. Tout l'intérêt est dans le chemin.\nUn détail montre la méthode. Dans une galerie de tableaux, Severian décrit une peinture : une silhouette en armure, dans un désert, avec un casque à visière dorée et un étendard raide. Lui ne sait pas ce que c'est. Le lecteur, si. C'est un astronaute sur la Lune. Wolfe ne le dit jamais. Il laisse le lecteur faire le travail.\nC'est ce que résume l'encyclopédie : une histoire de Wolfe en sait toujours plus qu'elle n'en dit, et se saisit rarement en entier à la première lecture. Ursula Le Guin a eu une formule, souvent citée : Wolfe est notre Melville.\nAlors, comment le lire sans se décourager ? Un autre critique de Reactor, Matt Keeley, donne des conseils simples. Pose le dictionnaire. Les mots rares, comme peltaste ou exultant, sont choisis pour suggérer, pas pour définir. Wolfe le dit dans l'annexe, où il se présente comme le simple traducteur d'un manuscrit venu du futur. Surveille les blancs : Severian se justifie et se trompe, mais il ment rarement. Ce qu'il tait compte plus que ce qu'il dit. Lis assez vite, sans trop d'écart entre les tomes, parce qu'un petit détail annonce souvent une grande révélation plus loin. Et surtout, amuse-toi. Il y a des monstres, des épées qui portent un nom, des duels.\nUn indice, sans rien gâcher : regarde bien les tours de la Citadelle où Severian grandit. Elles ne sont peut-être pas ce qu'elles paraissent.",
+     "flag": "Sources : notice de l'encyclopédie SFE sur Wolfe, et trois essais de Reactor, lus en entier. Le livre est dans la bibliothèque mais pas marqué comme lu : rien n'est révélé au-delà de ce que les premières pages établissent.",
+     "sources": [
+      {
+       "label": "SF Encyclopedia : Gene Wolfe",
+       "url": "https://sf-encyclopedia.com/entry/wolfe_gene"
+      },
+      {
+       "label": "Reactor : relecture, partie 1",
+       "url": "https://reactormag.com/gene-wolfes-the-shadow-of-the-torturer-part-1/"
+      },
+      {
+       "label": "Reactor : comment aborder le Nouveau Soleil",
+       "url": "https://reactormag.com/the-best-way-to-approach-the-book-of-the-new-sun/"
+      },
+      {
+       "label": "Reactor : la voix de Severian",
+       "url": "https://reactormag.com/what-makes-an-unreliable-narrator-severians-voice-in-gene-wolfes-the-book-of-the-new-sun/"
+      }
+     ]
+    },
+    {
+     "id": "terre-mourante",
+     "title": "L'idée : la Terre mourante",
+     "kicker": "L'idée · science-fiction, fond",
+     "summary": "Un soleil qui s'éteint, une humanité qui vit dans les ruines de son passé. De Wells (1895) à Hodgson (1912), Jack Vance nomme le genre en 1950 avec The Dying Earth ; Wolfe en est l'héritier majeur. Chez Wolfe, archéologie et géologie sont devenues la même science.",
+     "script": "Imagine le soleil rouge et faible. La Terre est si vieille que chaque mètre de sol contient les restes d'une civilisation. C'est une des idées les plus mélancoliques de la science-fiction : la Terre mourante.\nL'encyclopédie de la science-fiction lui consacre une notice. Elle dit que ce thème a fini par développer sa propre mythologie, une mythologie mélancolique. Le soleil y est toujours mourant, quand il n'est pas déjà éteint.\nLes racines sont anciennes. Il y a d'abord La Machine à explorer le temps, de Wells, en mille huit cent quatre-vingt-quinze, et son passage dans un futur très lointain. Puis The Night Land, de William Hope Hodgson, en mille neuf cent douze. Là, le soleil s'est vraiment éteint. Ce qui reste de l'humanité vit dans une forteresse immense, la Dernière Redoute. Dans les années trente, John Campbell écrit deux nouvelles sur le même motif, Twilight et Night, sous un pseudonyme.\nMais c'est Jack Vance qui donne son nom au genre, en mille neuf cent cinquante, avec The Dying Earth, un recueil de nouvelles liées. Et l'héritier le plus important, selon l'encyclopédie, c'est Gene Wolfe. Celui dont on vient de parler. Sa notice dit d'ailleurs que Vance a clairement façonné certaines images du Nouveau Soleil.\nQu'est-ce que Wolfe ajoute ? Une idée que je trouve vertigineuse. Sur Urth, l'humanité a vécu si longtemps, et accumulé tant de restes, que l'archéologie et la géologie sont devenues la même science. Fouiller la planète, c'est lire des messages enfouis, mélangés au fil d'innombrables années.\nUn mot sur Vance, puisqu'il est à l'origine de tout. Sur Reactor, un critique le présente comme le bâtisseur de mondes le plus efficace de la science-fiction. Là où d'autres écrivent trois tomes, Vance construit une société entière en cent cinquante pages. Dans Les Langages de Pao, les habitants parlent une langue sans verbes, qui décrit des situations plutôt que des actes. Tout le roman joue avec une idée de philosophe : on ne pense pas plus loin que sa langue. Le même critique ne cache pas la faiblesse de Vance : presque aucun personnage féminin intéressant.\nPourquoi l'idée de la Terre mourante tient-elle encore ? C'est un avis, mais je crois qu'elle renverse notre regard. Elle ne demande pas ce que nous allons inventer. Elle demande ce que nous allons laisser, et qui saura encore le lire.",
+     "flag": "Notices SFE « Dying Earth » et « Wolfe, Gene », article de Reactor sur Jack Vance, lus en entier. Titres français donnés quand ils sont usuels ; The Night Land et The Dying Earth cités sous leur titre original.",
+     "sources": [
+      {
+       "label": "SF Encyclopedia : Dying Earth",
+       "url": "https://sf-encyclopedia.com/entry/dying_earth"
+      },
+      {
+       "label": "SF Encyclopedia : Gene Wolfe",
+       "url": "https://sf-encyclopedia.com/entry/wolfe_gene"
+      },
+      {
+       "label": "Reactor : Jack Vance",
+       "url": "https://reactormag.com/a-lean-mean-writing-machine-jack-vance-was-science-fictions-tightest-worldbuilder/"
+      }
+     ]
+    },
+    {
+     "id": "maledictions",
+     "title": "Que le voleur de ce livre soit frit dans une poêle",
+     "kicker": "Les racines · Moyen Âge",
+     "summary": "Un livre valait une ferme ou quatre-vingts bœufs. Pour le protéger, les copistes ajoutaient des malédictions : poêle, roue, corbeaux, porcs, excommunication. Florilège tiré de Medievalists, d'après le travail de Marc Drogin.",
+     "script": "En mille cinquante-sept, une religieuse allemande, Diemude de Wessobrunn, échange une Bible qu'elle a copiée contre une ferme. En mille trois cent trente et un, le roi Édouard trois d'Angleterre paie un manuscrit enluminé l'équivalent de quatre-vingts bœufs. Au Moyen Âge, un livre, c'est une fortune. Parchemin, encre, pigments, reliure, et parfois des années de travail.\nAlors on le protège. Certaines bibliothèques enchaînent leurs manuscrits aux étagères. D'autres imposent des règles de prêt très strictes. Et les copistes ont une arme de plus : la malédiction. Quelques lignes au début ou à la fin du livre, qui promettent au voleur la colère de Dieu. Le site Medievalists en a réuni quinze, d'après le livre de Marc Drogin, Anathema, paru en mille neuf cent quatre-vingt-trois. Des centaines ont survécu.\nCertaines sont d'une violence presque comique. Vers mille cent soixante-douze, à l'abbaye d'Arnstein, en Allemagne, un moine, sans doute frère Lunardus, n'en choisit pas une, il les empile. Que le voleur meure. Qu'il soit frit dans une poêle. Que le haut mal et la fièvre le prennent. Qu'il soit roué, puis pendu. Amen.\nUn autre copiste commence par défendre son propre travail. Ne critique pas l'humble scribe, écrit-il. Puis il passe au voleur, et termine sur un refrain : qu'on lui arrache les yeux. En mille cinq cent deux, un livre d'heures parisien promet au voleur d'être déchiré par des porcs, puis traîné dans le Rhin.\nLe plus ancien de la liste vient de l'abbaye de Saint-Gall, en Suisse, vers huit cent quatre-vingts. Là, c'est le livre lui-même qui parle. Il assure qu'il n'a jamais quitté sa maison, et que la colère de Dieu tombera sur qui l'emportera hors de Saint-Gall.\nEt mon histoire préférée est celle d'un évêque. Au quatorzième siècle, Jean, évêque d'Exeter, hérite d'un manuscrit qui porte une malédiction de l'abbaye de Robertsbridge. Inquiet, il ajoute sa propre ligne sous la menace. En substance : moi, Jean, je ne sais pas où se trouve cette maison, je n'ai pas volé ce livre, je l'ai acquis légalement.\nCes malédictions ne sont pas que des jeux. Dans une société très croyante, rappelle l'article, l'excommunication ou la damnation font vraiment peur. Elles disent surtout une chose : un livre était un objet vivant, avec une maison, un nom, et une âme à défendre.\nC'est d'ailleurs le geste de Wolfe dans son annexe : se présenter comme le gardien d'un manuscrit venu d'ailleurs. Les copistes d'Arnstein l'auraient compris.",
+     "flag": "Article de Medievalists lu en entier ; les traductions anglaises des malédictions viennent de l'article, reformulées ici en français.",
+     "sources": [
+      {
+       "label": "Medievalists",
+       "url": "https://www.medievalists.net/2026/11/15-medieval-book-curses/"
+      }
+     ]
+    },
+    {
+     "id": "pierre-chypre",
+     "title": "Pierre Ier de Chypre, le roi qui vivait comme dans un roman",
+     "kicker": "Une vie · Chypre, quatorzième siècle",
+     "summary": "Pierre Ier de Lusignan (1328-1369), nourri de romans de chevalerie, parcourt l'Europe en chevalier errant, aime Joanna l'Aleman, abandonne ses campagnes pour elle, et finit assassiné. Nicholas Costa relit l'histoire à travers la chronique de Machéras, une ballade chypriote et les noms des villages.",
+     "script": "Un jeune prince grandit dans la bibliothèque de son père. Des romans français, des récits de chevaliers errants, de quêtes et de dames inaccessibles. Il rêve d'aventures en Occident. Le chroniqueur de sa vie écrit que c'est une chose très douce pour ceux qui n'y ont pas goûté.\nCe prince, c'est Pierre de Lusignan, roi de Chypre de mille trois cent cinquante-huit à mille trois cent soixante-neuf. Son histoire est racontée sur Medievalists par Nicholas Costa. Il s'appuie sur une chronique écrite en grec chypriote un demi-siècle après les faits, par Léontios Machéras. Un détail compte : Machéras travaillait pour la famille directement responsable du meurtre du roi. Il ne pouvait pas tout écrire.\nPierre vit comme dans ses livres. Pendant trois ans, il parcourt l'Europe pour lever une croisade. Avec ses propres musiciens, il festoie, chasse, joute dans toutes les capitales. Le poète Guillaume de Machaut le chante. Et il a une dame : Joanna l'Aleman, jeune héritière, mariée à un homme bien plus âgé.\nSelon Costa, leur liaison commence vers mille trois cent soixante-deux, lors d'une chasse dans l'ouest de l'île. Le mari de Joanna meurt en mille trois cent soixante-six. Au printemps suivant, elle est enceinte. Pierre abandonne ses campagnes pour s'installer avec elle sur ses terres. Un de ses principaux mercenaires le défie en duel pour manque de commandement. Le pape lui écrit de revenir à sa femme. Pierre, en vrai chevalier de roman, accepte le duel et part pour Rome.\nC'est là que l'histoire bascule. En son absence, la reine Éléonore fait saisir Joanna, la fait torturer pour provoquer une fausse couche, puis l'enferme dans un cachot. Pierre rentre, la retrouve brisée dans un couvent. Il devient renfermé, méfiant. En janvier mille trois cent soixante-neuf, il est assassiné par des hommes que la reine soutenait en secret. Elle joue ensuite la veuve éplorée, avec succès, auprès de toute l'Europe.\nLa suite est presque un roman d'enquête. Au début des années deux mille, Costa achète une cour en ruine dans le village de Lemona, à l'ouest de Chypre. Une vieille voisine lui chante, de mémoire, la ballade d'Arodafnousa : un roi aime une belle paysanne, qu'une reine jalouse fait tuer. Costa se convainc que Lemona n'a rien à voir avec les citrons. Pour lui, c'est une déformation de l'Aleman. Le nom de Joanna, gardé par un village pendant plus de six siècles.\nC'est sa thèse, et il faut la prendre comme telle : celle d'un auteur qui a vécu sur place et fouillé les pierres. Mais elle dit quelque chose de beau. Un roi qui a voulu vivre comme dans un livre a fini par entrer dans une chanson.",
+     "flag": "Article de Nicholas Costa sur Medievalists, lu en entier. L'origine du nom Lemona, l'identification de Joanna à la « Marguerite » de Machaut et le rôle exact de la reine sont des interprétations de l'auteur, pas un consensus d'historiens.",
+     "sources": [
+      {
+       "label": "Medievalists",
+       "url": "https://www.medievalists.net/2026/11/love-and-murder-in-medieval-cyprus-pierre-i-and-joanna-laleman/"
+      }
+     ]
+    },
+    {
+     "id": "ensuite",
+     "title": "Et ensuite ? Vance, puis Hodgson",
+     "kicker": "Et ensuite ? · deux lectures",
+     "summary": "The Dragon Masters de Jack Vance, court roman primé au Hugo, pour l'efficacité d'un monde construit en 137 pages ; The Night Land de Hodgson (1912), pour voir la Terre mourante à son origine.",
+     "script": "Deux livres pour après, qui ne sont pas dans ta bibliothèque.\nLe premier, si tu aimes les mondes denses mais sans le poids des cycles en dix tomes : The Dragon Masters, de Jack Vance. Un court roman qui a reçu le prix Hugo. Le critique de Reactor l'admire pour une raison précise. Des seigneurs féodaux élèvent des dragons de plusieurs races pour leurs guerres. Chaque famille a son histoire, ses ancêtres, ses rivalités. Il y a des envahisseurs venus d'ailleurs, et une étrange confrérie d'hommes nus qui apparaissent et disparaissent. Tout ça tient en cent trente-sept pages. Toi qui as le Disque-monde et Elric sur tes étagères, c'est une autre façon de faire beaucoup avec peu.\nLe second, si l'idée de ce soir t'a parlé : The Night Land, de William Hope Hodgson. Mille neuf cent douze. Le soleil s'est éteint, et les derniers humains tiennent dans la Dernière Redoute. C'est l'un des ancêtres que l'encyclopédie de la science-fiction cite pour la Terre mourante. Je ne l'ai pas lu pour cet épisode, alors je ne t'en dirai pas plus. On pourra le lire ensemble dans un prochain épisode, texte en main, si l'idée te tente.",
+     "flag": "The Dragon Masters : présenté d'après l'article de Reactor. The Night Land : seulement d'après la notice SFE, le texte n'a pas été lu ; sa disponibilité dans le domaine public n'a pas été vérifiée.",
+     "sources": [
+      {
+       "label": "Reactor : Jack Vance",
+       "url": "https://reactormag.com/a-lean-mean-writing-machine-jack-vance-was-science-fictions-tightest-worldbuilder/"
+      },
+      {
+       "label": "SF Encyclopedia : Dying Earth",
+       "url": "https://sf-encyclopedia.com/entry/dying_earth"
       }
      ]
     }

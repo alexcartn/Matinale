@@ -91,7 +91,26 @@
   "404media.co/podcast-the-ai-tool-hacking-the-planet": "2026-11-28",
   "lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html": "2026-11-28",
   "lemonde.fr/international/article/2026/11/27/en-pologne-l-armee-choisit-l-ia-de-palantir-pour-l-aide-a-la-decision_6815890_3210.html": "2026-11-28",
-  "lemonde.fr/pixels/article/2026/11/27/royaume-uni-le-ministere-du-travail-declare-un-cyberincident-et-met-plusieurs-de-ses-services-hors-ligne_6815850_4408996.html": "2026-11-28"
+  "lemonde.fr/pixels/article/2026/11/27/royaume-uni-le-ministere-du-travail-declare-un-cyberincident-et-met-plusieurs-de-ses-services-hors-ligne_6815850_4408996.html": "2026-11-28",
+  "ncbi.nlm.nih.gov/pmc/articles/PMC5752732": "2026-11-28",
+  "barbellmedicine.com/blog/concurrent-training-and-the-interference-effect": "2026-11-28",
+  "pubmed.ncbi.nlm.nih.gov/43102467": "2026-11-28",
+  "koreaherald.com/article/10949832": "2026-11-28",
+  "20minutos.es/deportes/fiebre-por-hyrox-nuevo-deporte-que-se-ha-multiplicado-por-cinco-espana-que-tiene-mas-100-000-seguidores_7066534_0.html": "2026-11-28",
+  "wisevoter.com/world/2026/11/27/hyrox-bans-independent-event-photographers": "2026-11-28",
+  "morningchalkup.com/2026/11/23/until-the-wheels-fall-off-sam-kwant-reflects-on-crossfit-career-why-its-time-to-move-on": "2026-11-28",
+  "attackmagazine.com/features/interview/you-dont-belong-here-how-rane-got-into-turntablism": "2026-11-28",
+  "mixdownmag.com.au/news/tone3000-and-daisy-audio-launch-an-open-source-diy-nam-pedal-kit": "2026-11-28",
+  "guitarworld.com/gear/guitar-pedals/tone3000-daisy-audio-diy-pedal-kit": "2026-11-28",
+  "reverbmachine.com/blog/deconstructing-brian-eno-music-for-airports": "2026-11-28",
+  "sf-encyclopedia.com/entry/wolfe_gene": "2026-11-28",
+  "reactormag.com/gene-wolfes-the-shadow-of-the-torturer-part-1": "2026-11-28",
+  "reactormag.com/the-best-way-to-approach-the-book-of-the-new-sun": "2026-11-28",
+  "reactormag.com/what-makes-an-unreliable-narrator-severians-voice-in-gene-wolfes-the-book-of-the-new-sun": "2026-11-28",
+  "sf-encyclopedia.com/entry/dying_earth": "2026-11-28",
+  "reactormag.com/a-lean-mean-writing-machine-jack-vance-was-science-fictions-tightest-worldbuilder": "2026-11-28",
+  "medievalists.net/2026/11/15-medieval-book-curses": "2026-11-28",
+  "medievalists.net/2026/11/love-and-murder-in-medieval-cyprus-pierre-i-and-joanna-laleman": "2026-11-28"
  },
  "titres": [
   {
@@ -256,6 +275,31 @@
   },
   {
    "d": "2026-11-28",
+   "s": "synth",
+   "t": "MTRX-1K : le Matrix-1000 par son vrai logiciel"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Beadscape Core : Beads gratuit dans votre séquenceur"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "SynthMaker : des puces classiques jouables dans le navigateur"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Gearnews : cinq synthés parmi les plus chers"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Brèves : Shy 80s, Avenger 2.5, ChanceBloom et une Nintendo 3DS"
+  },
+  {
+   "d": "2026-11-28",
    "s": "travail",
    "t": "bauma CHINA : le bilan, et ce qu'on en retient"
   },
@@ -288,31 +332,6 @@
    "d": "2026-11-28",
    "s": "travail",
    "t": "Deux titres : Trimble et John Deere"
-  },
-  {
-   "d": "2026-11-28",
-   "s": "synth",
-   "t": "MTRX-1K : le Matrix-1000 par son vrai logiciel"
-  },
-  {
-   "d": "2026-11-28",
-   "s": "synth",
-   "t": "Beadscape Core : Beads gratuit dans votre séquenceur"
-  },
-  {
-   "d": "2026-11-28",
-   "s": "synth",
-   "t": "SynthMaker : des puces classiques jouables dans le navigateur"
-  },
-  {
-   "d": "2026-11-28",
-   "s": "synth",
-   "t": "Gearnews : cinq synthés parmi les plus chers"
-  },
-  {
-   "d": "2026-11-28",
-   "s": "synth",
-   "t": "Brèves : Shy 80s, Avenger 2.5, ChanceBloom et une Nintendo 3DS"
   },
   {
    "d": "2026-11-28",
@@ -353,6 +372,71 @@
    "d": "2026-11-28",
    "s": "tech",
    "t": "Titres seuls : ARTEX, OpenAI contre Apple, Palantir en Pologne, cyberincident britannique"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "fitness",
+   "t": "Le cardio mange-t-il la force ?"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "fitness",
+   "t": "HYROX : la ligne d'arrivée à deux"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "fitness",
+   "t": "Sam Kwant raccroche, sans bruit"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "fitness",
+   "t": "À tester : la barre d'abord, le cardio par paliers"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Rane : le mixer dessiné dans le Bronx"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Une pédale NAM à souder soi-même"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Music for Airports : laisser les bandes jouer"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "À essayer : des boucles sans grille dans Ableton"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "litterature",
+   "t": "L'Ombre du bourreau : un livre qui en sait plus qu'il n'en dit"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "litterature",
+   "t": "L'idée : la Terre mourante"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "litterature",
+   "t": "Que le voleur de ce livre soit frit dans une poêle"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "litterature",
+   "t": "Pierre Ier de Chypre, le roi qui vivait comme dans un roman"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "litterature",
+   "t": "Et ensuite ? Vance, puis Hodgson"
   }
  ]
 }

@@ -113,10 +113,11 @@ def calendrier_ok(note):
     except Exception as e:
         return [f"calendrier illisible : {e}"], []
     prevues = {e["show"]: e for e in p["emissions"]}
-    if not prevues:
+    hors = [t for t in note.get("topics", []) if not t.get("pilote")]   # un pilote (« pilote »: true) se publie hors calendrier
+    if not prevues and hors:
         return [f"{p['jour']} {p['date']} : rien n'est prévu ce jour-là (week-end), pas de note"], []
     vues = []
-    for t in note.get("topics", []):
+    for t in hors:
         sid = t.get("show") or t.get("id"); vues.append(sid)
         if sid not in prevues:
             errs.append(f"{t.get('id')} : émission non prévue le {p['jour']} (prévues : {', '.join(prevues)})"); continue
@@ -124,17 +125,19 @@ def calendrier_ok(note):
         mn, cible = mots / MOTS_PAR_MINUTE, prevues[sid]["minutes"]
         if isinstance(cible, list) and not cible[0] <= mn <= cible[1]:
             warns.append(f"{t.get('id')} : environ {mn:.0f} min ({mots} mots) pour {cible[0]} à {cible[1]} prévues : " + ("raccourcir" if mn > cible[1] else "étoffer ou assumer un épisode court"))
+    moments = {s: v["moment"] for s, v in __import__("emissions").table(__import__("emissions").config()).items()}
     for t in note.get("topics", []):   # ton du moment : les magazines s'écoutent le soir, l'actu le matin
         sid = t.get("show") or t.get("id")
-        if sid not in prevues: continue
+        if sid not in prevues and not (t.get("pilote") and sid in moments): continue
+        moment = prevues[sid]["moment"] if sid in prevues else moments[sid]
         low = " ".join([t.get("intro", ""), t.get("outro", "")] + [c.get("script") or "" for c in t.get("chapters", [])]).lower()
-        if prevues[sid]["moment"] == "soir":
+        if moment == "soir":
             faux = [m for m in ("bonjour", "ce matin", "bonne journée", "bonne matinée") if re.search(rf"\b{m}\b", low)]
         else:
             faux = [m for m in ("bonsoir", "bonne soirée") if re.search(rf"\b{m}\b", low)]
         if faux:
-            errs.append(f"{t.get('id')} : émission du {prevues[sid]['moment']}, mais le texte dit « {', '.join(faux)} »")
-    manquent = [s for s in prevues if s not in vues]
+            errs.append(f"{t.get('id')} : émission du {moment}, mais le texte dit « {', '.join(faux)} »")
+    manquent = [s for s in prevues if s not in vues] if hors else []
     if manquent:
         warns.append(f"émission(s) prévue(s) absente(s) : {', '.join(manquent)} (le dire dans l'outro si c'est voulu)")
     ordre = [prevues[s]["moment"] for s in vues if s in prevues]
@@ -209,7 +212,7 @@ def style(note):
             if n >= 4 and k > max(2, n // 2):
                 errs.append(f"{t['id']} : « {f} » revient {k} fois sur {n} chapitres : varier, ne le dire que quand ça compte")
         longs = [m for m in re.findall(rf"\b{NOMBRES}(?:[ -]+{NOMBRES}){{5,}}\b", low)
-                 if not re.match(r"\s*(mille neuf cent|deux mille)\b", m) or len(re.split(r"[ -]+", m.strip())) > 8]   # une année se dit en entier
+                 if not re.match(r"\s*((mille|onze|douze|treize|quatorze|quinze|seize|dix-sept|dix-huit|dix-neuf)( [a-z]+)? cents?|deux mille)\b", m) or len(re.split(r"[ -]+", m.strip())) > 8]   # une année se dit en entier
         if longs:
             out.append(f"{t['id']} : {len(longs)} nombre(s) trop précis pour l'oreille (ex. « {max(longs, key=len).strip()[:60]} ») : arrondir")
     return errs, out
