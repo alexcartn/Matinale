@@ -626,13 +626,13 @@
       "description": "Parchemin & Plasma : fantasy, littérature médiévale, science-fiction, philosophie et grandes vies. Des œuvres lues de près, leurs racines et leurs idées.",
       "category": "Arts",
       "son": {
-        "rate": "+0%",
+        "rate": "+2%",
         "pitch": "+0Hz",
         "chunk": 1000,
         "ambiance": true,
         "chaine": true,
         "jingle": "livre",
-        "voix": "fr-FR-DeniseNeural"
+        "voix": "fr-FR-VivienneMultilingualNeural"
       }
     }
   },
