@@ -117,10 +117,40 @@ def check(path):
         warns.append(f"{len(longues)} phrase(s) de plus de 35 mots, à couper pour la voix (la plus longue : {max(longues)[0]} mots dans {max(longues)[1]} : « {max(longues)[2]}… »)")
     if parent:
         warns.append(f"{parent} parenthèse(s) dans les scripts : mieux vaut une phrase ou une incise")
+    warns += style(note)
     for w in warns: print("avertissement :", w)
     for e in errs: print("ERREUR :", e)
     print("note valide" if not errs else f"{len(errs)} erreur(s) à corriger avant de publier")
     sys.exit(1 if errs else 0)
+
+
+# Tics d'écriture qui sonnent "texte d'IA" : à remplacer par un fait, un détail ou rien (voir GENERATE.md, ligne éditoriale).
+CLICHES = ["fascinant", "passionnant", "captivant", "plongeons", "plongée dans", "dans un monde où", "véritable", "révolution",
+           "game changer", "change la donne", "changer la donne", "incontournable", "n'est pas sans rappeler", "il est important de noter",
+           "il convient de", "en somme", "en définitive", "sans plus attendre", "accrochez-vous", "attachez vos ceintures", "pépite",
+           "petit bijou", "le saviez-vous", "c'est parti", "décortiquer ensemble", "rien que ça", "excellente nouvelle", "bonne nouvelle",
+           "ne manquez pas", "en un mot", "spoiler", "roulement de tambour", "vous l'aurez compris", "tu l'auras compris"]
+NOMBRES = r"(?:zéro|un|une|deux|trois|quatre|cinq|six|sept|huit|neuf|dix|onze|douze|treize|quatorze|quinze|seize|vingt|trente|quarante|cinquante|soixante|cent|cents|mille|et|virgule|-)"
+
+
+def style(note):
+    """Avertissements d'écriture : clichés, formules répétées à chaque chapitre, chiffres trop précis pour l'oreille."""
+    out = []
+    for t in note.get("topics", []):
+        texts = [t.get("intro", ""), t.get("outro", "")] + [c.get("script") or "" for c in t.get("chapters", [])]
+        low = " ".join(texts).lower()
+        found = sorted({c for c in CLICHES if c in low})
+        if found:
+            out.append(f"{t['id']} : clichés à remplacer par un fait ou à supprimer : {', '.join(found)}")
+        n = len(t.get("chapters", []))
+        for f in ("ce qui est confirmé", "ce qui ne l'est pas", "à écouter :", "à surveiller :", "mon avis"):
+            k = low.count(f)
+            if n >= 4 and k > max(2, n // 2):
+                out.append(f"{t['id']} : « {f} » revient {k} fois sur {n} chapitres : varier, ne le dire que quand ça compte")
+        longs = re.findall(rf"\b{NOMBRES}(?:[ -]+{NOMBRES}){{5,}}\b", low)
+        if longs:
+            out.append(f"{t['id']} : {len(longs)} nombre(s) trop précis pour l'oreille (ex. « {max(longs, key=len).strip()[:60]} ») : arrondir")
+    return out
 
 
 def recent(days=14):

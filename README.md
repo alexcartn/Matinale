@@ -1,6 +1,6 @@
 # Matinale
 
-Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, synthé modulaire et musique électronique), rédige trois émissions (travail, synthé et musique, tech à deux voix) avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
+Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, création musicale, tech, fitness), rédige quatre émissions (Travail, Musique, Tech à deux voix, Fitness) avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
 
 Application : https://alexcartn.github.io/Matinale/
 
@@ -21,7 +21,7 @@ Application : https://alexcartn.github.io/Matinale/
 
 ```
 tâche planifiée (chaque matin)
-  1. veille/scripts/harvest.py   collecte flux RSS, Bing News, Google News, arXiv, texte complet
+  1. veille/scripts/harvest.py   collecte flux RSS, Bing News, Google News, arXiv, PubMed, texte complet
   2. brevets (EPO)               recherche et lecture des abrégés et revendications
   3. rédaction                   veille/app/notes/AAAA-MM-JJ.json
   4. commit sur main             uniquement dans veille/app/notes/
@@ -60,7 +60,7 @@ python3 -m http.server 8777 --directory veille/app   # ouvrir http://localhost:8
 Pour fabriquer l'audio en local : `pip install edge-tts`, installer ffmpeg, puis
 
 ```bash
-python3 veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 3
+python3 veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 10
 ```
 
 La synthèse se fait phrase par phrase (le service refuse souvent les requêtes en parallèle) : prévoir quelques minutes par émission.

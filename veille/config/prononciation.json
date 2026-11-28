@@ -178,5 +178,65 @@
  [
   "\\bWABetaInfo\\b",
   "W A Bêta Info"
+ ],
+ [
+  "\\bCrossFit\\b",
+  "Crossfite"
+ ],
+ [
+  "\\bHYROX\\b",
+  "Haïrox"
+ ],
+ [
+  "\\bHyrox\\b",
+  "Haïrox"
+ ],
+ [
+  "\\bWOD\\b",
+  "wod"
+ ],
+ [
+  "\\bdeadlift\\b",
+  "dédlifte"
+ ],
+ [
+  "\\bsnatch\\b",
+  "snatche"
+ ],
+ [
+  "\\bVO2max\\b",
+  "V O deux max"
+ ],
+ [
+  "\\bVO2 max\\b",
+  "V O deux max"
+ ],
+ [
+  "\\bUTMB\\b",
+  "U T M B"
+ ],
+ [
+  "\\bRPE\\b",
+  "R P E"
+ ],
+ [
+  "\\b1RM\\b",
+  "une répétition maximale"
+ ],
+ [
+  "\\bRM\\b",
+  "R M"
+ ],
+ [
+  "\\bTONE3000\\b",
+  "Tone trois mille"
+ ],
+ [
+  "\\bNAM\\b",
+  "N A M"
+ ],
+ [
+  "\\bnorns\\b",
+  "nornz"
  ]
 ]

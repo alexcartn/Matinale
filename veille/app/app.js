@@ -7,7 +7,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, v); } catch {} }
 };
 const RATES = [0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
-const SHOWS = { travail: "Travail", synth: "Synthé", tech: "Tech" };
+const SHOWS = { travail: "Travail", synth: "Musique", tech: "Tech", fitness: "Fitness" };
 const MONTHS = ["JAN", "FÉV", "MAR", "AVR", "MAI", "JUN", "JUL", "AOÛ", "SEP", "OCT", "NOV", "DÉC"];
 
 const I = {
@@ -43,7 +43,7 @@ function seeded(str) { let h = 2166136261; for (const c of str) { h ^= c.charCod
 function cover(date, show) {
   const d = new Date(date + "T12:00:00"), r = seeded(date + show);
   let bg = `var(--${show}-bg)`, fg = `var(--${show}-ink)`;
-  if (!["travail", "synth", "tech"].includes(show)) { const h = Math.floor(r() * 360); bg = `oklch(0.52 0.1 ${h})`; fg = `oklch(0.97 0.01 ${h})`; }   // émission ajoutée plus tard : couleur dérivée
+  if (!["travail", "synth", "tech", "fitness"].includes(show)) { const h = Math.floor(r() * 360); bg = `oklch(0.52 0.1 ${h})`; fg = `oklch(0.97 0.01 ${h})`; }   // émission ajoutée plus tard : couleur dérivée
   let ticks = ""; for (let i = 0; i < 31; i++) { const h = 6 + Math.floor(r() * 16); ticks += `<rect x="${14 + i * 5.6}" y="${186 - h}" width="2.2" height="${h}" rx="1" style="fill:${fg};opacity:${i % 5 === 0 ? 1 : .55}"/>`; }
   const nx = 14 + Math.floor(r() * 30) * 5.6 + 1.1;
   return `<svg viewBox="0 0 200 200" width="100%" height="100%" role="img" aria-label="${esc(SHOWS[show] || show)} du ${date}"><rect width="200" height="200" style="fill:${bg}"/>

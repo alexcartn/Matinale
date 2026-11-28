@@ -263,34 +263,28 @@
     },
     {
       "id": "synth",
-      "title": "Synthé modulaire et musique électronique",
+      "title": "Synthés, modulaire et instruments",
       "icon": "audio-waveform",
       "perso": true,
-      "ton": "Passion, pas de 'Et nous ?' : conclure chaque info par 'À écouter' ou 'À surveiller'.",
+      "ton": "Atelier : on parle de ce qu'on peut faire avec, pas de ce qu'il faut acheter. Le son, le geste, l'idée musicale avant la fiche technique.",
       "rss": [
         "https://www.synthtopia.com/feed/",
         "https://www.gearnews.com/feed/",
-        "https://synthanatomy.com/feed",
         "https://cdm.link/feed/",
-        "https://rekkerd.org/feed/",
-        "https://www.attackmagazine.com/feed/"
+        "https://www.attackmagazine.com/feed/",
+        "https://llllllll.co/latest.rss"
       ],
       "queries": [
         "Eurorack new module",
         "semi-modular synthesizer",
-        "Superbooth",
+        "VCV Rack",
+        "monome norns",
         "Make Noise",
         "Intellijel",
-        "Mutable Instruments",
-        "Erica Synths",
-        "Behringer",
-        "Moog",
         "Elektron",
-        "Arturia",
-        "Korg",
-        "Roland"
+        "Moog"
       ],
-      "filtre": "Exclure promos et soldes (black friday, sale, deal, % off, bundle, free), packs de samples et plugins génériques sauf instruments notables. Garder : nouveaux modules et synthés, fins de série, mises à jour majeures, culture et histoire de la synthèse, événements.",
+      "filtre": "Exclure promos, soldes, bons plans, packs de samples, comparatifs d'achat et listes de produits. Un instrument n'entre que pour ce qu'il permet de jouer ou de créer de neuf. Garder : instruments qui ouvrent une façon de jouer, mises à jour qui changent l'usage, techniques, histoire de la synthèse, événements.",
       "agenda": [
         "Superbooth",
         "NAMM",
@@ -299,7 +293,60 @@
         "Moogfest"
       ],
       "show": "synth",
-      "web": false
+      "web": true
+    },
+    {
+      "id": "creation",
+      "show": "synth",
+      "title": "Création musicale : Ableton, génératif, guitare",
+      "icon": "music",
+      "perso": true,
+      "ton": "La musique avant le matériel : un artiste et sa méthode, une technique à essayer, une idée de patch ou de set, le pourquoi d'un son.",
+      "rss": [
+        "https://www.ableton.com/en/blog/feeds/latest/",
+        "https://www.musicradar.com/feeds/all",
+        "https://guitar.com/feed/",
+        "https://www.guitarworld.com/feeds/all",
+        "https://www.premierguitar.com/feeds/feed.rss",
+        "https://www.thewire.co.uk/rss",
+        "https://tsugi.fr/feed/",
+        "https://www.xlr8r.com/feed/"
+      ],
+      "queries": [
+        "Ableton Live",
+        "Max for Live",
+        "generative music",
+        "Brian Eno generative",
+        "Neural Amp Modeler",
+        "TONE3000",
+        "amp capture NAM",
+        "ambient guitar",
+        "musician creative process interview",
+        "electronic music production technique"
+      ],
+      "mots": [
+        "ableton",
+        "max for live",
+        "push",
+        "generative",
+        "génératif",
+        "eno",
+        "ambient",
+        "guitar",
+        "guitare",
+        "nam",
+        "tone3000",
+        "capture",
+        "pedal",
+        "interview",
+        "process",
+        "technique",
+        "album",
+        "composition",
+        "sound design"
+      ],
+      "filtre": "Exclure bons plans, tests d'achat, top 10 de produits, actualité people. Garder : entretiens où un musicien explique comment il fabrique, techniques de production et de jeu, musique générative, captures d'amplis et sons de guitare, nouveautés Ableton et Max for Live, sorties d'albums électroniques qui ont quelque chose à apprendre.",
+      "web": true
     },
     {
       "id": "tech",
@@ -355,6 +402,94 @@
       ],
       "filtre": "Exclure les bons plans, tests de produits grand public, jeux vidéo et promotions. Garder : IA, cybersécurité et incidents, politique et régulation du numérique, puces et infrastructure, logiciel libre, vie privée, histoires de hackers et d'ingénieurs, science et ingénierie qui font réfléchir.",
       "format": "dialogue"
+    },
+    {
+      "id": "fit-science",
+      "show": "fitness",
+      "title": "Science de l'entraînement",
+      "icon": "flask-conical",
+      "perso": true,
+      "ton": "Une étude décortiquée : question, qui a été testé, combien, combien de temps, quel effet, quelles limites, et ce que ça change (ou pas) à l'entraînement.",
+      "pubmed": [
+        "(\"high-intensity functional training\" OR crossfit OR \"functional fitness\" OR hyrox)",
+        "(\"resistance training\" OR \"strength training\" OR powerlifting OR weightlifting) AND (randomized OR meta-analysis OR \"systematic review\")",
+        "(\"concurrent training\" OR \"interference effect\" OR \"hybrid training\")",
+        "(\"endurance performance\" OR \"trail running\" OR ultramarathon OR \"running economy\" OR \"lactate threshold\") AND (athletes OR trained)",
+        "(recovery OR sleep OR creatine OR caffeine OR protein) AND (athletes OR \"trained individuals\") AND (randomized OR meta-analysis)"
+      ],
+      "rss": [
+        "https://www.strongerbyscience.com/feed/",
+        "https://www.barbellmedicine.com/feed/",
+        "https://blogs.bmj.com/bjsm/feed/",
+        "https://www.sciencedaily.com/rss/health_medicine/fitness.xml",
+        "https://www.sciencedaily.com/rss/health_medicine/sports_medicine.xml"
+      ],
+      "web": false,
+      "regle": "Une étude n'est citée que si son résumé a été lu. Dire le type (essai randomisé, méta-analyse, observationnelle), la taille de l'échantillon, la durée, le public (débutants, entraînés, élites) et la limite principale. Jamais de conseil médical."
+    },
+    {
+      "id": "fit-crossfit",
+      "show": "fitness",
+      "title": "CrossFit, HYROX et fitness fonctionnel",
+      "icon": "dumbbell",
+      "perso": true,
+      "rss": [
+        "https://www.morningchalkup.com/feed/",
+        "https://www.boxrox.com/feed/"
+      ],
+      "queries": [
+        "CrossFit Games",
+        "CrossFit Open",
+        "HYROX",
+        "functional fitness competition",
+        "CrossFit programming"
+      ],
+      "filtre": "Exclure bons plans, tests de chaussures et de montres, défis viraux, régimes miracle. Garder : compétitions et résultats, règlement et calendrier, méthodes d'entraînement des athlètes, analyses des épreuves.",
+      "web": true
+    },
+    {
+      "id": "fit-endurance",
+      "show": "fitness",
+      "title": "Endurance et performance (trail, données)",
+      "icon": "activity",
+      "perso": true,
+      "rss": [
+        "https://www.irunfar.com/feed",
+        "https://www.u-trail.com/feed/",
+        "https://www.trailrunnermag.com/feed/",
+        "https://www.dcrainmaker.com/feed"
+      ],
+      "queries": [
+        "Joseph Mestrallet",
+        "Enduraw",
+        "UTMB performance data",
+        "ultra trail physiology",
+        "pacing strategy race data"
+      ],
+      "actors": [
+        "Joseph Mestrallet",
+        "Enduraw",
+        "Alex Hutchinson",
+        "Stephen Seiler",
+        "Iñigo San Millán"
+      ],
+      "filtre": "Exclure tests de matériel grand public et bons plans. Garder : analyse de performance, plans de course, physiologie, données d'entraînement, courses majeures et ce qu'elles apprennent.",
+      "web": true
+    },
+    {
+      "id": "fit-force",
+      "show": "fitness",
+      "title": "Force athlétique et haltérophilie",
+      "icon": "weight",
+      "perso": true,
+      "queries": [
+        "powerlifting world record",
+        "IPF world championships",
+        "weightlifting world championships",
+        "strength training programming"
+      ],
+      "filtre": "Garder : records, championnats, méthodes de programmation, études de force.",
+      "web": true
     }
   ],
   "sources": {
@@ -388,8 +523,8 @@
       }
     },
     "synth": {
-      "title": "Matinale · Synthé",
-      "description": "Synthé modulaire et musique électronique : nouveautés, fins de série, outils et culture, chaque matin.",
+      "title": "Matinale · Musique",
+      "description": "Faire de la musique : Ableton, musique générative, synthés et modulaire, guitare et captures d'amplis, les méthodes des musiciens. Pas un catalogue.",
       "category": "Music",
       "son": {
         "rate": "+4%",
@@ -411,6 +546,20 @@
         "ambiance": true,
         "chaine": true,
         "jingle": "tech"
+      }
+    },
+    "fitness": {
+      "title": "Matinale · Fitness",
+      "description": "CrossFit, fitness fonctionnel, force et endurance : les études décortiquées, les compétitions, la performance et ce qu'on peut en tirer à l'entraînement.",
+      "category": "Health & Fitness",
+      "son": {
+        "rate": "+6%",
+        "pitch": "+0Hz",
+        "chunk": 1000,
+        "ambiance": true,
+        "chaine": true,
+        "jingle": "sport",
+        "voix": "fr-FR-HenriNeural"
       }
     }
   }

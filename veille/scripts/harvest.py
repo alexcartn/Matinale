@@ -12,7 +12,7 @@ import xml.etree.ElementTree as ET
 from pathlib import Path
 
 UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
-PROMO = re.compile(r"black friday|cyber monday|\bsale\b|\bdeals?\b|save \d|% off|\bfree:|bundle|gift|coupon", re.I)
+PROMO = re.compile(r"black friday|cyber monday|\bsale\b|\bdeals?\b|save \d|% off|\bfree:|bundle|gift|coupon|\bbest .{0,40}\b(of|for|in) 20\d\d|drops? to \$|\$\d+ (off|at)|lowest price|buyer's guide|guide d'achat|bons? plans?", re.I)
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import vu  # mémoire du déjà traité
@@ -86,6 +86,8 @@ def sources_for(topic, days):
         qq = up.quote_plus(q)
         jobs.append((f"https://www.bing.com/news/search?q={qq}&format=rss&setlang=en&qft=interval%3d%22{7 if days >= 7 else 4}%22", "Bing News"))
         jobs.append((f"https://news.google.com/rss/search?q={qq}+when:{days}d&hl=en-US&gl=US&ceid=US:en", "Google News"))
+    for q in topic.get("pubmed", []):
+        jobs.append((f"pubmed:{q}", "PubMed"))
     if topic.get("arxiv"):
         for q in topic["arxiv"]:
             jobs.append((f"http://export.arxiv.org/api/query?search_query=all:{up.quote_plus(q)}&sortBy=submittedDate&max_results=8", "arXiv"))
@@ -96,13 +98,50 @@ def urlsource(u):
     return up.urlparse(u).netloc.replace("www.", "")
 
 
+PUBMED_LOCK = __import__("threading").Lock()
+
+
+def pubmed(query, days):
+    """Études récentes de PubMed (API E-utilities) : titre, revue, date, résumé. Le résumé n'est pas l'article :
+    la note doit le dire ("je n'ai lu que le résumé")."""
+    base = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    def get(u):
+        with PUBMED_LOCK:            # 3 requêtes par seconde au plus sans clé
+            time.sleep(0.4)
+            return curl(u, 30)
+    since = (dt.date.today() - dt.timedelta(days=days)).strftime("%Y/%m/%d")
+    term = f'({query}) AND ("{since}"[edat] : "3000"[edat])'   # fenêtre par date d'entrée dans PubMed (reldays est ignoré avec sort)
+    ids = json.loads(get(f"{base}esearch.fcgi?db=pubmed&retmode=json&retmax=15&sort=relevance&term={up.quote_plus(term)}") or "{}")
+    ids = ids.get("esearchresult", {}).get("idlist", [])
+    if not ids:
+        return []
+    root = ET.fromstring(get(f"{base}efetch.fcgi?db=pubmed&retmode=xml&id={','.join(ids)}").encode("utf-8"))
+    out = []
+    for art in root.iter("PubmedArticle"):
+        pmid = art.findtext(".//PMID")
+        title = strip("".join(art.find(".//ArticleTitle").itertext())) if art.find(".//ArticleTitle") is not None else ""
+        abstract = " ".join(strip("".join(a.itertext())) for a in art.iter("AbstractText"))
+        journal = art.findtext(".//Journal/Title") or "PubMed"
+        types = [strip(x.text) for x in art.iter("PublicationType")]
+        y, m, d = (art.findtext(f".//PubMedPubDate[@PubStatus='entrez']/{k}") for k in ("Year", "Month", "Day"))
+        pub = dt.datetime(int(y), int(m), int(d), tzinfo=dt.timezone.utc) if y and m and d else None
+        out.append({"title": title, "url": f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/", "source": journal, "published": pub,
+                    "excerpt": abstract[:500], "abstract": abstract[:6000], "types": types})
+    return out
+
+
 def fetch_job(job):
     """(articles, erreur) : un flux en panne est signalé, jamais ignoré en silence."""
     url, source = job
     try:
+        if url.startswith("pubmed:"):
+            return pubmed(url[7:], DAYS[0]), None
         return parse_feed(curl(url), source), None
-    except ValueError as e:
+    except (ValueError, ET.ParseError, json.JSONDecodeError) as e:
         return [], f"{url} : {e}"
+
+
+DAYS = [7]
 
 
 def resolve_google(url):
@@ -130,7 +169,8 @@ def fulltext(url):
 
 MUST = {
     "travail": r"excavator|mini-pelle|loader|construction (equipment|machine)|compact equipment|off-highway|off-road|hydraulic|machine control|grade control|autonom|teleop|collision|software-defined|machinery regulation|cyber resilience|iso 1|iso 2|yanmar|kubota|takeuchi|bobcat|develon|jcb|volvo ce|komatsu|hitachi|kobelco|wacker|liebherr|mecalac|sany|xcmg|liugong|zoomlion|caterpillar|john deere|danfoss|rexroth|parker|walvoil|trimble|topcon|leica|bauma|conexpo|intermat|telematics|battery.electric|electric (excavator|machine)",
-    "synth": r"synth|modular|eurorack|drum machine|oscillator|sequencer|analog|analogue|moog|korg|roland|elektron|arturia|behringer|make noise|intellijel|erica|dreadbox|superbooth|namm|sampler|wavetable|patch",
+    "synth": r"synth|modular|eurorack|drum machine|oscillator|sequencer|analog|analogue|moog|korg|roland|elektron|arturia|behringer|make noise|intellijel|erica|dreadbox|superbooth|namm|sampler|wavetable|patch|ableton|max for live|push 3|bitwig|vcv rack|norns|monome|generative|génératif|générative|ambient|eno|guitar|guitare|amp model|neural amp|\bnam\b|tone3000|tonex|quad cortex|pedal|pédale|riff|songwriting|composition|producer|producteur|production|mixing|mixage|sound design|field recording|album|interview|studio|loop|looper|musique électronique|electronic music|techno|house",
+    "fitness": r"crossfit|hyrox|functional fitness|\bwod\b|powerlifting|weightlifting|haltéro|squat|deadlift|snatch|clean and jerk|hypertroph|strength training|resistance training|musculation|force athlétique|vo2|lactate|zone 2|interval training|\bhiit\b|marathon|ultra-?trail|ultramarathon|utmb|trail running|running economy|endurance (training|performance|athlete)|concurrent training|creatine|créatine|enduraw|mestrallet|exercise|sports? (science|medicine|performance)|training load|athletes",
 }
 
 
@@ -151,6 +191,7 @@ def main():
     ap.add_argument("--topics", default="")
     ap.add_argument("--max-fulltext", type=int, default=14)
     a = ap.parse_args()
+    DAYS[0] = max(a.days, 3)   # PubMed indexe avec retard : jamais moins de 3 jours
     cfg = json.load(open(ROOT / "config" / "topics.json"))
     want = set(filter(None, a.topics.split(",")))
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)
@@ -200,6 +241,8 @@ def main():
         top = top[: a.max_fulltext * 2]
         blocked, n_ok = [], 0
         def get_text(i):
+            if i.get("abstract"):
+                return i["abstract"], "résumé seul"   # étude : seul le résumé est lisible, le dire dans la note
             if i.get("feed_text"):
                 return i["feed_text"], "ok"          # déjà dans le flux : pas besoin d'ouvrir le site
             return fulltext(i["url"]) if i["url"] else ("", "sans url")
@@ -207,13 +250,13 @@ def main():
             res = list(ex.map(get_text, top))
         for it, (txt, st) in zip(top, res):
             it["text"], it["fulltext_status"] = txt, st
-            if st == "ok":
+            if st in ("ok", "résumé seul"):
                 n_ok += 1
             elif st == "bloqué":
                 blocked.append(urlsource(it["url"]))
         keep = [i for i in top if i["text"]][: a.max_fulltext] + [i for i in top if not i["text"]][:20]
         for i in keep:
-            i.pop("feed_text", None)
+            i.pop("feed_text", None); i.pop("abstract", None)
             i["published"] = i["published"].strftime("%Y-%m-%d %H:%M")
         for i in keep:
             if i["url"]:
