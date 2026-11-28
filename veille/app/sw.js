@@ -1,4 +1,4 @@
-const SHELL = "matinale-shell-v11", AUDIO = "audio-v1", FONTS = "matinale-fonts-v1", DATA = "matinale-data-v1";
+const SHELL = "matinale-shell-v12", AUDIO = "audio-v1", FONTS = "matinale-fonts-v1", DATA = "matinale-data-v1";
 const FILES = ["./", "index.html", "app.js", "style.css", "manifest.webmanifest", "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png"];
 // La nouvelle version attend que l'utilisateur touche "Recharger" (message SKIP_WAITING) : on ne coupe pas une écoute en cours.
 self.addEventListener("install", e => { e.waitUntil(caches.open(SHELL).then(c => c.addAll(FILES.map(f => new Request(f, { cache: "reload" }))))); });

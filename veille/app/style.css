@@ -61,6 +61,11 @@ svg{display:block}
 .btn.ghost{background:var(--surface-2);color:var(--ink)}
 .btn .ico{width:26px;height:26px}
 .section-h{font:700 var(--t-xs)/1 var(--f-body);letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3);margin-bottom:var(--s3)}
+.moment-h{display:flex;align-items:center;justify-content:space-between;gap:var(--s3);margin-bottom:var(--s2)}
+.moment-h .section-h{margin-bottom:0}
+.mplay{display:inline-flex;align-items:center;gap:var(--s2);height:36px;padding:0 var(--s4);border-radius:18px;background:var(--surface-2);color:var(--ink);font-weight:600;font-size:var(--t-s)}
+.mplay .ico{width:16px;height:16px}
+
 .list{display:flex;flex-direction:column}
 .row{display:grid;grid-template-columns:72px 1fr auto;gap:var(--s4);align-items:center;padding:var(--s3) 0;border-top:1px solid var(--line);text-align:left;width:100%}
 .row:first-child{border-top:0}

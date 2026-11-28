@@ -8,6 +8,10 @@ const store = {
 };
 const RATES = [0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
 const SHOWS = { travail: "Pression Pilote", synth: "Patch Bay", tech: "Ctrl+Café", fitness: "WOD Lab", litterature: "Parchemin & Plasma" };
+// Calendrier éditorial : l'actu le matin, les magazines le soir (veille/config/topics.json, clé "calendrier").
+const MORNING = ["travail", "tech"];
+const momentOf = id => MORNING.includes(id) ? "matin" : "soir";
+const MOMENTS = { matin: "Le matin", soir: "Le soir" };
 const MONTHS = ["JAN", "FÉV", "MAR", "AVR", "MAI", "JUN", "JUL", "AOÛ", "SEP", "OCT", "NOV", "DÉC"];
 
 const I = {
@@ -69,7 +73,7 @@ async function load() {
   for (const d of take) {
     const n = S.notes[d]; if (!n) continue;
     for (const t of n.topics) {
-      const ep = { key: `${d}/${t.id}`, date: d, id: t.id, topic: t, audio: null, dur: 0 };
+      const ep = { key: `${d}/${t.id}`, date: d, id: t.id, topic: t, name: SHOWS[t.id] || t.title, moment: momentOf(t.id), audio: null, dur: 0 };
       if ((S.audioIdx[d] || []).includes(t.id)) { try { ep.audio = await j(`audio/${d}/${t.id}.json`); ep.dur = ep.audio.duration; } catch {} }
       S.eps.push(ep);
     }
@@ -106,7 +110,15 @@ function sendFb() {
   window.open(url, "_blank", "noopener"); refreshFb(); toast("Valide la demande sur GitHub pour envoyer");
 }
 const today = () => S.dates[0];
-const todayEps = () => S.eps.filter(e => e.date === today());
+const todayEps = () => S.eps.filter(e => e.date === today()).sort((a, b) => (a.moment === b.moment ? 0 : a.moment === "matin" ? -1 : 1));
+const momentEps = m => todayEps().filter(e => e.moment === m);
+// Moment à proposer : le matin jusqu'à 14 h s'il reste à écouter, sinon le soir (s'il existe).
+function nowMoment() {
+  const left = m => momentEps(m).some(e => e.audio && posOf(e) < e.dur - 5);
+  const has = m => momentEps(m).some(e => e.audio);
+  const pref = new Date().getHours() < 14 ? ["matin", "soir"] : ["soir", "matin"];
+  return pref.find(m => has(m) && left(m)) || pref.find(has) || "matin";
+}
 const epByKey = k => S.eps.find(e => e.key === k);
 const audioUrl = ep => ep.audio ? `audio/${ep.date}/${ep.audio.file}` : "";
 const posOf = ep => parseFloat(store.get("pos:" + ep.key, "0")) || 0;
@@ -119,29 +131,39 @@ function chapAt(ep, t) { const cs = chapters(ep); let k = 0; cs.forEach((c, i) =
 
 /* ---------- Accueil ---------- */
 function home() {
-  const eps = todayEps(), tot = eps.reduce((a, e) => a + e.dur, 0), withAudio = eps.filter(e => e.audio);
+  const eps = todayEps(), withAudio = eps.filter(e => e.audio);
   const d = S.dates[0] ? new Date(S.dates[0] + "T12:00:00") : new Date();
-  const dateTxt = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  const isToday = S.dates[0] === new Date().toLocaleDateString("sv-SE");
+  const dateTxt = d.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }) + (S.dates[0] && !isToday ? " · dernière édition" : "");
   const older = S.eps.filter(e => e.date !== today());
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const row = e => {
     const p = e.dur ? Math.min(1, posOf(e) / e.dur) : 0, done = p > .97;
     return `<button class="row ${done ? "done" : ""}" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div>
-      <div><h3>${esc(e.topic.title)}</h3><div class="meta">${e.topic.tagline ? `<span class="tl">${esc(e.topic.tagline)}</span>` : ""}${e.audio ? mins(e.dur) + " · " + chapters(e).filter(c => c.note).length + " sujets" : '<span class="tag">Audio en préparation</span>'}${isDl(e) ? " · hors ligne" : ""}</div>
+      <div><h3>${esc(e.name)}</h3><div class="meta">${e.topic.tagline ? `<span class="tl">${esc(e.topic.tagline)}</span>` : ""}${e.audio ? mins(e.dur) + " · " + chapters(e).filter(c => c.note).length + " sujets" : '<span class="tag">Audio en préparation</span>'}${isDl(e) ? " · hors ligne" : ""}</div>
       ${e.audio ? `<div class="prog"><i style="width:${(p * 100).toFixed(1)}%"></i></div>` : ""}</div>
       <span class="play" data-play="${esc(e.key)}" aria-label="Écouter">${ico(done ? "check" : "play", done ? "" : "fill")}</span></button>`;
   };
+  const block = m => {
+    const L = momentEps(m); if (!L.length) return "";
+    const A = L.filter(e => e.audio), tot = A.reduce((a, e) => a + e.dur, 0);
+    return `<section class="moment"><div class="moment-h"><div class="section-h">${MOMENTS[m]}${A.length ? " · " + mins(tot) : ""}</div>
+      ${A.length ? `<button class="mplay" data-act="moment" data-m="${m}" aria-label="Écouter ${MOMENTS[m].toLowerCase()}">${ico("play", "fill")}<span>Tout écouter</span></button>` : ""}</div>
+      <div class="list">${L.map(row).join("")}</div></section>`;
+  };
+  const m = nowMoment(), mq = momentEps(m).filter(e => e.audio), resume = mq.some(e => posOf(e) > 5 && posOf(e) < e.dur - 5);
+  const summary = ["matin", "soir"].map(k => { const A = momentEps(k).filter(e => e.audio); return A.length ? `${MOMENTS[k].toLowerCase().replace("le ", "")} ${mins(A.reduce((a, e) => a + e.dur, 0))}` : ""; }).filter(Boolean).join(", ");
   app.innerHTML = `<main class="home">
     <div class="top"><span class="kicker">${esc(dateTxt)}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
     <header><h1 class="title"><span>Matinale</span></h1>
       ${fbPending().length >= 3 ? `<p class="small" style="margin-top:var(--s2)">${fbPending().length} retours en attente. <a href="#" data-act="sendfb">Envoyer</a></p>` : ""}
-      <p class="lede">${withAudio.length ? `${eps.length} émission${eps.length > 1 ? "s" : ""}, ${mins(tot)} de veille.` : eps.length ? "Les notes sont là, l'audio est en préparation." : "Aucune note pour le moment."}</p>
-      ${withAudio.length ? `<div class="cta"><button class="btn primary" data-act="morning">${ico("play", "fill")}${posOf(withAudio[0]) > 5 ? "Reprendre" : "Lancer la matinée"}</button>
+      <p class="lede">${withAudio.length ? `${eps.length} émission${eps.length > 1 ? "s" : ""} : ${summary}.` : eps.length ? "Les notes sont là, l'audio est en préparation." : "Aucune note pour le moment."}</p>
+      ${withAudio.length ? `<div class="cta"><button class="btn primary" data-act="moment" data-m="${m}">${ico("play", "fill")}${resume ? "Reprendre " + MOMENTS[m].toLowerCase() : "Écouter " + MOMENTS[m].toLowerCase()}</button>
       <button class="btn ghost" data-act="dlall" aria-label="Télécharger pour la route">${ico(withAudio.every(isDl) ? "check" : "dl")}${withAudio.every(isDl) ? "Hors ligne" : "Pour la route"}</button></div>` : ""}</header>
     ${!standalone && (ios || S.installEvt) ? `<div class="install">${S.installEvt ? '<button class="btn ghost" data-act="install">Installer l\'application</button>' : "Pour l'avoir sur l'écran d'accueil : bouton Partager, puis « Sur l'écran d'accueil »."}</div>` : ""}
-    <section><div class="section-h">Aujourd'hui</div><div class="list">${eps.map(row).join("") || '<p class="empty">Rien à afficher.</p>'}</div></section>
-    ${older.length ? `<section><div class="section-h">Avant</div><div class="list">${older.map(e => `<button class="row" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div><div><h3>${esc(e.topic.title)}</h3><div class="meta">${new Date(e.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" })}${e.audio ? " · " + mins(e.dur) : ""}</div></div><span class="play">${ico("play", "fill")}</span></button>`).join("")}</div></section>` : ""}
+    ${block("matin")}${block("soir")}${eps.length ? "" : '<section><p class="empty">Rien à afficher.</p></section>'}
+    ${older.length ? `<section><div class="section-h">Avant</div><div class="list">${older.map(e => `<button class="row" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div><div><h3>${esc(e.name)}</h3><div class="meta">${new Date(e.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" })} · ${e.moment}${e.audio ? " · " + mins(e.dur) : ""}</div></div><span class="play">${ico("play", "fill")}</span></button>`).join("")}</div></section>` : ""}
   </main>
   <div class="mini" id="mini"></div><section class="sheet" id="sheet" aria-label="Lecteur"></section><section class="car" id="car" aria-label="Mode voiture"></section><div class="set" id="set"></div><div class="toast" id="toast" role="status"></div><div class="upd" id="upd" role="status"></div>`;
   miniUpdate(); renderUpd();
@@ -182,9 +204,9 @@ audio.addEventListener("play", () => { sheetTick(); miniUpdate(); mediaState(); 
 audio.addEventListener("pause", () => { sheetTick(); miniUpdate(); mediaState(); carTick(); savePos(true); releaseWake(); });
 audio.addEventListener("ended", () => {
   const ep = S.cur; store.set("pos:" + ep.key, "0");
-  const q = todayEps().filter(e => e.audio), i = q.indexOf(ep);
-  if (i >= 0 && i < q.length - 1) { playEp(q[i + 1], 0); toast("Suite : " + q[i + 1].topic.title); }
-  else { releaseWake(); miniUpdate(); }
+  const q = todayEps().filter(e => e.audio && e.moment === ep.moment), i = q.indexOf(ep);   // on enchaîne dans le même moment, pas du matin au soir
+  if (i >= 0 && i < q.length - 1) { playEp(q[i + 1], 0); toast("Suite : " + q[i + 1].name); }
+  else { releaseWake(); miniUpdate(); if (i >= 0) toast(ep.moment === "matin" ? "Fin du matin. À ce soir." : "Fin du soir. Bonne soirée."); }
 });
 let lastSave = 0;
 function savePos(force) { const n = Date.now(); if (S.cur && (force || n - lastSave > 2500) && audio.currentTime) { lastSave = n; store.set("pos:" + S.cur.key, audio.currentTime.toFixed(1)); } }
@@ -207,7 +229,7 @@ function miniUpdate() {
   if (!ep) { m.innerHTML = ""; return; }
   const c = chapters(ep)[chapAt(ep, audio.currentTime || 0)];
   m.innerHTML = `<div class="mini-in" data-act="open-cur" role="button" tabindex="0" aria-label="Ouvrir le lecteur"><div class="cv">${cover(ep.date, ep.id)}</div>
-    <div class="txt"><b>${esc(ep.topic.title)}</b><small>${esc(c ? c.title : "")}</small></div>
+    <div class="txt"><b>${esc(ep.name)}</b><small>${esc(c ? c.title : "")}</small></div>
     <button class="pp" data-act="toggle" aria-label="${audio.paused ? "Lecture" : "Pause"}">${ico(audio.paused ? "play" : "pause", "fill")}</button>
     <button class="iconbtn" data-act="skipf" aria-label="Avancer de 30 secondes">${ico("fwd")}</button><div class="bar" id="minibar"></div></div>`;
   miniTick();
@@ -233,7 +255,7 @@ function renderSheet() {
   }).join("");
   sh.innerHTML = `<div class="sheet-in"><div class="sheet-bar"><button class="iconbtn" data-act="close" aria-label="Réduire">${ico("down")}</button><span class="lbl">${esc(new Date(ep.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
   <div class="scroll" id="scroll"><div class="art ${audio.paused ? "paused" : ""}" id="art">${cover(ep.date, ep.id)}</div>
-  <h2 class="np-title">${esc(ep.topic.title)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p><div class="np-src" id="npsrc"></div><div id="fb"></div>
+  <h2 class="np-title">${esc(ep.name)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p><div class="np-src" id="npsrc"></div><div id="fb"></div>
   ${has ? `<div class="scrub"><div class="track"><div class="rail"></div><div class="fill" id="fill"></div>${cs.slice(1).map(c => `<i class="tick" style="left:${(c.start / dur * 100).toFixed(2)}%"></i>`).join("")}<div class="knob" id="knob"></div><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position"></div>
   <div class="times"><span id="tcur">0:00</span><span id="trem">-${fmt(dur)}</span></div></div>
   <div class="ctl"><button data-act="prevc" aria-label="Chapitre précédent">${ico("prev")}</button><button class="skip" data-act="skipb" aria-label="Reculer de 15 secondes">${ico("back")}<span>15</span></button>
@@ -320,7 +342,7 @@ function openCar() {
 function carTick() {
   if (!S.car || !S.cur) return; const ep = S.cur, cs = chapters(ep), k = chapAt(ep, audio.currentTime || 0);
   const a = $("#carep"), b = $("#carchap"), p = $("#carpp"), bar = $("#carbar");
-  if (a) a.textContent = ep.topic.title + " · " + (k + 1) + "/" + cs.length; if (b) b.textContent = cs[k] ? cs[k].title : "";
+  if (a) a.textContent = ep.name + " · " + (k + 1) + "/" + cs.length; if (b) b.textContent = cs[k] ? cs[k].title : "";
   if (p) p.innerHTML = ico(audio.paused ? "play" : "pause", "fill"); if (bar) bar.style.width = (audio.currentTime / ep.dur * 100) + "%";
 }
 function closeCar() { S.car = false; $("#car").classList.remove("on"); miniUpdate(); renderUpd(); }
@@ -355,7 +377,7 @@ async function autoDownload() {
     const q = todayEps().filter(e => e.audio && !isDl(e)); if (!q.length) return;
     for (const e of q) await download(e, true);
     if (!S.sheet && !S.car) home();
-    toast("Matinée téléchargée pour la route");
+    toast("Édition du jour téléchargée pour la route");
   } catch {}
 }
 
@@ -363,8 +385,8 @@ async function autoDownload() {
 function mediaMeta(ep) {
   if (!("mediaSession" in navigator)) return;
   const c = chapters(ep)[chapAt(ep, audio.currentTime || 0)];
-  try { navigator.mediaSession.metadata = new MediaMetadata({ title: c ? c.title : ep.topic.title, artist: ep.topic.title, album: "Matinale",
-    artwork: [{ src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }, { src: "icons/icon-192.png", sizes: "192x192", type: "image/png" }] }); } catch {}
+  try { navigator.mediaSession.metadata = new MediaMetadata({ title: c ? c.title : ep.name, artist: ep.name, album: "Matinale · " + MOMENTS[ep.moment].toLowerCase(),
+    artwork: [{ src: `covers/${ep.id}.png`, sizes: "1600x1600", type: "image/png" }, { src: "icons/icon-512.png", sizes: "512x512", type: "image/png" }] }); } catch {}   // pochette de l'émission sur l'écran verrouillé et dans la voiture
 }
 function mediaPos() { try { if (S.cur && S.cur.dur && isFinite(audio.duration)) navigator.mediaSession.setPositionState({ duration: audio.duration, playbackRate: audio.playbackRate, position: Math.min(audio.currentTime, audio.duration) }); } catch {} }
 function mediaState() { try { navigator.mediaSession.playbackState = audio.paused ? "paused" : "playing"; } catch {} }
@@ -410,7 +432,7 @@ document.addEventListener("click", async e => {
   if (d.autodl) { store.set("autodl", d.autodl); openSettings(); if (d.autodl === "1") autoDownload(); return; }
   if (d.theme) { store.set("theme", d.theme); applyTheme(); openSettings(); return; }
   switch (d.act) {
-    case "morning": { const q = todayEps().filter(x => x.audio); const first = q.find(x => posOf(x) < x.dur - 5) || q[0]; playEp(first); break; }
+    case "moment": { const q = momentEps(d.m).filter(x => x.audio); const first = q.find(x => posOf(x) < x.dur - 5) || q[0]; if (first) playEp(first); break; }
     case "toggle": e.stopPropagation(); toggle(); break;
     case "open-cur": if (!e.target.closest("button")) openSheet(S.cur); break;
     case "close": closeSheet(); break;
