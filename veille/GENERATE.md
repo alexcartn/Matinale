@@ -15,7 +15,7 @@ Au début de chaque passage : `python3 veille/scripts/calendrier.py`. Il donne l
 ## Règles
 
 1. Le dépôt et l'appli sont publics : aucune information interne, aucun nom de projet ou de collègue, ni dans les requêtes ni dans la note. Les "Et nous ?" restent génériques et ne révèlent aucun état d'avancement interne.
-2. Fenêtre : 48 h en régime normal, 7 jours pour un premier remplissage. Une info plus ancienne n'est acceptée que si elle est importante et jamais remontée : "rattrapage" dans le kicker.
+2. Fenêtre : celle du calendrier (48 h pour l'actu du matin). Pour l'actu, une info plus ancienne n'est acceptée que si elle est importante et jamais remontée : "rattrapage" dans le kicker. Les magazines suivent une autre règle : la qualité d'abord (voir "Magazines : chercher la qualité").
 3. Ne jamais citer ce qui n'a pas été lu. Un site bloqué (403, vérification anti-robot) donne un titre seulement : l'écrire dans le script ("je n'ai que le titre") et dans `flag`.
 4. Ne rien répéter : lire les 4 dernières notes avant d'écrire. Évolution notable : "suite".
 5. Chaque info : Pertinence x Impact x Urgence (1 à 5), TRL si pertinent, fait vérifié / annonce / rumeur. Le meilleur score ouvre l'émission.
@@ -26,11 +26,21 @@ Au début de chaque passage : `python3 veille/scripts/calendrier.py`. Il donne l
 
 1. Installer : `pip install trafilatura googlenewsdecoder edge-tts`.
 2. Collecter : `python3 veille/scripts/harvest.py --days 2 --out /tmp/harvest` (7 pour un remplissage). Le script lit `config/topics.json`, interroge flux RSS directs, Bing News, Google News et arXiv, filtre par vocabulaire du métier (clé `vocabulaire` de `topics.json`), retire les promos pour le thème synth, et extrait le texte complet quand le site l'autorise (balise `content:encoded` en RSS, `content` en Atom). Il liste les sites bloqués (`blocked`) et les flux illisibles (`flux_en_panne`) : les citer dans l'outro. Un article retenu par un thème n'est pas repris par un autre.
-3. Compléter : les articles prometteurs sans texte (liens Google News, sites bloqués) se lisent avec `googlenewsdecoder` puis `curl` + `trafilatura` ; sinon le titre seul.
+3. Compléter : les articles prometteurs sans texte (liens Google News, sites bloqués) se lisent avec `python3 veille/scripts/lire.py URL [URL ...]` ; sinon le titre seul, et pas de chapitre dessus.
 4. Études (émission fitness) : `harvest.py` interroge PubMed (clé `pubmed` de `topics.json`) et rapporte le résumé, jamais l'article entier (`fulltext_status` = "résumé seul"). Le dire à l'oral : "d'après le résumé". Ne pas compter sur un PDF payant.
 5. Brevets (thème travail) : outil `search_patents`, provider `epo_ops`, CQL, requêtes de `topics.json` avec `{debut}` et `{fin}` au format AAAAMMJJ. Limite EPO : 5 recherches par minute, espacer les appels (les outils de lecture, `get_abstract`, `get_claims`, `get_bibliography`, ne sont pas limités). Lire abstract et revendications des 3 à 5 plus pertinents, vérifier le déposant avec `get_bibliography`. La base européenne se remplit avec du retard : élargir à 14 jours si la fenêtre courte est vide. Les dépôts américains exigent une clé USPTO : le dire.
 6. Rédiger la note, puis valider le JSON avec un parseur.
 7. Publier : commit et push direct sur `main`, uniquement dans `veille/app/notes/`. Le workflow fabrique l'audio et déploie.
+
+## Magazines : chercher la qualité
+
+Patch Bay, WOD Lab et surtout Parchemin & Plasma ne sont pas des revues de presse. Leurs meilleures rubriques (L'œuvre, Les racines, L'idée, Une vie, Le geste, À essayer, L'étude) n'ont pas de date : un entretien de fond, une critique solide, une méta-analyse ou un texte ancien valent mieux qu'un article d'hier. La collecte de la semaine ne suffit donc pas. Pour chaque magazine prévu :
+1. Collecter comme d'habitude (`harvest.py`, fenêtre du calendrier : 45 jours pour la littérature, 10 pour la musique). Les sites de qualité de l'émission remontent en tête.
+2. Choisir les sujets des rubriques sans date : pour Parchemin & Plasma, à partir de `lecture.json` (goûts, bibliothèque) ; pour Patch Bay, à partir de ce qu'il pratique (Ableton, modulaire, guitare, génératif) ; pour WOD Lab, à partir des questions d'entraînement qui reviennent. Vérifier avec `vu.py recent --days 120` que le sujet n'a pas déjà été traité.
+3. Chercher des sources pour ces sujets avec l'outil de recherche web, en priorité sur les sites de `topics.json` (`emissions.<id>.fond.sites`, par exemple avec `site:`). Sans limite de date. Un site hors liste est acceptable s'il est sérieux (revue, université, éditeur, auteur lui-même), jamais un agrégateur, un site de contenu généré ou une page commerciale.
+4. Lire chaque page retenue : `python3 veille/scripts/lire.py URL [URL ...] --show <id> --out /tmp/harvest/<id>-fond.json`. Seul le statut "ok" compte comme lu. `deja_traite` signale une adresse déjà utilisée : la laisser.
+5. Écrire. Pour la littérature, la qualité passe avant la fraîcheur : une bonne source ancienne est toujours préférable à une moyenne récente. Pour la musique et le fitness, le récent est un plus quand il est solide (compétitions, nouveautés qui changent la pratique), le fond pour le reste. Le kicker dit "fond" plutôt que "rattrapage" pour une source sans date.
+6. Si rien de solide n'a été lu pour une rubrique, on la saute. Jamais d'analyse écrite de mémoire : un magazine de quinze minutes bien sourcé vaut mieux qu'un de vingt-cinq qui invente.
 
 ## Émission tech (à deux voix)
 

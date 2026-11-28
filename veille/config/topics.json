@@ -601,6 +601,28 @@
         "chaine": true,
         "jingle": "electro",
         "voix": "fr-FR-VivienneMultilingualNeural"
+      },
+      "fond": {
+        "priorite": "mixte",
+        "note": "Récent si possible, mais un bon entretien ou un bon tutoriel ancien passe avant une nouveauté creuse.",
+        "sites": [
+          "soundonsound.com",
+          "attackmagazine.com",
+          "cdm.link",
+          "ableton.com",
+          "daily.redbullmusicacademy.com",
+          "perfectcircuit.com",
+          "reverbmachine.com",
+          "tapeop.com",
+          "thewire.co.uk",
+          "electronicbeats.net",
+          "synthtopia.com",
+          "llllllll.co",
+          "modwiggler.com",
+          "premierguitar.com",
+          "guitar.com",
+          "tone3000.com"
+        ]
       }
     },
     "tech": {
@@ -629,6 +651,23 @@
         "chaine": true,
         "jingle": "sport",
         "voix": "fr-FR-HenriNeural"
+      },
+      "fond": {
+        "priorite": "mixte",
+        "note": "Compétitions : du récent. Études et méthodes : la solidité d'abord, une méta-analyse d'il y a deux ans vaut mieux qu'une petite étude d'hier.",
+        "sites": [
+          "pubmed.ncbi.nlm.nih.gov",
+          "bjsm.bmj.com",
+          "blogs.bmj.com",
+          "strongerbyscience.com",
+          "barbellmedicine.com",
+          "mysportscience.com",
+          "sportsci.org",
+          "outsideonline.com",
+          "morningchalkup.com",
+          "irunfar.com",
+          "dcrainmaker.com"
+        ]
       }
     },
     "litterature": {
@@ -643,6 +682,37 @@
         "chaine": true,
         "jingle": "livre",
         "voix": "fr-FR-VivienneMultilingualNeural"
+      },
+      "fond": {
+        "priorite": "qualite",
+        "note": "La qualité d'abord : une bonne critique de trois ans vaut mieux qu'une moyenne d'hier. Textes anciens lus à la source.",
+        "sites": [
+          "reactormag.com",
+          "locusmag.com",
+          "sf-encyclopedia.com",
+          "strangehorizons.com",
+          "elbakin.net",
+          "actusf.com",
+          "daily.jstor.org",
+          "aeon.co",
+          "psyche.co",
+          "publicdomainreview.org",
+          "medievalists.net",
+          "themarginalian.org",
+          "philomag.com",
+          "plato.stanford.edu",
+          "iep.utm.edu",
+          "theparisreview.org",
+          "lrb.co.uk",
+          "the-tls.co.uk",
+          "en-attendant-nadeau.fr",
+          "fr.wikisource.org",
+          "en.wikisource.org",
+          "gallica.bnf.fr",
+          "gutenberg.org",
+          "grimdarkmagazine.com",
+          "fantasy-faction.com"
+        ]
       }
     }
   },
@@ -728,8 +798,8 @@
       "travail": 2,
       "tech": 2,
       "fitness": 3,
-      "synth": 4,
-      "litterature": 7,
+      "synth": 10,
+      "litterature": 45,
       "lundi_actu": 3,
       "lundi_magazine": 4
     },

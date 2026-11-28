@@ -42,6 +42,7 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 | `veille/app/notes/` | une note JSON par jour, et `index.json` |
 | `veille/config/topics.json` | thèmes, requêtes, flux, acteurs, vocabulaire, émissions (noms, voix, son), calendrier |
 | `veille/scripts/harvest.py` | collecte et extraction du texte complet |
+| `veille/scripts/lire.py` | lecture complète de pages trouvées à la main (sources de fond des magazines) |
 | `veille/scripts/build_audio.py` | fabrication des épisodes audio (voix, jingles, chaîne radio, chapitres) |
 | `veille/config/prononciation.json` | lexique de prononciation modifiable |
 | `veille/config/lecture.json` | profil de lecteur et bibliothèque (émission Littérature) |

@@ -170,13 +170,22 @@ def fulltext(url):
 
 
 
-def score(item, kw):
+def domaine(u):
+    return up.urlparse(u or "").netloc.lower().replace("www.", "")
+
+
+def score(item, kw, fond=None):
+    """Mots du sujet, fraîcheur et, pour les magazines, sites de qualité (emissions.<id>.fond dans topics.json)."""
     text = (item["title"] + " " + item["excerpt"]).lower()
     # mot entier : "ai" ne doit pas compter dans "said" ou "main"
     s = sum(2 for k in kw if re.search(r"(?<!\w)" + re.escape(k.lower()) + r"(?!\w)", text))
+    fond = fond or {}
     if item["published"]:
         age = (dt.datetime.now(dt.timezone.utc) - item["published"]).total_seconds() / 86400
-        s += max(0, 3 - age / 2)
+        s += max(0, 3 - age / 2) * (0.3 if fond.get("priorite") == "qualite" else 1)   # littérature : la qualité avant la fraîcheur
+    d = domaine(item["url"]) or domaine(item.get("source", "") if "." in item.get("source", "") else "")
+    if any(d == x or d.endswith("." + x) for x in fond.get("sites", [])):
+        s += 4
     return s
 
 
@@ -226,7 +235,8 @@ def main():
                 if vu.sim(it["title"], x["t"]) >= 0.7:
                     it["deja_vu_titre"] = f'{x["d"]} : {x["t"]}'
                     break
-        items.sort(key=lambda i: score(i, kw), reverse=True)
+        fond = cfg.get("emissions", {}).get(t.get("show", "travail"), {}).get("fond")
+        items.sort(key=lambda i: score(i, kw, fond), reverse=True)
         # adresses déjà traitées écartées AVANT de couper : sinon elles prennent la place des nouveautés
         n_before = len(items)
         items = [i for i in items if vu.canon(i["url"]) not in memoire["urls"]]
