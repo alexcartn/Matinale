@@ -7,7 +7,7 @@ const store = {
   set(k, v) { try { localStorage.setItem(k, v); } catch {} }
 };
 const RATES = [0.9, 1, 1.1, 1.25, 1.5, 1.75, 2];
-const SHOWS = { travail: "Travail", synth: "Musique", tech: "Tech", fitness: "Fitness", litterature: "Littérature" };
+const SHOWS = { travail: "Pression Pilote", synth: "Patch Bay", tech: "Ctrl+Café", fitness: "WOD Lab", litterature: "Parchemin & Plasma" };
 const MONTHS = ["JAN", "FÉV", "MAR", "AVR", "MAI", "JUN", "JUL", "AOÛ", "SEP", "OCT", "NOV", "DÉC"];
 
 const I = {

@@ -238,5 +238,17 @@
  [
   "\\bnorns\\b",
   "nornz"
+ ],
+ [
+  "Ctrl\\+Café",
+  "Contrôle Café"
+ ],
+ [
+  "\\bWOD Lab\\b",
+  "Wod Labe"
+ ],
+ [
+  "\\bPatch Bay\\b",
+  "Patch Bé"
  ]
 ]

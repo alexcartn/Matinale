@@ -569,8 +569,8 @@
   },
   "emissions": {
     "travail": {
-      "title": "Matinale · Travail",
-      "description": "Engins compacts, électro-hydraulique, logiciel embarqué, sécurité, normes et brevets : la veille du matin, avec ses sources.",
+      "title": "Matinale · Pression Pilote",
+      "description": "Pression Pilote : engins compacts, électro-hydraulique, logiciel embarqué, sécurité, normes et brevets. La veille du matin, avec ses sources.",
       "category": "Technology",
       "son": {
         "rate": "+4%",
@@ -582,8 +582,8 @@
       }
     },
     "synth": {
-      "title": "Matinale · Musique",
-      "description": "Faire de la musique : Ableton, musique générative, synthés et modulaire, guitare et captures d'amplis, les méthodes des musiciens. Pas un catalogue.",
+      "title": "Matinale · Patch Bay",
+      "description": "Patch Bay : faire de la musique. Ableton, génératif, synthés et modulaire, guitare et captures d'amplis, les méthodes des musiciens. Pas un catalogue.",
       "category": "Music",
       "son": {
         "rate": "+4%",
@@ -595,8 +595,8 @@
       }
     },
     "tech": {
-      "title": "Matinale · Tech",
-      "description": "Deux voix de synthèse commentent la tech du jour : cybersécurité, IA, puces, logiciel libre, et un sujet de la semaine raconté.",
+      "title": "Matinale · Ctrl+Café",
+      "description": "Ctrl+Café : Lia et Hugo, deux voix de synthèse, commentent la tech du jour (cybersécurité, IA, puces, logiciel libre) et racontent l'histoire de la semaine le vendredi.",
       "category": "Technology",
       "son": {
         "rate": "+4%",
@@ -608,8 +608,8 @@
       }
     },
     "fitness": {
-      "title": "Matinale · Fitness",
-      "description": "CrossFit, fitness fonctionnel, force et endurance : les études décortiquées, les compétitions, la performance et ce qu'on peut en tirer à l'entraînement.",
+      "title": "Matinale · WOD Lab",
+      "description": "WOD Lab : CrossFit, fitness fonctionnel, force et endurance. Les études décortiquées, les compétitions, la performance et ce qu'on peut en tirer à l'entraînement.",
       "category": "Health & Fitness",
       "son": {
         "rate": "+6%",
@@ -622,8 +622,8 @@
       }
     },
     "litterature": {
-      "title": "Matinale · Littérature",
-      "description": "Fantasy, littérature médiévale, science-fiction, philosophie et grandes vies : des œuvres lues de près, leurs racines et leurs idées, choisies d'après ma bibliothèque.",
+      "title": "Matinale · Parchemin & Plasma",
+      "description": "Parchemin & Plasma : fantasy, littérature médiévale, science-fiction, philosophie et grandes vies. Des œuvres lues de près, leurs racines et leurs idées.",
       "category": "Arts",
       "son": {
         "rate": "+0%",

@@ -1,6 +1,6 @@
 # Matinale
 
-Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, création musicale, tech, fitness), rédige cinq émissions (Travail, Musique, Tech à deux voix, Fitness, Littérature) avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
+Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, création musicale, tech, fitness), rédige cinq émissions (Pression Pilote pour le travail, Ctrl+Café pour la tech à deux voix, Patch Bay pour la musique, WOD Lab pour le fitness, Parchemin & Plasma pour la littérature), l'actu le matin et un magazine le soir avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
 
 Application : https://alexcartn.github.io/Matinale/
 

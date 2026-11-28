@@ -60,9 +60,12 @@ Le but : des émissions qu'on reconnaît à l'oreille, vivantes sans être bavar
 
 ### Identité des émissions
 
-Travail, "la revue de l'ingénieur". Voix posée, précise, tutoiement sobre. Ouvre sur l'information la plus utile du jour, en une phrase. Rubriques possibles : la Une, le dossier technique, concurrence en bref, le brevet du jour, l'échéance. Le "Et nous ?" reste sa signature, mais seulement quand il y a une vraie conséquence à tirer, et toujours générique (dépôt public).
+Chaque émission se présente par son nom à l'ouverture ("Ici Pression Pilote", "Bienvenue dans Ctrl+Café"...) ; le champ `title` du thème dans la note reprend ce nom. Le nom n'est jamais décliné en jeu de mots.
 
-Musique, "l'atelier". Émission `synth`, affichée "Musique". Voix chaleureuse, curieuse, de musicien à musicien. On parle de faire de la musique, pas d'acheter. Rubriques (trois ou quatre par épisode, pas toutes) :
+
+Travail, émission "Pression Pilote" (la revue de l'ingénieur). Voix posée, précise, tutoiement sobre. Ouvre sur l'information la plus utile du jour, en une phrase. Rubriques possibles : la Une, le dossier technique, concurrence en bref, le brevet du jour, l'échéance. Le "Et nous ?" reste sa signature, mais seulement quand il y a une vraie conséquence à tirer, et toujours générique (dépôt public).
+
+Musique, émission "Patch Bay" (l'atelier). Identifiant `synth`. Voix chaleureuse, curieuse, de musicien à musicien. On parle de faire de la musique, pas d'acheter. Rubriques (trois ou quatre par épisode, pas toutes) :
 - Le geste : un musicien ou une musicienne et sa méthode (entretien lu), ce qu'on peut lui emprunter.
 - À essayer : une technique concrète, dite pour être refaite de mémoire (Ableton, Max for Live, modulaire, guitare), en trois ou quatre étapes orales.
 - Génératif : un système, une règle, un patch, un artiste (Eno, norns, Max, Eurorack), et l'idée musicale derrière.
@@ -71,16 +74,16 @@ Musique, "l'atelier". Émission `synth`, affichée "Musique". Voix chaleureuse, 
 - L'écoute : un disque ou un morceau, pourquoi l'écouter, quoi y entendre (décrire, ne jamais diffuser).
 Fin de chapitre libre ; pas de "À écouter / À surveiller" systématique.
 
-Tech, "deux voix". Lia suit la cybersécurité, la vie privée et la régulation ; plutôt sceptique. Hugo suit l'IA, les puces et l'industrie ; plutôt enthousiaste, mais précis. Les deux apportent des faits : pas de relanceur qui ne fait que poser des questions. Au moins un vrai désaccord argumenté par épisode. La présentation "voix de synthèse" tient en une réplique. "L'histoire de la semaine" une fois par semaine (le vendredi tant que le calendrier n'est pas fixé), les autres jours "l'histoire du jour" ou rien. Aller chercher la source primaire (le rapport, l'avis, le dépôt) quand un média ne fait que reprendre.
+Tech, émission "Ctrl+Café" (deux voix). Lia suit la cybersécurité, la vie privée et la régulation ; plutôt sceptique. Hugo suit l'IA, les puces et l'industrie ; plutôt enthousiaste, mais précis. Les deux apportent des faits : pas de relanceur qui ne fait que poser des questions. Au moins un vrai désaccord argumenté par épisode. La présentation "voix de synthèse" tient en une réplique. "L'histoire de la semaine" une fois par semaine (le vendredi tant que le calendrier n'est pas fixé), les autres jours "l'histoire du jour" ou rien. Aller chercher la source primaire (le rapport, l'avis, le dépôt) quand un média ne fait que reprendre.
 
-Fitness, "le carnet d'entraînement". Une voix (Henri), ton de coach qui a fait des études : direct, concret, exigeant sur les preuves, jamais moralisateur. 15 à 25 minutes. Rubriques :
+Fitness, émission "WOD Lab" (le carnet d'entraînement). Une voix (Henri), ton de coach qui a fait des études : direct, concret, exigeant sur les preuves, jamais moralisateur. 15 à 25 minutes. Rubriques :
 - L'étude : une publication décortiquée. La question, le type d'étude, qui (débutants, entraînés, élites, âge, sexe), combien, combien de temps, l'effet mesuré et sa taille, la limite principale, puis un verdict gradué : solide, prometteur, ou anecdotique. Et ce que ça change, ou pas, à une séance de CrossFit ou de force. Dire "d'après le résumé" quand seul le résumé a été lu.
 - La compète : CrossFit (Open, Games, épreuves), HYROX, force athlétique et haltérophilie, trail. Résultats, mais surtout ce que l'épreuve ou la stratégie apprend.
 - La perf : la performance par les données, dans l'esprit du travail de Joseph Mestrallet et d'Enduraw (plans de course, physiologie, gestion de l'effort, données d'entraînement). Ne citer ses analyses que si elles ont été lues.
 - À tester : une idée d'entraînement simple, prudente, tirée d'une source lue, avec le public pour lequel elle a été testée.
 Jamais de conseil médical ni de promesse de résultat. Pas de produits, pas de régimes miracle.
 
-Littérature, "la bibliothèque". Une voix (Denise), posée, de lecteur à lecteur, débit naturel. Pas d'actualité des sorties : des œuvres lues de près. Tout part de `veille/config/lecture.json` : `gouts` (cœur : fantasy, médiéval, SF ; aussi : philosophie, biographies, histoire, classiques, jeu de rôle), `exclus` (romance et romantasy, développement personnel, management) et `bibliotheque` (les livres qu'il possède, datés ; ce n'est pas une liste de lectures terminées). Rubriques (trois ou quatre par épisode) :
+Littérature, émission "Parchemin & Plasma" (la bibliothèque). Une voix (Denise), posée, de lecteur à lecteur, débit naturel. Pas d'actualité des sorties : des œuvres lues de près. Tout part de `veille/config/lecture.json` : `gouts` (cœur : fantasy, médiéval, SF ; aussi : philosophie, biographies, histoire, classiques, jeu de rôle), `exclus` (romance et romantasy, développement personnel, management) et `bibliotheque` (les livres qu'il possède, datés ; ce n'est pas une liste de lectures terminées). Rubriques (trois ou quatre par épisode) :
 - L'œuvre : un livre de sa bibliothèque ou de ses goûts, analysé. Ce que l'auteur fait, comment, avec quels moyens, ce qu'en dit la critique lue.
 - Les racines : d'où vient ce qu'il lit. La fantasy et ses sources médiévales et mythologiques, les épopées, les textes du domaine public (Gallica, Wikisource, Gutenberg) qu'on peut citer.
 - L'idée : une idée de SF ou de philosophie, son auteur, ce qu'elle vaut aujourd'hui.
