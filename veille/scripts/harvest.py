@@ -150,7 +150,8 @@ def resolve_google(url):
     try:
         from googlenewsdecoder import gnewsdecoder
         r = gnewsdecoder(url, interval=1)
-        return r.get("decoded_url") or url if r.get("status") else url
+        ok = r.get("success", r.get("status"))   # la bibliothèque répond "success" (anciennes versions : "status")
+        return (r.get("decoded_url") or url) if ok else url
     except Exception:
         return url
 
