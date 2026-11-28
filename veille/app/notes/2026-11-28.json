@@ -1,0 +1,380 @@
+{
+ "version": 2,
+ "date": "2026-11-28",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Travail",
+   "tagline": "bauma CHINA fait ses comptes, une pelle qui charge seule et des pelles sans vérins",
+   "intro": "Bonjour. On est samedi vingt-huit novembre, et voici ta veille travail. Elle est plus calme que celle d'hier. Le salon bauma CHINA s'est terminé, alors on en tire le bilan, et on regarde ce que les constructeurs chinois y ont montré de plus utile. Puis un tour des mines autonomes, un article de Volvo CE sur la validation, et deux titres que je n'ai pas pu lire. Les brevets manquent ce matin, je t'explique pourquoi à la fin. Rappel au passage : le règlement Machines s'applique dans cinquante-trois jours. C'est déjà traité hier, je n'y reviens pas.",
+   "outro": "Voilà pour ce matin. Ce qui manque : le connecteur de brevets n'était pas disponible dans cette session, donc aucune recherche de brevets aujourd'hui. Rien de neuf non plus sur l'électro-hydraulique pure, les normes, les outils de simulation, l'écoconception et la télématique. Deux sites, For Construction Pros et le site de recyclage de John Deere, m'ont bloqué : je n'ai que les titres. Et le règlement Machines reste à vingt janvier deux mille vingt-sept, soit cinquante-trois jours. Bonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "bauma",
+     "title": "bauma CHINA : le bilan, et ce qu'on en retient",
+     "kicker": "Marché · suite du salon",
+     "summary": "Le salon ferme avec trois cent quarante mille visiteurs et quatre mille cent vingt exposants. Autonomie sans cabine, électrique à la chinoise, marges domestiques proches de zéro, tout le monde regarde vers l'export.",
+     "script": "Hier, on a parlé des robots et des flottes sans conducteur de bauma CHINA. Aujourd'hui, le salon est fini, et les chiffres définitifs sont tombés. Suite, donc, avec ce qui change.\n\nSelon les organisateurs, trois cent quarante mille quatre cent trente et un visiteurs professionnels sont venus. C'est vingt et un pour cent de plus qu'en deux mille vingt-quatre. Il y avait quatre mille cent vingt exposants, seize pour cent de plus, sur quatre cent mille mètres carrés répartis sur deux sites à Shanghai. Les dix premiers pays de visiteurs étrangers : la Russie, la Corée du Sud, la Malaisie, l'Indonésie, l'Australie, la Thaïlande, le Brésil, le Vietnam, le Japon et Singapour. Prochaine édition en deux mille vingt-huit.\n\nMaintenant, ce que retient l'équipe de Construction Briefing. Premier point : l'autonomie se rapproche. L'adoption large est encore loin, disent-ils, mais le sens est clair. Plusieurs constructeurs chinois montraient des machines sans cabine. Sany parle d'une flotte autonome de finition de chaussée déjà déployée dans vingt-trois provinces. XCMG faisait des démonstrations d'un rouleau électrique sans cabine, et d'une version sans cabine de sa pelle électrique avec intelligence artificielle embarquée. Zoomlion montrait une pelle sans cabine et une mini-chargeuse autonome.\n\nDeuxième point : les Chinois croient à l'électrique. Hors de Chine, c'est une autre histoire. Selon Off-Highway Research, les pelles électriques à batterie pesaient moins de un pour cent des ventes en Europe et aux États-Unis en deux mille vingt-cinq.\n\nTroisième point, et c'est le plus parlant. La concurrence intérieure est féroce. Plusieurs industriels l'ont dit en privé : sur le marché chinois, les marges sur les machines sont minces, voire nulles, parfois négatives. Ça pousse à innover vite. Ça explique aussi pourquoi les marques occidentales se font plus rares dans les allées.\n\nQuatrième point : tous cherchent l'export. Plusieurs font déjà plus de la moitié de leur chiffre d'affaires hors de Chine, et visent soixante pour cent ou plus. Asie du Sud-Est, Europe, Inde, Afrique, Amérique du Nord sont cités. Mais Construction Briefing note que les politiques protectionnistes pourraient limiter leurs marges. Dernier point : la Russie vient chercher ses machines en Chine, et ça se voyait sur les stands, avec beaucoup de pelles-chargeuses et de télescopiques.\n\nCe qui est confirmé : les chiffres de fréquentation et ce que les constructeurs ont exposé. Ce qui ne l'est pas : les marges, qui ne reposent que sur des confidences sans nom.\n\nEt nous ? Le sujet n'est plus de savoir si ces acteurs arrivent en Europe, mais avec quel niveau de logiciel, de sécurité et de service. À surveiller : leurs premiers modèles compacts certifiés pour nos marchés.",
+     "flag": "Les chiffres du salon viennent des organisateurs. Les marges nulles sont des confidences d'industriels rapportées sans nom par Construction Briefing.",
+     "sources": [
+      {
+       "label": "Construction Briefing, bilan des visiteurs",
+       "url": "https://www.constructionbriefing.com/news/bauma-china-2026-hails-21-increase-in-visitors/8137719.article"
+      },
+      {
+       "label": "Construction Briefing, cinq points à retenir",
+       "url": "https://www.constructionbriefing.com/news/5-big-talking-points-from-bauma-china-2026/8137676.article"
+      }
+     ]
+    },
+    {
+     "id": "lingdong",
+     "title": "LiuGong et NetEase : une pelle qui charge seule",
+     "kicker": "Automatisation · annonce de salon",
+     "summary": "LiuGong et NetEase Lingdong présentent la 922FE, pelle électrique pilotée par un modèle monde-action. Cycle moyen de vingt-six secondes à la chargeuse selon le fabricant, taux de godet vide de quatre pour cent.",
+     "script": "Un sujet nouveau cette fois, la pelle autonome de LiuGong. Elle s'appelle 922FE, elle est électrique, et elle est le fruit d'un partenariat avec NetEase Lingdong, la branche d'intelligence incarnée de NetEase, le géant chinois du jeu vidéo.\n\nCe que dit International Mining. Le système, nommé Lingjue deux point zéro, repose sur un modèle que le fabricant appelle World-Action Model. La machine comprend des ordres en langage naturel, reconnaît son environnement, planifie ses trajectoires, puis creuse, évite les obstacles et charge un camion. Elle a opéré en démonstration avec une chargeuse sans conducteur, une chargeuse à hydrogène et un tombereau électrique, dans une zone de démonstration commune.\n\nMaintenant, le contexte lu dans l'analyse reprise par BigGo. L'accord a été signé le vingt-quatre novembre. L'article rappelle que la pelle est considérée comme la machine la plus difficile à rendre autonome. Un tombereau suit des pistes assez fixes. Une pelle, elle, modifie le terrain qu'elle travaille. Un bon opérateur sait avant de plonger le godet combien de terre va partir, et si le talus risque de s'effondrer. NetEase dit tirer parti de ses simulations physiques de jeu vidéo, de reconstruction de scène et d'apprentissage par renforcement.\n\nLes chiffres. Sur des chargeuses, en chantier réel, le cycle moyen d'un godet serait de vingt-six secondes, le meilleur de dix-huit, avec quatre pour cent de godets vides. Attention : c'est le fabricant qui le dit, et sur une chargeuse, pas sur la pelle.\n\nÀ côté de ça, LiuGong annonce un système de détection de pannes embarqué avec plus de quatre-vingt-quinze pour cent de justesse, et une hydraulique à pompes réparties qui économiserait jusqu'à trente pour cent d'énergie. Là aussi, ce sont des annonces.\n\nCe qui est confirmé : l'existence de la démonstration. Ce qui ne l'est pas : la robustesse hors scène, sur sols variés, avec de la poussière et des gens autour.\n\nEt nous ? Une pelle qui comprend une consigne parlée pose surtout une question de sécurité fonctionnelle : comment prouve-t-on qu'un modèle appris reste dans son enveloppe de sécurité ? À surveiller : les premières données publiques de validation.",
+     "flag": "Tous les chiffres de performance viennent du fabricant et du partenaire, sans mesure indépendante. Les cycles de vingt-six secondes ont été mesurés sur des chargeuses, pas sur cette pelle.",
+     "sources": [
+      {
+       "label": "International Mining, LiuGong",
+       "url": "https://im-mining.com/2026/11/26/liugong-showcases-electrified-intelligent-technologies-at-bauma-china/"
+      },
+      {
+       "label": "BigGo Finance, reprise d'Elecfans",
+       "url": "https://finance.biggo.com/news/478327c1-b36c-4518-bcca-1a42681b3dba"
+      }
+     ]
+    },
+    {
+     "id": "hydro",
+     "title": "Hydraulique : pompes réparties et pelle sans vérins",
+     "kicker": "Électro-hydraulique · prototypes",
+     "summary": "Zoomlion montre un prototype de pelle de deux tonnes sans hydraulique, avec des actionneurs linéaires électromécaniques. LiuGong parle d'hydraulique répartie et d'une pelle de quatre cents tonnes à hydraulique entièrement pilotée électroniquement.",
+     "script": "Un détail glissé dans le bilan de Construction Briefing m'a arrêté. Zoomlion montrait une mini-pelle électrique de deux tonnes, la ZE20, qui se passe d'hydraulique. À la place des vérins, des actionneurs linéaires électromécaniques. C'est un prototype, précise l'article, et c'est à peu près tout ce qu'on sait. Pas de prix, pas de calendrier, pas de courbes de rendement.\n\nPourquoi c'est intéressant. Dans les petites machines, le rendement d'une chaîne hydraulique classique est médiocre, parce qu'on perd beaucoup en laminage. Supprimer l'huile, c'est aussi supprimer fuites et entretien. Mais il faut des actionneurs capables de tenir les efforts d'une pelle, les chocs, la boue et les cycles. Ça, aucun texte lu ce matin ne le dit.\n\nAutre indice, chez LiuGong, cité par International Mining. Le fabricant présentait une très grande pelle de quatre cents tonnes avec ce qu'il appelle un système hydraulique entièrement piloté électroniquement. Il parle aussi de technologie hydraulique répartie, qui apporterait jusqu'à trente pour cent d'économie d'énergie. L'idée générale : moins de distribution centralisée, plus de petits ensembles commandés par logiciel. L'article ne précise ni le périmètre de ces trente pour cent, ni la méthode de mesure.\n\nCe qui est confirmé : ces machines étaient présentées au salon. Ce qui ne l'est pas : leur fiabilité, leur coût, et la date de commercialisation éventuelle.\n\nEt nous ? Deux voies se dessinent : électrifier l'hydraulique en la rendant plus intelligente, ou la remplacer. À surveiller : toute publication de rendement mesuré sur une chaîne électromécanique de mini-pelle.",
+     "flag": "Très peu de détails techniques publiés sur la pelle de deux tonnes : elle est présentée comme prototype, sans autonomie ni prix. Les trente pour cent d'économie de LiuGong sont une annonce non vérifiée.",
+     "sources": [
+      {
+       "label": "Construction Briefing, cinq points à retenir",
+       "url": "https://www.constructionbriefing.com/news/5-big-talking-points-from-bauma-china-2026/8137676.article"
+      },
+      {
+       "label": "International Mining, LiuGong",
+       "url": "https://im-mining.com/2026/11/26/liugong-showcases-electrified-intelligent-technologies-at-bauma-china/"
+      }
+     ]
+    },
+    {
+     "id": "energie",
+     "title": "Les constructeurs chinois vendent de l'énergie",
+     "kicker": "Électrification · analyse",
+     "summary": "À bauma CHINA, Sany et XCMG exposent micro-réseaux, stockage et échange de batteries. Chez Sany, un micro-réseau en Zambie dépasserait quatre-vingt-quinze pour cent d'énergie verte. Les infrastructures freinent plus que les machines.",
+     "script": "Quand on achète une machine électrique pour un site isolé, le vrai problème n'est pas la machine. C'est le courant. C'est le fil rouge d'un article d'analyse publié pendant le salon.\n\nSelon lui, les acheteurs étrangers ne demandent plus seulement le tonnage et le prix. Ils demandent comment bâtir un micro-réseau de mine, comment recharger ou échanger les batteries, comment coordonner les machines. Chez XCMG, plus de soixante-dix pour cent des cent machines lourdes exposées étaient à énergie nouvelle. Chez Sany, le taux d'électrification de la gamme présentée dépasse quatre-vingts pour cent. Chez LiuGong, quatre-vingt-dix pour cent des trente-neuf machines étaient électriques ou intelligentes.\n\nLa logique est simple. Ajouter des dizaines de camions électriques sur une mine isolée dépasse souvent ce que le réseau local peut fournir. Les constructeurs proposent donc de livrer aussi l'énergie. Sany a conçu et exploite un micro-réseau mêlant solaire, stockage et groupes diesel pour une mine de cuivre en Zambie. D'après ses propres chiffres, l'énergie verte y dépasserait quatre-vingt-quinze pour cent, pour environ quarante millions de yuans d'économie d'électricité par an. XCMG intègre des stations d'échange de batteries à son offre et montrait un tombereau sans conducteur à batterie échangeable.\n\nL'article rappelle un contexte de marché. Après trois ans de baisse, les ventes mondiales ont repris d'environ deux pour cent en deux mille vingt-cinq, selon Off-Highway Research. En Chine, les ventes intérieures de pelles ont progressé de quinze virgule neuf pour cent sur dix mois, les exportations de vingt-huit virgule quatre pour cent.\n\nCe qui est confirmé : l'offre d'énergie présentée au salon. Ce qui ne l'est pas : la rentabilité réelle, puisque les économies viennent des constructeurs eux-mêmes.\n\nEt nous ? Pour nos gammes compactes, le sujet est la recharge sur chantier plus que la batterie. À surveiller : les solutions de recharge modulaires et leur standardisation.",
+     "flag": "Les chiffres de Sany viennent de ses propres communications. L'analyse est un article de synthèse reprenant un média chinois, pas une enquête de terrain.",
+     "sources": [
+      {
+       "label": "BigGo Finance, reprise d'Elecfans",
+       "url": "https://finance.biggo.com/news/478327c1-b36c-4518-bcca-1a42681b3dba"
+      }
+     ]
+    },
+    {
+     "id": "mines",
+     "title": "Mines : autonomie à grande échelle et kits de modernisation",
+     "kicker": "Automatisation · annonces",
+     "summary": "EACON revendique plus de quatre mille camions autonomes et deux cents millions de kilomètres. Sunward propose des modules d'autonomie installables par modernisation, avec détection de personnes et positionnement à dix centimètres.",
+     "script": "Deux annonces minières, mais avec des idées transposables.\n\nD'abord EACON, qui exploite des camions autonomes. L'entreprise dit avoir plus de quatre mille camions dans plus de quarante mines, et plus de deux cents millions de kilomètres cumulés. Elle explique que le défi a changé : prouver qu'un camion roule seul est fait. Il faut maintenant le déployer simplement et à moindre coût.\n\nSes nouveautés, selon elle. Moins de conduite à distance, soixante pour cent de moins, et trente pour cent de bouchons en moins. Des camions larges de quatre-vingt-dix tonnes qui manœuvrent dans des zones de chargement de douze mètres. Un nouveau modèle de camion adapté en environ deux semaines grâce à une simulation de la mine. Une calibration sur site d'environ dix minutes par camion, sans plateforme dédiée. Enfin, une conduite qui dépend moins du réseau, avec un fonctionnement en quatre G ou même sans réseau.\n\nEnsuite Sunward, fabricant de foreuses. Il a signé avec le prestataire minier Thiess la livraison de deux foreuses issues d'un développement commun. Sur son stand, un poste de télécommande pilotait trois foreuses connectées en cinq G, à seize cents kilomètres. Chaque foreuse réalise seule l'alignement et le forage selon un plan. L'erreur de positionnement annoncée est inférieure à dix centimètres. Le système reconnaît aussi personnes, véhicules et obstacles. Et ces modules peuvent être montés sur des foreuses ordinaires, par modernisation.\n\nCe qui est confirmé : les annonces et la signature. Ce qui ne l'est pas : les performances réelles en exploitation continue.\n\nEt nous ? Deux idées à retenir : simuler pour adapter vite une machine, et proposer l'autonomie en kit sur du parc existant. À surveiller : l'arrivée de ces kits sur des machines plus petites.",
+     "flag": "Tous les chiffres sont ceux des fabricants. Aucune mesure indépendante dans les textes lus.",
+     "sources": [
+      {
+       "label": "International Mining, EACON",
+       "url": "https://im-mining.com/2026/11/27/eacon-announces-significant-orcastra-upgrades-plus-new-mining-ai-agent/"
+      },
+      {
+       "label": "International Mining, Sunward",
+       "url": "https://im-mining.com/2026/11/27/chinas-sunward-signs-surface-drill-deal-with-thiess-showcases-mining-offering-at-bauma-china/"
+      }
+     ]
+    },
+    {
+     "id": "volvo",
+     "title": "Volvo CE : comment une machine est mise à l'épreuve",
+     "kicker": "Validation · article de marque",
+     "summary": "Volvo CE détaille ses essais : froid, chaleur, plans inclinés, compatibilité électromagnétique, durabilité accélérée, et logiciel testé avec l'électronique, l'hydraulique et la mécanique. La simulation prend plus de place, mais le test réel reste final.",
+     "script": "Un article de communication, mais qui dit où va la validation. Mats Sköldberg, directeur technologie de Volvo CE, y décrit comment une machine est éprouvée avant d'arriver chez le client.\n\nLe climat d'abord. Essais de démarrage à froid dans le nord de la Suède et de la Chine, essais de chaleur dans le sud de l'Espagne et de la Chine. On regarde aussi chauffage, refroidissement et fiabilité générale. Ensuite des essais de durabilité accélérés, machine à pleine charge et à forte intensité, pour révéler vite les faiblesses.\n\nLa stabilité aussi. Sur une plate-forme inclinable, les ingénieurs cherchent l'angle où la machine approche ses limites. La compatibilité électromagnétique est testée : la machine doit supporter les perturbations et ne pas en produire trop. Chaque fonction clé est vérifiée, de l'arrêt d'urgence aux transmissions.\n\nLe passage que je retiens : le logiciel reçoit désormais le même examen. À mesure que les machines deviennent connectées et pilotées électroniquement, Volvo CE dit tester logiciel, électronique, hydraulique et mécanique ensemble, sur de nombreuses conditions de fonctionnement. La simulation porte une part plus grande de la validation précoce, et les clients sont impliqués plus tôt. Mais l'épreuve finale reste le terrain.\n\nCe qui est confirmé : la démarche décrite. Ce qui ne l'est pas : le poids exact de la simulation, aucun chiffre n'est donné.\n\nEt nous ? L'idée de tester logiciel, électronique et mécanique dans un même cycle est un point de repère utile pour toute validation. À surveiller : les prochaines communications sur la validation virtuelle.",
+     "flag": "Texte institutionnel de Volvo CE : aucun chiffre technique ni résultat précis, c'est une description de méthode.",
+     "sources": [
+      {
+       "label": "Volvo CE",
+       "url": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/how-volvo-ce-develops-and-tests-construction-machines-for-the-real-world/"
+      }
+     ]
+    },
+    {
+     "id": "titres",
+     "title": "Deux titres : Trimble et John Deere",
+     "kicker": "Guidage et connectivité · titres seuls",
+     "summary": "Trimble annonce du matériel de guidage Earthworks de nouvelle génération. John Deere présente une nouvelle technologie de connectivité nommée JDLink Boost. Je n'ai que les titres.",
+     "script": "Deux titres, et rien de plus. Les deux sites ont bloqué ma lecture.\n\nPremier titre : Trimble dévoile du matériel de guidage Earthworks de nouvelle génération. Hier, on a parlé de l'intégration de Trimble dans l'écran de certaines pelles de Volvo CE. Ce titre porte sur du matériel, donc a priori un autre sujet, mais je ne peux pas le confirmer.\n\nDeuxième titre : John Deere présente une nouvelle technologie de connectivité des machines, appelée JDLink Boost. Je ne sais rien de plus. Je ne vais donc pas deviner ce qu'elle fait.\n\nPourquoi les garder ? Parce que guidage et connectivité sont deux sujets qui comptent pour la veille, et qu'un article lisible pourra venir plus tard. À surveiller : les communiqués d'origine chez Trimble et John Deere.",
+     "flag": "Je n'ai que les titres : For Construction Pros et le site cdrecycler sont bloqués aux robots. Rien d'autre n'est affirmé.",
+     "sources": [
+      {
+       "label": "For Construction Pros, titre seul",
+       "url": "https://www.forconstructionpros.com/equipment/equipment-technology/machine-control/product/22978798/trimble-releases-nextgen-earthworks-machine-control-hardware"
+      },
+      {
+       "label": "Construction and Demolition Recycling, titre seul",
+       "url": "https://www.cdrecycler.com/news/johne-deere-introduces-jdlink-boost/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Synthé",
+   "tagline": "Le Matrix-1000 par son vrai firmware, Beads gratuit et des puces jouables dans le navigateur",
+   "intro": "Bonjour. Voici la veille synthé et musique électronique du samedi vingt-huit novembre. Matinée plutôt logicielle. On commence par un clone open source d'un classique d'Oberheim, puis un granulateur gratuit tiré d'un module Mutable Instruments, un simulateur de circuits dans le navigateur, et quelques brèves. J'ai écarté les promos du Black Friday. Tu n'en as pas besoin pour rêver.",
+   "outro": "Voilà pour ce matin. Les sources de chaque chapitre sont dans l'onglet notes. Aujourd'hui, peu de matériel neuf lu en détail : j'ai surtout trouvé des logiciels. Rien de neuf sur les fins de série ni sur les événements. Les articles viennent de Synthtopia et de Gearnews, lus en texte complet. Bon week-end, et bonne écoute.",
+   "chapters": [
+    {
+     "id": "mtrx",
+     "title": "MTRX-1K : le Matrix-1000 par son vrai logiciel",
+     "kicker": "Logiciel · open source",
+     "summary": "GPR Music Project publie MTRX-1K, qui fait tourner le firmware d'origine du Matrix-1000 sur un processeur 6809 émulé, avec six voix de puces CEM3396 modélisées. Code sous licence GPL version trois, paquet complet à trente-neuf euros.",
+     "script": "Voilà une idée que j'adore. Au lieu d'imiter le son d'un vieux synthé, on fait tourner son cerveau.\n\nGPR Music Project a publié MTRX-1K, un instrument logiciel qui recrée l'Oberheim Matrix-1000. Il exécute le firmware d'origine, version un point deux zéro, sur une carte processeur six mille huit cent neuf émulée. Ce processeur pilote six puces de voix CEM trois trois neuf six, elles aussi modélisées. On a des oscillateurs à bande limitée, trois modes de synchronisation et un suréchantillonnage.\n\nLe projet repose sur Retromulator de discoDSP. Il est publié sous licence libre GPL version trois. Et il ajoute ce que l'original n'avait pas. Un éditeur de patchs complet, avec les dix bus de la matrice de modulation. Une polyphonie de six, douze ou vingt-quatre voix. Trois racks d'effets : chorus, flanger, phaser, ensemble, delay façon bande, réverbération à ressort et shimmer.\n\nIl lit les huit cents sons d'usine, à condition de fournir la mémoire de patchs d'origine. Le paquet avec installateur, manuel et soutien du développeur coûte trente-neuf euros. Le code, lui, est libre.\n\nCe qui est confirmé : les caractéristiques. Ce qui ne l'est pas : la fidélité face à une vraie machine, car l'article ne rapporte aucune comparaison.\n\nÀ écouter : pour qui aime la modulation du Matrix, ça vaut la curiosité. À surveiller : les premiers retours de comparaison à l'oreille.",
+     "flag": "Le texte de Synthtopia ne dit pas si le son a été comparé à l'original. La compatibilité documentée concerne les systèmes soixante-quatre bits.",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/11/27/open-source-mtrx-1k-recreates-the-classic-oberheim-matrix-1000/"
+      }
+     ]
+    },
+    {
+     "id": "beadscape",
+     "title": "Beadscape Core : Beads gratuit dans votre séquenceur",
+     "kicker": "Logiciel · granulaire",
+     "summary": "Push and Groove publie un plugin granulaire gratuit fondé sur le code libre du module Beads de Mutable Instruments. Une version Pro ajoute import de fichiers, deux LFO et cent vingt-huit presets.",
+     "script": "Le code libre de Mutable Instruments continue de fabriquer des enfants. Cette fois, c'est Beads, le granulateur Eurorack, qui devient un plugin.\n\nPush and Groove publie Beadscape Core, gratuit. En mode Live, il enregistre le son entrant dans une mémoire que l'on parcourt avec le réglage Time, puis que l'on remodèle avec Size, Shape et Pitch. En mode Wave Oscillator, il utilise des banques d'ondes internes comme source. Le réglage Density fait passer des grains réguliers à des grains aléatoires.\n\nOn peut synchroniser l'horloge des grains au tempo, ou déclencher sur les transitoires. Freeze fige la mémoire, Reverse inverse la lecture. Quatre textures : numérique, numérique vintage, bande propre et bande sale. Plus réverbération, feedback, tonalité, amortissement et largeur stéréo.\n\nIl existe aussi une version Pro. Elle ajoute l'import de fichiers audio, deux LFO, un séquenceur de modulation de seize pas, une matrice de cinq emplacements et cent vingt-huit presets.\n\nCe qui est confirmé : le plugin est gratuit, fondé sur le code libre de Beads. Ce qui ne l'est pas : sa ressemblance sonore avec le module.\n\nÀ écouter : si tu aimes les nappes granulaires, c'est gratuit, donc sans risque. À surveiller : les prochains projets tirés du code de Mutable Instruments.",
+     "flag": "Le développeur précise ne pas être affilié à Mutable Instruments.",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/11/27/push-groove-releases-beadscape-core-free-granular-plugin-based-on-mutable-instruments-beads/"
+      }
+     ]
+    },
+    {
+     "id": "synthmaker",
+     "title": "SynthMaker : des puces classiques jouables dans le navigateur",
+     "kicker": "Logiciel · circuits",
+     "summary": "SynthMaker ajoute des circuits intégrés classiques : 555, 4017, 3340, 2164, PT2399 et d'autres. Chaque composant est modélisé d'après sa fiche technique, et une console Atari Punk est jouable en ligne.",
+     "script": "Pour ceux qui rêvent de souder sans fer à souder. SynthMaker, un simulateur de circuits et logiciel musical qui tourne dans le navigateur, ajoute des circuits intégrés classiques.\n\nIl y a des portes logiques, des bascules, des compteurs, et le fameux temporisateur cinq cent cinquante-cinq. Exemples donnés : un modulateur en anneau avec un quatre mille soixante-dix, un circuit sous-octave avec un quatre mille treize, un séquenceur avec un quatre mille dix-sept, un bourdon à six voix avec un quarante mille cent six. Côté synthé, on trouve le VCA deux mille cent soixante-quatre et l'oscillateur trois mille trois cent quarante. Aussi les filtres trois mille trois cent vingt et deux mille cent quarante. Et la boucle à verrouillage de phase quatre mille quarante-six.\n\nIl y a aussi des puces d'écho et de chorus à mémoire à seau : le trois mille deux cent sept et le PT deux mille trois cent quatre-vingt-dix-neuf. On saisit le circuit par numéro de pièce, les broches suivent la fiche technique, et on entend le résultat en changeant les valeurs des composants.\n\nPour la démonstration, une page Atari Punk Console jouable sans installation, avec deux boutons, hauteur et pas. Les sons créés s'exportent vers le plugin SynthMaker Player, en VST trois et CLAP, sur macOS, Windows et Linux.\n\nCe qui est confirmé : les composants ajoutés et la démo. Ce qui ne l'est pas : la précision de chaque modèle face au vrai circuit.\n\nÀ écouter : la page Atari Punk, trois minutes pour comprendre un circuit. À surveiller : la suite de la bibliothèque de puces.",
+     "flag": "Le prix de SynthMaker n'apparaît pas dans le texte lu.",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/11/26/synthmaker-adds-classic-ics-circuit-components-atari-punk-console/"
+      }
+     ]
+    },
+    {
+     "id": "cher",
+     "title": "Gearnews : cinq synthés parmi les plus chers",
+     "kicker": "Culture · hardware haut de gamme",
+     "summary": "Gearnews dresse une liste de synthés à clavier neufs parmi les plus chers : Xerxes MK2 de Black Corporation à environ quatre mille huit cent soixante-dix-neuf dollars, 3rd Wave de Groove Synthesis à environ cinq mille deux cent vingt-deux dollars, et trois autres.",
+     "script": "Un peu de rêve, pour un samedi matin. Gearnews liste cinq des synthés à clavier les plus chers du marché, neufs, sans modulaires ni vintage.\n\nJe n'ai lu en détail que les deux premiers. Le premier, c'est le Xerxes MK2 de Black Corporation, société de Tokyo connue pour ses recréations de classiques. Le Xerxes s'inspire de l'Elka Synthex. Huit voix, deux oscillateurs, filtre multimode, deux LFO, aftertouch polyphonique, MPE, micro-accord et chorus analogique. La nouveauté du MK2 est un réglage de dérive, Drift, qui introduit des variations. Prix indiqué : environ quatre mille huit cent soixante-dix-neuf dollars, ou cinq mille deux cent quatre-vingt-dix-neuf euros.\n\nLe deuxième, c'est le 3rd Wave de Groove Synthesis, rebaptisé 24K Keyboard. Vingt-quatre voix, deux moteurs de tables d'ondes, l'un qui recrée le PPG Wave, l'autre plus moderne. Échantillonnage, formes d'onde analogiques, FM linéaire, deux filtres, l'un analogique et l'autre numérique. Prix indiqué : environ cinq mille deux cent vingt-deux dollars.\n\nL'article cite aussi le Slim Continuum de Haken Audio, le Schmidt Eightvoice et le Maximus 8V d'Analogue Solutions. Je n'ai pas lu leurs détails.\n\nC'est un article de rêve plus que d'information, mais il pose une vraie question : jusqu'où paie-t-on pour un son ? À écouter : les démos du Xerxes, par curiosité. À surveiller : les prix, qui varient selon les pays.",
+     "flag": "Texte lu en partie seulement : j'ai les deux premiers instruments en détail, pas les prix des trois derniers. Les liens du site sont affiliés.",
+     "sources": [
+      {
+       "label": "Gearnews",
+       "url": "https://www.gearnews.com/5-of-the-most-expensive-synths/"
+      }
+     ]
+    },
+    {
+     "id": "brevesw",
+     "title": "Brèves : Shy 80s, Avenger 2.5, ChanceBloom et une Nintendo 3DS",
+     "kicker": "Logiciels · en bref",
+     "summary": "Shy Audio recrée le sampler Akai S612 en deux plugins. Avenger passe en version deux point cinq avec séquenceur et filtre type 303. ChanceBloom découpe des boucles. Ocarina 3DS transforme une console en instrument à vent.",
+     "script": "Quatre brèves.\n\nShy Audio sort deux plugins inspirés de l'Akai S612, sampler douze bits de mille neuf cent quatre-vingt-cinq. Shy 80s Samplez reprend six voix, douze bits, trente-deux kilohertz, avec scanner d'échantillon, filtre, et en bonus un moteur de déformation temporelle jusqu'à seize fois. Shy 80s Mini offre la même chaîne en effet d'insertion. Formats VST trois, AU et AAX, sur macOS, Windows et Linux.\n\nVengeance Sound passe son synthé Avenger en version deux point cinq. Il gagne un séquenceur intégré, une piste par oscillateur, avec arrangement et piano roll. La version deux point cinq point un ajoute un filtre à diodes en échelle, façon acid, avec trois modes d'accent. Mise à jour gratuite pour les utilisateurs de deux point quatre, selon un commentaire de lecteur, donc à vérifier. Prix de l'Avenger deux : deux cent vingt-cinq euros.\n\nChanceBloom, de touski, est un échantillonneur à découpe générative pour macOS et Windows. Il tranche des boucles sur les transitoires ou sur une grille, et un pad d'humeur règle le caractère des motifs. Un système de graine permet de rappeler un motif.\n\nEnfin, Ocarina 3DS, de Little Machines. Appli gratuite pour Nintendo 3DS et 2DS, les boutons jouent les notes, le micro capte le souffle. Vingt-trois voix, trois loopers. Son auteur a travaillé sur le firmware des Syntakt, Digitakt et Digitone d'Elektron. Il faut une console avec micrologiciel modifié.\n\nÀ écouter : Ocarina 3DS, pour le charme. À surveiller : la méthode de licence de l'Avenger.",
+     "flag": "Prix non précisés pour Shy et ChanceBloom dans les passages lus.",
+     "sources": [
+      {
+       "label": "Synthtopia, Shy Audio",
+       "url": "https://www.synthtopia.com/content/2026/11/25/shy-audio-releases-s612-inspired-12-bit-sampler-and-effect-plugins/"
+      },
+      {
+       "label": "Synthtopia, Avenger 2.5",
+       "url": "https://www.synthtopia.com/content/2026/11/25/vengeance-sound-avenger-2-5-midi-sequencer-303-filter/"
+      },
+      {
+       "label": "Synthtopia, ChanceBloom",
+       "url": "https://www.synthtopia.com/content/2026/11/26/touski-chancebloom-generative-slice-sampler/"
+      },
+      {
+       "label": "Synthtopia, Ocarina 3DS",
+       "url": "https://www.synthtopia.com/content/2026/11/26/little-machines-ocarina-3ds-wind-synth/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Tech",
+   "tagline": "Des frigos piratés en France, macOS dans Linux et un faux GTA six qui vole tout",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "intro": "A: Salut, ici Lia. Bienvenue dans Tech, la matinale tech de Matinale.\nB: Et moi, c'est Hugo. Petit rappel d'honnêteté : Lia et moi sommes des voix de synthèse.\nA: Tout ce qu'on te dit vient d'articles lus, et quand on ne les a pas lus en entier, on le dit.\nB: Nous sommes samedi vingt-huit novembre. Au menu : des frigos de supermarchés piratés en France, le New York Times contre Photoshop, et macOS dans Linux.\nA: Et l'histoire de la semaine : un faux GTA six qui cache une commande très dangereuse.\nB: Allez, on y va.",
+   "outro": "A: Voilà pour aujourd'hui. Un mot sur ce qui manque.\nB: Ars Technica et 404 Media ont bloqué la lecture complète. Pour les frigos et pour ARTEX, on n'a lu que les débuts ou les résumés.\nA: Les articles du Monde, on n'a que les titres. On te l'a dit à chaque fois.\nB: Et on n'a rien d'autre à signaler ce matin côté régulation.\nA: Bon week-end, prends soin de tes mots de passe.\nB: Et ne colle jamais une commande trouvée sur Internet dans un terminal. À demain.",
+   "chapters": [
+    {
+     "id": "frigos",
+     "title": "Des frigos de supermarchés piratés en France",
+     "kicker": "Cybersécurité · attribution",
+     "summary": "Une nuit d'octobre, des pirates ont fait monter la température des systèmes de réfrigération de centaines de supermarchés en France, détruisant des millions d'euros de nourriture. Les services français pointent une unité des Gardiens de la révolution iraniens.",
+     "script": "A: Commençons par une attaque que personne n'avait vue venir.\nB: Je t'écoute.\nA: Selon Ars Technica, une nuit d'octobre, des pirates ont fait monter la température dans les systèmes de réfrigération de centaines de supermarchés en France.\nB: Des frigos. Pas des serveurs.\nA: Exactement. Résultat, des millions d'euros de nourriture détruits.\nB: Et personne n'avait déjà fait ça ?\nA: L'article dit que des frigos et des congélateurs commerciaux ont déjà été visés. Mais jamais à cette échelle, et jamais au cœur de l'Europe.\nB: Qui est derrière ?\nA: Les services de renseignement français ont trouvé des traces de farsi, et d'autres indices. Ils pointent une unité d'élite des Gardiens de la révolution iraniens, appelée Shahid Kaveh.\nB: Attention, là, c'est une attribution. Pas un jugement de tribunal.\nA: Oui. Et précision d'honnêteté : je n'ai lu que le début de l'article. Le site bloque la suite.\nB: Donc on ne sait ni quelles enseignes, ni comment ils sont entrés.\nA: Non. Je ne vais pas inventer.\nB: Mon avis, et c'est un avis : ce genre d'attaque, qui touche du concret, des produits, de l'argent, va faire changer la façon dont on parle de cybersécurité dans la distribution.\nA: On suivra ça de près.",
+     "flag": "Je n'ai lu que les premiers paragraphes d'Ars Technica, le site bloquant le reste. Ni les enseignes, ni la méthode technique, ni les montants exacts ne sont connus ici. L'attribution vient des services français, selon l'article.",
+     "sources": [
+      {
+       "label": "Ars Technica, début de l'article",
+       "url": "https://arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos/"
+      }
+     ]
+    },
+    {
+     "id": "nyt",
+     "title": "Le New York Times interdit Photoshop 2027",
+     "kicker": "IA · médias",
+     "summary": "Le quotidien demande à ses photographes de ne pas utiliser Photoshop 2027, version vingt-huit point zéro, dont certaines fonctions emploient l'IA générative sans que l'utilisateur s'en aperçoive et peuvent ajouter des métadonnées signalant une image générée par IA.",
+     "script": "B: Celle-là m'a fait sourire. Le New York Times interdit Photoshop à ses photographes.\nA: Pas tout Photoshop. La dernière version, Photoshop deux mille vingt-sept.\nB: Pourquoi ?\nA: Selon Next, un courriel interne explique que certaines fonctions font appel à l'IA générative, sans que les utilisateurs s'en rendent forcément compte.\nB: Et le problème, c'est quoi ?\nA: Ça peut ajouter des métadonnées qui signalent la photo comme générée par IA. Or le journal affirme que ses photos ne sont ni retouchées ni manipulées.\nB: Même un petit ajustement de couleur ?\nA: D'après Next, même une retouche légère peut maintenant faire apparaître ces métadonnées. Ça briserait la promesse du journal.\nB: Même l'outil de sélection automatique en utilise, non ?\nA: Oui, selon Next, des fonctions basiques embarquent une dose d'IA générative.\nB: Le journal dit pourquoi maintenant ?\nA: Non. Le Times ne précise pas ce qui a déclenché l'interdiction.\nB: Mon avis : c'est la vraie question de l'année. Quand l'IA est partout dans l'outil, comment prouver qu'une photo est vraie ?\nA: Là, on est sur une question, pas une réponse.",
+     "flag": "Le New York Times n'explique pas ce qui a déclenché l'interdiction. Texte de Next, qui cite un courriel interne.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/le-new-york-times-interdit-photoshop-2027-a-ses-photographes-a-cause-de-lia/"
+      }
+     ]
+    },
+    {
+     "id": "xnu",
+     "title": "xnulinux : le noyau de macOS dans Linux",
+     "kicker": "Logiciel libre · prouesse",
+     "summary": "Le projet xnulinux charge le noyau XNU d'Apple comme module dans Linux, sans machine virtuelle, et fait démarrer le bureau de macOS vingt-sept. C'est une preuve de concept qui exige un Mac récent ou un DGX Spark, et désactive plusieurs protections.",
+     "script": "A: Hugo, un défi pour toi. Faire tourner macOS dans Linux, sans machine virtuelle.\nB: Je dis impossible.\nA: Un projet libre, xnulinux, y arrive. Selon Next, il compile XNU, le noyau de macOS dont Apple publie le code source, et le charge dans le noyau Linux comme un simple module.\nB: Comme un pilote ?\nA: Oui. Un autre module sert d'intermédiaire, pour prêter à macOS de la mémoire, du processeur et du disque. Rien n'est virtualisé.\nB: Et ça marche ?\nA: Le bureau de macOS vingt-sept démarre, avec le Finder, le Dock et Safari. Mais attention, c'est une expérience de laboratoire.\nB: Les limites ?\nA: Il faut un processeur Arm récent. En pratique un Mac à puce M avec au moins vingt-quatre gigaoctets, ou un DGX Spark de Nvidia. Les programmes se lancent environ trois fois plus lentement qu'en machine virtuelle. Tout le graphisme passe par le processeur.\nB: Et la sécurité ?\nA: Il faut désactiver plusieurs protections de macOS, dont SIP et la vérification des signatures de code.\nB: Donc l'intérêt, c'est quoi ?\nA: Next se pose la question aussi. Si tu as un Mac, tu as déjà macOS.\nB: Mon avis, quand même : c'est cool. L'ingénierie, c'est parfois juste pour voir si on peut.",
+     "flag": "Preuve de concept, pas un produit. Lancement environ trois fois plus lent qu'en machine virtuelle, graphismes assurés par le processeur.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux/"
+      }
+     ]
+    },
+    {
+     "id": "gta",
+     "title": "L'histoire de la semaine : le faux GTA six qui vole tout",
+     "kicker": "Récit · ClickFix",
+     "summary": "Bitdefender décrit deux faux dépôts GitHub promettant GTA six sur PC. Pas de bouton de téléchargement, mais une commande à coller en administrateur qui télécharge et exécute du code distant, très probablement un voleur de données. GitHub les a retirés en quelques minutes.",
+     "script": "A: C'est l'histoire de la semaine, et elle commence par un rêve de joueur.\nB: GTA six sur PC.\nA: Exactement. Le jeu n'existe aujourd'hui que sur PS5 et Xbox Series. Rockstar n'a pas annoncé de date pour le PC. Beaucoup de joueurs attendent.\nB: Et là, quelqu'un propose un raccourci.\nA: La semaine dernière, selon Korben qui reprend Bitdefender, un faux client Windows est censé streamer GTA six depuis une console. Cette fois, la commande à coller se lance dans la fenêtre Exécuter.\nB: Et qu'est-ce qu'il se passe ?\nA: Pendant que le faux lanceur affiche la bande-annonce, il installe en douce un voleur de données écrit en Rust.\nB: Il vise quoi ?\nA: Les identifiants et cookies du navigateur, Discord, Steam, les portefeuilles crypto et les clés d'API des services d'IA.\nB: Ça, c'est la semaine dernière. Et cette semaine ?\nA: Bitdefender publie hier l'analyse de deux dépôts GitHub. Le premier se présente comme une version crackée complète, sans lanceur. Le second comme un portage communautaire de la version console.\nB: Et les deux renvoient vers le même script ?\nA: Oui. Sur la page, aucun bouton de téléchargement. Les instructions demandent d'ouvrir un terminal en administrateur, de coller une commande et d'appuyer sur Entrée.\nB: Et cette commande ?\nA: Elle va chercher du code sur un serveur distant et l'exécute, sans autre avertissement. C'est le principe de ClickFix : la victime exécute elle-même le malware.\nB: Et l'une des pages va même plus loin.\nA: Elle conseille d'ajouter une exclusion dans la sécurité de Windows si le téléchargement ne démarre pas.\nB: Évidemment. Et GitHub ?\nA: GitHub a supprimé les deux dépôts en quelques minutes après le signalement. Mais Korben prévient que ça risque de se reproduire.\nB: Trois signaux d'alarme, alors ?\nA: Une commande qui télécharge et exécute du code. Un terminal à ouvrir en administrateur. Une demande d'exception pour l'antivirus. Un seul suffit.\nB: Et si on a déjà collé la commande ?\nA: Considérer le PC comme compromis. Couper Internet, lancer une analyse complète, changer les mots de passe depuis un autre appareil, activer la double authentification, vérifier les règles de transfert de la messagerie. Et réinstaller Windows.\nB: Ce qu'on ignore ?\nA: Le nombre de victimes. Et la nature exacte du logiciel : Bitdefender dit très probablement un voleur de données.\nB: Mon avis : ce n'est pas une faille technique. C'est de l'ingénierie sociale, et ça marche parce que l'envie est plus forte que la prudence.",
+     "flag": "Récit reconstitué à partir de l'article de Korben, qui résume l'analyse de Bitdefender. Je n'ai pas lu le rapport lui-même. Nature exacte du logiciel malveillant : très probablement un voleur de données, selon Bitdefender.",
+     "sources": [
+      {
+       "label": "Korben",
+       "url": "https://korben.info/faux-gta-vi-pc-github-clickfix.html"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : Kagi Mail, contrôles parentaux sur X, forfaits WhatsApp",
+     "kicker": "Brèves · produits",
+     "summary": "Kagi lance une messagerie en bêta publique. X met en place des contrôles parentaux pour les treize à dix-sept ans. WhatsApp prépare des forfaits de données eSIM pour voyager.",
+     "script": "B: Trois brèves, rapidement.\nA: Un : Kagi, le moteur de recherche payant, lance Kagi Mail, un rival de Gmail, en bêta publique.\nB: Ses arguments ?\nA: Vie privée, pas de publicité, alias et domaines illimités, cinquante gigaoctets, filtrage Sieve, un serveur MCP. Et des fonctions d'IA optionnelles, désactivées par défaut. Applications mobiles prévues pour le quatrième trimestre de l'an prochain.\nB: Deux : X met en place des contrôles parentaux pour les treize à dix-sept ans.\nA: Selon Next, le compte de l'ado passe en privé, sans suivi publicitaire. Les parents voient le temps passé sur sept jours et fixent une limite. Ils ne peuvent pas lire les messages ni voir l'historique de recherche. Et l'ado doit donner son accord.\nB: Mon avis : mieux vaut tard que jamais, comme le dit Next.\nA: Trois : WhatsApp prépare des forfaits de données avec eSIM pour voyager.\nB: Pas encore disponible ?\nA: Non. Selon WABetaInfo, via Next, avec des partenaires comme Jio, Verizon et d'autres. Dans l'Union européenne, l'itinérance est déjà gratuite, l'intérêt est donc ailleurs.",
+     "flag": "WhatsApp : fonction annoncée, pas encore disponible, détails venus de WABetaInfo via Next.",
+     "sources": [
+      {
+       "label": "Ars Technica, Kagi Mail",
+       "url": "https://arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival/"
+      },
+      {
+       "label": "Next, contrôles parentaux sur X",
+       "url": "https://next.ink/brief-article/x-met-enfin-en-place-des-controles-parentaux/"
+      },
+      {
+       "label": "Next, forfaits WhatsApp",
+       "url": "https://next.ink/brief-article/whatsapp-va-vendre-des-forfaits-de-donnees-pour-les-voyages-a-letranger/"
+      }
+     ]
+    },
+    {
+     "id": "volvohum",
+     "title": "Volvo Cars teste des humanoïdes à Gand",
+     "kicker": "Robotique · industrie",
+     "summary": "Volvo Cars essaie des robots humanoïdes AEON d'Hexagon Robotics dans son usine de Gand. Pilote prévu au premier semestre deux mille vingt-sept, production réelle visée à partir de mi-deux mille vingt-sept. Le nombre de robots n'est pas communiqué.",
+     "script": "A: Volvo Cars, cette fois, la voiture, pas les engins, fait entrer des humanoïdes dans son usine de Gand.\nB: Lesquels ?\nA: Des AEON, d'Hexagon Robotics. Ils font un mètre soixante-cinq pour soixante kilos, voient avec des caméras et des capteurs, et roulent au lieu de marcher, jusqu'à deux virgule quatre mètres par seconde. Ils portent dix kilos maximum.\nB: Pourquoi un humanoïde, avec des bras robotisés partout ?\nA: Selon Korben, ces bras sont parfaits pour le répétitif à poste fixe, mais certaines tâches pénibles demandent plus de souplesse.\nB: Ils apprennent comment ?\nA: Par imitation. La première mission : placer des composants dans deux gabarits, avec précision.\nB: Le calendrier ?\nA: D'autres robots arrivent au premier semestre deux mille vingt-sept pour le pilote, et Volvo vise la production réelle à partir de mi-deux mille vingt-sept. Combien de robots ? Volvo ne le dit pas.\nB: BMW en a aussi, non ?\nA: Oui, à Leipzig, un premier essai en décembre deux mille vingt-cinq, puis une phase pilote cet été sur l'assemblage de batteries haute tension.\nB: Mon avis : on parle beaucoup de humanoïdes, les chiffres arrivent peu.",
+     "flag": "Source unique : Korben, qui reprend le communiqué de Volvo Cars. Aucun chiffre indépendant.",
+     "sources": [
+      {
+       "label": "Korben",
+       "url": "https://korben.info/volvo-robots-humanoides-aeon-gand.html"
+      }
+     ]
+    },
+    {
+     "id": "libre",
+     "title": "Logiciel libre : iMac Retina sous Linux et AliasVault",
+     "kicker": "Libre · vie privée",
+     "summary": "Un correctif en quatrième version pourrait donner leur définition native aux iMac Retina sous Linux, mais n'est pas fusionné. AliasVault, gestionnaire de mots de passe libre, génère un alias par site et garde les courriels chiffrés dans le coffre.",
+     "script": "B: Deux sujets libres, pour finir.\nA: Premier sujet : un correctif pour les iMac Retina sous Linux.\nB: Quel problème ?\nA: Selon Korben, les dalles sont tuilées. C'est une seule dalle alimentée en deux moitiés par deux flux DisplayPort, et le firmware d'Apple n'en initialise qu'un. Linux reste donc sur une seule tuile.\nB: Et le correctif ?\nA: Richard Lane a envoyé la quatrième version d'une série de trois patchs au pilote AMDGPU. Le deuxième patch active la seconde tuile. Les patchs un et trois ont été relus et appliqués. Le deux demande encore des précisions.\nB: Donc pas encore là.\nA: Non, ni fusionné, ni sorti.\nB: Deuxième sujet : AliasVault.\nA: Un gestionnaire de mots de passe libre, qui crée une adresse par site, et le courrier arrive directement dans le coffre, chiffré.\nB: Pas de transfert vers la vraie boîte ?\nA: Non. Donc ta vraie adresse n'apparaît nulle part. Mais tu ne peux ni transférer, ni répondre depuis l'alias, sauf sur leur cloud payant.\nB: Et le point de vigilance ?\nA: Le serveur voit chaque courriel en clair le temps de le chiffrer. Mieux vaut l'héberger soi-même.",
+     "flag": "Le correctif iMac n'est ni fusionné ni publié. AliasVault : le chiffrement protège au repos, mais le serveur voit le courriel en clair le temps de le chiffrer.",
+     "sources": [
+      {
+       "label": "Korben, iMac Retina",
+       "url": "https://korben.info/linux-imac-ecrans-tuiles.html"
+      },
+      {
+       "label": "Korben, AliasVault",
+       "url": "https://korben.info/aliasvault-mots-de-passe-alias-email.html"
+      }
+     ]
+    },
+    {
+     "id": "titres",
+     "title": "Titres seuls : ARTEX, OpenAI contre Apple, Palantir en Pologne, cyberincident britannique",
+     "kicker": "Brèves · titres seuls",
+     "summary": "Quatre titres que je n'ai pas pu lire : un outil de piratage par IA nommé ARTEX, OpenAI qui accuse Apple de vol de secrets, l'armée polonaise qui choisit Palantir, un cyberincident au ministère du travail britannique.",
+     "script": "A: Quatre titres, sans le texte. On te l'a dit.\nB: Un : 404 Media consacre son podcast à ARTEX, un cadre de piratage par IA, derrière des intrusions dans le monde. L'article s'intitule : le code est déjà copié partout.\nA: Deux : Le Monde titre sur OpenAI qui accuse Apple de vol de secrets et de pressions sur ses fournisseurs.\nB: Trois : en Pologne, l'armée annonce qu'elle utilisera l'IA de Palantir pour l'aide à la décision.\nA: Quatre : au Royaume-Uni, le ministère du travail déclare un cyberincident et met plusieurs services hors ligne.\nB: Pour les quatre, on n'a que le titre ou un résumé. À suivre dès qu'on aura mieux.",
+     "flag": "Titres seuls : Le Monde est payant et 404 Media bloque la lecture. Aucun détail n'est affirmé.",
+     "sources": [
+      {
+       "label": "404 Media, podcast",
+       "url": "https://www.404media.co/podcast-the-ai-tool-hacking-the-planet/"
+      },
+      {
+       "label": "Le Monde, OpenAI et Apple",
+       "url": "https://www.lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html"
+      },
+      {
+       "label": "Le Monde, Palantir en Pologne",
+       "url": "https://www.lemonde.fr/international/article/2026/11/27/en-pologne-l-armee-choisit-l-ia-de-palantir-pour-l-aide-a-la-decision_6815890_3210.html"
+      },
+      {
+       "label": "Le Monde, cyberincident britannique",
+       "url": "https://www.lemonde.fr/pixels/article/2026/11/27/royaume-uni-le-ministere-du-travail-declare-un-cyberincident-et-met-plusieurs-de-ses-services-hors-ligne_6815850_4408996.html"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

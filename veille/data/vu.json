@@ -13,7 +13,7 @@
   "roboticstomorrow.com/news/2026/11/27/zoomlion-launches-industrys-first-ai-excavation-robot-powered-by-embodied-intelligence-at-bauma-china-2026/27440": "2026-11-27",
   "kyodonewsprwire.jp/release/202611261126": "2026-11-27",
   "en.antaranews.com/news/445775/sany-set-to-debut-ai-agents-and-robotic-machinery-at-its-largest-ever-bauma-china-showcase": "2026-11-27",
-  "constructionbriefing.com/news/bauma-china-2026-hails-21-increase-in-visitors/8137719.article": "2026-11-27",
+  "constructionbriefing.com/news/bauma-china-2026-hails-21-increase-in-visitors/8137719.article": "2026-11-28",
   "oemoffhighway.com/operator-cab/operator-interface/article/22978658/hmi-systems-beyond-hardwired-control-a-guide-to-modern-machine-interfaces": "2026-11-27",
   "oemoffhighway.com/operator-cab/operator-comfort/article/22977926/volvo-construction-equipment-modern-equipment-cabs-boosting-operator-comfort-safety": "2026-11-27",
   "oemoffhighway.com/electronics/article/22976933/brigade-electronics-inc-no-zone-safety-technology-evolution-solutions": "2026-11-27",
@@ -61,7 +61,37 @@
   "lemonde.fr/sciences/article/2026/11/26/spacex-recoit-l-autorisation-de-lancer-jusqu-a-un-million-de-satellites-pour-ses-centres-de-donnees-spatiaux_6815331_1650684.html": "2026-11-27",
   "next.ink/270694/nvidia-accepte-de-verser-290-millions-de-dollars-pour-solder-le-litige-sur-le-minage": "2026-11-27",
   "korben.info/tidal-supprime-musique-ia.html": "2026-11-27",
-  "next.ink/brief-article/lansm-rappelle-que-les-chatbots-ia-ne-remplacent-pas-le-conseil-dun-medecin": "2026-11-27"
+  "next.ink/brief-article/lansm-rappelle-que-les-chatbots-ia-ne-remplacent-pas-le-conseil-dun-medecin": "2026-11-27",
+  "constructionbriefing.com/news/5-big-talking-points-from-bauma-china-2026/8137676.article": "2026-11-28",
+  "im-mining.com/2026/11/26/liugong-showcases-electrified-intelligent-technologies-at-bauma-china": "2026-11-28",
+  "finance.biggo.com/news/478327c1-b36c-4518-bcca-1a42681b3dba": "2026-11-28",
+  "im-mining.com/2026/11/27/eacon-announces-significant-orcastra-upgrades-plus-new-mining-ai-agent": "2026-11-28",
+  "im-mining.com/2026/11/27/chinas-sunward-signs-surface-drill-deal-with-thiess-showcases-mining-offering-at-bauma-china": "2026-11-28",
+  "volvoce.com/global/en/news-and-events/news-and-stories/2026/how-volvo-ce-develops-and-tests-construction-machines-for-the-real-world": "2026-11-28",
+  "forconstructionpros.com/equipment/equipment-technology/machine-control/product/22978798/trimble-releases-nextgen-earthworks-machine-control-hardware": "2026-11-28",
+  "cdrecycler.com/news/johne-deere-introduces-jdlink-boost": "2026-11-28",
+  "synthtopia.com/content/2026/11/27/open-source-mtrx-1k-recreates-the-classic-oberheim-matrix-1000": "2026-11-28",
+  "synthtopia.com/content/2026/11/27/push-groove-releases-beadscape-core-free-granular-plugin-based-on-mutable-instruments-beads": "2026-11-28",
+  "synthtopia.com/content/2026/11/26/synthmaker-adds-classic-ics-circuit-components-atari-punk-console": "2026-11-28",
+  "gearnews.com/5-of-the-most-expensive-synths": "2026-11-28",
+  "synthtopia.com/content/2026/11/25/shy-audio-releases-s612-inspired-12-bit-sampler-and-effect-plugins": "2026-11-28",
+  "synthtopia.com/content/2026/11/25/vengeance-sound-avenger-2-5-midi-sequencer-303-filter": "2026-11-28",
+  "synthtopia.com/content/2026/11/26/touski-chancebloom-generative-slice-sampler": "2026-11-28",
+  "synthtopia.com/content/2026/11/26/little-machines-ocarina-3ds-wind-synth": "2026-11-28",
+  "arstechnica.com/security/2026/11/a-familiar-iranian-hacking-group-has-found-a-new-way-to-cause-chaos": "2026-11-28",
+  "next.ink/brief-article/le-new-york-times-interdit-photoshop-2027-a-ses-photographes-a-cause-de-lia": "2026-11-28",
+  "next.ink/270674/oui-on-peut-faire-tourner-macos-sur-une-base-linux": "2026-11-28",
+  "korben.info/faux-gta-vi-pc-github-clickfix.html": "2026-11-28",
+  "arstechnica.com/gadgets/2026/11/google-search-alternative-kagi-launches-gmail-rival": "2026-11-28",
+  "next.ink/brief-article/x-met-enfin-en-place-des-controles-parentaux": "2026-11-28",
+  "next.ink/brief-article/whatsapp-va-vendre-des-forfaits-de-donnees-pour-les-voyages-a-letranger": "2026-11-28",
+  "korben.info/volvo-robots-humanoides-aeon-gand.html": "2026-11-28",
+  "korben.info/linux-imac-ecrans-tuiles.html": "2026-11-28",
+  "korben.info/aliasvault-mots-de-passe-alias-email.html": "2026-11-28",
+  "404media.co/podcast-the-ai-tool-hacking-the-planet": "2026-11-28",
+  "lemonde.fr/economie/article/2026/11/27/openai-accuse-apple-de-vol-de-secrets-et-de-pressions-sur-ses-fournisseurs_6815936_3234.html": "2026-11-28",
+  "lemonde.fr/international/article/2026/11/27/en-pologne-l-armee-choisit-l-ia-de-palantir-pour-l-aide-a-la-decision_6815890_3210.html": "2026-11-28",
+  "lemonde.fr/pixels/article/2026/11/27/royaume-uni-le-ministere-du-travail-declare-un-cyberincident-et-met-plusieurs-de-ses-services-hors-ligne_6815850_4408996.html": "2026-11-28"
  },
  "titres": [
   {
@@ -223,6 +253,106 @@
    "d": "2026-11-27",
    "s": "tech",
    "t": "Deux brèves : Tidal chasse la musique IA, l'ANSM alerte sur les chatbots"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "travail",
+   "t": "bauma CHINA : le bilan, et ce qu'on en retient"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "travail",
+   "t": "LiuGong et NetEase : une pelle qui charge seule"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "travail",
+   "t": "Hydraulique : pompes réparties et pelle sans vérins"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "travail",
+   "t": "Les constructeurs chinois vendent de l'énergie"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "travail",
+   "t": "Mines : autonomie à grande échelle et kits de modernisation"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "travail",
+   "t": "Volvo CE : comment une machine est mise à l'épreuve"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "travail",
+   "t": "Deux titres : Trimble et John Deere"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "MTRX-1K : le Matrix-1000 par son vrai logiciel"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Beadscape Core : Beads gratuit dans votre séquenceur"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "SynthMaker : des puces classiques jouables dans le navigateur"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Gearnews : cinq synthés parmi les plus chers"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "synth",
+   "t": "Brèves : Shy 80s, Avenger 2.5, ChanceBloom et une Nintendo 3DS"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "Des frigos de supermarchés piratés en France"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "Le New York Times interdit Photoshop 2027"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "xnulinux : le noyau de macOS dans Linux"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "L'histoire de la semaine : le faux GTA six qui vole tout"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "Brèves : Kagi Mail, contrôles parentaux sur X, forfaits WhatsApp"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "Volvo Cars teste des humanoïdes à Gand"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "Logiciel libre : iMac Retina sous Linux et AliasVault"
+  },
+  {
+   "d": "2026-11-28",
+   "s": "tech",
+   "t": "Titres seuls : ARTEX, OpenAI contre Apple, Palantir en Pologne, cyberincident britannique"
   }
  ]
 }

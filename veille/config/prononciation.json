@@ -154,5 +154,29 @@
  [
   "\\bCEO\\b",
   "C E O"
+ ],
+ [
+  "\\bxnulinux\\b",
+  "X N U linux"
+ ],
+ [
+  "\\bClickFix\\b",
+  "Click Fix"
+ ],
+ [
+  "\\bAEON\\b",
+  "Éon"
+ ],
+ [
+  "\\bARTEX\\b",
+  "Artex"
+ ],
+ [
+  "\\bGPL\\b",
+  "G P L"
+ ],
+ [
+  "\\bWABetaInfo\\b",
+  "W A Bêta Info"
  ]
 ]
