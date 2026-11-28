@@ -10,6 +10,7 @@
   --synth-bg:oklch(0.4 0.07 200); --synth-ink:oklch(0.96 0.02 190);
   --tech-bg:oklch(0.6 0.19 27); --tech-ink:oklch(0.99 0.01 80);
   --fitness-bg:oklch(0.33 0.11 280); --fitness-ink:oklch(0.97 0.02 290);
+  --litterature-bg:oklch(0.88 0.05 80); --litterature-ink:oklch(0.25 0.05 40);
   --shadow:0 1px 0 oklch(0 0 0 / .04),0 12px 32px oklch(0.3 0.03 75 / .12);
   --s1:4px;--s2:8px;--s3:12px;--s4:16px;--s5:24px;--s6:32px;--s7:48px;--s8:64px;
   --t-xs:.75rem;--t-s:.875rem;--t-m:1rem;--t-l:1.25rem;--t-xl:1.75rem;

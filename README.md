@@ -1,6 +1,6 @@
 # Matinale
 
-Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, création musicale, tech, fitness), rédige quatre émissions (Travail, Musique, Tech à deux voix, Fitness) avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
+Une veille personnelle qui se lit et s'écoute. Chaque matin, une tâche automatique collecte l'actualité de mes sujets (engins compacts, électro-hydraulique, logiciel embarqué, sécurité, brevets, création musicale, tech, fitness), rédige cinq émissions (Travail, Musique, Tech à deux voix, Fitness, Littérature) avec leurs sources, et une application web installable les lit avec une voix neurale, comme un podcast.
 
 Application : https://alexcartn.github.io/Matinale/
 
@@ -43,6 +43,7 @@ La procédure détaillée, le schéma des notes et les règles éditoriales sont
 | `veille/scripts/harvest.py` | collecte et extraction du texte complet |
 | `veille/scripts/build_audio.py` | fabrication des épisodes audio (voix, jingles, chaîne radio, chapitres) |
 | `veille/config/prononciation.json` | lexique de prononciation modifiable |
+| `veille/config/lecture.json` | profil de lecteur et bibliothèque (émission Littérature) |
 | `veille/scripts/build_feed.py` | fabrication des flux podcast RSS |
 | `veille/app/covers/` | pochettes des émissions (PNG 1600 px) |
 | `veille/scripts/vu.py` | contrôle de la note et mémoire du déjà traité (pas de répétition) |

@@ -157,7 +157,7 @@ def main():
         em = ems.get(sid, {"title": sid.capitalize(), "description": f"Veille : {sid}", "category": "News"})
         (out / f"{sid}.xml").write_text(feed(base, sid, em["title"], em["description"], em["category"], sid, items))
         listing.append({"id": sid, "title": em["title"], "url": f"{base}feeds/{sid}.xml", "episodes": len(items)})
-    (out / "matinale.xml").write_text(feed(base, "matinale", "Matinale", "La veille du matin : travail, musique, tech et fitness, à écouter et à lire.", "Technology", "matinale", allitems))
+    (out / "matinale.xml").write_text(feed(base, "matinale", "Matinale", "La veille du matin : travail, musique, tech, fitness et littérature, à écouter et à lire.", "Technology", "matinale", allitems))
     listing.insert(0, {"id": "matinale", "title": "Matinale (toutes les émissions)", "url": f"{base}feeds/matinale.xml", "episodes": len(allitems)})
     (out / "index.json").write_text(json.dumps(listing, ensure_ascii=False, indent=1))
     print(f"{len(listing)} flux, {len(allitems)} épisodes")

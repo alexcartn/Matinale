@@ -1,6 +1,6 @@
 # Génération de la veille de Matinale
 
-Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déploiement, le workflow transforme chaque thème en épisode audio (voix neurale, chapitres) et publie l'appli. Les thèmes de la note sont des "émissions" : `travail` (axes industriels), `synth` (affichée "Musique" : création musicale, Ableton, génératif, synthés, guitare), `tech` (à deux voix) et `fitness` (CrossFit, force, endurance, science de l'entraînement). Chaque émission a sa ligne éditoriale, plus bas : la lire avant d'écrire.
+Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déploiement, le workflow transforme chaque thème en épisode audio (voix neurale, chapitres) et publie l'appli. Les thèmes de la note sont des "émissions" : `travail` (axes industriels), `synth` (affichée "Musique" : création musicale, Ableton, génératif, synthés, guitare), `tech` (à deux voix), `fitness` (CrossFit, force, endurance, science de l'entraînement) et `litterature` (fantasy, médiéval, SF, philosophie, d'après `config/lecture.json`). Chaque émission a sa ligne éditoriale, plus bas : la lire avant d'écrire.
 
 ## Règles
 
@@ -73,6 +73,15 @@ Fitness, "le carnet d'entraînement". Une voix (Henri), ton de coach qui a fait 
 - La perf : la performance par les données, dans l'esprit du travail de Joseph Mestrallet et d'Enduraw (plans de course, physiologie, gestion de l'effort, données d'entraînement). Ne citer ses analyses que si elles ont été lues.
 - À tester : une idée d'entraînement simple, prudente, tirée d'une source lue, avec le public pour lequel elle a été testée.
 Jamais de conseil médical ni de promesse de résultat. Pas de produits, pas de régimes miracle.
+
+Littérature, "la bibliothèque". Une voix (Denise), posée, de lecteur à lecteur, débit naturel. Pas d'actualité des sorties : des œuvres lues de près. Tout part de `veille/config/lecture.json` : `gouts` (cœur : fantasy, médiéval, SF ; aussi : philosophie, biographies, histoire, classiques, jeu de rôle), `exclus` (romance et romantasy, développement personnel, management) et `bibliotheque` (les livres qu'il possède, datés ; ce n'est pas une liste de lectures terminées). Rubriques (trois ou quatre par épisode) :
+- L'œuvre : un livre de sa bibliothèque ou de ses goûts, analysé. Ce que l'auteur fait, comment, avec quels moyens, ce qu'en dit la critique lue.
+- Les racines : d'où vient ce qu'il lit. La fantasy et ses sources médiévales et mythologiques, les épopées, les textes du domaine public (Gallica, Wikisource, Gutenberg) qu'on peut citer.
+- L'idée : une idée de SF ou de philosophie, son auteur, ce qu'elle vaut aujourd'hui.
+- Une vie : une biographie ou une figure historique racontée.
+- La table : de temps en temps, le jeu de rôle (OSR, solo) et son lien avec la fantasy écrite.
+- Et ensuite ? : un ou deux livres à lire après, qui ne sont pas déjà dans `bibliotheque`, avec la raison tirée de ce qu'il a aimé.
+Règles : pas de spoiler sur un livre absent de `lus`, au-delà du point de départ, sauf s'il est annoncé à l'oral avant ("attention, je dévoile la fin"). Une analyse s'appuie sur la critique lue (Reactor, Locus, JSTOR Daily, Medievalists, Aeon, Elbakin...) ou sur le texte lui-même quand il est du domaine public ; dire d'où vient une lecture ("pour le critique de Locus..."). Pas de longues citations d'une œuvre sous droits. 35 à 45 minutes, une fois par semaine (deux en alternance avec Musique si le calendrier le prévoit).
 
 ### Contrôle
 `vu.py check` avertit sur les clichés, les formules répétées dans plus de la moitié des chapitres et les nombres trop précis pour l'oreille. Un avertissement n'empêche pas de publier, mais il se corrige avant.

@@ -47,7 +47,7 @@ LEXICON = load_lexicon()
 
 # Réglages du son par émission (veille/config/topics.json, clé emissions.<id>.son). Valeurs par défaut :
 SON_DEFAUT = {"rate": "+4%", "pitch": "+0Hz", "chunk": 1000, "ambiance": True, "chaine": True, "jingle": "warm"}
-JINGLES = {"travail": "warm", "synth": "electro", "tech": "tech", "fitness": "sport"}
+JINGLES = {"travail": "warm", "synth": "electro", "tech": "tech", "fitness": "sport", "litterature": "livre"}
 CONF = {}
 
 
@@ -144,7 +144,7 @@ def sting(path):
 
 
 def jingle(cache, kind):
-    """Jingle d'ouverture de l'émission, synthétisé par ffmpeg (aucune licence) : warm = accord ambre, electro = arpège synthé, tech = pulsations, sport = grosse caisse et accord montant."""
+    """Jingle d'ouverture de l'émission, synthétisé par ffmpeg (aucune licence) : warm = accord ambre, electro = arpège synthé, tech = pulsations, sport = grosse caisse et accord montant, livre = arpège pincé."""
     path = cache / f"jingle-{kind}-v2.mp3"
     if path.exists():
         return path
@@ -155,6 +155,12 @@ def jingle(cache, kind):
         fc = ("[0]lowpass=f=2200,afade=t=out:st=0.05:d=0.6[a];[1]lowpass=f=2200,adelay=200|200,afade=t=out:st=0.25:d=0.6[b];"
               "[2]lowpass=f=2200,adelay=400|400,afade=t=out:st=0.45:d=0.7[c];[3]lowpass=f=2600,adelay=600|600,afade=t=out:st=0.7:d=2.0[d];"
               "[4]afade=t=in:d=0.3,afade=t=out:st=1.6:d=1.8[e];[a][b][c][d][e]amix=inputs=5:normalize=0,aecho=0.7:0.5:120|240:0.35|0.2,volume=1.1")
+    elif kind == "livre":   # arpège pincé, lent et doux, comme une page qu'on tourne
+        pluck = lambda f, ms: f"aevalsrc=0.5*sin(2*PI*{f}*t)*exp(-3.2*t):d=3.2:s=24000"
+        ins = [pluck(196, 0), pluck(293.66, 0), pluck(392, 0), pluck(493.88, 0), sw(98, 3.6)]
+        fc = ("[0]afade=t=out:st=1.6:d=1.6[a];[1]adelay=380|380,afade=t=out:st=1.6:d=1.4[b];[2]adelay=760|760,afade=t=out:st=1.5:d=1.3[c];"
+              "[3]adelay=1140|1140,afade=t=out:st=1.4:d=1.5[d];[4]afade=t=in:d=0.8,afade=t=out:st=1.6:d=1.8,volume=0.5[e];"
+              "[a][b][c][d][e]amix=inputs=5:normalize=0,aecho=0.8:0.6:140|280:0.3|0.15,lowpass=f=3500,volume=1.0")
     elif kind == "sport":   # pulsation de grosse caisse à 120 bpm et accord qui monte : énergie, sans musique sous licence
         kick = "aevalsrc=0.9*sin(2*PI*(48+90*exp(-30*mod(t\\,0.5)))*mod(t\\,0.5))*exp(-9*mod(t\\,0.5)):d=3.4:s=24000"
         ins = [kick, sw(293.66, 3.0), sw(440, 2.8), sw(587.33, 2.6)]

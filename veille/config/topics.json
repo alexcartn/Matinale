@@ -490,6 +490,65 @@
       ],
       "filtre": "Garder : records, championnats, méthodes de programmation, études de force.",
       "web": true
+    },
+    {
+      "id": "litterature",
+      "show": "litterature",
+      "title": "Littérature : fantasy, médiéval, SF, philosophie",
+      "icon": "book-open",
+      "perso": true,
+      "ton": "Une bibliothèque, pas une revue de presse : des œuvres analysées, leurs racines, leurs idées, à partir de veille/config/lecture.json.",
+      "rss": [
+        "https://reactormag.com/feed/",
+        "https://locusmag.com/feed/",
+        "https://www.elbakin.net/rss",
+        "https://grimdarkmagazine.com/feed/",
+        "https://www.fantasy-faction.com/feed",
+        "https://www.medievalists.net/feed/",
+        "https://daily.jstor.org/feed/",
+        "https://publicdomainreview.org/rss.xml",
+        "https://aeon.co/feed.rss",
+        "https://psyche.co/feed.rss",
+        "https://www.philomag.com/rss.xml",
+        "https://www.themarginalian.org/feed/"
+      ],
+      "web": false,
+      "mots": [
+        "pratchett",
+        "discworld",
+        "disque-monde",
+        "tolkien",
+        "sanderson",
+        "abercrombie",
+        "wolfe",
+        "jordan",
+        "le guin",
+        "herbert",
+        "dune",
+        "asimov",
+        "liu cixin",
+        "chiang",
+        "medieval",
+        "médiéval",
+        "arthur",
+        "saga",
+        "beowulf",
+        "chaucer",
+        "dante",
+        "epic",
+        "épopée",
+        "myth",
+        "mythe",
+        "stoic",
+        "stoïc",
+        "philosoph",
+        "biography",
+        "biographie",
+        "fantasy",
+        "science fiction",
+        "science-fiction"
+      ],
+      "filtre": "Exclure romance et romantasy, développement personnel, palmarès commerciaux, couvertures et bandes-annonces d'adaptations. Garder : analyses d'œuvres et d'auteurs, histoire et sources médiévales, idées de SF, philosophie accessible, biographies, entretiens d'écrivains sur leur méthode."
     }
   ],
   "sources": {
@@ -560,6 +619,20 @@
         "chaine": true,
         "jingle": "sport",
         "voix": "fr-FR-HenriNeural"
+      }
+    },
+    "litterature": {
+      "title": "Matinale · Littérature",
+      "description": "Fantasy, littérature médiévale, science-fiction, philosophie et grandes vies : des œuvres lues de près, leurs racines et leurs idées, choisies d'après ma bibliothèque.",
+      "category": "Arts",
+      "son": {
+        "rate": "+0%",
+        "pitch": "+0Hz",
+        "chunk": 1000,
+        "ambiance": true,
+        "chaine": true,
+        "jingle": "livre",
+        "voix": "fr-FR-DeniseNeural"
       }
     }
   }

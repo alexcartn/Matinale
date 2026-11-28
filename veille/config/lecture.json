@@ -1,0 +1,2266 @@
+{
+ "version": 1,
+ "note": "Profil de lecteur pour l'émission Littérature. 'bibliotheque' = livres récupérés (lus, en cours ou à lire : ce n'est pas une liste de lectures terminées). Compléter 'lus', 'en_cours', 'aimes', 'pas_aimes' au fil de l'eau.",
+ "gouts": {
+  "coeur": [
+   "fantasy (Pratchett et le Disque-monde, Tolkien, Sanderson, Abercrombie, Jordan, Feist, Gemmell, Martin, Moorcock, Gene Wolfe, Red Rising, Dungeon Crawler Carl)",
+   "littérature médiévale et épopées (Beowulf, Chanson de Roland, Chaucer, Divine Comédie, Dit du Genji, Livre des Merveilles, Mille et Une Nuits, sagas et mythologie viking, Iliade, Odyssée, Énéide)",
+   "science-fiction (Dune, Fondation, Hypérion, Liu Cixin, Watts, Le Guin, Dick, Gibson, Stephenson, Chiang, Weir, Barjavel, Vandermeer, Glukhovsky)"
+  ],
+  "aussi": [
+   "philosophie (Antiques et stoïciens, Montaigne, Pascal, Spinoza, Hume, Kant, Nietzsche, Camus, Arendt, Ellul, Debord, Foucault, Morin)",
+   "biographies et grandes vies (T. E. Lawrence, Gengis Khan, Napoléon, Léonard de Vinci, Feynman)",
+   "histoire au long cours (Rome, l'empire qui n'a jamais pris fin, Thucydide, Diamond, Graeber et Wengrow, Decaux)",
+   "classiques et grands romans (Dostoïevski, Tolstoï, Steinbeck, McCarthy, Kafka, Zweig, Gary, Saint-Exupéry, Buzzati, Jünger, Hesse, Yourcenar, Eco, García Márquez, Lovecraft, Shakespeare)",
+   "jeu de rôle, surtout OSR et en solo (Shadowdark, Cairn, Maze Rats, Mythic GME, Vagabond, Colostle) : le lien avec la fantasy écrite"
+  ],
+  "exclus": [
+   "romance et romantasy",
+   "développement personnel",
+   "management et productivité"
+  ],
+  "envies": "Analyses et études d'œuvres plutôt que l'actualité des sorties. Pas de nouvelles : des lectures, des contextes, des idées."
+ },
+ "lus": [],
+ "en_cours": [],
+ "aimes": [],
+ "pas_aimes": [],
+ "bibliotheque": [
+  {
+   "d": "2026-11-26",
+   "t": "Biological War: A Scenario"
+  },
+  {
+   "d": "2026-11-26",
+   "t": "Guerre Nucléaire: Un Scénario"
+  },
+  {
+   "d": "2026-11-25",
+   "t": "Roue du temps (RF) - 02 - L'Oeil du monde"
+  },
+  {
+   "d": "2026-11-25",
+   "t": "La roue du temps (La roue du temps 1)"
+  },
+  {
+   "d": "2026-11-25",
+   "t": "Légende"
+  },
+  {
+   "d": "2026-11-25",
+   "t": "La guerre de la faille - Intégrale"
+  },
+  {
+   "d": "2026-11-24",
+   "t": "Dessiner grâce au cerveau droit: Une méthode imparable pour s'initier à la pratique du dessin"
+  },
+  {
+   "d": "2026-11-10",
+   "t": "Réussir à l'ère des crises"
+  },
+  {
+   "d": "2026-11-07",
+   "t": "La forêt sombre (Le problème à trois corps 2)"
+  },
+  {
+   "d": "2026-11-04",
+   "t": "Soil Cutting and Tillage"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "De l'inégalité parmi les sociétés"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "Moi qui n'ai pas connu les hommes"
+  },
+  {
+   "d": "2026-10-26",
+   "t": "Les Aventures d'Amina al-Sirafi (Les Aventures d'Amina al-Sirafi 1)"
+  },
+  {
+   "d": "2026-10-20",
+   "t": "Alain Decaux raconte l'Histoire de France"
+  },
+  {
+   "d": "2026-10-20",
+   "t": "L'Empire n'a jamais pris fin T1 : De Jules César à Jeanne d'Arc"
+  },
+  {
+   "d": "2026-10-20",
+   "t": "Les fourmis"
+  },
+  {
+   "d": "2026-10-13",
+   "t": "Becoming a Supple Leopard"
+  },
+  {
+   "d": "2026-10-12",
+   "t": "Légendes et lattes"
+  },
+  {
+   "d": "2026-10-11",
+   "t": "Cairn"
+  },
+  {
+   "d": "2026-10-10",
+   "t": "Red Rising 03 Morning Star"
+  },
+  {
+   "d": "2026-10-10",
+   "t": "Golden Son"
+  },
+  {
+   "d": "2026-10-05",
+   "t": "L'Ombre Du Bourreau (Livre du Nouveau Soleil t. 1)"
+  },
+  {
+   "d": "2026-10-04",
+   "t": "Vision Aveugle"
+  },
+  {
+   "d": "2026-10-04",
+   "t": "Métro 2033"
+  },
+  {
+   "d": "2026-10-04",
+   "t": "La nuit des temps"
+  },
+  {
+   "d": "2026-10-04",
+   "t": "Le problème à trois corps"
+  },
+  {
+   "d": "2026-10-04",
+   "t": "Le Silmarillion"
+  },
+  {
+   "d": "2026-09-18",
+   "t": "Les diables"
+  },
+  {
+   "d": "2026-09-15",
+   "t": "L'Art du code"
+  },
+  {
+   "d": "2026-09-10",
+   "t": "Les Contes de Canterbury - Geoffrey Chaucer"
+  },
+  {
+   "d": "2026-09-10",
+   "t": "Le Dit du Genji"
+  },
+  {
+   "d": "2026-09-10",
+   "t": "Les sept piliers de la sagesse"
+  },
+  {
+   "d": "2026-09-09",
+   "t": "90 ans avant le Trône de Fer : Chroniques du Chevalier errant"
+  },
+  {
+   "d": "2026-09-04",
+   "t": "Aligned: The Data-Driven Guide to Performance, Recovery, and Human Potential"
+  },
+  {
+   "d": "2026-09-04",
+   "t": "À l'est d'Eden"
+  },
+  {
+   "d": "2026-08-31",
+   "t": "Jean de fer"
+  },
+  {
+   "d": "2026-08-31",
+   "t": "The Rag and Bone Shop of the Heart: poems for men"
+  },
+  {
+   "d": "2026-08-19",
+   "t": "Gengis Khan et les dynasties mongoles"
+  },
+  {
+   "d": "2026-08-17",
+   "t": "Le héros des siècles"
+  },
+  {
+   "d": "2026-08-17",
+   "t": "Le puits de l'ascension"
+  },
+  {
+   "d": "2026-08-17",
+   "t": "Fils-des-Brumes, Tome 1 : Fils-des-Brumes"
+  },
+  {
+   "d": "2026-08-17",
+   "t": "La voie de l'homme révélé - Guide d'éveil à l'énergie masculine"
+  },
+  {
+   "d": "2026-08-10",
+   "t": "La Première Loi - Intégrale"
+  },
+  {
+   "d": "2026-08-10",
+   "t": "Joe Abercrombie - L'Intégrale"
+  },
+  {
+   "d": "2026-08-07",
+   "t": "Modern chord progressions"
+  },
+  {
+   "d": "2026-08-07",
+   "t": "Chord Chemistry"
+  },
+  {
+   "d": "2026-08-07",
+   "t": "Jazz Guitar Single Note Soloing, Volume 1"
+  },
+  {
+   "d": "2026-08-06",
+   "t": "The Advancing Guitarist"
+  },
+  {
+   "d": "2026-08-06",
+   "t": "Blues You Can Use"
+  },
+  {
+   "d": "2026-08-06",
+   "t": "Fretboard Logic Vols 1 2 & 3"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "Le Dernier Combat de Loretta Thurwar"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "La Voie des Rois - 1 - Les Archives de Roshar"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "Le Chant d'Achille"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "The Demon-Haunted World: Science as a Candle in the Dark"
+  },
+  {
+   "d": "2026-07-30",
+   "t": "Cairn RPG"
+  },
+  {
+   "d": "2026-07-28",
+   "t": "L'Âme du monde"
+  },
+  {
+   "d": "2026-07-28",
+   "t": "Dread Thingonomicon"
+  },
+  {
+   "d": "2026-07-28",
+   "t": "Maze Rats"
+  },
+  {
+   "d": "2026-07-28",
+   "t": "Tome of Adventure Design (Revised)"
+  },
+  {
+   "d": "2026-07-25",
+   "t": "The Typewriter Revolution: A Typist's Companion for the 21st Century"
+  },
+  {
+   "d": "2026-07-20",
+   "t": "HellMarch - Mass Combat for ShadowDark RPG v 1.3"
+  },
+  {
+   "d": "2026-07-20",
+   "t": "SoloDark: Solo Rules for Shadowdark RPG"
+  },
+  {
+   "d": "2026-07-17",
+   "t": "Cursed Scroll Zine, Vol. 2: Red Sands"
+  },
+  {
+   "d": "2026-07-17",
+   "t": "Cursed Scroll Zine, Vol. 3: Midnight Sun"
+  },
+  {
+   "d": "2026-07-17",
+   "t": "Cursed Scroll Zine, Vol. 1: Diablerie!"
+  },
+  {
+   "d": "2026-07-17",
+   "t": "Shadowdark - Player Quickstart Guide"
+  },
+  {
+   "d": "2026-07-17",
+   "t": "Shadowdark RPG"
+  },
+  {
+   "d": "2026-07-15",
+   "t": "Bien cordialement dans ta gueule : Guide de survie en entreprise"
+  },
+  {
+   "d": "2026-07-12",
+   "t": "Préparation mentale gagnante"
+  },
+  {
+   "d": "2026-07-07",
+   "t": "The Muscle and Strength Training Pyramid v2.0 Nutrition"
+  },
+  {
+   "d": "2026-07-07",
+   "t": "The Muscle and Strength Training Pyramid v2.0 Training"
+  },
+  {
+   "d": "2026-07-07",
+   "t": "L'influence de l'odeur des croissants chauds sur la bonté humaine"
+  },
+  {
+   "d": "2026-07-07",
+   "t": "Pieds d'argile"
+  },
+  {
+   "d": "2026-07-07",
+   "t": "Le guet des Orfèvres"
+  },
+  {
+   "d": "2026-07-07",
+   "t": "Au Guet !"
+  },
+  {
+   "d": "2026-06-25",
+   "t": "Les Annales du Disque-monde - Tome 3 - La Huitième Fille"
+  },
+  {
+   "d": "2026-06-25",
+   "t": "Les Annales du Disque-monde - Tome 2 - Le Huitième Sortilège"
+  },
+  {
+   "d": "2026-06-25",
+   "t": "Les Annales du Disque-monde - Tome 1 - La Huitième Couleur"
+  },
+  {
+   "d": "2026-06-25",
+   "t": "L'Œuvre de Terry Pratchett"
+  },
+  {
+   "d": "2026-06-19",
+   "t": "Un palais d'épines et de roses, tome 3 : Un palais de cendres et de ruines"
+  },
+  {
+   "d": "2026-06-19",
+   "t": "Un palais d'épines et de roses, tome 2 : Un palais de colère et de brume"
+  },
+  {
+   "d": "2026-06-19",
+   "t": "Un Palais d'épines et de roses"
+  },
+  {
+   "d": "2026-05-29",
+   "t": "Elric des dragons"
+  },
+  {
+   "d": "2026-05-29",
+   "t": "Neuromancien"
+  },
+  {
+   "d": "2026-05-22",
+   "t": "Dark matter"
+  },
+  {
+   "d": "2026-05-22",
+   "t": "Piranèse"
+  },
+  {
+   "d": "2026-05-22",
+   "t": "Lonesome Dove (Lonesome Dove 2)"
+  },
+  {
+   "d": "2026-05-22",
+   "t": "Lonesome Dove (Lonesome Dove 1)"
+  },
+  {
+   "d": "2026-05-22",
+   "t": "La Volonté du nombre [The Will of the Many] (Hiérarchie, tome 1)"
+  },
+  {
+   "d": "2026-05-22",
+   "t": "Annihilation (Southern Reach 1)"
+  },
+  {
+   "d": "2026-05-21",
+   "t": "La mascarade du boucher (Dungeon Crawler Carl 5)"
+  },
+  {
+   "d": "2026-05-21",
+   "t": "Dungeon Crawler Carl - Tome 4 - Le Portail des dieux infernaux"
+  },
+  {
+   "d": "2026-05-21",
+   "t": "Dungeon Crawler Carl - Tome 3 - Le livre de recettes de l'anarchiste"
+  },
+  {
+   "d": "2026-05-21",
+   "t": "Dungeon Crawler Carl - Tome 2"
+  },
+  {
+   "d": "2026-05-20",
+   "t": "Dungeon Crawler Carl, Tome 1"
+  },
+  {
+   "d": "2026-05-19",
+   "t": "A Guide to the Project Management Body of Knowledge (PMBOK Guide) - Eighth Edition"
+  },
+  {
+   "d": "2026-05-09",
+   "t": "Le seigneur des anneaux - Intégrale"
+  },
+  {
+   "d": "2026-05-05",
+   "t": "Autoportrait de l'auteur en coureur de fond"
+  },
+  {
+   "d": "2026-05-05",
+   "t": "With Winning in Mind 3rd Ed."
+  },
+  {
+   "d": "2026-05-05",
+   "t": "The Inner Game of Tennis: The Classic Guide to the Mental Side of Peak Performance"
+  },
+  {
+   "d": "2026-05-05",
+   "t": "Peak"
+  },
+  {
+   "d": "2026-04-28",
+   "t": "Beowulf"
+  },
+  {
+   "d": "2026-04-28",
+   "t": "Abattoir 5"
+  },
+  {
+   "d": "2026-04-28",
+   "t": "Lolita"
+  },
+  {
+   "d": "2026-04-09",
+   "t": "Richard Stark Omnibus"
+  },
+  {
+   "d": "2026-04-09",
+   "t": "Slayground"
+  },
+  {
+   "d": "2026-04-08",
+   "t": "Le Parfum"
+  },
+  {
+   "d": "2026-04-07",
+   "t": "Le portrait de Dorian Gray"
+  },
+  {
+   "d": "2026-04-07",
+   "t": "Le Joueur d'échecs"
+  },
+  {
+   "d": "2026-04-07",
+   "t": "Histoire réversible"
+  },
+  {
+   "d": "2026-04-07",
+   "t": "The Collected Stories of Lydia Davis"
+  },
+  {
+   "d": "2026-04-07",
+   "t": "Stoner"
+  },
+  {
+   "d": "2026-04-07",
+   "t": "Méridien de sang"
+  },
+  {
+   "d": "2026-04-05",
+   "t": "Dune, tome 6 : La maison des mères"
+  },
+  {
+   "d": "2026-04-05",
+   "t": "Dune, tome 5 : Les Hérétiques de Dune"
+  },
+  {
+   "d": "2026-04-05",
+   "t": "Dune, tome 4 : L'Empereur Dieu de Dune"
+  },
+  {
+   "d": "2026-03-24",
+   "t": "Projet Dernière Chance"
+  },
+  {
+   "d": "2026-03-24",
+   "t": "Mortal Questions"
+  },
+  {
+   "d": "2026-03-24",
+   "t": "Sum: Forty Tales from the Afterlives"
+  },
+  {
+   "d": "2026-03-19",
+   "t": "Une histoire de tout, ou presque..."
+  },
+  {
+   "d": "2026-03-03",
+   "t": "Pourquoi lire les classiques"
+  },
+  {
+   "d": "2026-02-25",
+   "t": "Critique de la raison pure"
+  },
+  {
+   "d": "2026-02-25",
+   "t": "Éthique"
+  },
+  {
+   "d": "2026-02-25",
+   "t": "Abrégé du Traité de la nature humaine"
+  },
+  {
+   "d": "2026-02-25",
+   "t": "Éthique à Nicomaque"
+  },
+  {
+   "d": "2026-02-20",
+   "t": "La guerre du Péloponnèse"
+  },
+  {
+   "d": "2026-02-20",
+   "t": "Sophocle - Tragédies (Œuvres complètes)"
+  },
+  {
+   "d": "2026-02-20",
+   "t": "Xénophon : Le Banquet - Apologie de Socrate"
+  },
+  {
+   "d": "2026-02-20",
+   "t": "Apologie de Socrate"
+  },
+  {
+   "d": "2026-02-19",
+   "t": "The Burnout Society"
+  },
+  {
+   "d": "2026-02-19",
+   "t": "Bullshit Jobs"
+  },
+  {
+   "d": "2026-02-19",
+   "t": "Le travail sans qualités"
+  },
+  {
+   "d": "2026-02-19",
+   "t": "Souffrances en France : La banalisation de l'injustice sociale"
+  },
+  {
+   "d": "2026-02-17",
+   "t": "Les mots sont des fenêtres (ou bien ce sont des murs)"
+  },
+  {
+   "d": "2026-02-14",
+   "t": "Rhétorique à Herennius"
+  },
+  {
+   "d": "2026-02-14",
+   "t": "L'Orateur de Cicéron"
+  },
+  {
+   "d": "2026-02-04",
+   "t": "Turn Left at Orion: A Hundred Night Sky Objects to See in a Small Telescope"
+  },
+  {
+   "d": "2026-02-03",
+   "t": "NightWatch: A Practical Guide to Viewing the Universe"
+  },
+  {
+   "d": "2026-01-29",
+   "t": "Outlive, la révolution de la longévité"
+  },
+  {
+   "d": "2026-01-28",
+   "t": "Le livre de l'intranquillité"
+  },
+  {
+   "d": "2026-01-28",
+   "t": "Martin Eden"
+  },
+  {
+   "d": "2026-01-28",
+   "t": "La crise de la culture"
+  },
+  {
+   "d": "2026-01-28",
+   "t": "Cyrano de Bergerac"
+  },
+  {
+   "d": "2026-01-28",
+   "t": "Une saison en Enfer"
+  },
+  {
+   "d": "2026-01-21",
+   "t": "Des souris et des hommes"
+  },
+  {
+   "d": "2026-01-21",
+   "t": "L'étranger"
+  },
+  {
+   "d": "2026-01-21",
+   "t": "Le Horla"
+  },
+  {
+   "d": "2026-01-20",
+   "t": "The Mind Illuminated: A Complete Meditation Guide Integrating Buddhist Wisdom and Brain Science"
+  },
+  {
+   "d": "2026-01-20",
+   "t": "Où tu vas, tu es"
+  },
+  {
+   "d": "2026-01-20",
+   "t": "Méditer au quotidien"
+  },
+  {
+   "d": "2026-01-17",
+   "t": "Terre des hommes"
+  },
+  {
+   "d": "2026-01-15",
+   "t": "Apprendre !"
+  },
+  {
+   "d": "2026-01-12",
+   "t": "L'Énéide"
+  },
+  {
+   "d": "2026-01-12",
+   "t": "Vol de nuit"
+  },
+  {
+   "d": "2026-01-12",
+   "t": "Les racines du ciel"
+  },
+  {
+   "d": "2026-01-12",
+   "t": "La promesse de l'aube"
+  },
+  {
+   "d": "2026-01-12",
+   "t": "La vie devant soi"
+  },
+  {
+   "d": "2026-01-08",
+   "t": "Le pouvoir du moment présent : Guide d'éveil spirituel"
+  },
+  {
+   "d": "2026-01-06",
+   "t": "The Daily Stoic: 366 Meditations on Wisdom, Perseverance, and the Art of Living"
+  },
+  {
+   "d": "2026-01-06",
+   "t": "Fabula Storytelling deck"
+  },
+  {
+   "d": "2026-01-05",
+   "t": "Les frères Karamazov"
+  },
+  {
+   "d": "2026-01-05",
+   "t": "Le monde de Sophie"
+  },
+  {
+   "d": "2026-01-05",
+   "t": "Lifespan"
+  },
+  {
+   "d": "2026-01-05",
+   "t": "How Not to Die"
+  },
+  {
+   "d": "2026-01-05",
+   "t": "Le Grand Livre de l'Alimentation Anti-Inflammatoire"
+  },
+  {
+   "d": "2025-12-22",
+   "t": "Faust I & II"
+  },
+  {
+   "d": "2025-12-11",
+   "t": "Unmasking Autism"
+  },
+  {
+   "d": "2025-12-10",
+   "t": "Vagabond: Pulp Fantasy Roleplaying Game Core Rulebook"
+  },
+  {
+   "d": "2025-12-03",
+   "t": "Developing the Leader Within You 2.0"
+  },
+  {
+   "d": "2025-11-30",
+   "t": "Funiculi Funicula vol. 1 : Tant que le café est encore chaud"
+  },
+  {
+   "d": "2025-11-30",
+   "t": "Funiculi Funicula vol. 3 : Le café où vivent les souvenirs"
+  },
+  {
+   "d": "2025-11-30",
+   "t": "Funiculi Funicula vol. 2 : Le Café du temps retrouvé"
+  },
+  {
+   "d": "2025-11-29",
+   "t": "Toutes les aventures de Sherlock Holmes"
+  },
+  {
+   "d": "2025-11-23",
+   "t": "La Route"
+  },
+  {
+   "d": "2025-11-21",
+   "t": "The Inward Trilogy - Clarity & Connection"
+  },
+  {
+   "d": "2025-11-21",
+   "t": "How to Love Better: The Path to Deeper Connection Through Growth, Kindness, and Compassion"
+  },
+  {
+   "d": "2025-11-21",
+   "t": "The Way Forward"
+  },
+  {
+   "d": "2025-11-21",
+   "t": "Clarity & Connection (Yung Pueblo)"
+  },
+  {
+   "d": "2025-11-21",
+   "t": "Cessez d'être gentil, soyez vrai !"
+  },
+  {
+   "d": "2025-11-21",
+   "t": "Yoga Nidra"
+  },
+  {
+   "d": "2025-11-16",
+   "t": "Range. Le règne des généralistes"
+  },
+  {
+   "d": "2025-11-14",
+   "t": "Fabriquer un consentement"
+  },
+  {
+   "d": "2025-11-14",
+   "t": "The Devil's Chessboard: Allen Dulles, the CIA, and the Rise of America's Secret Government"
+  },
+  {
+   "d": "2025-11-14",
+   "t": "Mindfuck : le complot Cambridge Analytica pour s'emparer de nos cerveaux"
+  },
+  {
+   "d": "2025-11-14",
+   "t": "Le Parrain"
+  },
+  {
+   "d": "2025-11-14",
+   "t": "Red Rising"
+  },
+  {
+   "d": "2025-11-14",
+   "t": "Traité du zen et de l'entretien des motocyclettes"
+  },
+  {
+   "d": "2025-11-12",
+   "t": "Seul sur Mars"
+  },
+  {
+   "d": "2025-11-12",
+   "t": "La comédie humaine du travail : De la déshumanisation taylorienne à la sur-humanisation managériale"
+  },
+  {
+   "d": "2025-11-06",
+   "t": "Ultra-intelligence : Jusqu'où iront les IA ?"
+  },
+  {
+   "d": "2025-11-06",
+   "t": "Première Loi - 01 - Premier sang (L'Éloquence de l'épée)"
+  },
+  {
+   "d": "2025-11-06",
+   "t": "Terre fracturée - 01 - La Cinquième saison"
+  },
+  {
+   "d": "2025-11-06",
+   "t": "La Mythologie viking"
+  },
+  {
+   "d": "2025-11-06",
+   "t": "Hypérion"
+  },
+  {
+   "d": "2025-11-06",
+   "t": "La Tour Sombre (Tome 1) - Le Pistolero"
+  },
+  {
+   "d": "2025-11-04",
+   "t": "The Perilous Wilds (Revised edition)"
+  },
+  {
+   "d": "2025-11-03",
+   "t": "Sly Flourish's Return of the Lazy Dungeon Master"
+  },
+  {
+   "d": "2025-10-31",
+   "t": "Colostle Core Rulebook: A solo RPG Adventure"
+  },
+  {
+   "d": "2025-10-31",
+   "t": "Apothecaria"
+  },
+  {
+   "d": "2025-10-31",
+   "t": "Artefact: A Game of Legendary Items & Transient Heroes"
+  },
+  {
+   "d": "2025-10-26",
+   "t": "Quests"
+  },
+  {
+   "d": "2025-10-26",
+   "t": "Le Théorème du perroquet"
+  },
+  {
+   "d": "2025-10-21",
+   "t": "Make: More Electronics"
+  },
+  {
+   "d": "2025-10-21",
+   "t": "Make: Electronics: Learning Through Discovery"
+  },
+  {
+   "d": "2025-10-21",
+   "t": "Make: Analog Synthesizers"
+  },
+  {
+   "d": "2025-10-04",
+   "t": "Flatland"
+  },
+  {
+   "d": "2025-10-03",
+   "t": "Leçons sur la physique"
+  },
+  {
+   "d": "2025-09-29",
+   "t": "Le Dieu des petits riens"
+  },
+  {
+   "d": "2025-09-29",
+   "t": "Hamlet"
+  },
+  {
+   "d": "2025-09-28",
+   "t": "Le grand guide Major Mouvement pour soigner vos douleurs"
+  },
+  {
+   "d": "2025-09-26",
+   "t": "Co-Intelligence: Living and Working with AI"
+  },
+  {
+   "d": "2025-09-23",
+   "t": "L'âge des low tech"
+  },
+  {
+   "d": "2025-09-22",
+   "t": "Peak Performance: Elevate Your Game, Avoid Burnout, and Thrive with the New Science of Success"
+  },
+  {
+   "d": "2025-09-22",
+   "t": "Mind Gym"
+  },
+  {
+   "d": "2025-09-22",
+   "t": "The Psychology of Enhancing Human Performance: The Mindfulness-Acceptance-Commitment (MAC) Approach"
+  },
+  {
+   "d": "2025-09-19",
+   "t": "Le crépuscule des idoles"
+  },
+  {
+   "d": "2025-09-19",
+   "t": "Un été avec Pascal"
+  },
+  {
+   "d": "2025-09-19",
+   "t": "Un été avec Montaigne"
+  },
+  {
+   "d": "2025-09-19",
+   "t": "Un été avec Machiavel"
+  },
+  {
+   "d": "2025-09-19",
+   "t": "Un été avec Alexandre Dumas"
+  },
+  {
+   "d": "2025-09-19",
+   "t": "Un été avec Homère"
+  },
+  {
+   "d": "2025-09-19",
+   "t": "Ainsi parlait Zarathoustra"
+  },
+  {
+   "d": "2025-09-08",
+   "t": "Why Zebras Don't Get Ulcers"
+  },
+  {
+   "d": "2025-09-07",
+   "t": "E-myth : Le mythe de l'entrepreneur revisité"
+  },
+  {
+   "d": "2025-09-07",
+   "t": "Winning"
+  },
+  {
+   "d": "2025-09-07",
+   "t": "American Psycho"
+  },
+  {
+   "d": "2025-09-07",
+   "t": "Apprendre vite et bien"
+  },
+  {
+   "d": "2025-09-01",
+   "t": "Ubik"
+  },
+  {
+   "d": "2025-09-01",
+   "t": "Seconde Fondation (Le cycle de Fondation 3)"
+  },
+  {
+   "d": "2025-09-01",
+   "t": "Fondation et Empire (Le cycle de Fondation 2)"
+  },
+  {
+   "d": "2025-09-01",
+   "t": "Fondation"
+  },
+  {
+   "d": "2025-09-01",
+   "t": "La Servante écarlate"
+  },
+  {
+   "d": "2025-09-01",
+   "t": "The Westside Barbell Book of Methods"
+  },
+  {
+   "d": "2025-09-01",
+   "t": "Special Strength Development For All Sports"
+  },
+  {
+   "d": "2025-08-24",
+   "t": "Le Guide du voyageur galactique (H2G2 1)"
+  },
+  {
+   "d": "2025-08-24",
+   "t": "Whiskey Words & a Shovel I"
+  },
+  {
+   "d": "2025-08-24",
+   "t": "Her"
+  },
+  {
+   "d": "2025-08-24",
+   "t": "The Sun and Her Flowers"
+  },
+  {
+   "d": "2025-08-20",
+   "t": "Becoming a Barbarian"
+  },
+  {
+   "d": "2025-08-20",
+   "t": "The Way of Men"
+  },
+  {
+   "d": "2025-08-17",
+   "t": "La Plus Belle Histoire de l'Intelligence"
+  },
+  {
+   "d": "2025-08-17",
+   "t": "Quand la machine apprend"
+  },
+  {
+   "d": "2025-08-12",
+   "t": "Tout comprendre (ou presque) sur le climat"
+  },
+  {
+   "d": "2025-07-17",
+   "t": "Grit"
+  },
+  {
+   "d": "2025-07-17",
+   "t": "Coaching for Performance"
+  },
+  {
+   "d": "2025-07-08",
+   "t": "Le désert des Tartares"
+  },
+  {
+   "d": "2025-07-01",
+   "t": "Réflexions ou sentences et maximes morales"
+  },
+  {
+   "d": "2025-06-27",
+   "t": "L'homme qui plantait des arbres"
+  },
+  {
+   "d": "2025-06-21",
+   "t": "La démocratie des crédules"
+  },
+  {
+   "d": "2025-06-20",
+   "t": "PMP Exam Prep Questions, Answers, & Explanations"
+  },
+  {
+   "d": "2025-06-20",
+   "t": "PMP Exam Prep"
+  },
+  {
+   "d": "2025-06-20",
+   "t": "Measure What Matters"
+  },
+  {
+   "d": "2025-06-19",
+   "t": "Le principe de Peter"
+  },
+  {
+   "d": "2025-06-13",
+   "t": "Fight Club"
+  },
+  {
+   "d": "2025-06-09",
+   "t": "Apprendre le Machine Learning en une semaine"
+  },
+  {
+   "d": "2025-06-05",
+   "t": "Superforecasting"
+  },
+  {
+   "d": "2025-06-04",
+   "t": "Design for a Better World"
+  },
+  {
+   "d": "2025-06-03",
+   "t": "Fictions"
+  },
+  {
+   "d": "2025-06-03",
+   "t": "Le meilleur des mondes"
+  },
+  {
+   "d": "2025-06-02",
+   "t": "Who: The \"A\" Method for Hiring"
+  },
+  {
+   "d": "2025-05-31",
+   "t": "Les chefs-d'œuvre de Lovecraft : L'Abomination de Dunwich T2"
+  },
+  {
+   "d": "2025-05-30",
+   "t": "La science de l'endurance : 40 découvertes qui vont améliorer vos performances"
+  },
+  {
+   "d": "2025-05-29",
+   "t": "Deep Work"
+  },
+  {
+   "d": "2025-05-29",
+   "t": "Minimalisme numérique"
+  },
+  {
+   "d": "2025-05-29",
+   "t": "The Design of Everyday Things: Revised and Expanded Edition"
+  },
+  {
+   "d": "2025-05-28",
+   "t": "Intégrale HP Lovecraft - Œuvres"
+  },
+  {
+   "d": "2025-05-28",
+   "t": "La couleur tombée du ciel"
+  },
+  {
+   "d": "2025-05-28",
+   "t": "Les Montagnes hallucinées"
+  },
+  {
+   "d": "2025-05-28",
+   "t": "Autour de Lovecraft - Intégrale 7"
+  },
+  {
+   "d": "2025-05-23",
+   "t": "Histoire de la Rome antique"
+  },
+  {
+   "d": "2025-05-23",
+   "t": "Slow Productivity"
+  },
+  {
+   "d": "2025-05-22",
+   "t": "Le Mythe de la Singularité"
+  },
+  {
+   "d": "2025-05-18",
+   "t": "Apprendre à lire : Des sciences cognitives à la salle de classe"
+  },
+  {
+   "d": "2025-05-18",
+   "t": "Une idée dans la tête : 40 pépites réjouissantes sur le cerveau et l'apprentissage"
+  },
+  {
+   "d": "2025-05-16",
+   "t": "La Force majeure"
+  },
+  {
+   "d": "2025-05-15",
+   "t": "Of Boys and Men"
+  },
+  {
+   "d": "2025-05-14",
+   "t": "La Bible"
+  },
+  {
+   "d": "2025-05-10",
+   "t": "Le Livre des Merveilles"
+  },
+  {
+   "d": "2025-05-10",
+   "t": "The Design of Future Things"
+  },
+  {
+   "d": "2025-05-03",
+   "t": "Don Quichotte"
+  },
+  {
+   "d": "2025-05-02",
+   "t": "Au commencement était... Une nouvelle histoire de l'humanité"
+  },
+  {
+   "d": "2025-05-01",
+   "t": "L'éthique hacker et l'esprit de l'ère de l'information"
+  },
+  {
+   "d": "2025-04-27",
+   "t": "MATLAB Control Systems Engineering"
+  },
+  {
+   "d": "2025-04-27",
+   "t": "Systems Engineering Simplified"
+  },
+  {
+   "d": "2025-04-27",
+   "t": "Foundations for Model-Based Systems Engineering"
+  },
+  {
+   "d": "2025-04-22",
+   "t": "Make It Stick: The Science of Successful Learning"
+  },
+  {
+   "d": "2025-04-19",
+   "t": "The Story of Art"
+  },
+  {
+   "d": "2025-04-13",
+   "t": "On ne naît pas brillant, on le devient"
+  },
+  {
+   "d": "2025-04-11",
+   "t": "Bird Therapy"
+  },
+  {
+   "d": "2025-04-11",
+   "t": "Ornithérapie"
+  },
+  {
+   "d": "2025-04-03",
+   "t": "Le nom de la rose"
+  },
+  {
+   "d": "2025-04-02",
+   "t": "À la recherche du temps perdu"
+  },
+  {
+   "d": "2025-04-02",
+   "t": "Lettres à un jeune poète"
+  },
+  {
+   "d": "2025-04-02",
+   "t": "Le livre des haïku"
+  },
+  {
+   "d": "2025-04-02",
+   "t": "Sur la route. Le rouleau original"
+  },
+  {
+   "d": "2025-04-02",
+   "t": "Assertiveness Workbook"
+  },
+  {
+   "d": "2025-03-31",
+   "t": "Hook Point"
+  },
+  {
+   "d": "2025-03-31",
+   "t": "MATLAB and Simulink In-Depth"
+  },
+  {
+   "d": "2025-03-27",
+   "t": "Propos sur le bonheur"
+  },
+  {
+   "d": "2025-03-27",
+   "t": "Guerre et paix"
+  },
+  {
+   "d": "2025-03-19",
+   "t": "The Science and Practice of Middle and Long Distance Running"
+  },
+  {
+   "d": "2025-03-18",
+   "t": "The Coming Wave"
+  },
+  {
+   "d": "2025-03-18",
+   "t": "The Molecule of More"
+  },
+  {
+   "d": "2025-03-13",
+   "t": "Project Management Processes. Flowchart based on PMI PMBOK"
+  },
+  {
+   "d": "2025-03-12",
+   "t": "The Potent Self: A Study of Spontaneity and Compulsion"
+  },
+  {
+   "d": "2025-03-12",
+   "t": "Awareness Through Movement"
+  },
+  {
+   "d": "2025-03-12",
+   "t": "Breathing for Warriors"
+  },
+  {
+   "d": "2025-02-25",
+   "t": "Grokking Algorithms, 2nd Edition"
+  },
+  {
+   "d": "2025-02-25",
+   "t": "Docker in Action"
+  },
+  {
+   "d": "2025-02-25",
+   "t": "The Hundred-page Machine Learning Book"
+  },
+  {
+   "d": "2025-02-25",
+   "t": "Machine Learning (MIT Press Essential Knowledge)"
+  },
+  {
+   "d": "2025-02-25",
+   "t": "Understanding Distributed Systems"
+  },
+  {
+   "d": "2025-02-14",
+   "t": "Design of Embedded Robust Control Systems Using MATLAB/Simulink"
+  },
+  {
+   "d": "2025-02-14",
+   "t": "Simulation of Dynamic Systems with MATLAB and Simulink"
+  },
+  {
+   "d": "2025-02-14",
+   "t": "Modeling and Simulation of Systems Using MATLAB and Simulink"
+  },
+  {
+   "d": "2025-01-28",
+   "t": "L'Art de la Guerre"
+  },
+  {
+   "d": "2025-01-27",
+   "t": "Tao-tö king"
+  },
+  {
+   "d": "2025-01-27",
+   "t": "Comment parler des livres que l'on n'a pas lus"
+  },
+  {
+   "d": "2025-01-27",
+   "t": "How to Reassess Your Chess"
+  },
+  {
+   "d": "2025-01-22",
+   "t": "80/20 Running"
+  },
+  {
+   "d": "2025-01-22",
+   "t": "Daniels' Running Formula"
+  },
+  {
+   "d": "2025-01-03",
+   "t": "Diplomatie"
+  },
+  {
+   "d": "2025-01-03",
+   "t": "Cent ans de solitude"
+  },
+  {
+   "d": "2024-12-30",
+   "t": "How to Win at Chess"
+  },
+  {
+   "d": "2024-12-30",
+   "t": "Le Château"
+  },
+  {
+   "d": "2024-12-27",
+   "t": "La République"
+  },
+  {
+   "d": "2024-12-27",
+   "t": "In the Buddha's Words: An Anthology of Discourses from the Pali Canon"
+  },
+  {
+   "d": "2024-12-19",
+   "t": "Testament politique"
+  },
+  {
+   "d": "2024-12-18",
+   "t": "Answer Book for Calculus (3rd Edition)"
+  },
+  {
+   "d": "2024-12-15",
+   "t": "Discours de la servitude volontaire"
+  },
+  {
+   "d": "2024-12-13",
+   "t": "Faites-les lire ! Pour en finir avec le crétin digital"
+  },
+  {
+   "d": "2024-12-13",
+   "t": "La fabrique du crétin digital"
+  },
+  {
+   "d": "2024-12-12",
+   "t": "Greenlights"
+  },
+  {
+   "d": "2024-12-06",
+   "t": "Surveiller et punir"
+  },
+  {
+   "d": "2024-12-06",
+   "t": "Proust and the Squid: The Story and Science of the Reading Brain"
+  },
+  {
+   "d": "2024-12-06",
+   "t": "Les Mille et Une Nuits"
+  },
+  {
+   "d": "2024-12-04",
+   "t": "5/3/1 Forever"
+  },
+  {
+   "d": "2024-11-28",
+   "t": "Dressing the Man"
+  },
+  {
+   "d": "2024-11-25",
+   "t": "Entretiens. Manuel"
+  },
+  {
+   "d": "2024-11-24",
+   "t": "La société du spectacle"
+  },
+  {
+   "d": "2024-11-24",
+   "t": "Le normal et le pathologique"
+  },
+  {
+   "d": "2024-11-24",
+   "t": "Cohérence cardiaque 3.6.5"
+  },
+  {
+   "d": "2024-11-24",
+   "t": "La géographie, ça sert, d'abord, à faire la guerre"
+  },
+  {
+   "d": "2024-11-22",
+   "t": "Introduction à la pensée complexe"
+  },
+  {
+   "d": "2024-11-21",
+   "t": "Nudge"
+  },
+  {
+   "d": "2024-11-21",
+   "t": "Le bluff technologique"
+  },
+  {
+   "d": "2024-11-21",
+   "t": "Condition de l'homme moderne"
+  },
+  {
+   "d": "2024-11-21",
+   "t": "Walden ou La vie dans les bois"
+  },
+  {
+   "d": "2024-11-20",
+   "t": "Euclid's Elements of Geometry"
+  },
+  {
+   "d": "2024-11-15",
+   "t": "Workshop Tactics"
+  },
+  {
+   "d": "2024-11-08",
+   "t": "La citadelle intérieure. Introduction aux Pensées de Marc Aurèle"
+  },
+  {
+   "d": "2024-11-07",
+   "t": "Dans les forêts de Sibérie"
+  },
+  {
+   "d": "2024-11-07",
+   "t": "Parler en public. TED - Le guide officiel"
+  },
+  {
+   "d": "2024-11-06",
+   "t": "How To"
+  },
+  {
+   "d": "2024-11-06",
+   "t": "How to Tell a Story: The Essential Guide to Memorable Storytelling from the Moth"
+  },
+  {
+   "d": "2024-11-06",
+   "t": "I'm Just Saying"
+  },
+  {
+   "d": "2024-11-06",
+   "t": "Moonwalking with Einstein"
+  },
+  {
+   "d": "2024-11-05",
+   "t": "Dopamine Nation"
+  },
+  {
+   "d": "2024-11-05",
+   "t": "Léonard de Vinci"
+  },
+  {
+   "d": "2024-10-27",
+   "t": "Worms Eat My Garbage"
+  },
+  {
+   "d": "2024-10-25",
+   "t": "Perennial Seller"
+  },
+  {
+   "d": "2024-10-17",
+   "t": "Les quatre accords toltèques"
+  },
+  {
+   "d": "2024-10-17",
+   "t": "Practical Electronics for Inventors, Third Edition"
+  },
+  {
+   "d": "2024-10-16",
+   "t": "ROOT: the roleplaying game"
+  },
+  {
+   "d": "2024-09-25",
+   "t": "Sur les falaises de marbre"
+  },
+  {
+   "d": "2024-09-25",
+   "t": "Eumeswil"
+  },
+  {
+   "d": "2024-09-24",
+   "t": "Petit Larousse du Savoir-Vivre"
+  },
+  {
+   "d": "2024-09-23",
+   "t": "Les Essais"
+  },
+  {
+   "d": "2024-09-23",
+   "t": "Psychologie des foules"
+  },
+  {
+   "d": "2024-09-20",
+   "t": "Six Not-So-Easy Pieces"
+  },
+  {
+   "d": "2024-09-20",
+   "t": "Six Easy Pieces"
+  },
+  {
+   "d": "2024-08-31",
+   "t": "Ready to Run"
+  },
+  {
+   "d": "2024-08-31",
+   "t": "Deskbound"
+  },
+  {
+   "d": "2024-08-25",
+   "t": "The Call of Cthulhu and Other Weird Stories"
+  },
+  {
+   "d": "2024-08-22",
+   "t": "Gargantua"
+  },
+  {
+   "d": "2024-08-22",
+   "t": "Le Loup des steppes"
+  },
+  {
+   "d": "2024-08-22",
+   "t": "Le Guépard"
+  },
+  {
+   "d": "2024-08-22",
+   "t": "Mémoires d'Hadrien"
+  },
+  {
+   "d": "2024-08-21",
+   "t": "La chanson de Roland"
+  },
+  {
+   "d": "2024-08-20",
+   "t": "Polymath"
+  },
+  {
+   "d": "2024-08-20",
+   "t": "La boîte à outils Écrire pour le Web"
+  },
+  {
+   "d": "2024-08-20",
+   "t": "Guide pratique de rédaction scientifique"
+  },
+  {
+   "d": "2024-08-20",
+   "t": "Mieux écrire pour mieux se faire comprendre"
+  },
+  {
+   "d": "2024-08-13",
+   "t": "Writing to Learn"
+  },
+  {
+   "d": "2024-08-13",
+   "t": "The Ultimate RPG Game Master's Guide"
+  },
+  {
+   "d": "2024-08-13",
+   "t": "The Ultimate RPG Game Master's Worldbuilding Guide"
+  },
+  {
+   "d": "2024-08-13",
+   "t": "The Ultimate RPG Gameplay Guide"
+  },
+  {
+   "d": "2024-08-13",
+   "t": "The Ultimate RPG Character Backstory Guide"
+  },
+  {
+   "d": "2024-08-13",
+   "t": "The Ultimate Micro-RPG Book"
+  },
+  {
+   "d": "2024-08-09",
+   "t": "The Adventure Crafter"
+  },
+  {
+   "d": "2024-08-07",
+   "t": "Mythic Game Master Emulator 2nd Edition"
+  },
+  {
+   "d": "2024-08-06",
+   "t": "Meditations (Marc Aurèle)"
+  },
+  {
+   "d": "2024-08-05",
+   "t": "Iliade"
+  },
+  {
+   "d": "2024-08-05",
+   "t": "Les Métamorphoses"
+  },
+  {
+   "d": "2024-08-05",
+   "t": "Entretiens (Épictète)"
+  },
+  {
+   "d": "2024-08-05",
+   "t": "Le Prince"
+  },
+  {
+   "d": "2024-07-25",
+   "t": "The Triathlete's Training Bible"
+  },
+  {
+   "d": "2024-07-25",
+   "t": "The Power Meter Handbook"
+  },
+  {
+   "d": "2024-07-17",
+   "t": "Training and Racing with a Power Meter, 2nd Ed."
+  },
+  {
+   "d": "2024-07-15",
+   "t": "Endure"
+  },
+  {
+   "d": "2024-07-04",
+   "t": "Tragédies"
+  },
+  {
+   "d": "2024-07-04",
+   "t": "How to Read a Book"
+  },
+  {
+   "d": "2024-06-24",
+   "t": "The Making of a Manager"
+  },
+  {
+   "d": "2024-06-24",
+   "t": "La Divine Comédie (Risset)"
+  },
+  {
+   "d": "2024-06-24",
+   "t": "Digital Zettelkasten"
+  },
+  {
+   "d": "2024-06-24",
+   "t": "Million Dollar Weekend"
+  },
+  {
+   "d": "2024-06-19",
+   "t": "Conscious Coaching"
+  },
+  {
+   "d": "2024-06-19",
+   "t": "Practical Programming for Strength Training, 3rd Edition"
+  },
+  {
+   "d": "2024-06-19",
+   "t": "5/3/1: The Simplest and Most Effective Training System for Raw Strength"
+  },
+  {
+   "d": "2024-06-19",
+   "t": "Dormez tranquilles jusqu'en 2100"
+  },
+  {
+   "d": "2024-06-13",
+   "t": "L'étoffe des héros"
+  },
+  {
+   "d": "2024-06-13",
+   "t": "La Sainte Bible"
+  },
+  {
+   "d": "2024-06-13",
+   "t": "L'Origine des espèces"
+  },
+  {
+   "d": "2024-06-07",
+   "t": "Built to Move"
+  },
+  {
+   "d": "2024-06-07",
+   "t": "Kettlebell Simple & Sinister"
+  },
+  {
+   "d": "2024-06-07",
+   "t": "Respirer, le pouvoir extraordinaire de la respiration"
+  },
+  {
+   "d": "2024-06-07",
+   "t": "Breath: The New Science of a Lost Art"
+  },
+  {
+   "d": "2024-06-07",
+   "t": "The Oxygen Advantage"
+  },
+  {
+   "d": "2024-06-05",
+   "t": "The Whiteboard Daily Book of Cues"
+  },
+  {
+   "d": "2024-06-05",
+   "t": "Pour une spiritualité sans religion"
+  },
+  {
+   "d": "2024-06-05",
+   "t": "Starting Strength: Basic Barbell Training (3rd edition)"
+  },
+  {
+   "d": "2024-06-05",
+   "t": "Rebuilding Milo"
+  },
+  {
+   "d": "2024-06-01",
+   "t": "Mindfulness: A Practical Guide to Awakening"
+  },
+  {
+   "d": "2024-05-27",
+   "t": "Influence: The Psychology of Persuasion"
+  },
+  {
+   "d": "2024-05-27",
+   "t": "Several Short Sentences About Writing"
+  },
+  {
+   "d": "2024-05-27",
+   "t": "Wild Problems"
+  },
+  {
+   "d": "2024-05-27",
+   "t": "You Look Like a Thing and I Love You"
+  },
+  {
+   "d": "2024-05-25",
+   "t": "The War of Art"
+  },
+  {
+   "d": "2024-05-25",
+   "t": "On Writing Well"
+  },
+  {
+   "d": "2024-05-18",
+   "t": "Bigger Leaner Stronger"
+  },
+  {
+   "d": "2024-05-07",
+   "t": "Le Samouraï virtuel"
+  },
+  {
+   "d": "2024-05-07",
+   "t": "Snow Crash"
+  },
+  {
+   "d": "2024-05-07",
+   "t": "L'art de la Guerre (Les Treize Articles)"
+  },
+  {
+   "d": "2024-05-07",
+   "t": "Words That Work"
+  },
+  {
+   "d": "2024-05-07",
+   "t": "Anything You Want"
+  },
+  {
+   "d": "2024-05-07",
+   "t": "You Can Negotiate Anything"
+  },
+  {
+   "d": "2024-05-06",
+   "t": "Enter the Kettlebell!"
+  },
+  {
+   "d": "2024-05-06",
+   "t": "10% Happier"
+  },
+  {
+   "d": "2024-05-01",
+   "t": "I Don't Want to Talk About It: Overcoming the Secret Legacy of Male Depression"
+  },
+  {
+   "d": "2024-04-25",
+   "t": "Les Trois Mousquetaires"
+  },
+  {
+   "d": "2024-04-23",
+   "t": "Le guide du scénariste"
+  },
+  {
+   "d": "2024-04-23",
+   "t": "Complete Kobold Guide to Game Design"
+  },
+  {
+   "d": "2024-04-23",
+   "t": "Le héros aux mille et un visages"
+  },
+  {
+   "d": "2024-04-23",
+   "t": "The Art of Game Design"
+  },
+  {
+   "d": "2024-04-22",
+   "t": "Tao te ching"
+  },
+  {
+   "d": "2024-04-22",
+   "t": "Les outils des géants"
+  },
+  {
+   "d": "2024-04-22",
+   "t": "Siddhartha"
+  },
+  {
+   "d": "2024-04-22",
+   "t": "The Book of Secrets: 112 Meditations to Discover the Mystery Within"
+  },
+  {
+   "d": "2024-04-22",
+   "t": "Ivanhoé"
+  },
+  {
+   "d": "2024-04-19",
+   "t": "Les Dépossédés"
+  },
+  {
+   "d": "2024-04-18",
+   "t": "Surely You're Joking, Mr. Feynman!"
+  },
+  {
+   "d": "2024-04-17",
+   "t": "Writing Down the Bones"
+  },
+  {
+   "d": "2024-04-17",
+   "t": "La ferme des animaux"
+  },
+  {
+   "d": "2024-04-17",
+   "t": "Frankenstein ou Le Prométhée moderne"
+  },
+  {
+   "d": "2024-04-11",
+   "t": "How to Take Smart Notes"
+  },
+  {
+   "d": "2024-04-10",
+   "t": "Sa Majesté des Mouches"
+  },
+  {
+   "d": "2024-04-10",
+   "t": "Dracula"
+  },
+  {
+   "d": "2024-04-08",
+   "t": "L'attrape-cœurs"
+  },
+  {
+   "d": "2024-04-08",
+   "t": "Principles: Life and Work"
+  },
+  {
+   "d": "2024-03-28",
+   "t": "Kitchen Confidential"
+  },
+  {
+   "d": "2024-03-28",
+   "t": "The Creative Act: A Way of Being"
+  },
+  {
+   "d": "2024-03-28",
+   "t": "Watership Down"
+  },
+  {
+   "d": "2024-03-26",
+   "t": "Les principes du succès"
+  },
+  {
+   "d": "2024-03-26",
+   "t": "Fahrenheit 451"
+  },
+  {
+   "d": "2024-03-26",
+   "t": "The Great Mental Models Volume 1"
+  },
+  {
+   "d": "2024-03-26",
+   "t": "Lettre au père"
+  },
+  {
+   "d": "2024-03-26",
+   "t": "How to Think Like a Roman Emperor"
+  },
+  {
+   "d": "2024-03-18",
+   "t": "Tuesdays with Morrie"
+  },
+  {
+   "d": "2024-03-11",
+   "t": "Œuvres complètes"
+  },
+  {
+   "d": "2024-03-06",
+   "t": "Dune, tome 3 : Les enfants de Dune"
+  },
+  {
+   "d": "2024-03-06",
+   "t": "Dune, tome 2 : Le messie de Dune"
+  },
+  {
+   "d": "2024-03-06",
+   "t": "Dune, tome 1"
+  },
+  {
+   "d": "2024-03-05",
+   "t": "Dune: Adventures in the Imperium (The Role Playing Game)"
+  },
+  {
+   "d": "2024-02-29",
+   "t": "Stories of Your Life and Others"
+  },
+  {
+   "d": "2024-02-29",
+   "t": "Expiration"
+  },
+  {
+   "d": "2024-02-29",
+   "t": "Mon cours de méditation"
+  },
+  {
+   "d": "2024-02-29",
+   "t": "The Headspace Guide to Meditation and Mindfulness"
+  },
+  {
+   "d": "2024-02-28",
+   "t": "How to Lie with Statistics"
+  },
+  {
+   "d": "2024-02-28",
+   "t": "Sapiens : Une brève histoire de l'humanité"
+  },
+  {
+   "d": "2024-02-24",
+   "t": "Bruce Lee Striking Thoughts"
+  },
+  {
+   "d": "2024-02-24",
+   "t": "The Book of Life: Daily Meditations with Krishnamurti"
+  },
+  {
+   "d": "2024-02-24",
+   "t": "Skin in the Game"
+  },
+  {
+   "d": "2024-02-24",
+   "t": "The Rational Optimist"
+  },
+  {
+   "d": "2024-02-23",
+   "t": "The Power of Now"
+  },
+  {
+   "d": "2024-02-20",
+   "t": "The Almanack of Naval Ravikant"
+  },
+  {
+   "d": "2024-02-15",
+   "t": "William Shakespeare - Œuvres complètes"
+  },
+  {
+   "d": "2024-02-15",
+   "t": "Lettres à Lucilius 1 à 29"
+  },
+  {
+   "d": "2024-02-08",
+   "t": "Moby Dick"
+  },
+  {
+   "d": "2024-02-05",
+   "t": "Découvrir un sens à sa vie"
+  },
+  {
+   "d": "2024-01-31",
+   "t": "So Good They Can't Ignore You"
+  },
+  {
+   "d": "2024-01-25",
+   "t": "Die with Zero"
+  },
+  {
+   "d": "2024-01-25",
+   "t": "L'art de la victoire"
+  },
+  {
+   "d": "2024-01-24",
+   "t": "Four Thousand Weeks"
+  },
+  {
+   "d": "2024-01-23",
+   "t": "The Score Takes Care of Itself"
+  },
+  {
+   "d": "2024-01-22",
+   "t": "Glucose Goddess Method"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "Gift from the Sea"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "Zen in the Art of Archery"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "Leadership: Lessons from the Presidents for Turbulent Times"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "L'Odyssée"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "Gatsby le Magnifique"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "Good Inside"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "Le prophète"
+  },
+  {
+   "d": "2024-01-17",
+   "t": "Faites votre glucose révolution"
+  },
+  {
+   "d": "2024-01-16",
+   "t": "Cosmos"
+  },
+  {
+   "d": "2024-01-15",
+   "t": "Making Things Happen"
+  },
+  {
+   "d": "2024-01-15",
+   "t": "Project Management for the Unofficial Project Manager"
+  },
+  {
+   "d": "2024-01-11",
+   "t": "Overcoming Gravity"
+  },
+  {
+   "d": "2024-01-11",
+   "t": "Why We Sleep"
+  },
+  {
+   "d": "2024-01-11",
+   "t": "The 5 AM Club"
+  },
+  {
+   "d": "2024-01-09",
+   "t": "How to Not Die Alone"
+  },
+  {
+   "d": "2024-01-08",
+   "t": "Thinking, Fast and Slow"
+  },
+  {
+   "d": "2024-01-08",
+   "t": "Discipline Equals Freedom"
+  },
+  {
+   "d": "2024-01-08",
+   "t": "The Psychology of Money"
+  },
+  {
+   "d": "2024-01-08",
+   "t": "Crucial Conversations"
+  },
+  {
+   "d": "2024-01-05",
+   "t": "The Power of Your Subconscious Mind"
+  },
+  {
+   "d": "2024-01-05",
+   "t": "Make Your Bed"
+  },
+  {
+   "d": "2024-01-03",
+   "t": "The 5 Love Languages"
+  },
+  {
+   "d": "2024-01-03",
+   "t": "Attached"
+  },
+  {
+   "d": "2024-01-03",
+   "t": "Le mythe de Sisyphe"
+  },
+  {
+   "d": "2024-01-03",
+   "t": "Voyage au bout de la nuit"
+  },
+  {
+   "d": "2023-12-20",
+   "t": "Storyteller Tactics"
+  },
+  {
+   "d": "2023-12-20",
+   "t": "Wherever You Go, There You Are"
+  },
+  {
+   "d": "2023-12-18",
+   "t": "Seventy-Eight Degrees of Wisdom: A Book of Tarot"
+  },
+  {
+   "d": "2023-12-07",
+   "t": "The Storytelling Animal"
+  },
+  {
+   "d": "2023-12-07",
+   "t": "Made to Stick"
+  },
+  {
+   "d": "2023-12-07",
+   "t": "Mere Christianity"
+  },
+  {
+   "d": "2023-12-01",
+   "t": "Napoléon ou le mythe du sauveur"
+  },
+  {
+   "d": "2023-11-30",
+   "t": "Napoléon"
+  },
+  {
+   "d": "2023-11-30",
+   "t": "Linchpin"
+  },
+  {
+   "d": "2023-11-27",
+   "t": "Guide du corpus des connaissances en management de projet (PMBOK Guide)"
+  },
+  {
+   "d": "2023-11-26",
+   "t": "Learning to Breathe Fire: The Rise of CrossFit and the Primal Future of Fitness"
+  },
+  {
+   "d": "2023-11-24",
+   "t": "Antifragile"
+  },
+  {
+   "d": "2023-11-20",
+   "t": "Commencer par pourquoi"
+  },
+  {
+   "d": "2023-11-15",
+   "t": "Pensées"
+  },
+  {
+   "d": "2023-11-09",
+   "t": "Homo Deus"
+  },
+  {
+   "d": "2023-09-27",
+   "t": "Empowering Yourself: The Organizational Game Revealed"
+  },
+  {
+   "d": "2023-05-21",
+   "t": "Crime et châtiment"
+  },
+  {
+   "d": "2023-05-21",
+   "t": "Œuvres"
+  },
+  {
+   "d": "2023-05-21",
+   "t": "Le Personal MBA"
+  },
+  {
+   "d": "2023-04-02",
+   "t": "The Courage to Be Disliked"
+  },
+  {
+   "d": "2023-04-02",
+   "t": "Outlive: The Science and Art of Longevity"
+  },
+  {
+   "d": "2023-03-21",
+   "t": "The Dip"
+  },
+  {
+   "d": "2023-03-21",
+   "t": "Le nouveau Manager Minute"
+  },
+  {
+   "d": "2023-03-21",
+   "t": "L'autoroute du millionnaire"
+  },
+  {
+   "d": "2023-03-21",
+   "t": "Power, les 48 lois du pouvoir"
+  },
+  {
+   "d": "2023-03-21",
+   "t": "Atteindre l'excellence"
+  },
+  {
+   "d": "2023-03-21",
+   "t": "12 règles pour une vie"
+  },
+  {
+   "d": "2023-03-21",
+   "t": "Le monde sans fin"
+  },
+  {
+   "d": "2023-03-15",
+   "t": "Ulysse"
+  },
+  {
+   "d": "2023-03-15",
+   "t": "Bobby Fischer Teaches Chess"
+  },
+  {
+   "d": "2023-03-05",
+   "t": "Show Your Work!"
+  },
+  {
+   "d": "2023-03-05",
+   "t": "The Art and Business of Online Writing"
+  },
+  {
+   "d": "2023-03-05",
+   "t": "Voler comme un artiste"
+  },
+  {
+   "d": "2023-03-05",
+   "t": "Partager comme un artiste"
+  },
+  {
+   "d": "2023-03-04",
+   "t": "Ne coupez jamais la poire en deux"
+  },
+  {
+   "d": "2023-03-04",
+   "t": "L'obstacle est le chemin"
+  },
+  {
+   "d": "2023-03-04",
+   "t": "Can't Hurt Me"
+  },
+  {
+   "d": "2023-03-04",
+   "t": "Leadership Strategy and Tactics: Field Manual"
+  },
+  {
+   "d": "2023-03-04",
+   "t": "Extreme Ownership"
+  }
+ ]
+}
