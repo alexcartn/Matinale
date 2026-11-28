@@ -87,29 +87,38 @@ const FBQ = "fbq";
 const fbAll = () => { try { return JSON.parse(store.get(FBQ, "[]")) || []; } catch { return []; } };
 const fbSave = a => store.set(FBQ, JSON.stringify(a.slice(-300)));
 const fbId = (ep, id) => `${ep.key}/${id}`;
-const fbGet = (ep, id) => { const r = fbAll().find(x => x.id === fbId(ep, id)); return r ? r.v : 0; };
+const fbRec = (ep, id) => fbAll().find(x => x.id === fbId(ep, id));
+const fbGet = (ep, id) => { const r = fbRec(ep, id); return r ? r.v || 0 : 0; };
+const fbTon = (ep, id) => { const r = fbRec(ep, id); return r ? r.o || "" : ""; };
+const TONS = [["bien", "Bien dit"], ["long", "Trop long"], ["scolaire", "Trop scolaire"]];   // retour sur la manière, pas sur le sujet
 const fbPending = () => fbAll().filter(x => !x.sent);
-function fbSet(ep, id, v) {
+function fbSet(ep, id, v, o) {
   const c = (ep.topic.chapters || []).find(x => x.id === id); if (!c) return;
-  const cur = fbGet(ep, id), nv = cur === v ? 0 : v, a = fbAll().filter(x => x.id !== fbId(ep, id));
-  if (nv) a.push({ id: fbId(ep, id), d: ep.date, s: ep.id, c: id, t: c.title, k: c.kicker || "", u: [...new Set((c.sources || []).map(x => domain(x.url)).filter(Boolean))].slice(0, 4), v: nv, ts: Date.now(), sent: false });
+  const nv = v == null ? fbGet(ep, id) : (fbGet(ep, id) === v ? 0 : v);
+  const no = o == null ? fbTon(ep, id) : (fbTon(ep, id) === o ? "" : o);
+  const a = fbAll().filter(x => x.id !== fbId(ep, id));
+  if (nv || no) a.push({ id: fbId(ep, id), d: ep.date, s: ep.id, c: id, t: c.title, k: c.kicker || "", u: [...new Set((c.sources || []).map(x => domain(x.url)).filter(Boolean))].slice(0, 4), v: nv, o: no, ts: Date.now(), sent: false });
   fbSave(a);
-  if (nv) toast(nv > 0 ? "Noté : plus de ça" : "Noté : moins de ça");
+  if (v != null && nv) toast(nv > 0 ? "Noté : plus de ça" : "Noté : moins de ça");
+  if (o != null && no) toast("Noté : " + TONS.find(x => x[0] === no)[1].toLowerCase());
+  if (!S.sheet && !S.car) home();
 }
-const fbBtns = (ep, id, big) => `<div class="fbp ${big ? "big" : ""}" data-fbwrap="${esc(id)}"><button class="fbb" data-fb="1" data-fbch="${esc(id)}" aria-pressed="${fbGet(ep, id) > 0}" aria-label="Plus de ça">${ico("up")}<span>Plus de ça</span></button><button class="fbb down" data-fb="-1" data-fbch="${esc(id)}" aria-pressed="${fbGet(ep, id) < 0}" aria-label="Moins de ça">${ico("up")}<span>Moins</span></button></div>`;
+const fbBtns = (ep, id, big) => `<div class="fbp ${big ? "big" : ""}" data-fbwrap="${esc(id)}"><button class="fbb" data-fb="1" data-fbch="${esc(id)}" aria-pressed="${fbGet(ep, id) > 0}" aria-label="Plus de ça">${ico("up")}<span>Plus de ça</span></button><button class="fbb down" data-fb="-1" data-fbch="${esc(id)}" aria-pressed="${fbGet(ep, id) < 0}" aria-label="Moins de ça">${ico("up")}<span>Moins</span></button></div>
+  <div class="fbt" data-tonwrap="${esc(id)}" role="group" aria-label="La manière">${TONS.map(([k, l]) => `<button class="fbo" data-ton="${k}" data-fbch="${esc(id)}" aria-pressed="${fbTon(ep, id) === k}">${l}</button>`).join("")}</div>`;
 function refreshFb() {
   const ep = S.cur; if (!ep) return;
   document.querySelectorAll("[data-fbwrap]").forEach(w => { const id = w.dataset.fbwrap; const v = fbGet(ep, id); w.querySelectorAll(".fbb").forEach(b => b.setAttribute("aria-pressed", String(+b.dataset.fb === v))); });
+  document.querySelectorAll("[data-tonwrap]").forEach(w => { const o = fbTon(ep, w.dataset.tonwrap); w.querySelectorAll(".fbo").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.ton === o))); });
   const cf = $("#carfb"); if (cf && S._carChapId) cf.setAttribute("aria-pressed", String(fbGet(ep, S._carChapId) > 0));
   const n = fbPending().length, el = $("#fbcount"); if (el) el.textContent = n ? `${n} retour${n > 1 ? "s" : ""} à envoyer` : "Aucun retour en attente";
 }
 function sendFb() {
   const q = fbPending().slice(0, 20); if (!q.length) return toast("Rien à envoyer");
   const repo = location.pathname.split("/")[1] || "Matinale", owner = location.hostname.split(".")[0];
-  const body = "Retours de lecture, envoyés depuis l'appli. Ne pas modifier : la tâche du matin les lit puis ferme cette demande.\n\n```json\n" + JSON.stringify(q.map(({ d, s, c, t, k, u, v }) => ({ d, s, c, t, k, u, v }))) + "\n```\n";
+  const body = "Retours de lecture, envoyés depuis l'appli. Ne pas modifier : la tâche du matin les lit puis ferme cette demande.\n\n```json\n" + JSON.stringify(q.map(({ d, s, c, t, k, u, v, o }) => ({ d, s, c, t, k, u, v, o }))) + "\n```\n";
   const url = `https://github.com/${owner}/${repo}/issues/new?labels=retours&title=${encodeURIComponent("Retours " + new Date().toISOString().slice(0, 10))}&body=${encodeURIComponent(body)}`;
   const ids = new Set(q.map(x => x.id)); fbSave(fbAll().map(x => ids.has(x.id) ? { ...x, sent: true } : x));
-  window.open(url, "_blank", "noopener"); refreshFb(); toast("Valide la demande sur GitHub pour envoyer");
+  window.open(url, "_blank", "noopener"); refreshFb(); if (!S.sheet) home(); toast("Valide la demande sur GitHub pour envoyer");
 }
 const today = () => S.dates[0];
 const todayEps = () => S.eps.filter(e => e.date === today()).sort((a, b) => (a.moment === b.moment ? 0 : a.moment === "matin" ? -1 : 1));
@@ -124,6 +133,8 @@ function nowMoment() {
 const epByKey = k => S.eps.find(e => e.key === k);
 const audioUrl = ep => ep.audio ? `audio/${ep.date}/${ep.audio.file}` : "";
 const posOf = ep => parseFloat(store.get("pos:" + ep.key, "0")) || 0;
+const isDone = ep => store.get("done:" + ep.key) === "1" || (ep.dur && posOf(ep) > ep.dur - 5);   // écouté jusqu'au bout
+const inProgress = ep => ep.audio && !isDone(ep) && posOf(ep) > 5;
 const isDl = ep => ep.audio && [...S.dl].some(p => p.endsWith(audioUrl(ep)));
 const chapters = ep => {
   if (!ep.audio) return [];
@@ -132,6 +143,9 @@ const chapters = ep => {
 function chapAt(ep, t) { const cs = chapters(ep); let k = 0; cs.forEach((c, i) => { if (t >= c.start - 0.05) k = i; }); return k; }
 
 /* ---------- Accueil ---------- */
+const dayTxt = (d, o = { weekday: "long", day: "numeric", month: "long" }) => new Date(d + "T12:00:00").toLocaleDateString("fr-FR", o);
+const tagline = e => (e.topic.tagline || "").replace(/^Pilote\s*:\s*/i, "");   // l'étiquette « Pilote » le dit déjà
+const pilotTag = e => e.topic.pilote ? '<span class="tag pil">Pilote</span>' : "";
 function home() {
   const eps = todayEps(), withAudio = eps.filter(e => e.audio);
   const d = S.dates[0] ? new Date(S.dates[0] + "T12:00:00") : new Date();
@@ -141,34 +155,50 @@ function home() {
   const standalone = matchMedia("(display-mode: standalone)").matches || navigator.standalone;
   const ios = /iphone|ipad|ipod/i.test(navigator.userAgent);
   const row = e => {
-    const p = e.dur ? Math.min(1, posOf(e) / e.dur) : 0, done = p > .97;
+    const p = e.dur ? Math.min(1, posOf(e) / e.dur) : 0, done = isDone(e);
     return `<button class="row ${done ? "done" : ""}" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div>
-      <div><h3>${esc(e.name)}</h3><div class="meta">${e.topic.tagline ? `<span class="tl">${esc(e.topic.tagline)}</span>` : ""}${e.audio ? mins(e.dur) + " · " + chapters(e).filter(c => c.note).length + " sujets" : '<span class="tag">Audio en préparation</span>'}${isDl(e) ? " · hors ligne" : ""}</div>
-      ${e.audio ? `<div class="prog"><i style="width:${(p * 100).toFixed(1)}%"></i></div>` : ""}</div>
-      <span class="play" data-play="${esc(e.key)}" aria-label="Écouter">${ico(done ? "check" : "play", done ? "" : "fill")}</span></button>`;
+      <div><h3>${esc(e.name)}${pilotTag(e)}</h3><div class="meta">${tagline(e) ? `<span class="tl">${esc(tagline(e))}</span>` : ""}${e.audio ? (done ? "Écouté · " : "") + mins(e.dur) + " · " + chapters(e).filter(c => c.note).length + " sujets" : '<span class="tag">Audio en préparation</span>'}${isDl(e) ? " · hors ligne" : ""}</div>
+      ${e.audio && !done && p > 0 ? `<div class="prog"><i style="width:${(p * 100).toFixed(1)}%"></i></div>` : ""}</div>
+      <span class="play" data-play="${esc(e.key)}" aria-label="${done ? "Réécouter" : "Écouter"}">${ico(done ? "check" : "play", done ? "" : "fill")}</span></button>`;
   };
-  const block = m => {
-    const L = momentEps(m); if (!L.length) return "";
-    const A = L.filter(e => e.audio), tot = A.reduce((a, e) => a + e.dur, 0);
-    return `<section class="moment"><div class="moment-h"><div class="section-h">${MOMENTS[m]}${A.length ? " · " + mins(tot) : ""}</div>
-      ${A.length ? `<button class="mplay" data-act="moment" data-m="${m}" aria-label="Écouter ${MOMENTS[m].toLowerCase()}">${ico("play", "fill")}<span>Tout écouter</span></button>` : ""}</div>
+  const m = nowMoment(), mq = momentEps(m).filter(e => e.audio), resume = mq.some(inProgress);
+  const block = k => {
+    const L = momentEps(k); if (!L.length) return "";
+    const A = L.filter(e => e.audio), tot = A.reduce((a, e) => a + e.dur, 0), allDl = A.length && A.every(isDl);
+    // le gros bouton du haut lance déjà ce moment : ici, on propose de le télécharger
+    const btn = !A.length ? "" : k === m && withAudio.length
+      ? `<button class="mplay" data-act="dlm" data-m="${k}" aria-label="Télécharger ${MOMENTS[k].toLowerCase()}">${ico(allDl ? "check" : "dl")}<span>${allDl ? "Hors ligne" : "Télécharger"}</span></button>`
+      : `<button class="mplay" data-act="moment" data-m="${k}" aria-label="Écouter ${MOMENTS[k].toLowerCase()}">${ico("play", "fill")}<span>Tout écouter</span></button>`;
+    return `<section class="moment"><div class="moment-h"><div class="section-h">${MOMENTS[k]}${A.length ? " · " + mins(tot) : ""}</div>${btn}</div>
       <div class="list">${L.map(row).join("")}</div></section>`;
   };
-  const m = nowMoment(), mq = momentEps(m).filter(e => e.audio), resume = mq.some(e => posOf(e) > 5 && posOf(e) < e.dur - 5);
+  // Reprise : le dernier épisode entamé, quel que soit le jour
+  const last = epByKey(store.get("last") || ""), rs = last && inProgress(last) ? last : null;
+  const resumeCard = rs ? `<button class="resume" data-play="${esc(rs.key)}"><div class="cv">${cover(rs.date, rs.id)}</div><div><small>Reprendre</small><b>${esc(rs.name)}</b><span>${mins(rs.dur - posOf(rs))} restantes · ${esc((chapters(rs)[chapAt(rs, posOf(rs))] || {}).title || "")}</span></div><span class="play">${ico("play", "fill")}</span><i style="width:${(posOf(rs) / rs.dur * 100).toFixed(1)}%"></i></button>` : "";
+  const nfb = fbPending().length;
   const summary = ["matin", "soir"].map(k => { const A = momentEps(k).filter(e => e.audio); return A.length ? `${MOMENTS[k].toLowerCase().replace("le ", "")} ${mins(A.reduce((a, e) => a + e.dur, 0))}` : ""; }).filter(Boolean).join(", ");
+  // Avant : regroupé par jour, replié
+  const days = [...new Set(older.map(e => e.date))];
+  const dayBlock = dd => {
+    const L = older.filter(e => e.date === dd), parts = ["matin", "soir"].map(k => { const A = L.filter(e => e.moment === k && e.audio); return A.length ? `${k} ${mins(A.reduce((a, e) => a + e.dur, 0))}` : ""; }).filter(Boolean).join(" · ");
+    const nd = L.filter(isDone).length;
+    return `<details class="day"><summary><span><b>${esc(dayTxt(dd).replace(/^./, c => c.toUpperCase()))}</b><small>${esc(parts || "notes seulement")}${nd ? ` · ${nd}/${L.length} écouté${nd > 1 ? "s" : ""}` : ""}</small></span>${ico("down")}</summary><div class="list">${L.map(row).join("")}</div></details>`;
+  };
+  const showInstall = !standalone && (ios || S.installEvt) && store.get("installok") !== "1";
   app.innerHTML = `<main class="home">
     <div class="top"><span class="kicker">${esc(dateTxt)}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
     <header><h1 class="title"><span>Matinale</span></h1>
-      ${fbPending().length >= 3 ? `<p class="small" style="margin-top:var(--s2)">${fbPending().length} retours en attente. <a href="#" data-act="sendfb">Envoyer</a></p>` : ""}
       <p class="lede">${withAudio.length ? `${eps.length} émission${eps.length > 1 ? "s" : ""} : ${summary}.` : eps.length ? "Les notes sont là, l'audio est en préparation." : "Aucune note pour le moment."}</p>
+      ${resumeCard}
       ${withAudio.length ? `<div class="cta"><button class="btn primary" data-act="moment" data-m="${m}">${ico("play", "fill")}${resume ? "Reprendre " + MOMENTS[m].toLowerCase() : "Écouter " + MOMENTS[m].toLowerCase()}</button>
-      <button class="btn ghost" data-act="dlall" aria-label="Télécharger pour la route">${ico(withAudio.every(isDl) ? "check" : "dl")}${withAudio.every(isDl) ? "Hors ligne" : "Pour la route"}</button></div>` : ""}</header>
-    ${!standalone && (ios || S.installEvt) ? `<div class="install">${S.installEvt ? '<button class="btn ghost" data-act="install">Installer l\'application</button>' : "Pour l'avoir sur l'écran d'accueil : bouton Partager, puis « Sur l'écran d'accueil »."}</div>` : ""}
+      <button class="btn ghost" data-act="dlall" aria-label="Télécharger pour la route">${ico(withAudio.every(isDl) ? "check" : "dl")}${withAudio.every(isDl) ? "Hors ligne" : "Pour la route"}</button></div>` : ""}
+      ${nfb ? `<button class="fbpill" data-act="sendfb">${ico("send")}<span>${nfb} retour${nfb > 1 ? "s" : ""} à envoyer</span><b>Envoyer</b></button>` : ""}</header>
+    ${showInstall ? `<div class="install">${S.installEvt ? '<button class="btn ghost" data-act="install">Installer l\'application</button>' : "<span>Pour l'avoir sur l'écran d'accueil : bouton Partager, puis « Sur l'écran d'accueil ».</span>"}<button class="iok" data-act="installok">J'ai compris</button></div>` : ""}
     ${block("matin")}${block("soir")}${eps.length ? "" : '<section><p class="empty">Rien à afficher.</p></section>'}
     ${(S.feeds || []).length ? `<section><button class="podlink" data-act="podcasts">${ico("pod")}<span>Écouter dans une appli de podcasts<small>Apple Podcasts, Overcast, Pocket Casts, CarPlay</small></span></button></section>` : ""}
-    ${older.length ? `<section><div class="section-h">Avant</div><div class="list">${older.map(e => `<button class="row" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div><div><h3>${esc(e.name)}</h3><div class="meta">${new Date(e.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" })} · ${e.moment}${e.audio ? " · " + mins(e.dur) : ""}</div></div><span class="play">${ico("play", "fill")}</span></button>`).join("")}</div></section>` : ""}
+    ${days.length ? `<section><div class="section-h">Avant</div>${days.map(dayBlock).join("")}</section>` : ""}
   </main>
-  <div class="mini" id="mini"></div><section class="sheet" id="sheet" aria-label="Lecteur"></section><section class="car" id="car" aria-label="Mode voiture"></section><div class="set" id="set"></div><div class="toast" id="toast" role="status"></div><div class="upd" id="upd" role="status"></div>`;
+  <div class="mini" id="mini"></div><section class="sheet" id="sheet" aria-label="Lecteur"></section><section class="car" id="car" aria-label="Mode voiture"></section><div class="set" id="set"></div><div class="upd" id="upd" role="status"></div><div class="toast" id="toast" role="status"></div>`;
   miniUpdate(); renderUpd();
 }
 
@@ -185,7 +215,7 @@ function setSrc(ep, from) {
   return true;
 }
 function playEp(ep, from) {
-  stopSpeech();
+  stopSpeech(); if (ep && isDone(ep) && from == null) { from = 0; store.set("done:" + ep.key, "0"); }   // réécouter depuis le début
   if (!ep.audio) { openSheet(ep, "notes"); return; }
   setSrc(ep, from);
   audio.playbackRate = S.rate;
@@ -206,7 +236,7 @@ audio.addEventListener("timeupdate", () => { sheetTick(); miniTick(); savePos();
 audio.addEventListener("play", () => { sheetTick(); miniUpdate(); mediaState(); carTick(); });
 audio.addEventListener("pause", () => { sheetTick(); miniUpdate(); mediaState(); carTick(); savePos(true); releaseWake(); });
 audio.addEventListener("ended", () => {
-  const ep = S.cur; store.set("pos:" + ep.key, "0");
+  const ep = S.cur; store.set("pos:" + ep.key, "0"); store.set("done:" + ep.key, "1");
   const q = todayEps().filter(e => e.audio && e.moment === ep.moment), i = q.indexOf(ep);   // on enchaîne dans le même moment, pas du matin au soir
   if (i >= 0 && i < q.length - 1) { playEp(q[i + 1], 0); toast("Suite : " + q[i + 1].name); }
   else { releaseWake(); miniUpdate(); if (i >= 0) toast(ep.moment === "matin" ? "Fin du matin. À ce soir." : "Fin du soir. Bonne soirée."); }
@@ -230,7 +260,7 @@ function miniUpdate() {
   const m = $("#mini"); if (!m) return;
   const ep = S.cur; m.classList.toggle("on", !!ep && !S.sheet && !S.car);
   if (!ep) { m.innerHTML = ""; return; }
-  const c = chapters(ep)[chapAt(ep, audio.currentTime || 0)];
+  const c = chapters(ep)[chapAt(ep, audio.currentTime || posOf(ep))];
   m.innerHTML = `<div class="mini-in" data-act="open-cur" role="button" tabindex="0" aria-label="Ouvrir le lecteur"><div class="cv">${cover(ep.date, ep.id)}</div>
     <div class="txt"><b>${esc(ep.name)}</b><small>${esc(c ? c.title : "")}</small></div>
     <button class="pp" data-act="toggle" aria-label="${audio.paused ? "Lecture" : "Pause"}">${ico(audio.paused ? "play" : "pause", "fill")}</button>
@@ -258,14 +288,14 @@ function renderSheet() {
   }).join("");
   sh.innerHTML = `<div class="sheet-in"><div class="sheet-bar"><button class="iconbtn" data-act="close" aria-label="Réduire">${ico("down")}</button><span class="lbl">${esc(new Date(ep.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" }))}</span><button class="iconbtn" data-act="settings" aria-label="Réglages">${ico("sliders")}</button></div>
   <div class="scroll" id="scroll"><div class="art ${audio.paused ? "paused" : ""}" id="art">${cover(ep.date, ep.id)}</div>
-  <h2 class="np-title">${esc(ep.name)}</h2>${ep.topic.tagline ? `<p class="np-sub">${esc(ep.topic.tagline)}</p>` : ""}<p class="np-chap" id="npchap"></p><div class="np-src" id="npsrc"></div><div id="fb"></div>
+  <h2 class="np-title">${esc(ep.name)}${pilotTag(ep)}</h2><p class="np-chap" id="npchap"></p><p class="np-sum" id="npsum"></p><div class="np-src" id="npsrc"></div>
   ${has ? `<div class="scrub"><div class="track"><div class="rail"></div><div class="fill" id="fill"></div>${cs.slice(1).map(c => `<i class="tick" style="left:${(c.start / dur * 100).toFixed(2)}%"></i>`).join("")}<div class="knob" id="knob"></div><input type="range" id="seek" min="0" max="1000" value="0" aria-label="Position"></div>
   <div class="times"><span id="tcur">0:00</span><span id="trem">-${fmt(dur)}</span></div></div>
   <div class="ctl"><button data-act="prevc" aria-label="Chapitre précédent">${ico("prev")}</button><button class="skip" data-act="skipb" aria-label="Reculer de 15 secondes">${ico("back")}<span>15</span></button>
   <button class="big" data-act="toggle" id="bigpp" aria-label="Lecture">${ico("play", "fill")}</button>
   <button class="skip" data-act="skipf" aria-label="Avancer de 30 secondes">${ico("fwd")}<span>30</span></button><button data-act="nextc" aria-label="Chapitre suivant">${ico("next")}</button></div>
   <div class="chips"><button class="chip" data-act="rate" id="chrate"></button><button class="chip" data-act="sleep" id="chsleep">${ico("moon")}<span>Minuteur</span></button>
-  <button class="chip" data-act="car">${ico("car")}Voiture</button><button class="chip" data-act="dl" id="chdl" aria-label="Télécharger pour écouter hors ligne"></button></div>`
+  <button class="chip" data-act="car">${ico("car")}Voiture</button><button class="chip" data-act="dl" id="chdl" aria-label="Télécharger pour écouter hors ligne"></button></div><div id="fb"></div>`
   : `<div class="noaudio">L'audio de cette émission n'est pas encore prêt. Tu peux lire les notes, ou écouter avec la voix du téléphone.</div><button class="btn ghost" data-act="speak">${ico("play", "fill")}Voix du téléphone</button>`}
   <div class="tabs" role="tablist">${[["chap", "Chapitres"], ["trans", "Transcript"], ["notes", "Notes"], ["src", "Sources"]].map(([k, l]) => `<button class="tab" role="tab" data-tab="${k}" aria-selected="${S.tab === k}">${l}</button>`).join("")}</div>
   <div id="panel" class="${S.tab === "notes" ? "notes" : S.tab === "trans" ? "trans" : S.tab === "src" ? "srcs" : ""}">${S.tab === "notes" ? notes || '<p class="empty">Pas de notes.</p>' : S.tab === "trans" ? transcript(ep, cs) : S.tab === "src" ? sources(ep) : list}</div></div></div>`;
@@ -312,6 +342,7 @@ function sheetTick(force) {
   if (seek && document.activeElement !== seek) seek.value = t / dur * 1000;
   const tc = $("#tcur"), tr = $("#trem"); if (tc) tc.textContent = fmt(t); if (tr) tr.textContent = "-" + fmt((dur - t) / S.rate);
   const nc = $("#npchap"); if (nc) nc.textContent = cs[k] ? cs[k].title : "";
+  const nsum = $("#npsum"); if (nsum && (force || S._sumChap !== k)) { S._sumChap = k; nsum.textContent = cs[k] && cs[k].note ? cs[k].note.summary || "" : tagline(ep); }
   const fbx = $("#fb"); if (fbx && (force || S._fbChap !== k)) { S._fbChap = k; const cid = cs[k] && cs[k].note ? cs[k].id : ""; fbx.innerHTML = cid ? fbBtns(ep, cid) : ""; }
   S._carChapId = cs[k] && cs[k].note ? cs[k].id : "";
   const ns = $("#npsrc"); if (ns && (force || S._srcChap !== k)) { S._srcChap = k; const L = cs[k] && cs[k].note ? (cs[k].note.sources || []).slice(0, 3) : []; ns.innerHTML = L.map(x => `<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(x.label || domain(x.url))}</a>`).join(""); }
@@ -379,8 +410,7 @@ async function autoDownload() {
     const c = navigator.connection; if (c && (c.type === "cellular" || c.saveData)) return;
     const q = todayEps().filter(e => e.audio && !isDl(e)); if (!q.length) return;
     for (const e of q) await download(e, true);
-    if (!S.sheet && !S.car) home();
-    toast("Édition du jour téléchargée pour la route");
+    if (!S.sheet && !S.car) home();   // le bouton « Pour la route » passe à « Hors ligne » : pas besoin de message
   } catch {}
 }
 
@@ -424,6 +454,8 @@ document.addEventListener("click", async e => {
   if (sn && S.cur && S.cur.audio) { const c = chapters(S.cur)[+sn.dataset.ch]; if (c) { const tt = c.start + parseFloat(sn.dataset.f) * (c.end - c.start); if (audio.paused) playEp(S.cur, tt); else audio.currentTime = tt; } return; }
   const fbb = e.target.closest("[data-fb]");
   if (fbb && S.cur) { const id = fbb.dataset.fbcar ? S._carChapId : fbb.dataset.fbch; if (id) { fbSet(S.cur, id, +fbb.dataset.fb); refreshFb(); } return; }
+  const fbo = e.target.closest("[data-ton]");
+  if (fbo && S.cur) { fbSet(S.cur, fbo.dataset.fbch, null, fbo.dataset.ton); refreshFb(); return; }
   const t = e.target.closest("[data-act],[data-open],[data-play],[data-chap],[data-tab],[data-rate],[data-sleep],[data-theme],[data-autodl],[data-copy]"); if (!t) return;
   const d = t.dataset;
   if (d.play) { e.stopPropagation(); return playEp(epByKey(d.play)); }
@@ -448,6 +480,8 @@ document.addEventListener("click", async e => {
     case "settings": openSettings(); break;
     case "podcasts": openSettings(); setTimeout(() => { const f = $("#podlab"); if (f) f.scrollIntoView({ block: "start", behavior: "smooth" }); }, 50); break; case "setclose": $("#set").classList.remove("on"); break;
     case "dl": await download(S.cur); sheetTick(); break;
+    case "dlm": toast("Téléchargement…"); for (const x of momentEps(d.m)) await download(x, true); home(); toast("Disponible hors ligne"); break;
+    case "installok": store.set("installok", "1"); home(); break;
     case "dlall": toast("Téléchargement…"); for (const x of todayEps()) await download(x, true); home(); toast("Disponible hors ligne"); break;
     case "speak": speakEp(S.cur); break;
     case "sendfb": sendFb(); break;
@@ -501,8 +535,7 @@ function watchUpdates() {
   await load(); S.sig = signature(); home();
   watchUpdates();
   autoDownload();
-  const last = store.get("last"); // reprise : rouvrir le mini lecteur sur le dernier épisode
-  const ep = last && epByKey(last); if (ep && ep.audio && posOf(ep) > 5) { setSrc(ep); miniUpdate(); }
+  // reprise : la carte « Reprendre » de l'accueil propose le dernier épisode entamé
   audio.addEventListener("play", () => store.set("last", S.cur.key));
 })();
 })();
