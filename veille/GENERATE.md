@@ -4,7 +4,9 @@ Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déplo
 
 ## Calendrier éditorial
 
-Du lundi au vendredi seulement. Le matin, l'actu : Travail et Tech se partagent environ 45 minutes (25/20 en général, plus pour celle qui a de la matière ce jour-là). Le soir, un magazine de 35 à 45 minutes : lundi Fitness (compétitions du week-end), mardi Musique, mercredi Littérature, jeudi Fitness, vendredi Musique ou Littérature une semaine sur deux. Le vendredi, Tech raconte l'histoire de la semaine. Rien le samedi ni le dimanche : le lundi, l'actu couvre les trois derniers jours.
+Du lundi au vendredi seulement. Le matin, l'actu : Pression Pilote (travail) et Ctrl+Café (tech) se partagent environ 45 minutes (25/20 en général, plus pour celle qui a de la matière ce jour-là). Le soir, deux magazines d'environ 20 minutes chacun (15 à 25) : lundi WOD Lab et Patch Bay, mardi Parchemin & Plasma et WOD Lab, mercredi Patch Bay et Parchemin & Plasma, jeudi WOD Lab et Patch Bay, vendredi Parchemin & Plasma et WOD Lab. Soit WOD Lab quatre fois, Patch Bay et Parchemin & Plasma trois fois par semaine. Le lundi, WOD Lab raconte les compétitions du week-end ; le vendredi, Ctrl+Café raconte l'histoire de la semaine. Rien le samedi ni le dimanche : le lundi couvre les trois derniers jours.
+
+Un magazine de 20 minutes, c'est quatre à six chapitres pleins, pas plus. Mieux vaut un épisode de 15 minutes dense qu'un de 25 délayé.
 
 Au début de chaque passage : `python3 veille/scripts/calendrier.py`. Il donne les émissions du jour, leur durée cible, la fenêtre de collecte et la commande `harvest.py` de chacune. Code 2 = week-end : ne rien produire. La note du jour ne contient que les émissions prévues, les émissions du matin d'abord. Le réglage est dans `topics.json`, clé `calendrier`.
 
@@ -76,7 +78,7 @@ Fin de chapitre libre ; pas de "À écouter / À surveiller" systématique.
 
 Tech, émission "Ctrl+Café" (deux voix). Lia suit la cybersécurité, la vie privée et la régulation ; plutôt sceptique. Hugo suit l'IA, les puces et l'industrie ; plutôt enthousiaste, mais précis. Les deux apportent des faits : pas de relanceur qui ne fait que poser des questions. Au moins un vrai désaccord argumenté par épisode. La présentation "voix de synthèse" tient en une réplique. "L'histoire de la semaine" une fois par semaine (le vendredi tant que le calendrier n'est pas fixé), les autres jours "l'histoire du jour" ou rien. Aller chercher la source primaire (le rapport, l'avis, le dépôt) quand un média ne fait que reprendre.
 
-Fitness, émission "WOD Lab" (le carnet d'entraînement). Une voix (Henri), ton de coach qui a fait des études : direct, concret, exigeant sur les preuves, jamais moralisateur. 15 à 25 minutes. Rubriques :
+Fitness, émission "WOD Lab" (le carnet d'entraînement). Une voix (Henri), ton de coach qui a fait des études : direct, concret, exigeant sur les preuves, jamais moralisateur. 15 à 25 minutes, quatre fois par semaine. Rubriques :
 - L'étude : une publication décortiquée. La question, le type d'étude, qui (débutants, entraînés, élites, âge, sexe), combien, combien de temps, l'effet mesuré et sa taille, la limite principale, puis un verdict gradué : solide, prometteur, ou anecdotique. Et ce que ça change, ou pas, à une séance de CrossFit ou de force. Dire "d'après le résumé" quand seul le résumé a été lu.
 - La compète : CrossFit (Open, Games, épreuves), HYROX, force athlétique et haltérophilie, trail. Résultats, mais surtout ce que l'épreuve ou la stratégie apprend.
 - La perf : la performance par les données, dans l'esprit du travail de Joseph Mestrallet et d'Enduraw (plans de course, physiologie, gestion de l'effort, données d'entraînement). Ne citer ses analyses que si elles ont été lues.
@@ -90,7 +92,7 @@ Littérature, émission "Parchemin & Plasma" (la bibliothèque). Une voix (Vivie
 - Une vie : une biographie ou une figure historique racontée.
 - La table : de temps en temps, le jeu de rôle (OSR, solo) et son lien avec la fantasy écrite.
 - Et ensuite ? : un ou deux livres à lire après, qui ne sont pas déjà dans `bibliotheque`, avec la raison tirée de ce qu'il a aimé.
-Règles : pas de spoiler sur un livre absent de `lus`, au-delà du point de départ, sauf s'il est annoncé à l'oral avant ("attention, je dévoile la fin"). Une analyse s'appuie sur la critique lue (Reactor, Locus, JSTOR Daily, Medievalists, Aeon, Elbakin...) ou sur le texte lui-même quand il est du domaine public ; dire d'où vient une lecture ("pour le critique de Locus..."). Pas de longues citations d'une œuvre sous droits. 35 à 45 minutes, une fois par semaine (deux en alternance avec Musique si le calendrier le prévoit).
+Règles : pas de spoiler sur un livre absent de `lus`, au-delà du point de départ, sauf s'il est annoncé à l'oral avant ("attention, je dévoile la fin"). Une analyse s'appuie sur la critique lue (Reactor, Locus, JSTOR Daily, Medievalists, Aeon, Elbakin...) ou sur le texte lui-même quand il est du domaine public ; dire d'où vient une lecture ("pour le critique de Locus..."). Pas de longues citations d'une œuvre sous droits. 15 à 25 minutes, trois fois par semaine.
 
 ### Contrôle
 `vu.py check` avertit sur les clichés, les formules répétées dans plus de la moitié des chapitres et les nombres trop précis pour l'oreille. Un avertissement n'empêche pas de publier, mais il se corrige avant.
@@ -116,7 +118,7 @@ Au début de chaque passage :
 
 ## Profondeur attendue
 
-Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres lus, les citations reformulées, ce qui est confirmé, ce qui ne l'est pas, puis ce que ça change pour l'auditeur, sous la forme propre à l'émission (voir la ligne éditoriale). Viser 350 à 500 mots parlés par chapitre important, 8 à 12 chapitres par émission, soit 25 à 45 minutes. Ne jamais remplir avec de l'info faible : raccourcir plutôt.
+Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres lus, les citations reformulées, ce qui est confirmé ou non quand l'enjeu le demande, puis ce que ça change pour l'auditeur, sous la forme propre à l'émission (voir la ligne éditoriale). Viser 300 à 500 mots parlés par chapitre important. Les durées suivent le calendrier : le matin, Pression Pilote et Ctrl+Café font ensemble environ 45 minutes (5 à 9 chapitres chacune) ; le soir, chaque magazine fait 15 à 25 minutes (4 à 6 chapitres). Ne jamais remplir avec de l'info faible : raccourcir plutôt.
 
 ## Schéma de la note (v2)
 

@@ -25,8 +25,8 @@ def plan(day):
     for moment, shows in (("matin", j["matin"]), ("soir", soir)):
         for s in shows:
             f = fen.get(s, 2)
-            if nom == "lundi" and moment == "matin":
-                f = max(f, fen.get("lundi_actu", 3))
+            if nom == "lundi":   # le lundi couvre le week-end
+                f = max(f, fen.get("lundi_actu" if moment == "matin" else "lundi_magazine", 3))
             topics = [t["id"] for t in cfg["topics"] if t.get("show", "travail") == s]
             out.append({"show": s, "moment": moment, "minutes": cal["durees_minutes"].get(s), "fenetre_jours": f, "topics": topics})
     return {"date": day.isoformat(), "jour": nom, "temps_fort": cal.get("temps_forts", {}).get(nom), "emissions": out,
@@ -47,7 +47,7 @@ def main():
             mn = e["minutes"]; mn = f"{mn[0]} à {mn[1]} min" if isinstance(mn, list) else "?"
             print(f"  {e['moment']:5} {e['show']:12} {mn:12} fenêtre {e['fenetre_jours']} j   "
                   f"python3 veille/scripts/harvest.py --days {e['fenetre_jours']} --topics {','.join(e['topics'])} --out /tmp/harvest")
-        print(f"  le matin, Travail et Tech totalisent environ {p['matin_total_minutes']} minutes")
+        print(f"  le matin et le soir totalisent chacun environ {p['matin_total_minutes']} minutes")
     sys.exit(0 if p["emissions"] else 2)
 
 

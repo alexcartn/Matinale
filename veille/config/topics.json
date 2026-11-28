@@ -637,7 +637,7 @@
     }
   },
   "calendrier": {
-    "note": "Du lundi au vendredi : le matin l'actu (Travail et Tech se partagent environ 45 minutes), le soir un magazine de 35 à 45 minutes. Rien le samedi ni le dimanche : la note du lundi couvre le week-end.",
+    "note": "Du lundi au vendredi : le matin l'actu (Pression Pilote et Ctrl+Café se partagent environ 45 minutes), le soir deux magazines d'environ 20 minutes. Rien le samedi ni le dimanche : la note du lundi couvre le week-end.",
     "jours": {
       "lundi": {
         "matin": [
@@ -645,7 +645,8 @@
           "tech"
         ],
         "soir": [
-          "fitness"
+          "fitness",
+          "synth"
         ]
       },
       "mardi": {
@@ -654,7 +655,8 @@
           "tech"
         ],
         "soir": [
-          "synth"
+          "litterature",
+          "fitness"
         ]
       },
       "mercredi": {
@@ -663,6 +665,7 @@
           "tech"
         ],
         "soir": [
+          "synth",
           "litterature"
         ]
       },
@@ -672,7 +675,8 @@
           "tech"
         ],
         "soir": [
-          "fitness"
+          "fitness",
+          "synth"
         ]
       },
       "vendredi": {
@@ -680,14 +684,10 @@
           "travail",
           "tech"
         ],
-        "soir": {
-          "semaine_paire": [
-            "synth"
-          ],
-          "semaine_impaire": [
-            "litterature"
-          ]
-        }
+        "soir": [
+          "litterature",
+          "fitness"
+        ]
       }
     },
     "durees_minutes": {
@@ -701,29 +701,31 @@
       ],
       "matin_total": 45,
       "fitness": [
-        35,
-        45
+        15,
+        25
       ],
       "synth": [
-        35,
-        45
+        15,
+        25
       ],
       "litterature": [
-        35,
-        45
-      ]
+        15,
+        25
+      ],
+      "soir_total": 45
     },
     "fenetre_jours": {
       "travail": 2,
       "tech": 2,
-      "fitness": 4,
-      "synth": 7,
-      "litterature": 14,
-      "lundi_actu": 3
+      "fitness": 3,
+      "synth": 4,
+      "litterature": 7,
+      "lundi_actu": 3,
+      "lundi_magazine": 4
     },
     "temps_forts": {
-      "vendredi": "Tech : l'histoire de la semaine",
-      "lundi": "Fitness : les compétitions du week-end"
+      "vendredi": "Ctrl+Café : l'histoire de la semaine",
+      "lundi": "WOD Lab : les compétitions du week-end"
     }
   }
 }
