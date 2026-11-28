@@ -124,6 +124,16 @@ def calendrier_ok(note):
         mn, cible = mots / MOTS_PAR_MINUTE, prevues[sid]["minutes"]
         if isinstance(cible, list) and not cible[0] <= mn <= cible[1]:
             warns.append(f"{t.get('id')} : environ {mn:.0f} min ({mots} mots) pour {cible[0]} à {cible[1]} prévues : " + ("raccourcir" if mn > cible[1] else "étoffer ou assumer un épisode court"))
+    for t in note.get("topics", []):   # ton du moment : les magazines s'écoutent le soir, l'actu le matin
+        sid = t.get("show") or t.get("id")
+        if sid not in prevues: continue
+        low = " ".join([t.get("intro", ""), t.get("outro", "")] + [c.get("script") or "" for c in t.get("chapters", [])]).lower()
+        if prevues[sid]["moment"] == "soir":
+            faux = [m for m in ("bonjour", "ce matin", "bonne journée", "bonne matinée") if re.search(rf"\b{m}\b", low)]
+        else:
+            faux = [m for m in ("bonsoir", "bonne soirée") if re.search(rf"\b{m}\b", low)]
+        if faux:
+            errs.append(f"{t.get('id')} : émission du {prevues[sid]['moment']}, mais le texte dit « {', '.join(faux)} »")
     manquent = [s for s in prevues if s not in vues]
     if manquent:
         warns.append(f"émission(s) prévue(s) absente(s) : {', '.join(manquent)} (le dire dans l'outro si c'est voulu)")

@@ -8,6 +8,8 @@ Du lundi au vendredi seulement. Le matin, l'actu : Pression Pilote (travail) et 
 
 Un magazine de 20 minutes, c'est quatre à six chapitres pleins, pas plus. Mieux vaut un épisode de 15 minutes dense qu'un de 25 délayé.
 
+Les magazines sont écrits le matin mais écoutés le soir, après le travail ou à l'entraînement : ils ouvrent sur "Bonsoir" et ne disent jamais "ce matin", "bonne journée" ou "bonne matinée". Ils finissent sur une note du soir ("bonne soirée", "bonne séance", "bonne lecture"). Les émissions du matin, elles, ne parlent pas de soirée.
+
 Au début de chaque passage : `python3 veille/scripts/calendrier.py`. Il donne les émissions du jour, leur durée cible, la fenêtre de collecte et la commande `harvest.py` de chacune. Code 2 = week-end : ne rien produire. La note du jour ne contient que les émissions prévues, les émissions du matin d'abord. Le réglage est dans `topics.json`, clé `calendrier`.
 
 ## Règles
