@@ -125,7 +125,7 @@ def check(path):
 
 
 # Tics d'écriture qui sonnent "texte d'IA" : à remplacer par un fait, un détail ou rien (voir GENERATE.md, ligne éditoriale).
-CLICHES = ["fascinant", "passionnant", "captivant", "plongeons", "plongée dans", "dans un monde où", "véritable", "révolution",
+CLICHES = ["fascinant", "passionnant", "captivant", "plongeons", "plongée dans", "dans un monde où", "véritable", "révolutionne",
            "game changer", "change la donne", "changer la donne", "incontournable", "n'est pas sans rappeler", "il est important de noter",
            "il convient de", "en somme", "en définitive", "sans plus attendre", "accrochez-vous", "attachez vos ceintures", "pépite",
            "petit bijou", "le saviez-vous", "c'est parti", "décortiquer ensemble", "rien que ça", "excellente nouvelle", "bonne nouvelle",
@@ -147,7 +147,8 @@ def style(note):
             k = low.count(f)
             if n >= 4 and k > max(2, n // 2):
                 out.append(f"{t['id']} : « {f} » revient {k} fois sur {n} chapitres : varier, ne le dire que quand ça compte")
-        longs = re.findall(rf"\b{NOMBRES}(?:[ -]+{NOMBRES}){{5,}}\b", low)
+        longs = [m for m in re.findall(rf"\b{NOMBRES}(?:[ -]+{NOMBRES}){{5,}}\b", low)
+                 if not re.match(r"\s*(mille neuf cent|deux mille)\b", m) or len(re.split(r"[ -]+", m.strip())) > 8]   # une année se dit en entier
         if longs:
             out.append(f"{t['id']} : {len(longs)} nombre(s) trop précis pour l'oreille (ex. « {max(longs, key=len).strip()[:60]} ») : arrondir")
     return out

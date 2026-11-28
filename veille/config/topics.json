@@ -277,12 +277,12 @@
       "queries": [
         "Eurorack new module",
         "semi-modular synthesizer",
-        "VCV Rack",
+        "VCV Rack module",
         "monome norns",
-        "Make Noise",
-        "Intellijel",
-        "Elektron",
-        "Moog"
+        "\"Make Noise\" modular synthesizer",
+        "Intellijel Eurorack",
+        "Elektron Tonverk OR Digitakt OR Syntakt",
+        "Moog synthesizer"
       ],
       "filtre": "Exclure promos, soldes, bons plans, packs de samples, comparatifs d'achat et listes de produits. Un instrument n'entre que pour ce qu'il permet de jouer ou de créer de neuf. Garder : instruments qui ouvrent une façon de jouer, mises à jour qui changent l'usage, techniques, histoire de la synthèse, événements.",
       "agenda": [
