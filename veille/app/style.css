@@ -234,7 +234,11 @@ svg{display:block}
 .feed{display:grid;grid-template-columns:1fr auto auto;gap:var(--s2);align-items:center}
 .feed span{font-weight:600;font-size:var(--t-s)}
 .feed .opt{height:40px;min-width:0;padding:0 var(--s3);display:inline-flex;align-items:center;font-size:var(--t-s);text-decoration:none;color:var(--ink)}
-.feed{grid-template-columns:1fr 1fr}
+.feed{grid-template-columns:1fr 1fr;padding-bottom:var(--s3);border-bottom:1px solid var(--line)}
+.feed:last-child{border-bottom:0}
+.podlink{display:flex;align-items:center;gap:var(--s3);width:100%;padding:var(--s4);border-radius:16px;background:var(--surface-2);color:var(--ink);text-align:left;font-weight:600}
+.podlink .ico{width:22px;height:22px;flex:none}
+.podlink small{display:block;font-weight:400;font-size:var(--t-s);color:var(--ink-3);margin-top:2px}
 .feed span{grid-column:1/-1}
 
 /* ---------- Bannière de mise à jour ---------- */

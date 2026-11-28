@@ -144,20 +144,34 @@ def main():
     except Exception:
         print("pas d'audio : aucun flux"); return
     out = app / "feeds"; out.mkdir(exist_ok=True)
-    per, allitems = {}, []
+    cal = cfg.get("calendrier", {}).get("jours", {})
+    matin = []   # émissions du matin d'après le calendrier éditorial (les autres sont du soir)
+    for j in cal.values():
+        for sid in j.get("matin", []):
+            if sid not in matin: matin.append(sid)
+    moment = lambda sid: "matin" if sid in matin else "soir"
+    per, allitems, moments = {}, [], {"matin": [], "soir": []}
     for date, ids in idx.items():
         note = json.loads((app / "notes" / f"{date}.json").read_text())
         for sid in ids:
             em = ems.get(sid, {"title": sid.capitalize(), "description": f"Veille : {sid}", "category": "News"})
-            rang = list(ems).index(sid) if sid in ems else len(ems)
+            rang = matin.index(sid) if sid in matin else 10 + (list(ems).index(sid) if sid in ems else len(ems))   # le matin d'abord
+            nom = em["title"].replace("Matinale · ", "")
             per.setdefault(sid, []).append(episode(app, base, date, sid, em, note, rang=rang))
-            allitems.append(episode(app, base, date, sid, em, note, prefix=f"{em['title'].replace('Matinale · ', '')} : ", rang=rang))
+            allitems.append(episode(app, base, date, sid, em, note, prefix=f"{nom} : ", rang=rang))
+            moments[moment(sid)].append(episode(app, base, date, sid, em, note, prefix=f"{nom} : ", rang=rang))
     listing = []
     for sid, items in per.items():
         em = ems.get(sid, {"title": sid.capitalize(), "description": f"Veille : {sid}", "category": "News"})
         (out / f"{sid}.xml").write_text(feed(base, sid, em["title"], em["description"], em["category"], sid, items))
         listing.append({"id": sid, "title": em["title"], "url": f"{base}feeds/{sid}.xml", "episodes": len(items)})
     (out / "matinale.xml").write_text(feed(base, "matinale", "Matinale", "La veille du matin : travail, musique, tech, fitness et littérature, à écouter et à lire.", "Technology", "matinale", allitems))
+    desc = {"matin": "L'actu du matin : Pression Pilote (engins compacts, hydraulique, logiciel embarqué) et Ctrl+Café (la tech à deux voix).",
+            "soir": "Les magazines du soir : Patch Bay (musique), WOD Lab (fitness) et Parchemin & Plasma (littérature)."}
+    for i, (m, items) in enumerate(moments.items()):
+        if items:
+            (out / f"{m}.xml").write_text(feed(base, m, f"Matinale · {m.capitalize()}", desc[m], "Technology" if m == "matin" else "Arts", "matinale", items))
+            listing.insert(i, {"id": m, "title": f"Matinale · {m.capitalize()} (toutes les émissions du {m})", "url": f"{base}feeds/{m}.xml", "episodes": len(items)})
     listing.insert(0, {"id": "matinale", "title": "Matinale (toutes les émissions)", "url": f"{base}feeds/matinale.xml", "episodes": len(allitems)})
     (out / "index.json").write_text(json.dumps(listing, ensure_ascii=False, indent=1))
     print(f"{len(listing)} flux, {len(allitems)} épisodes")

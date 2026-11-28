@@ -9,7 +9,7 @@ Application : https://alexcartn.github.io/Matinale/
 - Accueil en deux temps : le matin (Pression Pilote et Ctrl+Café) et le soir (deux magazines), chacun avec son bouton « Tout écouter ». Les émissions s'enchaînent dans un même moment, et le bouton principal propose le matin avant 14 h, le soir ensuite.
 - Lecteur complet : chapitres, saut de chapitre, retour de 15 secondes, avance de 30 secondes, vitesse, minuteur de sommeil, reprise de la lecture.
 - Transcript synchronisé avec la lecture (toucher une phrase pour y sauter), notes et onglet Sources : chaque chapitre a son résumé, ses liens et, quand il y en a, ce qu'il reste à vérifier.
-- Flux podcast (RSS) : un flux par émission et un flux global, avec chapitres et sources, à ajouter dans Apple Podcasts, Overcast ou Pocket Casts pour l'écouter aussi en voiture avec CarPlay.
+- Flux podcast (RSS) : un flux par émission, un flux Matin, un flux Soir et un flux global, accessibles depuis l'accueil (Apple Podcasts, Overcast, Pocket Casts en un geste), avec chapitres et sources, à ajouter dans Apple Podcasts, Overcast ou Pocket Casts pour l'écouter aussi en voiture avec CarPlay.
 - Retours : pouces "Plus de ça" et "Moins" par chapitre, envoyés en un geste au dépôt pour orienter le choix des sujets.
 - Mode voiture : très gros boutons, écran maintenu allumé.
 - Hors ligne : les épisodes téléchargés se lisent sans réseau.

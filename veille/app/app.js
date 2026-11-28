@@ -30,7 +30,8 @@ const I = {
   x: '<path d="M6 6l12 12M18 6L6 18"/>',
   jump: '<path d="M7 5.5v13l11-6.5z"/>',
   up: '<path d="M7 11v9H4v-9z"/><path d="M7 11l4-7a2 2 0 0 1 3 1.7L13.5 9H19a2 2 0 0 1 2 2.3l-1.2 6.5A2 2 0 0 1 17.8 19H7"/>',
-  send: '<path d="M4 12l16-8-6 16-3-7z"/>'
+  send: '<path d="M4 12l16-8-6 16-3-7z"/>',
+  pod: '<circle cx="12" cy="10.5" r="2"/><path d="M12 12.5V21"/><path d="M8.6 14a4.8 4.8 0 1 1 6.8 0"/><path d="M6 16.6a8.3 8.3 0 1 1 12 0"/>'
 };
 const ico = (n, cls = "") => `<svg class="ico ${cls}" viewBox="0 0 24 24" aria-hidden="true">${I[n]}</svg>`;
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -163,6 +164,7 @@ function home() {
       <button class="btn ghost" data-act="dlall" aria-label="Télécharger pour la route">${ico(withAudio.every(isDl) ? "check" : "dl")}${withAudio.every(isDl) ? "Hors ligne" : "Pour la route"}</button></div>` : ""}</header>
     ${!standalone && (ios || S.installEvt) ? `<div class="install">${S.installEvt ? '<button class="btn ghost" data-act="install">Installer l\'application</button>' : "Pour l'avoir sur l'écran d'accueil : bouton Partager, puis « Sur l'écran d'accueil »."}</div>` : ""}
     ${block("matin")}${block("soir")}${eps.length ? "" : '<section><p class="empty">Rien à afficher.</p></section>'}
+    ${(S.feeds || []).length ? `<section><button class="podlink" data-act="podcasts">${ico("pod")}<span>Écouter dans une appli de podcasts<small>Apple Podcasts, Overcast, Pocket Casts, CarPlay</small></span></button></section>` : ""}
     ${older.length ? `<section><div class="section-h">Avant</div><div class="list">${older.map(e => `<button class="row" data-open="${esc(e.key)}"><div class="cv">${cover(e.date, e.id)}</div><div><h3>${esc(e.name)}</h3><div class="meta">${new Date(e.date + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "short", day: "numeric", month: "short" })} · ${e.moment}${e.audio ? " · " + mins(e.dur) : ""}</div></div><span class="play">${ico("play", "fill")}</span></button>`).join("")}</div></section>` : ""}
   </main>
   <div class="mini" id="mini"></div><section class="sheet" id="sheet" aria-label="Lecteur"></section><section class="car" id="car" aria-label="Mode voiture"></section><div class="set" id="set"></div><div class="toast" id="toast" role="status"></div><div class="upd" id="upd" role="status"></div>`;
@@ -406,7 +408,8 @@ function openSettings() {
     <div class="lab">Vitesse de lecture</div><div class="opts">${RATES.map(r => `<button class="opt" data-rate="${r}" aria-pressed="${r === S.rate}">${String(r).replace(".", ",")}×</button>`).join("")}</div>
     <div class="lab">Minuteur de sommeil</div><div class="opts"><button class="opt" data-sleep="0" aria-pressed="${!S.sleepAt && !S.sleepEnd}">Non</button>${[15, 30, 45, 60].map(m => `<button class="opt" data-sleep="${m}">${m} min</button>`).join("")}<button class="opt" data-sleep="end" aria-pressed="${S.sleepEnd}">Fin du chapitre</button></div>
     <div class="lab">Téléchargement automatique (hors données mobiles)</div><div class="opts"><button class="opt" data-autodl="1" aria-pressed="${store.get("autodl", "1") === "1"}">Oui</button><button class="opt" data-autodl="0" aria-pressed="${store.get("autodl", "1") === "0"}">Non</button></div>
-    ${(S.feeds || []).length ? `<div class="lab">Écouter dans une autre appli (Podcasts, Overcast, CarPlay)</div><div class="feeds">${S.feeds.map(f => `<div class="feed"><span>${esc(f.title)}</span><a class="opt" href="podcast://${esc(f.url.replace(/^https?:\/\//, ""))}">Apple Podcasts</a><button class="opt" data-copy="${esc(f.url)}">Copier le lien</button></div>`).join("")}</div>` : ""}
+    ${(S.feeds || []).length ? `<div class="lab" id="podlab">Écouter dans une appli de podcasts (Apple Podcasts, Overcast, Pocket Casts, CarPlay)</div><p class="small" style="margin-bottom:var(--s3)">Chaque flux se met à jour tout seul. « Matin » et « Soir » regroupent les émissions de chaque moment ; Apple Podcasts alimente aussi CarPlay.</p><div class="feeds" id="feeds">${S.feeds.map(f => { const bare = esc(f.url.replace(/^https?:\/\//, "")), u = esc(f.url);
+      return `<div class="feed"><span>${esc(f.title)}</span><a class="opt" href="podcast://${bare}">Apple Podcasts</a><a class="opt" href="overcast://x-callback-url/add?url=${encodeURIComponent(f.url)}">Overcast</a><a class="opt" href="pktc://subscribe/${bare}">Pocket Casts</a><button class="opt" data-copy="${u}">Copier le lien</button></div>`; }).join("")}</div>` : ""}
     <div class="lab">Retours de lecture</div><p class="small" id="fbcount" style="margin-bottom:var(--s2)"></p><div class="opts"><button class="opt" data-act="sendfb">Envoyer mes retours</button></div>
     <div class="lab">Thème</div><div class="opts">${[["auto", "Auto"], ["light", "Clair"], ["dark", "Sombre"]].map(([v, l]) => `<button class="opt" data-theme="${v}" aria-pressed="${th === v}">${l}</button>`).join("")}</div></div>`;
   $("#set").classList.add("on"); refreshFb();
@@ -441,7 +444,8 @@ document.addEventListener("click", async e => {
     case "rate": cycleRate(); break;
     case "sleep": openSettings(); break;
     case "car": openCar(); break; case "carclose": closeCar(); break;
-    case "settings": openSettings(); break; case "setclose": $("#set").classList.remove("on"); break;
+    case "settings": openSettings(); break;
+    case "podcasts": openSettings(); setTimeout(() => { const f = $("#podlab"); if (f) f.scrollIntoView({ block: "start", behavior: "smooth" }); }, 50); break; case "setclose": $("#set").classList.remove("on"); break;
     case "dl": await download(S.cur); sheetTick(); break;
     case "dlall": toast("Téléchargement…"); for (const x of todayEps()) await download(x, true); home(); toast("Disponible hors ligne"); break;
     case "speak": speakEp(S.cur); break;
