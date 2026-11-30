@@ -6,7 +6,7 @@ Sortie : une note `app/notes/AAAA-MM-JJ.json` (schéma v2 ci-dessous). Au déplo
 
 Du lundi au vendredi seulement. Le matin, l'actu : Pression Pilote (travail) et Ctrl+Café (tech) se partagent environ 45 minutes (25/20 en général, plus pour celle qui a de la matière ce jour-là). Le soir, deux magazines d'environ 20 minutes chacun (15 à 25) : lundi WOD Lab et Patch Bay, mardi Parchemin & Plasma et WOD Lab, mercredi Patch Bay et Parchemin & Plasma, jeudi WOD Lab et Patch Bay, vendredi Parchemin & Plasma et WOD Lab. Soit WOD Lab quatre fois, Patch Bay et Parchemin & Plasma trois fois par semaine. Le lundi, WOD Lab raconte les compétitions du week-end ; le vendredi, Ctrl+Café raconte l'histoire de la semaine. Rien le samedi ni le dimanche : le lundi couvre les trois derniers jours.
 
-Un magazine de 20 minutes, c'est quatre à six chapitres pleins, pas plus. Mieux vaut un épisode de 15 minutes dense qu'un de 25 délayé.
+Un magazine de 20 minutes, c'est cinq à sept chapitres pleins (environ 3800 mots parlés). Le matin, viser 22 à 25 minutes par émission (environ 4300 mots, sept à neuf chapitres). Le plancher du calendrier (15 minutes, soit environ 2850 mots) est bloquant dans `vu.py check` : en dessous, ajouter un chapitre ou approfondir ceux qui sont maigres (contexte, chiffres lus, ce qui change pour l'auditeur). Un épisode ne doit jamais être délayé pour autant : si la matière manque, élargir la fenêtre de collecte ou reprendre un sujet de fond plutôt que de remplir.
 
 Les magazines sont écrits le matin mais écoutés le soir, après le travail ou à l'entraînement : ils ouvrent sur "Bonsoir" et ne disent jamais "ce matin", "bonne journée" ou "bonne matinée". Ils finissent sur une note du soir ("bonne soirée", "bonne séance", "bonne lecture"). Les émissions du matin, elles, ne parlent pas de soirée.
 
@@ -144,7 +144,7 @@ Règles : pas de spoiler sur un livre absent de `lus`, au-delà du point de dép
 La mémoire du déjà traité est `veille/data/vu.json` (adresses canoniques et titres des chapitres, 120 jours).
 1. Avant d'écrire : `python3 veille/scripts/vu.py recent --days 14` et relire la liste : ne pas raconter à nouveau un événement déjà couvert, même vu par un autre média ou avec d'autres mots.
 2. `harvest.py` écarte tout article dont l'adresse a déjà été traitée et signale (`deja_vu_titre`) ceux dont le titre ressemble à un chapitre passé. Un tel article ne revient que s'il apporte des faits nouveaux et importants : le dire dans le kicker avec le mot "suite" et résumer seulement ce qui change.
-3. Après avoir écrit la note : `python3 veille/scripts/vu.py check veille/app/notes/AAAA-MM-JJ.json`. Une erreur (émission non prévue au calendrier ou note de week-end, adresse déjà traitée, titre quasi identique sans "suite", champ manquant, tiret cadratin, gras, cliché, formule répétée) bloque la publication : corriger, puis relancer. Il avertit aussi quand la durée estimée (environ 190 mots par minute, mesurés sur les épisodes publiés) sort de la cible du calendrier ou quand une émission prévue manque.
+3. Après avoir écrit la note : `python3 veille/scripts/vu.py check veille/app/notes/AAAA-MM-JJ.json`. Une erreur (épisode sous le plancher de durée, émission non prévue au calendrier ou note de week-end, adresse déjà traitée, titre quasi identique sans "suite", champ manquant, tiret cadratin, gras, cliché, formule répétée) bloque la publication : corriger, puis relancer. Une durée estimée (environ 190 mots par minute, mesurés sur les épisodes publiés) sous le plancher du calendrier bloque aussi la publication ; il avertit au-dessus du plafond, quand l'épisode est dans la fourchette mais court, ou quand une émission prévue manque.
 4. Une fois la note valide : `python3 veille/scripts/vu.py mark veille/app/notes/AAAA-MM-JJ.json`, et pousser `veille/data/vu.json` avec la note.
 Garantie : une même adresse n'est jamais reprise. Limite : le même événement raconté ailleurs avec d'autres mots ne se détecte que par la relecture de l'étape 1.
 
@@ -160,7 +160,7 @@ Au début de chaque passage :
 
 ## Profondeur attendue
 
-Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres lus, les citations reformulées, ce qui est confirmé ou non quand l'enjeu le demande, puis ce que ça change pour l'auditeur, sous la forme propre à l'émission (voir la ligne éditoriale). Viser 300 à 500 mots parlés par chapitre important. Les durées suivent le calendrier : le matin, Pression Pilote et Ctrl+Café font ensemble environ 45 minutes (5 à 9 chapitres chacune) ; le soir, chaque magazine fait 15 à 25 minutes (4 à 6 chapitres). Ne jamais remplir avec de l'info faible : raccourcir plutôt.
+Un chapitre n'est pas un résumé de titre : il donne le contexte, les chiffres lus, les citations reformulées, ce qui est confirmé ou non quand l'enjeu le demande, puis ce que ça change pour l'auditeur, sous la forme propre à l'émission (voir la ligne éditoriale). Viser 400 à 600 mots parlés par chapitre important, 250 au minimum pour une brève. Les durées suivent le calendrier : le matin, Pression Pilote et Ctrl+Café font chacune 22 à 25 minutes (7 à 9 chapitres) ; le soir, chaque magazine fait environ 20 minutes (5 à 7 chapitres). Sous 15 minutes, le contrôle bloque la publication. Ne jamais remplir avec de l'info faible : creuser un sujet solide plutôt.
 
 ## Schéma de la note (v2)
 

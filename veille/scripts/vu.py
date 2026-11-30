@@ -123,8 +123,14 @@ def calendrier_ok(note):
             errs.append(f"{t.get('id')} : émission non prévue le {p['jour']} (prévues : {', '.join(prevues)})"); continue
         mots = sum(len((x or "").split()) for x in [t.get("intro"), t.get("outro")] + [c.get("script") for c in t.get("chapters", [])])
         mn, cible = mots / MOTS_PAR_MINUTE, prevues[sid]["minutes"]
-        if isinstance(cible, list) and not cible[0] <= mn <= cible[1]:
-            warns.append(f"{t.get('id')} : environ {mn:.0f} min ({mots} mots) pour {cible[0]} à {cible[1]} prévues : " + ("raccourcir" if mn > cible[1] else "étoffer ou assumer un épisode court"))
+        if isinstance(cible, list):
+            if mn < cible[0]:   # sous le plancher du calendrier : bloquant, il manque des chapitres ou de la profondeur
+                manque = int(cible[0] * MOTS_PAR_MINUTE) - mots
+                errs.append(f"{t.get('id')} : environ {mn:.0f} min ({mots} mots) pour {cible[0]} à {cible[1]} prévues : il manque environ {manque} mots (un chapitre de plus ou des chapitres plus fournis)")
+            elif mn > cible[1]:
+                warns.append(f"{t.get('id')} : environ {mn:.0f} min ({mots} mots) pour {cible[0]} à {cible[1]} prévues : raccourcir")
+            elif mn < (cible[0] + cible[1]) / 2 - 2:   # dans la fourchette mais bas : on vise le milieu
+                warns.append(f"{t.get('id')} : environ {mn:.0f} min ({mots} mots), plutôt court pour {cible[0]} à {cible[1]} prévues : viser {round((cible[0] + cible[1]) / 2)} min")
     moments = {s: v["moment"] for s, v in __import__("emissions").table(__import__("emissions").config()).items()}
     for t in note.get("topics", []):   # ton du moment : les magazines s'écoutent le soir, l'actu le matin
         sid = t.get("show") or t.get("id")
