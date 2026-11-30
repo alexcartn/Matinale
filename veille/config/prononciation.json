@@ -458,5 +458,53 @@
  [
   "\\bPatch Bay\\b",
   "Patch Bé"
+ ],
+ [
+  "\\bSDLG\\b",
+  "S D L G"
+ ],
+ [
+  "\\bDNS4EU\\b",
+  "D N S pour l'Europe"
+ ],
+ [
+  "\\bDNS\\b",
+  "D N S"
+ ],
+ [
+  "\\bSBOM\\b",
+  "esse-bomme"
+ ],
+ [
+  "\\bQuad9\\b",
+  "Quad naïne"
+ ],
+ [
+  "\\bDEVELON\\b",
+  "Dévelone"
+ ],
+ [
+  "\\bflipiii\\b",
+  "flipi"
+ ],
+ [
+  "\\btropiii\\b",
+  "tropi"
+ ],
+ [
+  "\\biii\\b",
+  "i i i"
+ ],
+ [
+  "\\bAMSTAR\\b",
+  "Amstar"
+ ],
+ [
+  "\\bMN3011\\b",
+  "M N trois zéro onze"
+ ],
+ [
+  "\\biRunFar\\b",
+  "aïe-Run-Far"
  ]
 ]
