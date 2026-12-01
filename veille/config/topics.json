@@ -517,7 +517,8 @@
         "https://aeon.co/feed.rss",
         "https://psyche.co/feed.rss",
         "https://www.philomag.com/rss.xml",
-        "https://www.themarginalian.org/feed/"
+        "https://www.themarginalian.org/feed/",
+        "https://www.sffworld.com/feed/"
       ],
       "web": false,
       "mots": [
@@ -711,7 +712,13 @@
           "gallica.bnf.fr",
           "gutenberg.org",
           "grimdarkmagazine.com",
-          "fantasy-faction.com"
+          "fantasy-faction.com",
+          "sffworld.com",
+          "thehugoawards.org",
+          "sfwa.org",
+          "worldfantasy.org",
+          "gemmellaward.com",
+          "openlibrary.org"
         ]
       }
     }

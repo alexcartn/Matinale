@@ -2262,5 +2262,212 @@
    "d": "2023-03-04",
    "t": "Extreme Ownership"
   }
- ]
+ ],
+ "profil": {
+  "note": "Profil déduit de la bibliothèque le 2026-12-01 : ce sont des achats, pas des avis ni des lectures confirmées. Les clés 'aimes' et 'pas_aimes', quand Alexandre les remplit, priment. À réviser quand la bibliothèque bouge (profil.py montre les achats récents).",
+  "fils": [
+   {
+    "id": "epique",
+    "titre": "Fantasy épique et grands cycles",
+    "signaux": [
+     "La Roue du temps (deux éditions, novembre 2026)",
+     "Sanderson : La Voie des Rois, Fils-des-Brumes et suites",
+     "Feist : La guerre de la faille",
+     "Tolkien : Seigneur des anneaux, Silmarillion",
+     "Gemmell : Légende",
+     "Martin : Chevalier errant"
+    ],
+    "cherche": "Les grandes sagas à monde et à système de magie fouillés ; ce qu'elles font de neuf, et ce que la critique en dit, plutôt qu'un énième tome.",
+    "pistes": [
+     "Erikson, Les Jardins de la Lune (Malazan)",
+     "Hobb, L'Apprenti assassin",
+     "Le Guin, Un sorcier de Terremer"
+    ]
+   },
+   {
+    "id": "sombre",
+    "titre": "Fantasy sombre, morale grise, violence réaliste",
+    "signaux": [
+     "Abercrombie : La Première Loi (deux fois) et l'intégrale",
+     "Moorcock : Elric",
+     "McCarthy : Méridien de sang, La Route",
+     "Stark : Parker",
+     "Gemmell : Légende"
+    ],
+    "cherche": "Des héros douteux, des mondes durs, une écriture tenue.",
+    "pistes": [
+     "Cook, La Compagnie noire",
+     "Kuang, The Poppy War",
+     "Lynch, Les Salauds gentilshommes"
+    ]
+   },
+   {
+    "id": "aventure",
+    "titre": "Aventure, humour et progression",
+    "signaux": [
+     "Dungeon Crawler Carl, tomes 1 à 5",
+     "Red Rising, trois tomes et Golden Son",
+     "La Volonté du nombre",
+     "Pratchett : Disque-monde et le Guet",
+     "Adams : H2G2",
+     "Amina al-Sirafi"
+    ],
+    "cherche": "Des livres qui avancent vite, avec de l'humour noir ou de la progression de pouvoir, et de vrais personnages.",
+    "pistes": [
+     "Will Wight, Cradle",
+     "Pratchett et Gaiman, De bons présages",
+     "Lynch, Les Salauds gentilshommes"
+    ]
+   },
+   {
+    "id": "sf_idees",
+    "titre": "Science-fiction d'idées",
+    "signaux": [
+     "Liu Cixin : Le problème à trois corps et La forêt sombre",
+     "Watts : Vision aveugle",
+     "Simmons : Hypérion",
+     "Asimov : Fondation (trois tomes)",
+     "Herbert : Dune (six tomes)",
+     "Chiang : Stories of Your Life, Expiration",
+     "Weir : Seul sur Mars, Projet Dernière Chance",
+     "Dick : Ubik",
+     "Gibson : Neuromancien"
+    ],
+    "cherche": "Une idée forte et un traitement rigoureux : premier contact, intelligence, conscience, sociétés.",
+    "pistes": [
+     "Banks, L'Homme des jeux (la Culture)",
+     "Lem, Solaris",
+     "Tchaikovsky, Dans la toile du temps",
+     "Strougatski, Pique-nique au bord du chemin"
+    ]
+   },
+   {
+    "id": "etrange",
+    "titre": "L'étrange, le cosmique, l'après-monde",
+    "signaux": [
+     "Lovecraft (plusieurs volumes)",
+     "VanderMeer : Annihilation",
+     "Clarke : Piranèse",
+     "Wolfe : Le Livre du Nouveau Soleil",
+     "Glukhovsky : Métro 2033",
+     "Jemisin : La Cinquième saison",
+     "Crouch : Dark Matter"
+    ],
+    "cherche": "Des mondes inquiétants et des fins du monde qui disent quelque chose, plus que du gore.",
+    "pistes": [
+     "Jackson, La Maison hantée",
+     "Matheson, Je suis une légende",
+     "Boulgakov, Le Maître et Marguerite"
+    ]
+   },
+   {
+    "id": "epopees",
+    "titre": "Épopées, mythes et littérature médiévale",
+    "signaux": [
+     "Beowulf, La chanson de Roland, Chaucer",
+     "Le Dit du Genji, Le Livre des Merveilles",
+     "Les Mille et Une Nuits, La Divine Comédie",
+     "Iliade, Odyssée, Énéide, Métamorphoses",
+     "La mythologie viking",
+     "Faust, Gargantua, Don Quichotte",
+     "Le Chant d'Achille"
+    ],
+    "cherche": "Les textes fondateurs que la fantasy recycle : d'où ils viennent, ce qu'ils disent, comment les lire aujourd'hui.",
+    "pistes": [
+     "Gilgamesh",
+     "Sire Gauvain et le Chevalier vert",
+     "La Saga des Völsungs",
+     "Malory, La Mort d'Arthur"
+    ]
+   },
+   {
+    "id": "philo",
+    "titre": "Philosophie pour vivre et pour douter",
+    "signaux": [
+     "Marc Aurèle, Épictète, Sénèque, Hadot",
+     "Montaigne, Pascal, La Rochefoucauld",
+     "Nietzsche, Spinoza, Kant, Hume",
+     "Platon, Aristote, Xénophon",
+     "Camus, Arendt, Ellul, Debord, Foucault, Morin"
+    ],
+    "cherche": "Une philosophie lisible qui change la manière de vivre ou de regarder le monde.",
+    "pistes": [
+     "Lucrèce, De la nature",
+     "Schopenhauer",
+     "Cioran",
+     "Simone Weil, La Pesanteur et la Grâce"
+    ]
+   },
+   {
+    "id": "histoire",
+    "titre": "Histoire au long cours et grandes vies",
+    "signaux": [
+     "Rome : Histoire de la Rome antique, L'Empire n'a jamais pris fin, Mémoires d'Hadrien",
+     "Thucydide : La guerre du Péloponnèse",
+     "Gengis Khan",
+     "T. E. Lawrence : Les sept piliers de la sagesse",
+     "Léonard de Vinci, Napoléon, Feynman",
+     "Diamond, Graeber et Wengrow, Harari, Decaux"
+    ],
+    "cherche": "Des récits de fond, bien écrits, sur des périodes et des figures qui éclairent le présent.",
+    "pistes": [
+     "Beard, SPQR",
+     "Holland, Rubicon",
+     "Frankopan, Les Routes de la soie"
+    ]
+   }
+  ],
+  "a_eviter": [
+   "Romance et romantasy : Un palais d'épines et de roses (trois tomes, juin 2026) est en bibliothèque, mais ce n'est pas un goût déclaré, ne rien en déduire.",
+   "Développement personnel, management, productivité, performance, entraînement : ils remplissent la bibliothèque mais ne sont pas le sujet de cette émission.",
+   "Tout livre déjà en bibliothèque (vérifier avec profil.py --deja) et les tomes suivants d'une série qu'il n'a pas commencée.",
+   "Les listes de ventes et les palmarès commerciaux."
+  ],
+  "auteurs_deja": [
+   "Tolkien",
+   "Pratchett",
+   "Sanderson",
+   "Jordan",
+   "Abercrombie",
+   "Feist",
+   "Gemmell",
+   "Martin",
+   "Moorcock",
+   "Gene Wolfe",
+   "Pierce Brown",
+   "Matt Dinniman",
+   "Herbert",
+   "Asimov",
+   "Liu Cixin",
+   "Watts",
+   "Simmons",
+   "Dick",
+   "Gibson",
+   "Chiang",
+   "Weir",
+   "Glukhovsky",
+   "VanderMeer",
+   "Lovecraft",
+   "Adams",
+   "Stephenson",
+   "Le Guin (pas en bibliothèque, mais cité dans les goûts)",
+   "McCarthy",
+   "Dostoïevski",
+   "Tolstoï",
+   "Steinbeck",
+   "Kafka",
+   "Zweig",
+   "Gary",
+   "Saint-Exupéry",
+   "Buzzati",
+   "Jünger",
+   "Hesse",
+   "Yourcenar",
+   "Eco",
+   "García Márquez",
+   "Orwell",
+   "Huxley",
+   "Atwood"
+  ]
+ }
 }
