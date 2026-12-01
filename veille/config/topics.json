@@ -451,7 +451,7 @@
         "functional fitness competition",
         "CrossFit programming"
       ],
-      "filtre": "Exclure bons plans, tests de chaussures et de montres, défis viraux, régimes miracle. Garder : compétitions et résultats, règlement et calendrier, méthodes d'entraînement des athlètes, analyses des épreuves.",
+      "filtre": "Exclure bons plans, tests de chaussures et de montres, défis viraux, régimes miracle, résultats et records pour eux-mêmes. Garder : analyses des épreuves et de leur stratégie, méthodes d'entraînement et de programmation des athlètes, règlement et format qui changent la préparation. Un résultat n'est cité que pour ce qu'il apprend.",
       "web": true
     },
     {
@@ -490,12 +490,12 @@
       "icon": "weight",
       "perso": true,
       "queries": [
-        "powerlifting world record",
-        "IPF world championships",
-        "weightlifting world championships",
-        "strength training programming"
+        "strength training programming",
+        "powerlifting programming periodization",
+        "weightlifting technique training analysis",
+        "strength training study"
       ],
-      "filtre": "Garder : records, championnats, méthodes de programmation, études de force.",
+      "filtre": "Exclure records et résultats de championnats pour eux-mêmes. Garder : méthodes de programmation, technique, périodisation, études de force.",
       "web": true
     },
     {
@@ -641,7 +641,7 @@
     },
     "fitness": {
       "title": "Matinale · WOD Lab",
-      "description": "WOD Lab : CrossFit, fitness fonctionnel, force et endurance. Les études décortiquées, les compétitions, la performance et ce qu'on peut en tirer à l'entraînement.",
+      "description": "WOD Lab : CrossFit, fitness fonctionnel, force et endurance, pour ceux qui s'entraînent. Les études décortiquées, la performance par les données et ce qu'on peut en tirer à l'entraînement.",
       "category": "Health & Fitness",
       "son": {
         "rate": "+6%",
@@ -805,7 +805,7 @@
     },
     "temps_forts": {
       "vendredi": "Ctrl+Café : l'histoire de la semaine",
-      "lundi": "WOD Lab : les compétitions du week-end"
+      "lundi": "WOD Lab : ce que le week-end apprend"
     }
   }
 }
