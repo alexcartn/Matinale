@@ -506,5 +506,73 @@
  [
   "\\biRunFar\\b",
   "aïe-Run-Far"
+ ],
+ [
+  "\\bAXUMO\\b",
+  "Axumo"
+ ],
+ [
+  "\\bMICROSAR\\b",
+  "Micro-Sar"
+ ],
+ [
+  "\\bVENOVA\\b",
+  "Vénova"
+ ],
+ [
+  "\\bJDLink\\b",
+  "J D Link"
+ ],
+ [
+  "\\bML-KEM\\b",
+  "M L Kem"
+ ],
+ [
+  "\\bML-DSA\\b",
+  "M L D S A"
+ ],
+ [
+  "\\bCIRG\\b",
+  "C I R G"
+ ],
+ [
+  "\\bFrodoKEM\\b",
+  "Frodo-Kem"
+ ],
+ [
+  "\\bUSB2Shell\\b",
+  "U S B to Shell"
+ ],
+ [
+  "\\bWSA-Next\\b",
+  "W S A Next"
+ ],
+ [
+  "\\bWSA\\b",
+  "W S A"
+ ],
+ [
+  "\\bWSABuilds\\b",
+  "W S A Builds"
+ ],
+ [
+  "\\bPQShield\\b",
+  "P Q Shield"
+ ],
+ [
+  "\\bCDL\\b",
+  "C D L"
+ ],
+ [
+  "\\bM-VAVE\\b",
+  "M-Vave"
+ ],
+ [
+  "\\bFM-1\\b",
+  "F M un"
+ ],
+ [
+  "\\bEurorack\\b",
+  "Euro-rack"
  ]
 ]

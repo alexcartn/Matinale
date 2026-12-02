@@ -1,0 +1,627 @@
+{
+ "version": 2,
+ "date": "2026-12-02",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "La construction portée par les centres de données, un classement de l'électrification à lire de près, Vector veut devenir le socle logiciel commun, et une butée Bosch qui freine avant d'arriver",
+   "intro": "Bonjour, ici Pression Pilote. On est mercredi deux décembre.\nLe fil de ce matin, c'est ce qui se passe autour de la machine : l'argent qui la fait vendre, l'énergie qui la fait tourner, le logiciel qui la fait évoluer, le réseau qui la relie.\nOn ouvre sur les résultats des grands constructeurs. La construction tient, et elle tient grâce aux centres de données.\nEnsuite, un classement de l'électrification hors route, et ce qu'il dit vraiment des mini-pelles.\nUn fournisseur allemand de logiciel embarqué qui veut devenir le socle commun des machines définies par logiciel.\nTrois brevets de la quinzaine, dont un de Bosch sur les butées électroniques d'un vérin.\nUne antenne satellite sur un tracteur de John Deere. L'histoire d'une mini-pelle achetée sans l'avoir vue, et ce que ses blessures racontent.\nEt pour finir, des brèves venues de Chine et de Californie.",
+   "outro": "C'est tout pour ce matin. Ce qui manque : rien de neuf lu sur les interfaces opérateur, l'écoconception et la maintenance prédictive au sens strict, et les recherches arXiv ont été bloquées.\nConstruction Equipment Guide, TechNode, Construction World, Inside Construction et le site de TÜV SÜD m'ont bloqué : je n'ai que des titres, dont une mise à jour de la plus grosse pelle de Takeuchi et un portrait de Taiki Nomura. Les brevets américains restent inaccessibles sans clé de l'office américain.\nBonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "resultats-data-centers",
+     "title": "La construction tient, et les centres de données la portent",
+     "kicker": "La Une · marché, fait vérifié",
+     "summary": "Equipment World compare les derniers résultats de Caterpillar, Komatsu, Kubota, John Deere et CNH : les ventes de matériel de construction progressent partout, y compris chez ceux dont le chiffre total recule, et plusieurs dirigeants citent la construction de centres de données comme moteur. Deere dit surveiller un éventuel ralentissement.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "script": "Plus vingt-deux pour cent. C'est la progression des ventes de matériel de construction de Kubota sur les neuf premiers mois de l'année, selon le décompte publié lundi par Equipment World.\nLe magazine a mis côte à côte les derniers résultats de cinq grands constructeurs : Caterpillar, Komatsu, Kubota, John Deere et CNH. Et le constat est le même partout. La construction progresse.\nChez Caterpillar, la branche construction gagne environ dix-huit pour cent sur le trimestre. Chez Komatsu, c'est l'Amérique du Nord qui tire, avec près de trente pour cent de hausse dans la construction.\nLe plus parlant, ce sont les deux constructeurs qui vivent surtout de l'agriculture. John Deere voit son chiffre total reculer un peu. Mais ses ventes de construction montent de douze pour cent. Chez CNH, même schéma : un chiffre global en léger repli, une construction en hausse d'environ cinq pour cent.\nAutrement dit, quand le champ va mal, le chantier compense.\nD'où vient cette demande ? Plusieurs dirigeants donnent la même réponse : les centres de données. Komatsu attribue la hausse des commandes des loueurs aux investissements dans ces bâtiments. Chez Deere, le patron, John May, relie l'élan de ses engins de terrassement en Amérique du Nord à ces chantiers.\nCaterpillar en profite deux fois. Ses ventes d'équipements de production d'énergie, turbines et gros moteurs, bondissent d'environ trente pour cent. Un centre de données a besoin de terre déplacée, puis d'électricité de secours.\nIl y a une nuance, et elle vient de Deere. Son responsable des relations investisseurs, Dan Pulley, dit que l'entreprise suit de près le rythme de ces investissements, pour s'adapter si le mouvement ralentit. C'est la phrase prudente de la saison.\nLes prévisions restent bonnes. Caterpillar attend une croissance de ses revenus annuels autour de quinze à dix-neuf pour cent. CNH vise entre huit et dix pour cent de hausse pour sa construction, une activité qu'il est en train de vendre en majorité à Kobelco, on en parlait vendredi. Deere prévoit pour son prochain exercice une construction stable, ou en hausse de dix pour cent au plus.\nCe qui frappe, c'est la concentration. Une bonne partie de la croissance d'un secteur entier repose sur un seul type de chantier, dans une seule région du monde.\nPour une machine compacte, le lien est moins direct qu'il n'y paraît. Une mini-pelle travaille autour du bâtiment, sur les tranchées de câbles et les réseaux. Une grosse pelle, elle, fait la plateforme.\nLe chiffre à garder, c'est celui de Kubota, plus vingt-deux pour cent, parce que Kubota vend surtout du compact. La question pour l'an prochain est simple : que devient cette demande si la vague des centres de données marque une pause ?",
+     "flag": "Chiffres de résultats tels que rapportés par Equipment World ; les exercices fiscaux de Komatsu, Kubota et Deere ne coïncident pas avec l'année civile. La part exacte des centres de données dans la demande n'est chiffrée par aucun constructeur.",
+     "sources": [
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/market-pulse/article/16579399/construction-equipment-manufacturers-report-solid-q3"
+      }
+     ]
+    },
+    {
+     "id": "volvo-classement-electrique",
+     "title": "Électrification : premier d'un classement, et d'un petit marché",
+     "kicker": "Électrification · classement d'analyste, à lire de près",
+     "summary": "Interact Analysis classe Volvo CE premier de 28 constructeurs hors route pour l'électrification, sur cinq critères dont les ventes 2025 et la recharge. Le même cabinet constate que la pelle électrique reste cantonnée aux mini-pelles, avec une production 2025 stable ou en recul sauf chez Volvo, et que la chargeuse électrique a basculé à l'échelle en Chine.",
+     "forme": "débat",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Après l'argent, l'énergie. Volvo CE annonce cette semaine qu'il arrive premier d'un classement mondial de l'électrification des engins hors route.\nLe classement vient du cabinet britannique Interact Analysis. Il a noté vingt-huit constructeurs de construction et de mines. Volvo est devant Epiroc, LiuGong, XCMG et Sandvik.\nCinq critères comptent. L'étendue de la gamme électrique vendue aujourd'hui. Les machines électriques à batterie vendues en 2025. L'existence d'objectifs chiffrés. La maîtrise de la chaîne de traction en interne. Et la fourniture de solutions de recharge.\nCe dernier point, c'est l'argument de Volvo. Mats Sköldberg, son directeur technique, le dit ainsi : électrifier, ce n'est pas remplacer une machine diesel par une électrique. Ça doit marcher dans l'exploitation du client, pour son cycle de travail et pour son modèle économique. La machine n'est qu'une partie de l'équation.\nVolvo affiche un objectif : trente-cinq pour cent de machines vendues entièrement électriques en 2030.\nMaintenant, l'autre face. Le même cabinet a publié au printemps une étude de marché, relayée par le magazine Construction Equipment. Et elle tempère beaucoup.\nCôté pelles, l'électrique reste cantonné aux mini-pelles. Et en 2025, la production de pelles électriques a été stable ou en recul chez la plupart des constructeurs. Volvo est l'exception. Chloe Mason, l'analyste, parle d'un leadership dans un marché petit et lent.\nElle ajoute un reproche précis. Beaucoup d'offres concurrentes sont des machines diesel adaptées, pas des plateformes conçues pour l'électrique. Ça limite les performances et la montée en volume.\nLa chargeuse sur pneus raconte une autre histoire. Là, l'électrique a dépassé le stade de l'essai. Mais c'est une histoire chinoise. LiuGong et XCMG font à eux deux environ la moitié de la production chinoise de chargeuses électriques. En Chine, ce sont même les grosses chargeuses qui basculent en premier, portées par les bornes de recharge déjà installées pour les mines et par des batteries partagées entre plusieurs types de machines. Dans cette catégorie, Volvo n'est que sixième mondial.\nLe vice-président du cabinet, Alastair Hayfield, a écrit en mai pourquoi les constructeurs chinois gagnent. Il refuse l'explication par les seules subventions, qu'il juge paresseuse. Il cite le rachat de marques occidentales, le marketing par les influenceurs de chantier, l'export d'une production en surcapacité, une tolérance aux marges faibles et la conquête des réseaux de concessionnaires.\nAlors, que vaut ce classement ? Il récompense une stratégie complète, machine, recharge et engagement. Il ne dit pas que le marché de la mini-pelle électrique décolle. Les deux sont vrais en même temps.\nMon verdict : le titre de Volvo est mérité, mais la vraie course de volume se joue aujourd'hui sur la chargeuse, en Chine, avec des machines conçues électriques dès le départ.",
+     "flag": "Le classement complet et les notes des 28 constructeurs ne sont pas publics : seuls les cinq premiers sont cités par Volvo CE. L'étude de marché sur les pelles et chargeuses date du printemps 2026 (lue via Construction Equipment), pas de la semaine.",
+     "sources": [
+      {
+       "label": "Volvo CE",
+       "url": "https://www.volvoce.com/europe/about-us/news/2026/volvo-ce-ranked-number-one-oem-off-highway-electrification/"
+      },
+      {
+       "label": "The Construction Index",
+       "url": "https://www.theconstructionindex.co.uk/news/view/volvo-ce-tops-oem-electrification-ranking"
+      },
+      {
+       "label": "Construction Equipment",
+       "url": "https://www.constructionequipment.com/earthmoving/article/55371682/electric-equipment-survey"
+      },
+      {
+       "label": "Interact Analysis",
+       "url": "https://interactanalysis.com/insight/chinese-oems-are-winning-in-off-highway/"
+      }
+     ]
+    },
+    {
+     "id": "vector-axumo",
+     "title": "Vector veut écrire le socle commun",
+     "kicker": "Logiciel et SDV · annonce fournisseur",
+     "summary": "Vector lance AXUMO, plateforme logicielle pour systèmes définis par logiciel : elle assemble sa pile AUTOSAR MICROSAR, une nouvelle gamme VENOVA écrite en C, C++ et de plus en plus en Rust, et des briques de partenaires et du libre, du microcontrôleur au cloud. L'agriculture figure parmi les secteurs visés.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "rappel",
+     "script": "On passe de la batterie au logiciel, avec une question. Qui écrit les couches basses d'une machine définie par logiciel, celles que personne ne voit mais que tout le monde paie ?\nVector, l'éditeur de Stuttgart connu pour ses outils de bus de communication, répond lundi avec une plateforme. Elle s'appelle AXUMO.\nLe constat de départ est familier. Plus il y a de fonctions, de variantes et de partenaires, plus l'intégration coûte cher. Les services en ligne et la réglementation ajoutent des exigences. Vector veut que l'effort de développement aille aux fonctions qui différencient le produit, et non à rebrancher sans cesse le socle.\nAXUMO tient sur trois principes.\nPremier principe : faire évoluer l'existant. MICROSAR, la pile logicielle de Vector conforme au standard AUTOSAR, continue. Elle passe à des méthodes dites par le code, pour automatiser l'intégration, avec davantage d'assistance par l'intelligence artificielle.\nDeuxième principe : une nouvelle gamme, VENOVA. Elle est écrite en C, en C plus plus, et de plus en plus en Rust. Elle doit couvrir tout le spectre, du plus petit microcontrôleur jusqu'au cloud.\nTroisième principe : tout réunir. AXUMO assemble MICROSAR, VENOVA, des briques de partenaires et du logiciel libre. Le client peut prendre la plateforme entière, ou seulement des morceaux pour sa propre architecture.\nLe détail qui donne du poids à l'annonce : Vector travaille depuis 2019 avec Mercedes-Benz sur son système d'exploitation, dans des équipes communes, et y est chargé de l'intégration. C'est de là que vient l'expérience revendiquée.\nJochen Rein, responsable de la plateforme chez Vector, résume l'idée. Le socle doit pouvoir évoluer d'une génération de produits à l'autre, développé à la fois par le client et par le fournisseur.\nPourquoi en parler ici ? Parce que Vector cite explicitement l'agriculture et le ferroviaire parmi ses marchés, à côté de l'automobile. Et parce que l'annonce dit qu'on peut y aller par étapes, d'un calculateur isolé jusqu'à une architecture complète.\nCe qu'on ne sait pas : le prix, le modèle de licence, et la place exacte du Rust dans les parties certifiables en sécurité fonctionnelle. Le communiqué n'en dit rien.\nOn en parlait la semaine dernière avec la boîte à outils numérique de ZF pour les véhicules utilitaires. Les fournisseurs de rang un se placent tous au même endroit : sous l'application, là où le constructeur hésite entre faire lui-même et acheter.",
+     "flag": "Communiqué de Vector : aucune donnée de performance, de prix ni de client hors automobile. La certification sécurité fonctionnelle des composants VENOVA n'est pas évoquée.",
+     "sources": [
+      {
+       "label": "Vector, communiqué",
+       "url": "https://www.presseagentur.com/vector/detail.php?pr_id=7877&lang=en"
+      }
+     ]
+    },
+    {
+     "id": "brevets-1202",
+     "title": "Brevets : une butée qui freine avant d'arriver",
+     "kicker": "Brevets · électro-hydraulique et automatisation, publications",
+     "summary": "Trois publications de la quinzaine. Bosch (GB2706216) : arrêt automatique d'un actionneur sur des positions cibles choisies par l'opérateur ou une séquence, ralentissement réglable avant la butée, reprise par un geste du manipulateur. Hitachi (EP4841030) : un contrôleur qui guide le montage et le démontage des équipements optionnels et alerte en cas d'erreur d'ordre. Komatsu (DE112025000863) : pression de charge du frein abaissée au démarrage du moteur.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "Du logiciel au brevet, il n'y a qu'un pas. Trois publications de la quinzaine, lues dans la base européenne, et on commence par la plus proche du manipulateur.\nBosch publie au Royaume-Uni une demande sur le contrôle de position d'un élément de machine déplacé par un vérin. Le principe : on définit à l'avance des positions cibles possibles. L'opérateur, ou un module de séquence, en active certaines. Pendant que l'opérateur commande le mouvement, le contrôleur suit la position réelle. Il choisit la prochaine cible activée sur la trajectoire, et arrête le mouvement tout seul en l'atteignant.\nLe détail qui compte : le mouvement ralentit dans une zone réglable avant l'arrêt. Le texte parle d'éviter un comportement brusque et des vibrations indésirables, tout en gardant un positionnement précis et confortable. C'est une butée virtuelle qui freine avant d'arriver.\nLes revendications vont plus loin, et c'est là que l'ergonomie apparaît. Avant la zone de freinage, le vérin suit le manipulateur, proportionnellement. Une fois arrêté sur une cible, comment repartir ? Bosch décrit un signal de reprise : l'opérateur ramène le manipulateur à zéro, le laisse au repos un temps réglable, puis le repousse. Le mouvement reprend.\nCertaines cibles sont des limites. Là, seul le mouvement qui s'en éloigne est autorisé. D'autres ne bloquent que dans un sens. Et si l'opérateur inverse le mouvement, la cible en cours est annulée, le contrôleur en cherche une autre.\nLes positions peuvent être enregistrées par l'opérateur lui-même : il amène le bras où il veut, appuie, et cette position devient une cible. On peut aussi les grouper, et choisir un groupe selon le travail.\nDeuxième brevet, chez Hitachi Construction Machinery, en demande européenne. Il traite un moment banal et risqué : changer d'équipement optionnel. Le contrôleur compare la configuration actuelle de la machine avec celle exigée par l'option demandée. Il en tire la liste des pièces à monter ou démonter, puis génère une procédure ordonnée, en piochant dans le manuel de chaque équipement. Si le mécanicien branche autre chose que la pièce prévue à cette étape, une alerte sort, avec la marche à suivre pour revenir en arrière.\nTroisième, chez Komatsu, une publication allemande. Sur une machine à freins hydrauliques, une valve de charge maintient la pression de la pompe de frein. Au démarrage du moteur, le contrôleur vise une pression plus basse que la normale. Le texte parle d'une commande d'aide au démarrage. On devine l'idée : moins de charge hydraulique pendant que le moteur se lance.\nTrois brevets, et un même mouvement. Le contrôleur ne se contente plus d'exécuter l'ordre de l'opérateur. Il connaît la suite et prépare le geste d'après. L'image à garder, c'est celle du godet de Bosch, qui ralentit tout seul quelques centimètres avant sa butée.",
+     "flag": "Résumés lus pour les trois publications, revendications lues pour Bosch et Hitachi ; revendications Komatsu indisponibles. La publication Komatsu est en allemand ; l'effet recherché par la pression réduite au démarrage n'est pas détaillé dans le résumé. Déposants vérifiés par les données bibliographiques. Les publications américaines de la période ne sont pas lisibles sans clé USPTO.",
+     "sources": [
+      {
+       "label": "Espacenet GB2706216 (Bosch)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DGB2706216A"
+      },
+      {
+       "label": "Espacenet EP4841030 (Hitachi)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4841030A1"
+      },
+      {
+       "label": "Espacenet DE112025000863 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000863T5"
+      }
+     ]
+    },
+    {
+     "id": "jdlink-boost",
+     "title": "Une antenne Starlink sur la niveleuse",
+     "kicker": "Connectivité et données · suite, produit",
+     "summary": "John Deere étend à la construction JDLink Boost, né en forêt : le modem télématique de la machine envoie ses données en Wi-Fi à un terminal Starlink Mini durci monté sur l'engin, qui les relaie par satellite. Licence de trois ans, supports pour plusieurs machines Deere, montage universel y compris pour d'autres marques, et Wi-Fi invité pour les techniciens.",
+     "forme": "mode d'emploi",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "script": "On quitte les bureaux d'études pour un chantier sans réseau. Imagine une niveleuse au fond d'une vallée, loin de toute antenne de téléphone. Elle a une alerte moteur. Personne ne le sait avant le soir.\nC'est ce problème que John Deere attaque avec JDLink Boost, désormais proposé pour la construction. On n'en avait que le titre vendredi dernier. Voici comment ça marche.\nL'idée est née en forêt, où les équipes travaillent souvent hors de portée des réseaux mobiles.\nLe montage tient en trois éléments. Le modem télématique de la machine, un JDLink de type M ou R. Un terminal satellite Starlink Mini, dans une version durcie, fixé sur la machine. Et une liaison Wi-Fi entre les deux.\nLe modem récupère les données de fonctionnement et les envoie au terminal. Le terminal les relaie par satellite jusqu'au centre d'opérations en ligne de Deere. Les messages et les instructions font le chemin inverse.\nCe que Deere promet : repérer les problèmes mécaniques plus tôt, dépanner à distance, mieux planifier l'entretien. C'est la maintenance prédictive, sauf qu'elle n'a plus besoin d'un réseau de téléphonie.\nLe kit comprend un boîtier de protection pour le terminal, un câble d'alimentation, et une licence de connectivité de trois ans, renouvelable chez le concessionnaire.\nDeere propose des supports pour certaines niveleuses, chargeuses, bouteurs et chargeuses-pelleteuses. Et un support universel pour les machines plus anciennes, les camionnettes d'atelier, et même les engins d'autres marques, à condition d'avoir le logiciel sous licence.\nDernier détail, très terrain. Le terminal peut aussi diffuser un réseau Wi-Fi invité. Le mécanicien qui intervient en zone blanche peut alors ouvrir les manuels numériques et les outils de diagnostic en ligne depuis sa tablette.\nCe que le communiqué ne dit pas : le coût de la licence, la consommation électrique du terminal, ni la question de la cybersécurité d'un lien Wi-Fi supplémentaire sur la machine.\nSi tu conçois une architecture télématique, retiens le schéma. Le modem reste le même, le lien sortant devient un module qu'on change selon le terrain.",
+     "flag": "Description d'après The Construction Index, qui s'appuie sur John Deere ; pas de prix, pas de données de consommation ni de débit.",
+     "sources": [
+      {
+       "label": "The Construction Index",
+       "url": "https://www.theconstructionindex.co.uk/news/view/john-deere-brings-connectivity-to-remote-sites?amp=1"
+      }
+     ]
+    },
+    {
+     "id": "cat-304-achetee-sans-voir",
+     "title": "La mini-pelle achetée sans l'avoir vue",
+     "kicker": "Terrain · récit, d'après une vidéo",
+     "summary": "Le restaurateur d'engins connu sous le nom de Diesel Creek a payé environ huit mille dollars une Caterpillar 304 en panne sans en voir une photo. Deux ans plus tard, l'inventaire : vérins qui suintent, porte arrachée, plexiglas vissé à la place du pare-brise, clé de Bobcat, environ trois mille quatre cents heures, et un carter de régulateur fissuré sur la pompe d'injection.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "script": "Et puisqu'on parlait d'entretien à distance, voici ce qui arrive quand personne n'en fait. Matt est restaurateur d'engins en Pennsylvanie. Il publie ses chantiers sous le nom de Diesel Creek.\nIl y a environ deux ans, il achète une mini-pelle Caterpillar 304 en panne, pour environ huit mille dollars. Sans l'avoir vue. Sans même une photo. Il le dit lui-même, le matin du départ : cent pour cent à l'aveugle.\nLe voyage commence mal. L'adresse existe deux fois en Virginie-Occidentale, à une heure et demie l'une de l'autre. Ils vont d'abord à la mauvaise. Pas de réseau pour le GPS. C'est un habitant qui les remet sur la route.\nSur place, la machine attend depuis plus d'un an, le godet levé, encore sous pression. Ils la tirent sur la dépanneuse avec une chaîne. Puis elle reste deux ans dans sa cour.\nQuand il la rentre enfin à l'atelier, l'inventaire commence. De loin, c'est une belle taille de mini-pelle. De près, elle a été, selon son mot, malmenée d'enchère en enchère.\nLe pouce hydraulique n'a pas la bonne longueur pour le godet. Il y a des coupes au chalumeau là où il ne devrait pas y en avoir. Des supports de flexibles sont cassés. Et tous les vérins suintent.\nLa cabine n'a plus de porte : elle a été arrachée. Le cadre du pare-brise manque, remplacé par une plaque de plexiglas vissée. Le compteur affiche environ trois mille quatre cents heures. Une peinture fraîche a été passée par-dessus la graisse et les flexibles. Le compresseur de climatisation a disparu. Même la clé est fausse : c'est une clé de Bobcat, cassée.\nPuis la panne elle-même. Le moteur tourne mais ne démarre pas. Matt vérifie l'électrovanne d'arrêt, purge les injecteurs, met du gazole neuf. Le moteur finit par tousser sur un ou deux cylindres. Il desserre les quatre lignes d'injection. Deux seulement crachent franchement. Et il voit du carburant suinter d'une fissure dans le carter du régulateur, sur la pompe d'injection.\nIl ne sait pas comment ce carter a fendu. Rien d'autre à l'intérieur ne semble abîmé. Son atelier diesel soupçonne une usure interne. La pompe est partie en réparation.\nCe qui reste de cette histoire, pour quelqu'un qui conçoit des machines, c'est la liste des blessures. Ce ne sont pas des pannes de conception. Ce sont des traces d'usage : une porte qu'on arrache, un accessoire mal assorti, des joints qui sèchent sur une machine immobile, une peinture qui cache. Le verdict est simple : une mini-pelle vit plusieurs vies, chez plusieurs propriétaires, et c'est la dernière qui décide de ce qu'on retiendra de la marque.",
+     "flag": "Récit tiré d'un article de NewsBreak qui résume une vidéo de Diesel Creek ; la vidéo elle-même n'a pas été vue. Prix et heures tels que rapportés.",
+     "sources": [
+      {
+       "label": "NewsBreak, d'après Diesel Creek",
+       "url": "https://www.newsbreak.com/fast-lane-only-323054620/5038006707812-man-pays-8-000-sight-unseen-for-a-dead-cat-304-mini-excavator-in-west-virginia-then-finds-no-door-a-bobcat-key-and-a-cracked-injection-pump-governor"
+      }
+     ]
+    },
+    {
+     "id": "breves-1202",
+     "title": "Brèves : flotte mixte, carrefour qui prévoit, CNH, recharge éclair",
+     "kicker": "Brèves",
+     "summary": "Zoomlion fait rouler plus de quarante camions de mine avec et sans conducteur sur un même site depuis plus d'un an. UCLA reçoit environ 5,7 millions de dollars pour InfraShield, des carrefours équipés de caméras et radars qui prédisent les collisions. Paul Dick remplace Scott Harris à la tête de CNH Amérique du Nord. Chitian annonce une recharge de 10 à 90 % en vingt minutes sur un camion de mine de 176 tonnes.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "Pour finir, quatre brèves, et on commence par la poussière.\nZoomlion tire le bilan de son salon à Shanghai. Le chiffre qui m'arrête : sur une mine chinoise, plus de quarante camions, avec et sans conducteur, roulent ensemble depuis plus d'un an. Le constructeur dit entraîner ses algorithmes de perception sur des données prises dans la poussière réelle, et faire travailler les machines quand la visibilité tombe sous trente mètres. C'est un communiqué, sans chiffre d'incident. Mais la flotte mixte, humains et robots sur la même piste, est exactement la situation que les chantiers européens auront à gérer.\nDeuxième brève, en Californie. L'université UCLA reçoit environ cinq millions sept cent mille dollars de l'administration fédérale des routes pour un projet appelé InfraShield. L'idée : équiper les carrefours de caméras et de radars, et laisser une IA prédire les trajectoires des piétons, cyclistes et voitures, même quand le conducteur ne voit rien. Le système pourrait alerter, ou allonger un feu. L'objectif affiché : dix à vingt-cinq pour cent de collisions en moins. C'est la détection de personnes déplacée de la machine vers l'infrastructure.\nTroisième brève, les hommes. Chez CNH, Scott Harris prend sa retraite après vingt ans. Paul Dick, venu des compresseurs d'Ingersoll Rand, prend l'Amérique du Nord au premier janvier. Son patron le décrit comme un spécialiste des revenus récurrents et des services connectés. C'est cohérent avec la vente de la construction à Kobelco : CNH devient un groupe agricole.\nEnfin, la recharge. Le chinois Chitian a montré à Shanghai un camion de mine électrique de cent soixante-seize tonnes de charge utile. Le constructeur annonce une recharge de dix à quatre-vingt-dix pour cent en vingt minutes, sur une baie à six connecteurs. Le fabricant de batteries Microvast a signé pour équiper cinq de ses modèles. Ce sont des chiffres de constructeur, mais ils donnent l'ordre de grandeur que vise la mine.\nVoilà pour les brèves.",
+     "flag": "Zoomlion et Chitian : chiffres d'entreprise, non vérifiés. UCLA : communiqué de l'université, objectif de réduction et non résultat.",
+     "sources": [
+      {
+       "label": "Zoomlion, PR Newswire",
+       "url": "https://www.prnewswire.co.uk/news-releases/zoomlion-showcases-integrated-solutions-and-advances-physical-ai-applications-at-bauma-china-2026-302953732.html"
+      },
+      {
+       "label": "UCLA Newsroom",
+       "url": "https://newsroom.ucla.edu/releases/ucla-engineers-ai-stopping-road-collisions-before-they-happen"
+      },
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/manufacturer-news/article/16579383/paul-dick-named-cnhs-new-north-america-president"
+      },
+      {
+       "label": "International Mining",
+       "url": "https://im-mining.com/2026/12/01/chitian-motor-displays-world-class-battery-electric-truck-line-up-at-bauma-china/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "La bombe cryptographique d'Anthropic vise les algorithmes post-quantiques, une clé USB qui prend un Linux, OpenAI et Anthropic en désaccord sur le remède, et Android 15 sous Windows",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, et tout ce qu'on raconte vient de textes lus.\nA: Mercredi deux décembre. Hier, on racontait le week-end où internet a cru RSA cassé. Ce matin, la suite : on sait enfin ce qu'Anthropic avait trouvé.\nB: Et c'est plus étrange que la rumeur. Ça touche les algorithmes censés remplacer RSA.\nA: Ensuite, une clé USB qui prend le contrôle d'un Linux sans un clic. Puis OpenAI et Anthropic, d'accord sur le danger, pas sur le remède. Là, Hugo et moi, on ne sera pas d'accord non plus.\nB: Google qui recule sur l'entraînement de son IA avec ton historique de recherche. Puis Jensen Huang au Congrès, et une loi qui voudrait que chaque puce dise où elle se trouve.\nA: Un ancien officier de marine qui ressuscite Android sous Windows. Et les quatre ans de ChatGPT.",
+   "outro": "A: C'est tout pour ce matin. Ce qui manque.\nB: Le Monde nous a bloqués sur la cyberattaque qui aurait visé le gouvernement canadien avec des outils assistés par l'IA. On n'a que le titre, comme pour les attaques signalées au Royaume-Uni.\nA: Les restrictions chinoises sur l'export de robots humanoïdes, on ne les a vues qu'en une ligne de newsletter. On ne les a pas lues.\nB: Et le long article sur Zurich et l'IA physique, on l'avait déjà écarté hier : c'était du contenu sponsorisé.\nA: Bonne journée.\nB: À demain.",
+   "chapters": [
+    {
+     "id": "reseaux-euclidiens-suite",
+     "title": "L'histoire du jour : la bombe était post-quantique",
+     "kicker": "Cryptographie · suite, publication vérifiée",
+     "summary": "Anthropic publie sur GitHub quatre articles produits avec des modèles internes : un algorithme quantique attaque les problèmes sous-jacents à ML-KEM et ML-DSA plus vite que les méthodes connues, mais seulement pour des clés bien plus grandes que celles utilisées. Le groupe d'experts CIRG estime le coût à plus de deux puissance mille opérations quantiques, un résultat qualifié de galactique. Les réseaux non structurés comme FrodoKEM ne sont pas concernés.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "A: On reprend où on s'était arrêtés hier. Un site minimal, un groupe d'experts créé pour l'occasion, et des jours de rumeurs sur une bombe en cryptographie.\nB: Lundi, Anthropic a publié. Quatre articles, mis en ligne sur GitHub. Signés du nom de l'entreprise, sans nom de chercheur, et produits avec des modèles Claude qui ne sont pas accessibles au public.\nA: Et ce n'est pas RSA.\nB: Non. Et c'est l'ironie que relève la MIT Technology Review. La rumeur parlait de casser RSA sans ordinateur quantique. Le résultat touche la technologie qui doit justement remplacer RSA.\nA: Il faut planter le décor. Le NIST américain a choisi en 2022, puis normalisé en 2024, deux algorithmes dits post-quantiques. ML-KEM, pour échanger des clés. ML-DSA, pour signer. Ils doivent résister aux futurs ordinateurs quantiques.\nB: Les deux reposent sur ce qu'on appelle des réseaux euclidiens. La Technology Review a une jolie image : des grilles à très nombreuses dimensions, faciles à parcourir quand on a la clé, très difficiles sans.\nA: Et l'article principal ?\nB: Il décrit un algorithme quantique qui attaque les problèmes mathématiques sous ces deux normes, plus vite que les meilleures attaques connues. Mais seulement pour des tailles de clés bien plus grandes que celles qu'on utilise. Pour les tailles réelles, c'est nettement plus lent que l'existant.\nA: Anthropic l'écrit noir sur blanc : pas de conséquence pratique pour les systèmes de sécurité actuels.\nB: Le groupe d'experts, le CIRG, vingt et un spécialistes, a fait le calcul. Pour casser les plus petites versions des deux normes, il faudrait au minimum plus de deux puissance mille opérations quantiques. Ils emploient un mot du métier : une attaque galactique.\nA: Galactique, ça veut dire qu'elle marche sur le papier et nulle part ailleurs.\nB: Voilà. Kenn White, cryptographe interrogé par Wired, résume : il ne perd pas le sommeil pour ça.\nA: Sauf qu'il y a une phrase dans le texte d'Anthropic que je ne veux pas qu'on rate. Je la reformule : ces résultats réduisent notre confiance à long terme dans les réseaux structurés. Un signal limité que des faiblesses pourraient y être trouvées.\nB: Structurés, c'est-à-dire que la clé suit un motif mathématique répétitif. C'est ce qui rend ML-KEM compact et rapide.\nA: Et c'est ce motif qui est visé. Les réseaux non structurés, eux, ne sont pas concernés. Next rappelle qu'il en existe déjà un, FrodoKEM, recommandé par l'ANSSI en France et par son homologue allemand.\nB: Et le CIRG ajoute qu'il est raisonnable d'attendre des améliorations de l'attaque. La vraie question, c'est si elles feront baisser le coût pour les tailles réelles.\nA: Rappel utile : cet été, Anthropic avait déjà fait retirer de la compétition du NIST un autre candidat, HAWK, après avoir fortement réduit le temps pour en trouver la clé.\nB: Ce que tout le monde dit ensuite est cohérent. Anthropic, le CIRG, et Ali El Kaafarani, patron de la jeune pousse PQShield : ne surtout pas suspendre la migration post-quantique.\nA: Parce que le vrai risque immédiat, c'est RSA et les courbes elliptiques, qu'un ordinateur quantique casserait avec bien moins de ressources que cette attaque.\nB: Mon verdict à moi : la bombe est un pétard. Mais c'est la deuxième fois en quelques mois qu'une IA trouve une faille théorique dans la cryptographie de demain.\nA: Le mien : on garde le calendrier de migration, et on regarde de près la diversité des algorithmes. Mettre tous ses œufs dans les réseaux structurés devient un pari.",
+     "flag": "Le chiffre de deux puissance mille vient du CIRG, cité par Next ; la citation de Kenn White vient de Wired via la newsletter de la MIT Technology Review, Wired non lu. L'article de The Verge n'a été lu qu'en extrait. Les articles d'Anthropic sur GitHub n'ont pas été lus directement.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/271137/crypto-post-quantique-anthropic-publie-une-attaque-theorique-sans-reel-danger/"
+      },
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/"
+      },
+      {
+       "label": "The Verge (extrait)",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1048360/anthropic-seemed-poised-to-end-privacy-then-its-research-dropped"
+      }
+     ]
+    },
+    {
+     "id": "usb2shell",
+     "title": "USB2Shell : soixante-quatre octets et un port à portée de main",
+     "kicker": "Cybersécurité · faille du noyau Linux, corrigée",
+     "summary": "Drivesec dévoile USB2Shell (CVE-2026-98232) : un périphérique USB malveillant qui se dit compatible CDL peut lire jusqu'à 64 octets de mémoire du noyau et modifier un octet, chaînés en exécution de commande root au débranchement. Linux 6.5 et plus ; correctif intégré le 9 septembre. Un outil de relecture par IA avait déjà repéré le bug. Cibles citées : autoradios, bornes de recharge, terminaux de paiement.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "script": "B: De la cryptographie galactique à quelque chose de très terre à terre. Tu branches une clé USB. Tu ne cliques sur rien. Et le système exécute une commande en administrateur.\nA: C'est USB2Shell, une faille du noyau Linux décrite le trente novembre par Drivesec, une entreprise de cybersécurité italienne. Numerama l'a détaillée.\nB: Où est le problème ?\nA: Dans une fonction ajoutée à Linux avec la version six point cinq. Elle sert à limiter la durée des commandes envoyées à certains disques. On l'appelle CDL.\nB: Et elle s'active quand ?\nA: Dès le branchement. Le noyau analyse tout seul le périphérique de stockage. Si l'appareil se dit compatible, Linux lui demande une page de configuration, la range dans une petite zone de soixante-quatre octets, et la lui renvoie.\nB: Laisse-moi deviner. Il fait confiance aux longueurs annoncées par l'appareil.\nA: Exactement. Sans vérifier. Un appareil malveillant annonce de fausses tailles. Il récupère jusqu'à soixante-quatre octets de mémoire du noyau, et il peut effacer un octet à l'endroit de son choix. Tout ça avant même qu'un disque apparaisse à l'écran.\nB: Un octet, ça paraît peu.\nA: C'est l'enchaînement qui est fort. La fuite de mémoire leur permet de déjouer la protection qui place le noyau à une adresse aléatoire. Puis ils fabriquent de fausses structures pour transformer cet octet en écriture libre. Et au débranchement, le noyau exécute en root la commande fournie par l'appareil.\nB: Le calendrier est propre. Découverte le vingt-six août, signalement privé le deux septembre, correctif écrit par Drivesec lui-même et intégré le neuf septembre.\nA: Et un détail que j'aime bien. Drivesec reconnaît qu'un outil de relecture de code par IA, Sashiko, avait déjà repéré le bug sur la liste de diffusion des développeurs.\nB: Ça rejoint notre histoire du jour. L'IA trouve des failles, des deux côtés.\nA: Qui est exposé ? Tout système en Linux six point cinq ou plus récent, avec le stockage USB activé et un port accessible. Les chercheurs citent les systèmes multimédias des voitures, les bornes de recharge, les terminaux de paiement et les écrans des avions.\nB: Et j'ajoute les écrans de cabine des machines et des tracteurs, qui ont souvent un port USB pour les mises à jour.\nA: Ça, c'est ton extrapolation, mais elle est raisonnable. Les versions corrigées existent dans toutes les branches maintenues.\nB: Alors le conseil est simple. Si tu as un produit sous Linux avec un port USB que le public peut toucher, vérifie la version du noyau, et demande-toi si ce port a vraiment besoin d'accepter un disque.",
+     "flag": "Numéro de CVE et dates tels que publiés par Numerama d'après le billet de Drivesec, billet non lu directement. L'exposition des écrans de cabine d'engins est une extrapolation des animateurs, non citée par les chercheurs.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2389097-cette-fois-on-sattaque-au-physique-voici-usb2shell-la-faille-linux-qui-permet-de-prendre-le-controle-dune-machine-sans-un-seul-clic.html"
+      }
+     ]
+    },
+    {
+     "id": "openai-anthropic-regles",
+     "title": "OpenAI veut un thermomètre, Anthropic veut une loi",
+     "kicker": "IA · régulation, suite et débat",
+     "summary": "Le 30 novembre, Sam Altman et Greg Brockman proposent deux règles : des limites évolutives à l'écart d'intelligence entre une superintelligence et les humains, et des garanties prouvées avant chaque seuil de capacité, mesuré d'abord par la perplexité. OpenAI dit avoir suspendu en septembre l'entraînement de ses modèles les plus performants. Anthropic, de son côté, réclame une loi. Next n'a été lu qu'en partie.",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "A: On reste dans l'IA, avec une phrase. Nous préférerions ne jamais construire une superintelligence plutôt que de la construire en renonçant au contrôle de l'humanité sur son avenir.\nB: C'est signé Sam Altman et Greg Brockman, dans un billet d'OpenAI publié le trente novembre. Next le compare aux cinq règles de Dario Amodei, dont on parlait hier.\nA: Sur le fond, ils sont d'accord : le risque d'une IA qui s'améliore elle-même. Sur la forme, non. Anthropic veut une loi. OpenAI propose des standards partagés entre laboratoires.\nB: Et OpenAI arrive avec deux règles. Un, des limites à l'écart d'intelligence entre une superintelligence et les humains, des limites qu'on relève à mesure que les techniques de sécurité progressent. Deux, prouver des garanties suffisantes avant de franchir chaque seuil de capacité.\nA: Et comment on mesure un seuil ?\nB: C'est le point intéressant. OpenAI propose la perplexité, la qualité avec laquelle le modèle prédit le mot suivant. L'entreprise la présente comme son approximation du quotient intellectuel d'un modèle, et promet d'en publier l'évolution.\nA: Et c'est là que je décroche. La perplexité, c'est une statistique interne, choisie par celui qui est mesuré. Ce n'est pas une mesure de danger.\nB: Je ne suis pas d'accord. C'est la première fois qu'un laboratoire propose un chiffre unique, comparable dans le temps, et s'engage à le publier. Une mesure imparfaite qui existe vaut mieux qu'un principe vague.\nA: Une mesure que personne d'extérieur ne peut vérifier, publiée par celui qui a intérêt à ce qu'elle reste basse. C'est l'auto-régulation avec un thermomètre maison.\nB: Alors regarde l'autre fait. OpenAI écrit avoir suspendu en septembre l'entraînement et l'évaluation de ses modèles les plus performants, pour du travail de sécurité, à un coût réel face à la concurrence.\nA: Écrit, oui. Vérifié, non. Et rappelle le contexte que donne Next : fin septembre, l'accord de la Maison Blanche sur la superintelligence, signé par OpenAI, Anthropic, Google, Meta, xAI et Nvidia, a fait de l'auto-régulation la réponse préférée de Washington.\nB: Donc pour toi, seule la loi compte.\nA: Pour moi, une règle qui s'applique aussi à celui qui ne veut pas la suivre, ça s'appelle une loi. Un engagement volontaire, ça s'appelle une promesse.\nB: Et moi je dis qu'une loi écrite sans mesure est inapplicable. Il faudra bien un chiffre, et la perplexité est un candidat.\nA: On reste en désaccord. Précision d'honnêteté : Next réserve les deux tiers de son article aux abonnés, on n'a lu que le premier tiers.\nB: La question qui reste : qui, à l'extérieur des laboratoires, aura le droit de lire le thermomètre ?",
+     "flag": "Article de Next lu au tiers environ (suite réservée aux abonnés) ; le billet d'OpenAI n'a pas été lu directement. La suspension d'entraînement chez OpenAI est une déclaration de l'entreprise.",
+     "sources": [
+      {
+       "label": "Next (début de l'article)",
+       "url": "https://next.ink/271385/evolution-de-lia-openai-veut-de-lauto-regulation-anthropic-milite-pour-une-loi/"
+      }
+     ]
+    },
+    {
+     "id": "google-historique-ia",
+     "title": "Google rend ton historique, sans l'IA",
+     "kicker": "Vie privée · réglage, recul",
+     "summary": "Google va permettre de conserver l'historique des services de recherche tout en refusant que l'activité future serve à entraîner ses modèles d'IA générative, réglage déployé dans le monde dans les prochains mois. Depuis juin, il fallait couper l'historique pour éviter l'entraînement. L'EFF avait critiqué, un cabinet d'avocats enquête.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "A: Et puisqu'on parle de contrôle, en voici un concret. Tu gardes ton historique de recherche Google ?\nB: Pour retrouver un truc, oui.\nA: Alors depuis juin, tu avais un choix désagréable. Google avait créé un réglage séparé, l'historique des services de recherche, qui couvre aussi Maps, Shopping, Traduction ou Actualités. Et il s'était donné le droit d'utiliser cet historique pour entraîner ses modèles d'IA générative.\nB: Y compris les photos ?\nA: Y compris les médias enregistrés, par exemple une photo passée dans Google Lens. Tu pouvais couper l'enregistrement des médias. Mais pour que tes recherches futures n'entraînent pas Gemini, il fallait renoncer à l'historique entier.\nB: Et ça change.\nA: Google annonce un nouveau réglage : garder l'historique, et l'exclure de l'entraînement. Déploiement dans le monde entier, dans les prochains mois, d'après Next.\nB: Pourquoi maintenant ?\nA: Google ne l'explique pas. Mais plusieurs organisations avaient protesté. Thorin Klosowski, de l'EFF, l'association américaine de défense des libertés numériques, disait à Wired que demander un consentement explicite, c'est le strict minimum.\nB: Et il y a un risque juridique.\nA: Oui. Selon TechCrunch, cité par Next, un cabinet d'avocats américain enquête depuis la fin août sur cette pratique, ce qui pourrait déboucher sur une action en justice.\nB: Je joue l'avocat de Google une seconde. Le réglage existe, il est séparé, et maintenant il est plus fin. C'est plutôt du progrès.\nA: C'est du progrès par rapport à juin. Pas par rapport à avant juin. Le défaut reste le même : c'est à toi de refuser. Next parle d'une habitude détestable des grands acteurs.\nB: Sur ce point je te suis. Personne ne va fouiller ses réglages de compte.\nA: Mon verdict : Google rend ce qu'il avait pris en juin, discrètement, comme il l'avait pris. Quand le réglage arrive, ça vaut deux minutes dans ton compte.",
+     "flag": "Réglage annoncé, pas encore déployé ; calendrier précis non donné. Les propos de l'EFF viennent de Wired, cité par Next.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/271090/google-va-finalement-permettre-de-garder-son-historique-de-recherche-sans-entrainer-son-ia/"
+      }
+     ]
+    },
+    {
+     "id": "nvidia-puce-localisable",
+     "title": "Nvidia : une puce qui dit où elle est",
+     "kicker": "Puces · export et régulation, suite",
+     "summary": "Jensen Huang, revenu à la tête de Nvidia, commence ses auditions au Congrès. Le Chip Security Act imposerait de vérifier la localisation des puces d'IA avancées ; l'association des semi-conducteurs le jugeait potentiellement infaisable, mais selon l'élu Bill Foster, Nvidia lui a dit en privé que c'était possible. Nvidia a créé un comité du conseil sur l'export et vérifiera les sites de ses clients.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "B: Changement de décor. Lundi matin, couloir du bâtiment Rayburn, au Capitole. Jensen Huang arrive, et il est aussitôt encerclé par les journalistes.\nA: The Verge décrit la scène. On lui crie des questions sur les contrôles d'export de puces, et sur sa liaison avec Alice Huang, ancienne dirigeante de Megaspeed, une société de Singapour soupçonnée d'avoir fait passer des puces Nvidia en Chine. On racontait lundi son départ puis son retour.\nB: Il entre sans un mot, et il reste des heures face à quatre élus. On n'a lu que le début de l'article, donc on ne sait pas ce qui s'est dit.\nA: Mais on sait ce qui se joue. Trois projets de loi sur la sécurité des puces sont candidats pour entrer dans la grande loi de défense américaine. Le plus concret s'appelle le Chip Security Act.\nB: Il imposerait un moyen de vérifier où se trouvent les puces d'IA avancées. Trois options : des inspections sur site, des attestations des entreprises, ou une localisation par signal.\nA: La dernière est la plus intéressante. Quand la carte graphique se met en route, elle envoie un signal qui permet d'estimer sa position. Un centre de recherche de Georgetown l'a jugée en septembre l'option la plus rentable. Et c'est la plus difficile à contourner.\nB: Et l'industrie disait non. En mars, l'association américaine des semi-conducteurs, dont Nvidia est membre, écrivait que ces exigences étaient nouvelles, non testées, et potentiellement infaisables.\nA: Sauf que. L'élu démocrate Bill Foster, coauteur du texte, a raconté à la MIT Technology Review que des représentants de Nvidia lui avaient dit en privé : oui, bien sûr qu'on peut le faire. Rien par écrit.\nB: Et techniquement, je le crois. Nvidia a lancé en décembre 2025 un outil, Fleet Intelligence, qui suit les performances des puces d'un client dans ses différents centres de données. Nvidia a confirmé à Reuters que l'outil pouvait indiquer le pays.\nA: Donc la capacité existe. Et l'argument public était qu'elle n'existait pas.\nB: Je nuance. Savoir localiser une puce et l'imposer par la loi à toute l'industrie, ce n'est pas la même chose. Il y a des questions de coût, de fausses alertes, de vie privée des clients.\nA: La vie privée des clients d'un centre de données qui fait tourner des puces sous contrôle d'export ? Je suis sceptique sur beaucoup de choses, mais pas là-dessus. C'est une marchandise stratégique.\nB: Et Nvidia a bougé. Le conseil d'administration a créé un comité dédié à la sécurité nationale et au contrôle des exportations. Et d'après la MIT Technology Review, qui cite CBS, l'entreprise ira vérifier sur place, chez ses clients, que les puces n'ont pas bougé.\nA: Avec une critique relevée par Reuters : le nouveau responsable de la conformité rendrait compte à Huang lui-même. Et Bill Foster prépare déjà plus dur : une licence pour faire fonctionner une puce avancée, vérifiée avant chaque connexion.\nB: Une puce qui doit demander la permission de démarrer. Techniquement, c'est faisable.\nA: La question, c'est qui tiendra la clé de cette permission. Et ce qui se passera le jour où ce serveur de licences tombe.",
+     "flag": "Audition : seul l'extrait de The Verge a été lu. Vérifications sur site et critique sur le responsable de la conformité : une ligne de la newsletter de la MIT Technology Review citant CBS et Reuters, non lus. Les propos privés de Nvidia sont rapportés par Bill Foster, Nvidia n'a pas confirmé.",
+     "sources": [
+      {
+       "label": "The Verge (extrait)",
+       "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill"
+      },
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/11/12/1148483/nvidia-chip-tracking/"
+      },
+      {
+       "label": "Fortune",
+       "url": "https://fortune.com/2026/11/17/nvidia-interim-ceo-colette-kress-takes-on-export-compliance-as-washington-turns-up-pressure-cfo/"
+      },
+      {
+       "label": "MIT Technology Review, The Download",
+       "url": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/"
+      }
+     ]
+    },
+    {
+     "id": "wsa-next",
+     "title": "WSA-Next : Android 15 revient sous Windows",
+     "kicker": "Logiciel libre · bidouille, mode d'emploi",
+     "summary": "Microsoft a abandonné en mars 2025 le sous-système Android de Windows, figé sur Android 13. Marek Wesołowski, ancien officier du génie de la marine polonaise, publie WSA-Next sous licence MIT : il garde la partie Windows de WSA et remplace les images Android par un Android 15 compilé depuis AOSP, noyau Linux 6.18 et Google Play. Windows Hello sert de capteur d'empreinte à Android.",
+     "forme": "mode d'emploi",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "B: Après la politique des puces, un projet libre, et un homme. Marek Wesołowski, ancien officier du génie de la marine polonaise.\nA: Il a fait quoi ?\nB: Il a ressuscité un produit abandonné par Microsoft. En mars 2025, Microsoft retire du Store le sous-système Android de Windows, figé sur Android treize. Korben raconte que la solution de secours, WSABuilds, plante sur les versions de Windows onze sorties après juin 2025.\nA: Et son idée ?\nB: Prendre le problème par l'autre bout. Il garde telle quelle la moitié Windows du dernier sous-système : la machine virtuelle, les services qui font le lien avec Windows, la partition des pilotes. Et il remplace tout le côté Android.\nA: Par quoi ?\nB: Un Android quinze compilé depuis les sources libres du projet Android, avec un noyau Linux six point dix-huit, en version à support long, et Google Play. Le projet s'appelle WSA-Next, il est gratuit, sous licence MIT.\nA: L'installation ?\nB: Trois gestes. Tu lances l'installateur, ou la version portable. Tu cliques sur installer, l'outil va chercher lui-même les images Android. Il demande les droits administrateur, active le mode développeur et la plateforme de machine virtuelle, et Windows redémarre une fois.\nA: Et ensuite ?\nB: Chaque appli Android s'ouvre dans sa propre fenêtre Windows, avec son raccourci dans le menu Démarrer et ses notifications. Le Play Store, Chrome et le moteur web se mettent à jour seuls. Le code prévu pour les processeurs ARM passe par une couche de traduction de Google.\nA: Ça marche vraiment ?\nB: Korben cite Edge, YouTube, Spotify, Discord ou Gmail testés sans plantage. Et il y a des choses que l'original n'avait pas. Windows Hello, l'empreinte ou le visage, sert de capteur d'empreinte à Android.\nA: Côté sécurité, je note quand même une chose. Tu installes des images système téléchargées par un outil tiers, avec Google Play dedans. Le code est ouvert, mais il faut savoir ce qu'on installe.\nB: C'est juste. Mais l'image que je garde, c'est celle-là : un officier du génie en retraite qui répare tout seul le pont que Microsoft a laissé tomber.",
+     "flag": "Tests de compatibilité tels que rapportés par Korben ; article lu en partie, le dépôt du projet n'a pas été consulté.",
+     "sources": [
+      {
+       "label": "Korben",
+       "url": "https://korben.info/wsa-next-android-15-windows-11.html"
+      }
+     ]
+    },
+    {
+     "id": "chatgpt-quatre-ans",
+     "title": "Quatre ans de ChatGPT, et une vieille question",
+     "kicker": "IA · anniversaire",
+     "summary": "Le 30 novembre 2022, OpenAI ouvrait ChatGPT. Next refait le compte : un million d'utilisateurs en cinq jours, cent millions par mois en janvier 2023, plus d'un milliard par semaine en septembre 2026. Et rappelle que l'IA existait avant : Deep Blue, AlphaGo, le rapport Villani, la CNIL en 2017.",
+     "forme": "brèves",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "script": "A: Pour finir, un anniversaire. Un million d'utilisateurs en cinq jours.\nB: C'était ChatGPT, ouvert au public par OpenAI le trente novembre 2022. Next refait le compte. Cent millions d'utilisateurs par mois dès janvier 2023. Et plus d'un milliard par semaine en septembre de cette année.\nA: Plus vite que les réseaux sociaux, plus vite que le téléphone mobile, note Next.\nB: Ce que je retiens, c'est le titre de l'article : d'une démo maladroite à l'omniprésence. Chez OpenAI, quelqu'un raconte que le succès a été une surprise pour tout le monde. On n'a pas pu lire la suite, réservée aux abonnés.\nA: Next fait aussi un rappel utile. L'IA ne date pas de là. Deep Blue bat Kasparov aux échecs en 1997. AlphaGo gagne au go en 2016. Et en France, il y a eu le rapport Villani, et fin 2017, un long rapport de la CNIL sur les algorithmes.\nB: Avec une question en sous-titre : comment permettre à l'humain de garder la main.\nA: Quatre ans plus tard, c'est exactement la question de notre troisième sujet. OpenAI et Anthropic se la posent encore, avec des réponses différentes.\nB: Ce qui a changé, c'est l'échelle. En 2017, c'était une question pour un rapport. En 2026, c'est une question pour un milliard de personnes par semaine.",
+     "flag": "Article de Next lu à environ un cinquième (suite réservée aux abonnés). Chiffres d'utilisateurs tels que rapportés par Next.",
+     "sources": [
+      {
+       "label": "Next (début de l'article)",
+       "url": "https://next.ink/271372/quatre-ans-dia-generative-dune-demo-maladroite-a-lomnipresence/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Le modulaire à cinq têtes de King Gizzard, Satriani et Vai face aux plugins, un rythme d'Euclide à la main dans Ableton",
+   "intro": "Bonsoir, ici Patch Bay, l'atelier, avec Vivienne, une voix de synthèse. Le fil de ce soir : ce qu'on garde de ce qu'on joue. Un groupe qui a tiré deux disques d'un modulaire à cinq têtes, et de centaines d'heures de jams. Deux guitaristes qui ont enregistré avec des plugins, et qui s'entendent encore dans leurs doigts. Un rythme vieux de plus de deux mille ans, à construire à la main dans Ableton. Puis un appareil gratuit, rangé dans un coin de Live, qui le fait tourner. Un petit synthé que ses utilisateurs ont reprogrammé plus de deux cents fois. Et pour finir, un disque fait d'archives que son auteur a renoncé à refaire.",
+   "outro": "Voilà pour ce soir. La page d'aide d'Ableton sur CV Tools m'a été bloquée, et je n'ai pas trouvé l'entretien de Hana Stretton dont parle just so. Quatre recherches automatiques sont revenues vides. Les colonnes de Sound On Sound et tous les liens sont dans l'onglet sources. Bonne soirée, et bon patch.",
+   "chapters": [
+    {
+     "id": "nathan",
+     "title": "Nathan, le septième membre de King Gizzard",
+     "kicker": "Le geste · modulaire en groupe",
+     "summary": "Stu Mackenzie raconte à Mixdown Nathan, le système Eurorack de King Gizzard and the Lizard Wizard : cinq caisses de 104 HP, une par musicien, synchronisées par une horloge envoyée en audio plutôt qu'en MIDI, en arbre. Patch prévu pour jouer sans repatcher, improvisation chaque soir, deux disques tirés de centaines d'heures de jams : Alien Metal et Entropy, qui sort le 4 décembre. Son conseil pour débuter : VCV Rack.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "King Gizzard and the Lizard Wizard compte six musiciens. Mais dans leurs concerts les plus électroniques, cinq d'entre eux se tiennent autour d'un septième. Il s'appelle Nathan, et c'est un système Eurorack.\nStu Mackenzie, chanteur et guitariste du groupe, en parle longuement au magazine australien Mixdown. Pour lui, Nathan, ce sont cinq systèmes indépendants qui prennent vie quand ils jouent ensemble. Il parle d'un monstre de Frankenstein, organique et imprévisible.\nAu départ, il n'y croyait pas. C'est Joey Walker, un autre membre du groupe, qui a mis des années à le convaincre. Le déclic est venu quand ils ont voulu porter sur scène leur musique électronique. Mackenzie y a vu un instrument expressif, fait pour explorer et improviser. Le prénom viendrait sans doute de Walker. Une façon de rendre la machine plus amicale, à une époque où jouer du modulaire devant un public intimidait.\nConcrètement, Nathan, ce sont cinq caisses de cent quatre HP, une par musicien. Elles tiennent debout sur des cadres en A, construits sur mesure. Chacun entretient la sienne, à son rythme. Mackenzie aime ce côté intime du modulaire : chaque système n'a de sens que pour celui qui l'a monté.\nLe vrai problème, c'était de garder les cinq ensemble. Ils ont passé des heures à lutter contre la dérive. La solution tient en une phrase : l'horloge passe en audio, pas en MIDI. Une impulsion, un pic de tension, descend un faisceau de câbles audio. Même sur de grandes longueurs, rien ne dérive. Mackenzie tient l'horloge maîtresse, en haut de la chaîne. Elle règle les horloges de chacun, que chacun redistribue ensuite dans sa caisse. Il appelle ça un arbre d'horloges.\nAutre contrainte, choisie celle-là. Tout doit tenir sur une seule table à roulettes, d'environ un mètre sur deux, pour entrer et sortir de scène. La table est toujours pleine. Pour ajouter un module, il faut en retirer un.\nEn tournée, chaque système voyage en avion dans sa propre valise étanche. Sur la route, les caisses restent sanglées sur la table, dans un semi-remorque. Ça secoue. Des circuits se sont décollés à l'arrière de modules, des vis se sont desserrées, et il a tout remonté avant le concert. Les guitares, dit-il, ont connu bien pire.\nSur scène, il ne repatche presque jamais. Il change son patch tous les jours, mais avant le concert. Le patch est pensé pour jouer avec des interrupteurs et des mutes, sans toucher aux câbles. Et pourtant, tout est improvisé. Ils partent d'une séquence simple, qui ressemble vaguement à un morceau, et ils s'en vont très loin. Nathan a-t-il déjà fait une chose inattendue qui a fini dans un morceau ? Tous les soirs, sans exception, répond-il.\nDeux disques sont sortis de là. Alien Metal, paru en août, et Entropy, qui sort ce vendredi. Ils viennent de jours entiers d'improvisation, enregistrés à peu près sur le matériel de scène, pendant les répétitions d'une tournée. Puis il a fallu trier des centaines d'heures d'enregistrement. Mackenzie le dit en riant : il ne recommande pas la méthode. Alien Metal s'est donné une règle stricte. Ses huit morceaux sont au même tempo, cent quarante-trois, et dans la même tonalité, fa dièse.\nUn détail de son. Les accords de piano électrique, très house, du single Rogue Wave sortent d'un seul module : un Plaits de Mutable Instruments, en mode accord. C'est pour ça que la forme de l'accord ne change jamais. Il reste sur un mineur septième, ce qui est aussi un vieux truc de la house.\nSon conseil pour commencer n'est pas un module. C'est VCV Rack, le modulaire logiciel gratuit. Ensuite, une caisse avec de la place, et les briques de base : oscillateurs, filtres, VCA, enveloppes, séquenceurs, logique, horloge. Puis refaire les sons classiques à partir de rien, pour comprendre comment le son marche.\nReste l'image de cette table sur roulettes : cinq caisses, cinq musiciens, et un seul arbre d'horloges qui les tient ensemble sans qu'aucun ne joue pareil.",
+     "flag": "Entretien lu dans Mixdown. Entropy non écouté. La date de sortie d'Entropy, le 4 décembre, vient de l'article.",
+     "sources": [
+      {
+       "label": "Mixdown, Meet Nathan",
+       "url": "https://mixdownmag.com.au/features/meet-nathan-the-eurorack-rig-king-gizzard-treat-as-a-seventh-member/"
+      }
+     ]
+    },
+    {
+     "id": "doigts",
+     "title": "Le son : Satriani, Vai, et ce qui reste dans les doigts",
+     "kicker": "Le son · entretien",
+     "summary": "Dans une conversation publiée par Guitar World, Joe Satriani et Steve Vai disent avoir enregistré The Sea of Emotion surtout avec des plugins, satisfaisants en studio, mais pas sur scène : à côté d'un batteur, un simulateur se fait enterrer. Surtout, leurs sons restent différents avec les mêmes outils : le son est dans l'attaque. Dans Guitar.com, Vai rappelle que la technique doit servir les idées, sans devenir une limite.",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "Cinq musiciens, cinq caisses, et chacun la sienne. Chez les guitaristes, la même question se pose autrement : qu'est-ce qui reste de toi quand l'ampli devient un logiciel ?\n« J'ai l'impression d'avoir des pointes vers quatre kilohertz. Je crois que ça vient de mon attaque. » C'est Steve Vai qui parle, à Joe Satriani.\nLes deux se connaissent depuis plus de cinquante ans. En mille neuf cent soixante-treize, Vai a douze ans quand il frappe à la porte de Satriani, à Long Island, pour prendre des cours. Cette année, ils sortent enfin un premier disque studio à deux, The Sea of Emotion. Guitar World les a laissés discuter plus d'une heure, sans questionnaire.\nLe passage qui nous occupe porte sur le studio. Les deux l'avouent : sur ce disque, ils se sont beaucoup appuyés sur des plugins. Satriani, lui, entièrement. Vai se dit surpris du résultat. On entend le son des doigts, sans problème de phase, et on peut jouer avec le placement des micros dans le logiciel.\nLa scène, c'est autre chose. Satriani donne une raison très physique. À côté d'un batteur, un simulateur qui sort à quatre-vingt-dix-huit décibels se fait enterrer en une fraction de seconde. Et là, on ne s'entend plus. Il sort d'une tournée avec des amplis à lampes, très forts, à l'ancienne. Vai trouve au numérique, sur scène, une autre odeur. Satriani ajoute une latence étrange. On n'est pas obligé de les suivre sur l'odeur. L'argument du volume face à une batterie, lui, se vérifie à la première répétition.\nPuis vient l'idée centrale. Même avec les mêmes plugins, leurs sons ne se ressemblent pas. Vai trouve celui de Satriani gras, rond, avec du grain. Le sien a ces pointes dans les aigus, qu'il met sur le compte de son médiator. Satriani répond par deux souvenirs. Un soir, le guitariste Vic Johnson se branche dans l'ampli de Sammy Hagar, sur la même scène, sans rien changer d'autre. Il sonne complètement différent. Et lors d'une tournée G3, Billy Gibbons se branche dans un ampli de Satriani. Quelques notes, et tout le monde est dans le monde de Billy Gibbons. Vai se souvient de la même chose avec Brian May.\nLa conversation dit aussi quelque chose de la façon de jouer à deux. Satriani a envoyé les trois premiers morceaux presque finis. Vai avoue sa première réaction : la peur de ne pas être à la hauteur. Satriani, lui, se souvient de certaines parties de Vai qui l'ont d'abord laissé perplexe. Sa règle : ne pas imposer tout de suite son monde, et voir ce qui se passe si l'on fait ce que propose le partenaire. Vai cite un passage où Satriani joue au levier de vibrato. Il l'a doublé en harmonie, ce qu'il n'aurait jamais fait seul. Sur un autre morceau, il a réarrangé une introduction en reprenant une note sur trois de la mélodie, une corde à la fois. Satriani a cru à un traitement du producteur.\nEt Satriani garde un souvenir de Long Island qui parle à tous ceux qui ont trop de vidéos sous la main. À l'époque, il y avait peu d'informations, et beaucoup de temps pour y réfléchir. La musique était d'abord une expérience de son. Après un concert, il y repensait pendant des mois. Aujourd'hui, dit-il, ce flot peut inspirer ou distraire, selon le tempérament de chacun.\nDans un autre entretien, publié par Guitar.com, Vai remonte au début. Enfant, le plus excitant, c'était de ne pas savoir jouer un passage. Le travailler. Puis tout à coup, savoir. Il met aussi en garde contre l'excès inverse. À force de travailler la vitesse, certains poussent la technique jusqu'au point où elle devient une limite, et finit par ennuyer. Il faut assez de technique pour exprimer ses idées. Bob Dylan en a besoin aussi, mais pas de la même que lui.\nPour un joueur de captures NAM, la leçon tient en deux phrases. Une capture copie un ampli, pas une main. Deux guitaristes sur la même capture ne sonneront pas pareil, et c'est plutôt rassurant.\nAlors, quand une capture déçoit, est-ce vraiment l'ampli qui manque, ou l'attaque ?",
+     "flag": "Propos lus dans Guitar World et Guitar.com, reformulés. The Sea of Emotion non écouté.",
+     "sources": [
+      {
+       "label": "Guitar World, Satriani et Vai",
+       "url": "https://www.guitarworld.com/artists/guitarists/steve-vai-joe-satriani-in-coversation"
+      },
+      {
+       "label": "Guitar.com, Steve Vai",
+       "url": "https://guitar.com/features/steve-vai-on-how-he-became-one-of-the-greatest-guitarists-of-all-time-the-most-exciting-thing-to-me-was-to-not-be-able-to-play-something/"
+      }
+     ]
+    },
+    {
+     "id": "euclide",
+     "title": "À essayer : un rythme d'Euclide à la main, dans un clip",
+     "kicker": "À essayer · Ableton Live, fond",
+     "summary": "D'après une colonne de Sound On Sound : poser cinq coups sur cinq doubles croches qui se suivent, les étirer jusqu'au seizième pas avec le marqueur d'étirement, raccourcir puis quantifier, puis faire tourner en déplaçant le début de boucle. Choisir des nombres sans diviseur commun. Le même principe filtre une mélodie : sept sur douze dans la gamme chromatique donne un mode diatonique.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "De l'attaque au rythme, maintenant, avec un outil bien plus vieux qu'un ampli à lampes.\nComment répartir cinq coups sur seize pas, le plus régulièrement possible ? La réponse a un nom : un rythme euclidien. Le calcul se ramène à un algorithme d'Euclide, le mathématicien grec, vieux d'environ deux mille trois cents ans. Ces rythmes existent dans presque toutes les musiques, surtout africaines et latino-américaines.\nLive douze a un générateur euclidien dans ses outils de clip, dans les éditions Standard et Suite. Mais le chroniqueur de Sound On Sound qui a testé ces générateurs le trouve le moins réussi des cinq. Il ne peut jouer que quatre notes à la fois. Et il n'arrivait pas à régler le rythme d'une note, puis d'une autre, sans que la première change. Le raccourci génère tout d'un coup, mais avec les mêmes réglages pour toutes. Une ancienne colonne du même magazine propose mieux : le faire à la main. Quatre étapes, et on comprend ce que fait la machine.\nÉtape un. Dans un clip MIDI qui joue ton Drum Rack, pose cinq coups côte à côte, sur cinq doubles croches qui se suivent. Cinq notes collées au début de la mesure.\nÉtape deux. Sélectionne-les, et tire le marqueur d'étirement jusqu'au seizième pas, au bout de la mesure. Les cinq notes s'écartent régulièrement. Elles ne tombent plus sur la grille, c'est normal.\nÉtape trois. Raccourcis d'abord les notes, puis quantifie. L'ordre compte. Avec des notes longues, certaines se chevauchent et s'effacent. Chaque note saute à la ligne la plus proche, et voilà le rythme euclidien de cinq sur seize.\nÉtape quatre. Fais-le tourner. Déplace le début de la boucle d'un pas, puis d'un autre. Chaque rotation garde la même répartition, mais l'accent tombe ailleurs. Pour mieux voir, duplique la boucle, recadre-la sur la rotation qui te plaît, puis rogne le clip.\nDeux règles pour choisir les nombres. Quand le nombre de coups divise le nombre de pas, quatre sur seize par exemple, on obtient un motif plat. Quand ils ont un diviseur commun, le motif se répète : six sur seize, c'est deux fois trois sur huit. Les plus intéressants, pour poser une percussion par-dessus un groove, sont les nombres sans diviseur commun. Cinq sur seize, sept sur seize, trois sur huit. Beaucoup sonnent familiers dès la première écoute.\nPour l'ingénieur, l'encadré de la colonne donne aussi la méthode sur papier, attribuée à E. Bjorklund. Écris tous les coups, puis tous les silences. Sept croix, neuf points, pour seize pas. Place un silence après chaque coup. S'il reste plus d'un silence, recommence. Puis répartis les groupes de droite sur ceux de gauche, de la même façon, jusqu'à ce que tous les groupes soient égaux, ou que seul le dernier diffère. Cette méthode donne souvent une autre rotation que celle de l'étirement. C'est normal : c'est le même rythme, qui commence ailleurs.\nEt une idée pour la mélodie. Un rythme euclidien peut servir de filtre. Prends la gamme chromatique, douze notes, et ne garde que celles qui tombent sur un sept sur douze. On obtient un mode de la gamme diatonique. Avec cinq sur douze, une pentatonique. La colonne propose de le faire aussi sur de vraies mélodies, sur un arpégiateur ou un séquenceur.\nUn dernier conseil, celui de l'auteur. Garde ces rythmes pour les percussions secondaires, en complément d'un groove qui existe déjà, et aligne-les avec le Groove Pool. C'est là qu'ils servent le mieux.",
+     "flag": "La méthode à la main vient d'une ancienne colonne Live de Sound On Sound, écrite pour une version plus ancienne du logiciel ; le marqueur d'étirement des notes MIDI existe dans Live, comportement exact dans Live 12 non vérifié. Le générateur Euclidean est confirmé par le manuel de Live 12.",
+     "sources": [
+      {
+       "label": "Sound On Sound, Drum Mechanics",
+       "url": "https://www.soundonsound.com/node/4910336"
+      },
+      {
+       "label": "Sound On Sound, Live 12 MIDI Generators",
+       "url": "https://www.soundonsound.com/node/4932230"
+      },
+      {
+       "label": "Manuel de Live 12, MIDI Tools",
+       "url": "https://www.ableton.com/en/live-manual/12/midi-tools/"
+      }
+     ]
+    },
+    {
+     "id": "rrg",
+     "title": "Génératif : quatre rythmes qui tournent",
+     "kicker": "Génératif · Ableton CV Tools, fond",
+     "summary": "Le Rotating Rhythm Generator, effet MIDI gratuit du pack CV Tools, inclus dans Live 12 : quatre générateurs de notes, division, décalage, swing, mode euclidien jusqu'à 64 pas. La rotation fait passer les motifs d'une sortie à l'autre ; le module logique compare deux générateurs. Le même pack envoie l'horloge de Live vers un modulaire avec CV Clock Out.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "script": "Faire tourner un motif, Ableton l'a aussi rangé dans un appareil gratuit, que beaucoup n'ont jamais ouvert.\nIl s'appelle Rotating Rhythm Generator. Il fait partie de CV Tools, un pack de dix appareils prévu pour piloter un modulaire, inclus dans toutes les éditions de Live douze. Mais lui n'envoie aucune tension. C'est un simple effet MIDI. Sound On Sound lui a consacré une colonne.\nLe principe : quatre générateurs de notes identiques, côte à côte. Chacun règle sa hauteur, sa vélocité et la durée de ses notes. Et chacun son rythme. Le bouton Division donne un flot régulier, d'une triple croche jusqu'à une note toutes les huit mesures. Offset décale le motif plus tôt. Swing pousse un pas sur deux. Le module Euclid fait ce qu'on vient de faire à la main : un nombre de pas, jusqu'à soixante-quatre, et un nombre de coups répartis au mieux.\nDeux idées le rendent génératif. La première, c'est la rotation. Quatre boutons, à droite, font tourner les quatre motifs entre les quatre sorties. Le motif de la grosse caisse passe à la caisse claire, celui de la caisse claire au charleston. Le rythme de fond reste, les rôles changent. Le chroniqueur conseille d'automatiser ou de moduler ce bouton. Il donne aussi une astuce. Mets la vélocité à zéro sur trois générateurs. La rotation devient alors un sélecteur de motifs pour une seule note.\nLa seconde idée, c'est la logique. Un générateur peut se comparer à un autre. Avec ET, il ne joue que quand les deux jouent. Avec OU, quand l'un ou l'autre joue. Avec OU exclusif, quand un seul des deux joue. Et avec NI, il remplit les trous, quand aucun ne joue. Au moment de la colonne, ce dernier mode ne marchait pas correctement, et Ableton promettait une correction. Ce sont les portes logiques du modulaire, appliquées à des notes.\nPour garder ce qui sort, la méthode est la même que pour tout hasard. Le générateur sur sa propre piste MIDI, envoyée vers la piste du Drum Rack, et on enregistre sur celle-ci. L'auteur propose aussi d'en faire une machine à accords. Un rack de plusieurs effets Chord, choisis par une macro, suivi de Scale et de l'arpégiateur. Le générateur, avec l'astuce de la vélocité à zéro, fait alors tourner des rythmes sur les accords.\nPour une batterie entière, il suffit de mettre plusieurs générateurs dans un rack d'effets MIDI. Le chroniqueur range les quatre macros du bas sur les activateurs de chaîne, pour couper un générateur sans l'arrêter, et les quatre du haut sur les rotations. Puis il pilote les macros avec deux octaves de notes, au clavier. Seize éléments de batterie, des rotations qu'on joue à la main : on est plus près d'un instrument que d'un séquenceur.\nEt le lien avec Nathan est direct. Le même pack contient CV Clock Out, qui envoie l'horloge de Live vers un modulaire, et CV Triggers, qui déclenche les modules de batterie. Il faut une interface audio couplée en continu, ce qu'on appelle DC coupled. Un rythme qui tourne dans Live peut donc devenir la première branche d'un arbre d'horloges.",
+     "flag": "Colonne de Sound On Sound non datée sur la page ; la panne du mode NOR date de sa rédaction, état actuel non vérifié. La page d'aide technique d'Ableton sur CV Tools était bloquée.",
+     "sources": [
+      {
+       "label": "Sound On Sound, Rotating Rhythms",
+       "url": "https://www.soundonsound.com/node/4920580"
+      },
+      {
+       "label": "Ableton, pack CV Tools",
+       "url": "https://www.ableton.com/en/packs/cv-tools/"
+      }
+     ]
+    },
+    {
+     "id": "fm1",
+     "title": "L'outil : le petit synthé que tout le monde reprogramme",
+     "kicker": "L'outil · matériel ouvert",
+     "summary": "D'après Attack : le FM-1 de M-VAVE, synthé FM bon marché sorti en juin, a reçu 203 micrologiciels de la communauté : FM-1+VA, Felucca, libre avec treize moteurs, Sloop. Steve Duda, créateur de Serum, y a porté Shrub, un Serum allégé, jouable aussi dans le navigateur. M-VAVE a ouvert son système ; l'émulateur fm1-emu joue tous ces micrologiciels, aussi en plugin.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Des appareils qu'on détourne, il y en a un, cette année, qui l'a été plus que tous les autres.\nDeux cent trois. C'est le nombre de micrologiciels écrits par la communauté pour un petit synthé chinois, au moment où le magazine Attack raconte son histoire.\nLe synthé s'appelle FM-1. Il est sorti en juin, chez M-VAVE, une marque connue pour ses pédales d'effets. De la synthèse FM à six opérateurs, celle du DX7 de Yamaha. Attack ne l'épargne pas. Au fond, c'est un contrôleur avec une puce qui fait tourner Dexed, l'émulation gratuite du DX7. Ce qu'il avait pour lui : un écran couleur, des coques couleur bonbon, et un prix d'environ cinquante livres.\nPuis des gens l'ont ouvert. La puce a un second cœur. Qui y accède peut y écrire à peu près ce qu'il veut, tant que ça se joue avec les touches, les boutons et l'écran.\nLa première à le montrer signe Baud Girl. Son micrologiciel ajoute un moteur analogique virtuel, puis un moteur chiptune, et un séquenceur de soixante-quatre pas, avec un affichage en couloirs. Gratuit, mais pas ouvert. Vient ensuite Felucca, de Hügelton Instruments, entièrement libre. Cinq moteurs au départ, puis treize, dont des algorithmes repris de Plaits et de Rings, deux modules de Mutable Instruments. Sloop, de 3dSam, part du code de Felucca et fait du FM-1 une groovebox à quatre pistes.\nEt puis arrive Steve Duda, le créateur de Serum, un synthé logiciel très populaire. Sur Reddit, il cherche des testeurs pour Shrub, Serum sur une petite boîte. Il prévient : il lui faut des gens qui n'ont pas peur de briquer leur machine, c'est-à-dire de la rendre inutilisable. En échange, il n'offre rien, sinon le frisson de la brique. Les volontaires ont afflué. Et comme la machine coûte peu, certains en achètent plusieurs, pour garder un micrologiciel par boîte, ou parce qu'ils en ont déjà briqué une.\nShrub est sorti, en bêta. Un Serum allégé : sur le petit écran, un seul paramètre à la fois. Mais les tables d'ondes, plusieurs filtres, la modulation et les effets sont là. Il existe sous trois formes. Sur le synthé, installé depuis le navigateur. Comme éditeur dans le navigateur, sans FM-1. Et comme synthé entier, émulé dans le navigateur.\nL'éditeur a un avantage sur la machine : il montre tous les paramètres à la fois. Duda avait aussi publié un plugin gratuit, pensé comme éditeur. Il l'a retiré, apparemment pour ne pas avoir à en assurer le support. Attack le regrette, parce qu'il était plus agréable que l'émulateur.\nLe fabricant a suivi plutôt que résisté. M-VAVE a rendu son système officiellement libre et publié un kit de développement. Et un émulateur, fm1-emu, joue n'importe lequel de ces micrologiciels, dans le navigateur ou en plugin, donc dans Live.\nCe qui change au jeu, c'est le rapport à l'instrument. La même petite machine devient tour à tour un DX7, un analogique, une groovebox ou un Serum. On essaie un instrument comme on essaie un preset. Attack y voit le phénomène de l'année. Behringer et Akai ont annoncé des produits ouverts, et Akai rend toute sa gamme MPC modifiable.\nLe verdict tient en une ligne : l'objet compte moins que ce qu'on charge dedans, et pour essayer, l'émulateur suffit.",
+     "flag": "Récit d'Attack, non vérifié sur les dépôts des micrologiciels ; le nombre de 203 est celui d'Attack au moment de l'article. Shrub et fm1-emu non testés.",
+     "sources": [
+      {
+       "label": "Attack Magazine, Not Afraid To Brick",
+       "url": "https://www.attackmagazine.com/features/long-read/not-afraid-to-brick-how-serum-ended-up-running-on-a-cheap-chinese-synth/"
+      }
+     ]
+    },
+    {
+     "id": "justso",
+     "title": "L'écoute : Limited Time Melts, des archives laissées telles quelles",
+     "kicker": "L'écoute · ambient, lines",
+     "summary": "Sur le forum lines, just so présente Limited Time Melts : sept pièces assemblées la nuit pendant que sa famille dormait, à partir d'une archive de bribes, prises de terrain, mémos vocaux et jams de modulaire. Le déclic : tiarn de Hana Stretton, bâti sur des vidéos de famille de 1993. Il renonce à tout réenregistrer proprement et garde les fragments tels quels.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "script": "Après une machine qu'on recharge sans cesse, un disque fait avec ce que son auteur a renoncé à refaire.\n« Cet album est un patchwork. » C'est la première phrase de la présentation de Limited Time Melts, publiée hier sur le forum lines. Son auteur signe just so, et le décrit comme plutôt ambient.\nSept pièces, assemblées la nuit, ces derniers mois, surtout pendant que sa famille dormait. Des fenêtres de temps courtes, mais suffisantes, écrit-il. Le disque relie des moments et des lieux éloignés, d'une façon qui lui semble fidèle à sa manière de vivre les souvenirs.\nL'histoire est dans le pourquoi. Il avait une archive : des bouts d'audio, des prises de son de terrain, des mémos vocaux, des promenades enregistrées, des jams de modulaire. Et cette archive lui pesait. Il se disait qu'il y trouverait quelques moments vraiment spéciaux. Qu'il retrouverait l'accordage exact de la guitare, le motif de picking, le patch précis. Et qu'il referait tout proprement, avec intention, pour un disque digne de ce nom.\nLe déclic est venu d'un autre disque, tiarn, de Hana Stretton, sorti plus tôt cette année. Il en aime l'écriture, et surtout la production. Une sorte d'accéléré musical, habité, à la fois familier et neuf. Un mois plus tard, il lit un entretien avec elle. Le disque repose sur des vidéos de famille, tournées lors d'un voyage au Japon en mille neuf cent quatre-vingt-treize, avant sa naissance.\nCette anecdote l'a frappé. Il a compris que son exigence de fidélité était inutile, et même qu'elle le bloquait. Il s'est senti autorisé à laisser ces enregistrements être ce qu'ils étaient. Des traces avec lesquelles travailler, telles quelles. Sa phrase la plus forte dit qu'il a été assez créatif et assez attentif depuis le début, et que rien ne manquait.\nIl remercie aussi des membres du forum. Certains sons du disque viennent des bibliothèques d'échantillons d'un autre membre. C'est un disque de communauté autant qu'un disque de nuit. Et le geste est simple à reprendre : rouvrir ses vieux mémos, ses jams enregistrées sans y penser, et les écouter comme une matière finie plutôt que comme des brouillons.\nJe ne l'ai pas écouté, et je ne vais pas t'en décrire le son à l'aveugle. Mais on sait quoi y chercher. Les coutures, d'abord : là où un mémo vocal rencontre un patch, là où une prise de terrain croise une guitare. Et l'absence de reprise. Ce qu'on entend, c'est la prise d'origine, celle qu'il voulait refaire, pas une version propre.\nLe rappel avec le début de l'émission est presque trop net. King Gizzard a trié des centaines d'heures de jams pour en tirer deux disques. just so a gardé des fragments enregistrés au vol, faute de temps pour les refaire. Deux chemins pour la même idée : la bonne prise est souvent celle qui existe déjà.",
+     "flag": "Présentation de l'auteur lue sur lines ; disque non écouté. L'entretien de Hana Stretton n'a pas été trouvé : l'anecdote du voyage au Japon est rapportée par just so. Le lien de lines contient des codes de téléchargement publiés par l'auteur.",
+     "sources": [
+      {
+       "label": "lines, Limited Time Melts",
+       "url": "https://llllllll.co/t/just-so-limited-time-melts-mostly-ambient-ish/75942"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Écrire pour tenir : Légende de Gemmell, le Chevalier vert, Murasaki Shikibu, puis La Compagnie noire et Dans la toile du temps",
+   "intro": "Bonsoir, ici Parchemin & Plasma, la bibliothèque. Je suis Vivienne, une voix de synthèse. Ce soir, un fil court d'un chapitre à l'autre : des gens qui écrivent pour tenir. Un journaliste qui attend un diagnostic et invente une forteresse. Un poète anonyme qui fait entrer un chevalier vert dans la salle du roi Arthur. Une dame de cour, au Japon, il y a mille ans, qui cache qu'elle sait lire le chinois. Puis deux livres que tu n'as pas encore : une compagnie de mercenaires racontée par son médecin, et une planète où l'évolution a pris un autre chemin.",
+   "outro": "Voilà pour ce soir. Un journaliste, un poète sans nom, une dame de cour et deux soldats de papier. Ce qui n'a pas pu être lu : le texte de Gutenberg du Chevalier vert m'a été refusé. J'ai donc travaillé sur l'édition de Toronto, dont la page s'arrête au début du poème. Je n'ai trouvé de critique en français pour aucun des trois romans du soir. Et je n'ai pas pu vérifier les éditions françaises une à une. Bonne soirée, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "legende",
+     "title": "Légende : la forteresse, c'était lui",
+     "kicker": "L'œuvre · fond",
+     "summary": "En 1976, David Gemmell, journaliste, attend un diagnostic de cancer et écrit en deux semaines Le Siège de Dros Delnoch : la forteresse, c'est lui, les Nadir sont la maladie. Réécrit, le livre paraît en 1984 sous le titre Légende. Ce qu'en disent Grimdark Magazine, The Bookbag et Grognardia, sans rien dévoiler au-delà du départ.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "En mille neuf cent soixante-seize, David Gemmell a moins de trente ans. Il est journaliste dans des journaux de province, en Angleterre. Il maigrit, il urine du sang, et les médecins cherchent un cancer. Sa femme lui dit de s'occuper l'esprit. Alors il écrit. Huit heures par jour, pendant deux semaines. Il en sort un roman intitulé Le Siège de Dros Delnoch. C'est l'origine de Légende, le livre que tu as acheté la semaine dernière. Gemmell l'a raconté en mille neuf cent quatre-vingt-huit, dans un long entretien avec Stan Nicholls pour le magazine Fear. La forteresse, c'était lui. Les Nadir, l'armée qui l'assiège, c'était le cancer. Il dit qu'il ne s'en est pas rendu compte en écrivant. Et il a laissé la fin ouverte. Si les médecins ne pouvaient rien faire, la forteresse tomberait. Sinon, elle tiendrait. Ce n'était pas un cancer. C'était un rein abîmé par un passage à tabac, des années plus tôt, pendant son travail de journaliste. Il a rangé le manuscrit. Il le trouvait mauvais. En mille neuf cent quatre-vingt, un ami le lit et lui dit : c'est plein de clichés, mais ça avance vite. Retravaille-le. Gemmell recommence tout. Il y passe environ un an. Le livre est accepté fin quatre-vingt-deux et paraît en quatre-vingt-quatre, sous le titre Légende. Le point de départ tient en quelques lignes. Dros Delnoch est la plus grande forteresse du monde : un col étroit fermé par six murailles et un donjon. Derrière, l'empire drenaï, qui s'est endormi. Devant, une armée nadir d'environ cinq cent mille hommes, unie pour la première fois par un chef de guerre, Ulric. Les défenseurs sont moins de dix mille. Et il y a Druss, le héros d'autrefois. Il a la soixantaine, il vit retiré dans la montagne. Une prophétie lui annonce qu'il mourra s'il va à Dros Delnoch. Le livre commence avec ce choix. Je n'en dis pas plus. Druss a un modèle. Gemmell a raconté qu'il l'avait bâti sur son beau-père, Bill, l'homme qui l'avait obligé à apprendre la boxe, enfant, pour qu'il cesse de se cacher derrière les murs. L'autre modèle, c'est Fort Alamo. Enfant, Gemmell admirait cette histoire de résistance. Adulte, il a lu ce qui s'y était vraiment passé, et il a été déçu. Légende, dit-il, raconte ce qu'Alamo aurait dû être. Que vaut le livre, quarante ans après ? La critique est d'accord sur les défauts, et pas sur ce qu'ils pèsent. Le critique de Grimdark Magazine l'a relu au début de cette année. Il l'avait découvert adolescent, au point de tagger le nom de Druss sur un mur de son lycée. Il ne cache rien. Druss arrive trop tard. La première moitié traîne, avec des personnages qui attendent que le siège commence. L'écriture est parfois plate. Mais, pour lui, le journaliste sait couper le gras. Le livre se lit comme un reportage. Et les peuples ne sont pas en noir et blanc. Les Nadir, qu'il rapproche des Mongols, sont traités avec autant d'égards que les Drenaï, qui ont eux-mêmes conquis ces terres autrefois. Il voit derrière Dros Delnoch les grands sièges de l'histoire : Constantinople, Malte, Alamo. The Bookbag est plus sévère. Les cent premières pages y sont jugées très lentes, l'histoire d'amour du début trop mince, et le tout ressemble à un gouffre de Helm agrandi. Ce critique finit pourtant pris par le siège, et ne sait plus quel camp va l'emporter. Sur le blog Grognardia, on trouve les dialogues raides. Mais on y reconnaît une force étrange, qui fait penser à l'Iliade, ou mieux, à une saga nordique. Un livre sombre, avec un air de fin du monde dès les premières pages. Gemmell, lui, ne se prenait pas pour un styliste. Dans l'entretien de quatre-vingt-huit, il se dit conteur et non écrivain. Il raconte un collègue qui réécrit sans fin l'entrée d'un homme dans une pièce. Sa réponse tient en un ordre : entre dans la pièce, fais arriver quelque chose. Plus tard, il dira que Légende avait tous les défauts d'un premier roman, mais qu'on n'améliorerait pas son cœur en polissant son style. C'est celui de ses livres qu'il préférait. Il a écrit plus de trente romans. Il est mort en deux mille six, à sa table de travail. Un prix de fantasy a porté son nom, de deux mille neuf à deux mille dix-huit, et le premier lauréat fut Sapkowski. Une image pour ouvrir le livre : un homme seul devant sa machine, qui écrit un siège, et qui garde pour plus tard le droit de décider si les murs tiennent.",
+     "flag": "Origine du livre d'après l'entretien de 1988 avec Stan Nicholls, repris sur SFF Chronicles, et Wikipédia. Wikipédia parle d'un cancer qu'il croyait mortel et d'un diagnostic erroné ; l'entretien dit qu'il était en examens, ce que suit le script. Le modèle de Druss, son beau-père Bill, vient de Wikipédia qui cite un entretien de 2000. Prophétie de la mort de Druss : présentée comme point de départ par Grognardia ; l'issue n'est pas dite. Pas de critique française lue. Âge de Gemmell en 1976 calculé d'après sa date de naissance (1948).",
+     "sources": [
+      {
+       "label": "SFF Chronicles : entretien de David Gemmell avec Stan Nicholls, Fear, 1988",
+       "url": "https://sffchronicles.com/threads/575604"
+      },
+      {
+       "label": "Grimdark Magazine : Review, Legend by David Gemmell",
+       "url": "https://www.grimdarkmagazine.com/review-legend-by-david-gemmell/"
+      },
+      {
+       "label": "The Bookbag : Legend by David Gemmell",
+       "url": "https://www.thebookbag.co.uk/reviews/Legend_by_David_Gemmell"
+      },
+      {
+       "label": "Grognardia : Pulp Fantasy Library, Legend",
+       "url": "https://grognardia.blogspot.com/2011/01/pulp-fantasy-library-legend.html"
+      },
+      {
+       "label": "Wikipédia : David Gemmell",
+       "url": "https://en.wikipedia.org/wiki/David_Gemmell"
+      },
+      {
+       "label": "Wikipédia : Legend (Gemmell novel)",
+       "url": "https://en.wikipedia.org/wiki/Legend_(Gemmell_novel)"
+      }
+     ]
+    },
+    {
+     "id": "gauvain",
+     "title": "Le Chevalier vert et le jeu de la décapitation",
+     "kicker": "Les racines · fond",
+     "summary": "Sire Gauvain et le Chevalier vert, poème anglais anonyme de la fin du XIVe siècle, lu dans l'édition de Toronto. D'où vient son jeu de la décapitation : du Festin de Bricriu irlandais à Chrétien de Troyes. Un manuscrit unique, une édition savante de Tolkien en 1925.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "Une forteresse assiégée, c'est une épreuve qu'on subit. Le texte suivant raconte une épreuve qu'on choisit, par orgueil, un soir de fête. Camelot, le jour de l'an. La cour d'Arthur échange ses cadeaux. Le roi refuse de manger avant d'avoir entendu un récit d'aventure. Et l'aventure entre à cheval. Un géant, vert de la tête aux pieds. Le manteau, les chausses, les sourcils, le cheval, tout est vert. Il ne porte ni casque ni cotte de mailles. Dans une main, une branche de houx. Dans l'autre, une hache énorme, au fer vert, tranchante comme un rasoir. C'est Sire Gauvain et le Chevalier vert, un poème anglais de la fin du quatorzième siècle. J'en ai lu le début sur le site Representative Poetry Online de l'université de Toronto. Le texte original y est accompagné d'une traduction mot à mot de mille neuf cent douze, du domaine public. Le géant toise la salle. Il ne vient pas se battre, dit-il : il n'y a ici que des enfants imberbes. Il propose un jeu de Noël. Que quelqu'un lui donne un coup de hache. Il le recevra sans bouger. En échange, il rendra le coup dans un an et un jour. Personne ne répond. Le géant rit de la Table ronde, et le rouge monte au visage d'Arthur. Alors Gauvain se lève, le plus jeune des chevaliers, le neveu du roi. Il dit une phrase, que je traduis de l'anglais médiéval. Je suis le plus faible, je le sais, le plus pauvre d'esprit, et ma vie est celle qu'on perdrait avec le moins de regret. Il prend la hache et tranche la tête. Le géant ramasse sa tête, remonte à cheval, et lui donne rendez-vous dans un an, à la Chapelle verte. Je m'arrête là : la suite est un piège, et le plaisir est de le voir se refermer. Ce jeu de décapitation n'est pas une invention du poète. L'article que Wikipédia lui consacre en suit la trace, avec les travaux des philologues. On le trouve dans onze œuvres médiévales connues : deux irlandaises, quatre françaises, deux allemandes, trois anglaises. La plus ancienne est irlandaise. C'est Le Festin de Bricriu, un récit du cycle d'Ulster. Un rustre entre à la cour du roi d'Ulster et propose le même marché. Trois héros acceptent, frappent, puis s'enfuient avant le coup de retour. Seul Cúchulainn tend le cou. Il est épargné, et reconnu comme le premier des guerriers. Une version de cet épisode remonte au moins au neuvième siècle. Puis le motif passe en France, dans les romans de chevalerie. Chez Chrétien de Troyes, c'est un jeune chevalier, Caradoc, qui tend le cou. Le changement est net. En Irlande, trois rivaux se disputent le titre de champion. Dans les romans arthuriens, il n'y a plus qu'un héros, seul face à sa parole. Et l'épreuve change de sens : pour Cúchulainn, elle couronne une vie d'exploits. Pour le chevalier arthurien, elle ouvre l'aventure. Certains philologues vont plus loin, sans preuve écrite. Ils voient dans cet échange de coups un très vieux mythe : l'été et l'hiver qui se battent au changement de saison. Le géant arrive au cœur de l'hiver, avec une branche de houx, la plante qui reste verte quand les bois sont nus. Le poème a une histoire d'objet presque aussi étrange. Il tient dans un seul manuscrit, aujourd'hui à la British Library, avec trois autres poèmes sans titre. Avant mille six cent vingt et un, le catalogue du collectionneur Robert Cotton le décrit simplement : gestes du roi Arthur, en vers anglais. Le poème n'a été imprimé en entier qu'en mille huit cent trente-neuf. Son auteur reste inconnu. On sait qu'il écrivait dans le nord-ouest des Midlands, et qu'il était contemporain de Chaucer, dont tu as Les Contes de Canterbury. Mais sa langue est très différente : il écrit en vers allitératifs, l'ancienne musique anglaise, où l'on compte les sons répétés plutôt que les rimes. Et un nom va te parler. En mille neuf cent vingt-cinq, c'est Tolkien qui en publie l'édition savante, avec E. V. Gordon. Il en tirera plus tard une traduction. Ils décrivent un auteur sérieux et pieux, mais pas sans humour, qui lisait le latin et le français. Une question, que le poème pose dès la première scène. Qu'est-ce qui vaut le plus, une parole donnée dans un jeu, ou sa propre vie ?",
+     "flag": "Texte lu dans la traduction littérale de Kirtlan (1912) sur Representative Poetry Online ; la page s'arrête vers le vers 365. La phrase de Gauvain est traduite par l'émission depuis l'anglais médiéval des vers 354-355. La suite du poème, connue par Wikipédia, n'est volontairement pas racontée. Généalogie du motif d'après l'article Wikipédia Beheading game et ses sources savantes ; la lecture saisonnière est présentée comme une hypothèse. Le texte de Gutenberg (Weston) a été bloqué. La traduction de Tolkien est mentionnée par Wikipédia, sans date dans la partie lue.",
+     "sources": [
+      {
+       "label": "Representative Poetry Online, université de Toronto : Sir Gawain and the Green Knight",
+       "url": "https://rpo.library.utoronto.ca/poems/sir-gawain-and-green-knight"
+      },
+      {
+       "label": "Wikipédia : Beheading game",
+       "url": "https://en.wikipedia.org/wiki/Beheading_game"
+      },
+      {
+       "label": "Wikipédia : Sir Gawain and the Green Knight",
+       "url": "https://en.wikipedia.org/wiki/Sir_Gawain_and_the_Green_Knight"
+      },
+      {
+       "label": "Wikipédia : Pearl Manuscript",
+       "url": "https://en.wikipedia.org/wiki/Pearl_Manuscript"
+      },
+      {
+       "label": "Wikisource : Sir Gawain and the Green Knight, éditions du domaine public",
+       "url": "https://en.wikisource.org/wiki/Sir_Gawain_and_the_Green_Knight"
+      }
+     ]
+    },
+    {
+     "id": "murasaki",
+     "title": "Murasaki Shikibu, la dame qui cachait son chinois",
+     "kicker": "Une vie · fond",
+     "summary": "L'autrice du Dit du Genji, qu'il a acheté en septembre : une lettrée qui apprend le chinois en cachette, veuve, appelée à la cour de l'impératrice Shōshi pour rivaliser avec Sei Shōnagon. Son journal (1008-1010) raconte une cour bien moins idéale que celle du roman.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "script": "Un auteur sans nom, en Angleterre. On passe à une autrice dont on ne connaît pas non plus le vrai nom, à l'autre bout du monde, quatre siècles plus tôt. Quel dommage qu'elle ne soit pas née garçon. C'est ce que répétait son père, un lettré, quand il voyait sa fille comprendre les classiques chinois mieux que son frère. Elle le raconte elle-même dans son journal. Nous l'appelons Murasaki Shikibu. Ce n'est pas un nom. Shikibu renvoie au ministère des Cérémonies, où servait son père. Murasaki serait un surnom de cour, tiré d'un personnage de son propre roman, le Dit du Genji, que tu as dans ta bibliothèque depuis septembre. Pour retracer sa vie, j'ai lu la notice de Wikipédia en anglais et un portrait du site japonais Nippon.com. Et le journal lui-même, dans une traduction anglaise de mille neuf cent vingt. Elle naît vers neuf cent soixante-treize, à Kyoto, dans une branche secondaire du clan Fujiwara, celui qui gouverne alors le Japon en mariant ses filles aux empereurs. À cette époque, le chinois est la langue du pouvoir et des hommes. Les femmes écrivent en kana, une écriture japonaise plus simple. Murasaki apprend le chinois en écoutant les leçons de son frère. C'est un savoir qu'il vaudra mieux cacher. Elle se marie tard, vers la fin du siècle, avec un cousin bien plus âgé. Une fille naît l'année suivante. Deux ans après, le mari meurt dans une épidémie. On ne sait pas quand elle commence le Genji. On sait qu'elle l'écrit après son veuvage, peut-être dans le deuil. Ses chapitres circulent, recopiés de main en main. Sa réputation grandit. Vers mille cinq, l'homme le plus puissant du pays, Fujiwara no Michinaga, la fait entrer au service de sa fille Shōshi, impératrice. Il y a une raison politique. L'empereur a deux impératrices, et chacune a sa cour. Celle de la rivale avait brillé par ses dames lettrées, dont Sei Shōnagon, l'autrice des Notes de chevet. Michinaga veut une cour au moins aussi brillante. Murasaki en est un atout. Son journal couvre à peu près deux ans, de mille huit à mille dix. Il s'ouvre sur un jardin d'automne, au bord d'un étang. Les arbres prennent des teintes plus profondes dans la lumière du soir, et la récitation des sutras ne s'arrête pas de la nuit. Puis vient la naissance d'un prince, attendue par tout le clan. Elle la raconte comme un reportage. Les prêtres crient pour chasser les mauvais esprits. Dans l'espace étroit derrière les paravents, elle compte après coup plus de quarante personnes, si serrées qu'elles ne peuvent plus bouger. Elle note les maquillages ruinés par les larmes, et se demande de quoi elle-même avait l'air. Il y a aussi l'aube où Michinaga se promène au jardin, cueille une fleur et regarde par-dessus son paravent. Elle n'est pas encore fardée. Il exige un poème. Elle file vers son écritoire pour cacher son visage. La cour du journal n'a rien de celle du roman. Un soir de banquet, un poète demande si la jeune Murasaki est là, comme on chercherait l'héroïne du Genji. Elle se dit qu'aucun personnage de son livre ne vivrait dans une cour pareille. Elle raconte aussi un banquet où des courtisans ivres tirent sur les robes des dames. Elle s'en va. Son savoir lui coûte. Une dame qui ne l'aime pas la surnomme la Dame des Chroniques, pour se moquer de sa culture. Elle s'en défend : elle qui cache son savoir même à ses servantes, irait-elle l'étaler à la cour ? Pourtant, en secret, quand personne n'est là, elle lit des ballades chinoises avec l'impératrice. Elle juge ses rivales sans pitié. Sei Shōnagon ? Terriblement vaniteuse, et ses caractères chinois laissent beaucoup à désirer. Et sur elle-même, elle est à peine plus tendre. Les autres la trouvent sans doute sotte, ou froide. Elle écrit : je suis ce que je suis. Après cinq ou six ans de service, elle quitte la cour avec l'impératrice. On perd sa trace. Elle serait morte vers mille quatorze, mais certains la croient encore en vie dix ans plus tard. Aujourd'hui, son portrait figure sur le billet de deux mille yens. Quand tu ouvriras le Genji, souviens-toi de ce journal. La cour idéale du prince radieux a été écrite par une femme qui voyait très bien la vraie, et qui ne l'aimait pas.",
+     "flag": "Citations du journal traduites en français depuis l'anglais : traduction Omori et Doi (1920) pour l'ouverture, l'accouchement et la scène de Michinaga ; passages cités par Wikipédia d'après Bowring et Keene pour le reste. Dates incertaines : naissance vers 973, mort vers 1014 ou plus tard. Le jugement sur Sei Shōnagon est lu sur Wikipédia et Nippon.com. Le Genji en bibliothèque n'est pas un signe de lecture.",
+     "sources": [
+      {
+       "label": "Wikipédia : Murasaki Shikibu",
+       "url": "https://en.wikipedia.org/wiki/Murasaki_Shikibu"
+      },
+      {
+       "label": "Wikipédia : The Diary of Lady Murasaki",
+       "url": "https://en.wikipedia.org/wiki/The_Diary_of_Lady_Murasaki"
+      },
+      {
+       "label": "Nippon.com : Murasaki Shikibu, A Thousand Years of Anonymous Fame",
+       "url": "https://www.nippon.com/en/articles/-/12810"
+      },
+      {
+       "label": "A Celebration of Women Writers, UPenn : The Diary of Murasaki Shikibu, trad. Omori et Doi, 1920",
+       "url": "https://digital.library.upenn.edu/women/omori/court/murasaki.html"
+      }
+     ]
+    },
+    {
+     "id": "compagnie-noire",
+     "title": "À lire ensuite : La Compagnie noire",
+     "kicker": "À lire ensuite · Glen Cook",
+     "summary": "1984, la même année que Légende : une compagnie de mercenaires au service d'une sorcière, racontée par son médecin. Fantasy Hive y voit le premier roman de fantasy sombre ; Strange Horizons, un ancêtre important mais inégal. Pour le fil sombre de sa bibliothèque (Abercrombie, Gemmell).",
+     "forme": "débat",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "script": "Une femme qui observe une cour et en tient la chronique. Le livre suivant confie aussi le récit à un chroniqueur, mais sur un champ de bataille. Il s'appelle Toubib, Croaker en anglais. Il est médecin et annaliste de la Compagnie noire, la dernière des grandes compagnies de mercenaires. C'est lui qui tient le registre, et c'est par lui qu'on voit tout. La Compagnie noire, de Glen Cook, paraît en mille neuf cent quatre-vingt-quatre, la même année que Légende. Les deux livres ont presque le même âge, et pas du tout le même ton. Au début, la compagnie soutient le maître détesté d'une ville côtière, pendant que des créatures rôdent la nuit. Puis, par intérêt, elle change de drapeau. Elle part servir la Dame, une sorcière très ancienne qui vient de se réveiller, contre une rébellion. La Dame commande à dix généraux monstrueux, les Asservis. Certains la voient comme le dernier rempart contre le mal. D'autres comme le mal lui-même. Les hommes de la compagnie prennent leur solde et enterrent leurs doutes avec leurs morts. C'est la fiche du catalogue d'Open Library, et je m'arrête là. Deux critiques lues, et elles ne disent pas la même chose. Pour le site Fantasy Hive, c'est le premier livre de fantasy sombre que le critique ait lu, avant même Abercrombie. Ce qui l'a saisi : des mercenaires qui se battent du côté des méchants, par appât du gain. Pas d'élu, pas de jeune magicien, pas de gardien de l'humanité. Il aime la prose sèche, qu'il dit rafraîchissante. Cook saute parfois de grands événements entre deux paragraphes, et l'action est souvent vue de loin. Ses reproches sont précis. La compagnie compte des centaines d'hommes, mais on n'en rencontre qu'une poignée. Et les prétextes qui envoient le médecin au cœur de chaque mission sont minces. Strange Horizons, en deux mille neuf, est plus réservé. Martin Lewis y lit un livre qui a changé le genre, mais qui n'est pas un chef-d'œuvre. Il loue le point de vue du soldat professionnel. Toubib ne sait pas tout, et il ne raconte pas tout ce qu'il sait. Il l'avoue lui-même dans ses annales : ses frères sont violents et brutaux, mais ce sont sa famille, et on lui a appris à ne pas dire du mal des siens. Le critique en tire une remarque. Le livre qui a fait entrer le réalisme dans la fantasy n'est jamais complaisant dans la violence. Il souligne aussi une étrangeté. Plus loin dans la série, on trouve des baleines volantes et des menhirs qui parlent, que personne n'explique vraiment. Sa plus grosse réserve vise le style, qui passe du subtil au maladroit, et les répétitions. Il y a un homme derrière. Cook a servi dans l'US Navy. Strange Horizons cite un entretien où il dit écrire des soldats tels qu'ils se comportent vraiment, pas tels que les imaginent ceux qui n'ont jamais servi. Sa notice sur Goodreads ajoute un détail : il a travaillé trente-trois ans chez General Motors, en publiant à côté une cinquantaine de livres. Pourquoi celui-là, d'après tes achats. Tu as La Première Loi d'Abercrombie, deux fois, et Légende depuis une semaine. Gemmell met en scène des héros. Cook met en scène des employés de la guerre. Lire les deux à la suite, c'est voir le genre basculer en une année. Et hier, je te parlais d'Erikson. Fantasy Hive compare justement Toubib à l'historien du deuxième tome d'Erikson. Et Erikson lui-même, dans une phrase de couverture, affirme que Cook a changé à lui seul le visage de la fantasy. Le livre est court, un peu plus de trois cents pages dans l'édition anglaise. En français, il existe chez L'Atalante. Il ne conviendra pas à qui veut des batailles décrites de près, ni à qui veut tout comprendre : Toubib ne voit pas tout, et Cook ne comble pas les trous. Mon verdict, d'après ces deux lectures : un ancêtre plus qu'un modèle, sec et inégal, mais c'est de lui que descend une bonne part de ce que tu achètes.",
+     "flag": "Deux critiques lues (Fantasy Hive 2017, Strange Horizons 2009). La seconde porte sur l'omnibus des trois premiers tomes : seuls les éléments du premier tome et du point de départ sont repris. La mention des baleines volantes et des menhirs vient du troisième tome, sans intrigue. Point de départ : fiche Open Library et les deux critiques. Biographie de Cook d'après la notice Goodreads. Note Open Library non citée : sept notes seulement. Édition française chez L'Atalante vue en recherche, non lue. Noms français du narrateur, Toubib, et des Asservis non vérifiés par lecture.",
+     "sources": [
+      {
+       "label": "Fantasy Hive : The Black Company by Glen Cook",
+       "url": "https://fantasy-hive.co.uk/2017/12/black-company-glen-cook/"
+      },
+      {
+       "label": "Strange Horizons : The Chronicles of the Black Company, par Martin Lewis",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/the-chronicles-of-the-black-company-by-glen-cook/"
+      },
+      {
+       "label": "Open Library : The Black Company",
+       "url": "https://openlibrary.org/works/OL16032768W"
+      },
+      {
+       "label": "Goodreads : The Black Company",
+       "url": "https://www.goodreads.com/book/show/140671"
+      }
+     ]
+    },
+    {
+     "id": "toile-du-temps",
+     "title": "À lire ensuite : Dans la toile du temps",
+     "kicker": "À lire ensuite · Adrian Tchaikovsky",
+     "summary": "Un virus d'évolution destiné à des singes tombe sur des araignées ; des millénaires plus tard, les derniers humains arrivent. Prix Clarke 2016. Strange Horizons critique une prémisse compliquée mais salue le parallèle ; Kara.Reviews admire la technique biologique ; la LARB l'adore. Pour le fil SF d'idées (Watts, Liu Cixin, Les Fourmis).",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Après une compagnie qui vend ses armes au plus offrant, une autre façon de regarder l'humanité de l'extérieur : par les yeux d'une araignée. Et si l'intelligence, au lieu des singes, avait pris les araignées ? C'est la question de Dans la toile du temps, d'Adrian Tchaikovsky, en anglais Children of Time. Le point de départ est un accident. Dans un futur lointain, une scientifique, Avrana Kern, a terraformé une planète. Elle veut y lâcher des singes, avec un virus qui doit accélérer leur évolution vers l'intelligence. Le projet est saboté. Les singes meurent. Le virus, lui, tombe sur une planète où personne ne devait le recevoir, et touche d'autres espèces, en particulier une araignée sauteuse, Portia labiata, qui existe sur Terre. Kern survit seule en orbite, endormie, sa conscience versée dans un petit ordinateur. Des milliers d'années plus tard, les derniers humains quittent une Terre empoisonnée, à bord d'une arche, le Gilgamesh. Ils cherchent un monde habitable. Celui de Kern en est un. Je n'en dis pas plus. Le roman alterne deux fils. D'un côté, l'équipage humain, vu par Holsten Mason, un classiciste qu'on réveille de loin en loin pour traduire des restes d'une civilisation disparue. De l'autre, les araignées, sur des centaines de générations. Il a gagné le prix Arthur C. Clarke en deux mille seize, et la série a eu le prix Hugo de la meilleure série en deux mille vingt-trois. Trois critiques lues, trois lectures différentes. Le dossier de Strange Horizons sur les finalistes du Clarke part d'un reproche. La prémisse est trop compliquée, et peu crédible. Ceux qui s'opposent au projet de Kern sont réduits à des fanatiques, ce qui facilite beaucoup la tâche de l'auteur. Mais la critique reconnaît que tout cela fonctionne mieux dans le livre que résumé. Elle aime en revanche le parallèle. Les araignées portent toujours les mêmes noms d'une génération à l'autre, Portia, Bianca, Fabian, comme si un seul individu suivait l'histoire de toute une société. Les deux peuples sont façonnés par des ancêtres morts. Les humains sont écrasés par une civilisation qu'ils ne comprennent pas. Les araignées sont guidées, sans le savoir, par une scientifique qui les prend pour ses singes. Elle résume le livre en une image : moitié space opera classique, moitié Watership Down avec des araignées géantes. Sur le blog Kara.Reviews, le livre obtient trois étoiles sur cinq. Ce qu'elle admire, c'est la manière dont Tchaikovsky imagine une technique entièrement biologique. Chez ses araignées, même les colonies de fourmis finissent par servir d'ordinateurs. Elle y voit une leçon contre l'idée qu'il n'y aurait qu'une seule voie technique. Sa réserve : les personnages évoluent peu, et le fil humain est très sombre. Dans la Los Angeles Review of Books, Gerry Canavan est plus net. Pour lui, c'est l'un des romans de science-fiction qui lui ont fait le plus de plaisir depuis des années. L'auteur a étudié la zoologie et la psychologie, d'après sa notice sur Goodreads. Ça se sent dans la précision du monde animal. Sur Open Library, la note des lecteurs est de quatre virgule deux sur cinq, pour un peu plus de quatre-vingts notes. Pourquoi lui, pour toi. Tu as Vision aveugle de Watts, et La Forêt sombre de Liu Cixin, achetée début novembre. Deux livres sur des intelligences qui ne pensent pas comme nous. Et tu as acheté Les Fourmis de Werber en octobre : ici, les fourmis deviennent la mémoire d'une civilisation. Il ne sera pas pour qui cherche des personnages fouillés, ni pour qui supporte mal les araignées : elles sont au centre, sur six cents pages. En français, il paraît chez Denoël. Si tu ne devais retenir qu'une raison de l'essayer, c'est celle-ci. Un premier contact qui se prépare pendant des millénaires, entre des humains qui oublient et des araignées qui apprennent.",
+     "flag": "Trois critiques lues : Strange Horizons 2016 (dossier Clarke), Kara.Reviews 2021, LARB 2019 (critique de la suite, dont seul l'avis sur le premier tome est repris). Ni la fin ni le milieu du livre ne sont dits. Prix Clarke et prix Hugo de la série : Wikipédia, qui précise que Tchaikovsky a ensuite pris ses distances avec ce Hugo à cause de la controverse sur le scrutin, non dit à l'oral. Note Open Library : 4,21 sur 82 lecteurs. Édition française Denoël et poche vus en recherche, non lus.",
+     "sources": [
+      {
+       "label": "Strange Horizons : The 2016 Arthur C. Clarke Award Shortlist, Part 1",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/the-2016-arthur-c-clarke-award-shortlist-part-1/"
+      },
+      {
+       "label": "Kara.Reviews : Children of Time",
+       "url": "https://kara.reviews/children-of-time/"
+      },
+      {
+       "label": "Los Angeles Review of Books : We Are Going on an Adventure, par Gerry Canavan",
+       "url": "https://lareviewofbooks.org/article/we-are-going-on-an-adventure-on-adrian-tchaikovskys-children-of-ruin"
+      },
+      {
+       "label": "Wikipédia : Children of Time (novel)",
+       "url": "https://en.wikipedia.org/wiki/Children_of_Time_(novel)"
+      },
+      {
+       "label": "Open Library : Children of Time",
+       "url": "https://openlibrary.org/works/OL17373843W"
+      },
+      {
+       "label": "Goodreads : Children of Time",
+       "url": "https://www.goodreads.com/book/show/25499718"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
