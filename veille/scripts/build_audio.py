@@ -9,7 +9,7 @@ Un échec de synthèse n'arrête pas le déploiement : l'épisode est simplement
 Usage : python3 build_audio.py --notes app/notes --out app/audio --cache .audio-cache --keep 10
 Dépendances : pip install edge-tts ; ffmpeg et ffprobe dans le PATH.
 """
-import argparse, asyncio, hashlib, json, os, re, shutil, subprocess, sys, tempfile
+import argparse, asyncio, hashlib, json, os, re, shutil, subprocess, sys, tempfile, time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -71,8 +71,13 @@ def duration(p):
     return float(r.stdout.strip())
 
 
-STATE = {"serie": False, "hors_service": False}
+STATE = {"serie": False, "hors_service": False, "fin": None}   # fin : heure limite (time.monotonic) après laquelle on ne synthétise plus
 SERIE = None
+PAR_PHRASE = 60   # secondes maximum pour une phrase : sans cette limite, une connexion qui ne répond pas bloquait tout le déploiement
+
+
+class BudgetDepasse(Exception):
+    """Le temps imparti est écoulé : on s'arrête proprement, les phrases déjà faites restent au cache pour la reprise."""
 UTILISES = set()   # phrases du cache servies pendant ce passage : les autres sont supprimées à la fin
 
 
@@ -88,12 +93,16 @@ async def synth(text, voice, dest, rate="+4%", pitch="+0Hz"):
     import edge_tts
     last = None
     for attempt in range(4):
+        if STATE["fin"] and time.monotonic() > STATE["fin"]:
+            raise BudgetDepasse()
         try:
             tmp = dest.with_suffix(".part")
-            await edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=os.environ.get("EDGE_TTS_PROXY")).save(str(tmp))
+            await asyncio.wait_for(
+                edge_tts.Communicate(text, voice, rate=rate, pitch=pitch, proxy=os.environ.get("EDGE_TTS_PROXY")).save(str(tmp)),
+                PAR_PHRASE)
             tmp.rename(dest)
             return
-        except Exception as e:  # réseau, limite, voix indisponible
+        except Exception as e:  # réseau, limite, voix indisponible, délai dépassé
             last = e
             STATE["serie"] = True   # le service refuse : les prochaines phrases passent une par une
             await asyncio.sleep(3 + 4 * attempt)
@@ -388,6 +397,8 @@ async def build_episode(note, topic, out_dir, cache, work):
     meta = {"file": f"{topic['id']}.mp3", "voice": voice, "duration": round(duration(final), 1), "chapters": chapters,
             "bytes": final.stat().st_size}
     (out_dir / f"{topic['id']}.json").write_text(json.dumps(meta, ensure_ascii=False, indent=1))
+    for x in all_chunks:   # l'épisode est fait et conservé : ses phrases ne servent plus, le cache ne grossit pas
+        x[2].unlink(missing_ok=True)
     return meta
 
 
@@ -396,6 +407,7 @@ async def main():
     ap.add_argument("--notes", required=True); ap.add_argument("--out", required=True)
     ap.add_argument("--cache", required=True); ap.add_argument("--keep", type=int, default=10)
     ap.add_argument("--only", default="", help="date AAAA-MM-JJ à fabriquer seulement")
+    ap.add_argument("--budget", type=int, default=0, help="secondes avant arrêt propre (0 = sans limite) ; la reprise se fait au passage suivant")
     ap.add_argument("--config", default=str(ROOT / "config" / "topics.json"))
     a = ap.parse_args()
     try:
@@ -411,7 +423,21 @@ async def main():
     if a.only:
         dates = [d for d in dates if d == a.only]
     index = {}
+    if a.budget:
+        STATE["fin"] = time.monotonic() + a.budget
+    t0 = time.monotonic()
+    def ecrire_index():   # écrit après chaque épisode, d'après les fichiers présents : un arrêt brutal ne laisse plus l'appli sans audio
+        res = {}
+        for d in dates:
+            ids = sorted(f.stem for f in (out / d).glob("*.json") if (out / d / f"{f.stem}.mp3").exists()) if (out / d).is_dir() else []
+            if ids:
+                res[d] = ids
+        (out / "index.json").write_text(json.dumps(res, ensure_ascii=False, indent=1))
+    ecrire_index()
+    stop = False
     for d in dates:
+        if stop:
+            break
         note = json.loads((notes / f"{d}.json").read_text())
         if note.get("version", 1) < 2:
             continue
@@ -421,10 +447,16 @@ async def main():
                 deja_faits = True   # épisode déjà là (passage local) : ses phrases ne sont pas recensées, pas de ménage
                 index.setdefault(d, []).append(tp["id"]); continue
             try:
+                t1 = time.monotonic()
                 meta = await build_episode(note, tp, od, cache, work)
                 if meta:
                     index.setdefault(d, []).append(tp["id"])
-                    print(f"{d} {tp['id']}: {meta['duration']/60:.1f} min, {meta['bytes']/1e6:.1f} Mo, {len(meta['chapters'])} chapitres")
+                    ecrire_index()
+                    print(f"{d} {tp['id']}: {meta['duration']/60:.1f} min, {meta['bytes']/1e6:.1f} Mo, {len(meta['chapters'])} chapitres, fabriqué en {(time.monotonic()-t1)/60:.1f} min (total {(time.monotonic()-t0)/60:.1f})", flush=True)
+            except BudgetDepasse:
+                complet = False; stop = True
+                print(f"{d} {tp['id']}: temps imparti écoulé, arrêt propre ; la suite reprend au prochain passage (phrases gardées au cache)", file=sys.stderr, flush=True)
+                break
             except PhraseManquante:
                 complet = False
                 print(f"{d} {tp['id']}: sauté, service vocal indisponible et phrases absentes du cache", file=sys.stderr)
@@ -436,7 +468,7 @@ async def main():
     for old in out.iterdir():
         if old.is_dir() and old.name not in dates:
             shutil.rmtree(old)
-    (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1))
+    ecrire_index()
     shutil.rmtree(work, ignore_errors=True)
     # Ménage : sans lui, le cache garde toutes les phrases depuis le début et finit par saturer.
     # Seulement après un passage complet : sinon on pourrait jeter des phrases dont un épisode raté aura besoin.

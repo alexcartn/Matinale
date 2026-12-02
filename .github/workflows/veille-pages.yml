@@ -4,6 +4,13 @@ on:
     branches: [main]
     paths: ["veille/app/**", "veille/scripts/**", "veille/config/**", ".github/workflows/veille-pages.yml"]
   workflow_dispatch:
+    inputs:
+      refaire:
+        description: "Refaire tous les épisodes (sinon on garde ceux déjà fabriqués)"
+        type: boolean
+        default: false
+  schedule:
+    - cron: "30 4 * * *"   # reprise : fabrique ce que la nuit n'a pas eu le temps de finir (sans effet si tout est fait)
 permissions:
   contents: read
   pages: write
@@ -35,14 +42,31 @@ jobs:
           path: veille/.audio-cache
           key: audio-${{ hashFiles('veille/app/notes/*.json', 'veille/scripts/build_audio.py') }}
           restore-keys: audio-
+      - name: Épisodes déjà fabriqués   # un épisode fini est conservé d'un déploiement à l'autre : on ne refait que le nouveau
+        if: ${{ !inputs.refaire }}
+        id: episodes
+        uses: actions/cache/restore@v4
+        with:
+          path: veille/app/audio
+          key: episodes-absent
+          restore-keys: episodes-
       - name: Fabriquer les épisodes audio
         continue-on-error: true   # sans audio, le site se déploie quand même et l'appli le dit
         env:
           EDGE_TTS_CONCURRENCY: "3"   # essai en parallèle, repli automatique en série si le service refuse
-        timeout-minutes: 55
+          PYTHONUNBUFFERED: "1"       # le journal s'écrit au fil de l'eau, même si l'étape est coupée
+        timeout-minutes: 58
         run: |
-          python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 10
+          # --keep 3 : aujourd'hui et les deux jours d'avant. --budget : arrêt propre à 50 min, la reprise (cron de 4 h 30
+          # ou prochain push) repart des phrases et épisodes déjà faits.
+          python veille/scripts/build_audio.py --notes veille/app/notes --out veille/app/audio --cache veille/.audio-cache --keep 3 --budget 3000
           ls -la veille/app/audio veille/app/audio/* || true
+      - name: Garder les épisodes pour le prochain déploiement
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: veille/app/audio
+          key: episodes-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Flux podcast (RSS)
         continue-on-error: true
         run: |
