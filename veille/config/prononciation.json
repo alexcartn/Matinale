@@ -574,5 +574,129 @@
  [
   "\\bEurorack\\b",
   "Euro-rack"
+ ],
+ [
+  "\\bJCB\\b",
+  "J C B"
+ ],
+ [
+  "\\bFD-SOI\\b",
+  "F D S O I"
+ ],
+ [
+  "\\bSRAM\\b",
+  "S-RAM"
+ ],
+ [
+  "\\bHBM\\b",
+  "H B M"
+ ],
+ [
+  "\\bAC30\\b",
+  "A C trente"
+ ],
+ [
+  "\\bSP-404\\b",
+  "S P quatre cent quatre"
+ ],
+ [
+  "\\bmicroKORG\\b",
+  "micro Korg"
+ ],
+ [
+  "\\bMO/NO\\b",
+  "Mo No"
+ ],
+ [
+  "\\bNAMM\\b",
+  "Namm"
+ ],
+ [
+  "\\bVCS3\\b",
+  "V C S trois"
+ ],
+ [
+  "\\bEMS\\b",
+  "E M S"
+ ],
+ [
+  "\\bVPN\\b",
+  "V P N"
+ ],
+ [
+  "\\bCAR-T\\b",
+  "car T"
+ ],
+ [
+  "\\bNIST\\b",
+  "Nist"
+ ],
+ [
+  "\\bMPCM\\b",
+  "M P C M"
+ ],
+ [
+  "\\bCATL\\b",
+  "C A T L"
+ ],
+ [
+  "\\bTB trois\\b",
+  "T B trois"
+ ],
+ [
+  "\\bAM4\\b",
+  "A M quatre"
+ ],
+ [
+  "\\bAxe-Fx\\b",
+  "Axe F X"
+ ],
+ [
+  "\\bA2\\b",
+  "A deux"
+ ],
+ [
+  "\\bXT LC\\b",
+  "X T L C"
+ ],
+ [
+  "\\bGTA\\b",
+  "G T A"
+ ],
+ [
+  "\\bASML\\b",
+  "A S M L"
+ ],
+ [
+  "\\bTSMC\\b",
+  "T S M C"
+ ],
+ [
+  "\\bSR\\b",
+  "S R"
+ ],
+ [
+  "\\bBOXROX\\b",
+  "Box Rox"
+ ],
+ [
+  "\\bADEME\\b",
+  "Adème"
+ ],
+ [
+  "\\bCAPEB\\b",
+  "Capèbe"
+ ],
+ [
+  "\\bCEA\\b",
+  "C E A"
+ ],
+ [
+  "\\bE-TRANS\\b",
+  "E-trans"
+ ],
+ [
+  "\\bKosmOS\\b",
+  "Kosmos"
  ]
 ]

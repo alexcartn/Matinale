@@ -1,0 +1,651 @@
+{
+ "version": 2,
+ "date": "2026-12-03",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Le Royaume-Uni fabrique moins de machines mais gagne plus, l'aide française aux engins électriques ferme son premier guichet, un brevet coréen qui apprend à se taire devant un cône, et Bobcat qui fait parler ses vieux dossiers de réparation",
+   "intro": "Bonjour, ici Pression Pilote. On est jeudi trois décembre.\nCe matin, un fil assez net : la distance entre ce qu'on sait faire et ce qui se vend. Des machines électriques qui existent, des aides pour les payer, et presque personne pour les acheter.\nOn ouvre sur le nouveau rapport de l'industrie britannique. Le premier producteur d'Europe fabrique moins de machines qu'il y a trois ans, et pourtant son chiffre d'affaires monte.\nEnsuite, l'aide française aux engins de chantier électriques : le premier guichet ferme le trente et un décembre, et les conditions sont plus serrées qu'on ne croit.\nTrois brevets de la quinzaine, dont un coréen qui pose une question simple : quand faut-il laisser l'opérateur faire taire l'alarme ?\nPuis Bobcat et son assistant pour les techniciens, JCB qui veut doubler en Inde, les brèves de la concurrence, deux études sur la supervision des machines autonomes, et pour finir les mises à jour qu'on n'a plus le droit de défaire.",
+   "outro": "C'est tout pour ce matin. Ce qui manque.\nRien de neuf lu sur les interfaces opérateur, le guidage par satellite, la maintenance prédictive au sens strict et l'écoconception. Les deux études de robotique n'ont été lues qu'en résumé.\nConstruction Equipment Guide, For Construction Pros, Traders Union et un site roumain sur deux mini-pelles volées en France m'ont bloqué. Le site Energynews aussi, sur un premier bilan de l'aide française aux engins électriques : je n'en ai que le titre. Pour Kobelco et pour un nouveau système anticollision de JLG, je n'ai que des titres.\nCôté brevets, un dépôt américain sur la bascule entre conduite manuelle et autonome est sorti, mais sans clé de l'office américain je n'ai pas pu vérifier qui l'a déposé.\nBonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "cea-royaume-uni",
+     "title": "Moins de machines, plus de valeur : le rapport britannique",
+     "kicker": "La Une · marché, rapport publié",
+     "summary": "La CEA publie son rapport 2026 sur l'industrie britannique des engins : plus de 16 milliards de livres de chiffre d'affaires en 2025 contre plus de 15 en 2022, alors que la production tombe d'environ 68 500 à un peu plus de 56 000 unités. Le Royaume-Uni reste premier producteur européen (28 % du volume, devant l'Allemagne, la France et l'Italie). Exportations : 4,16 milliards de livres, part des États-Unis de 35 à 27 %. Électrique : 50 mini-pelles vendues contre 13 500 diesel.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "script": "Cinquante. C'est le nombre de mini-pelles électriques vendues au Royaume-Uni l'an dernier, selon le rapport que vient de publier l'association britannique des fabricants d'engins, la CEA. En face, treize mille cinq cents mini-pelles diesel.\nMoins d'une machine sur deux cent cinquante. On va y revenir, parce que ce chiffre éclaire tout le chapitre suivant.\nD'abord, le rapport lui-même. C'est le cinquième du genre, le premier depuis deux mille vingt-trois. La CEA l'a avancé pour le sortir au moment du congrès européen du secteur, à Londres. Il s'appuie sur les données d'Off-Highway Research, sur les statistiques douanières britanniques, et sur l'analyse d'un cabinet.\nLe paradoxe tient en deux lignes. La production britannique tombe d'environ soixante-huit mille cinq cents machines en deux mille vingt-deux à un peu plus de cinquante-six mille en deux mille vingt-cinq. Une baisse de près d'un cinquième. Dans le même temps, le chiffre d'affaires du secteur passe de plus de quinze milliards de livres à plus de seize.\nMoins de machines, plus d'argent. Le rapport ne décompose pas l'écart. On peut avancer deux pistes, sans les prouver : des machines plus chères à l'unité, et une part croissante des services, des pièces et de la location dans le chiffre.\nMalgré la baisse, le Royaume-Uni reste le premier producteur européen pour les types de machines couverts. Vingt-huit pour cent du volume européen, devant l'Allemagne, la France et l'Italie, toutes trois entre seize et dix-huit pour cent. Ce qu'il fabrique surtout, ce sont des chariots télescopiques, plus de vingt-quatre mille, puis des tractopelles, un peu plus de dix mille. Quinze grands constructeurs, une vingtaine d'usines, des pôles dans les Midlands, le Nord-Est et l'Irlande du Nord.\nLe monde, lui, achète moins. Les ventes mondiales d'engins de base passent d'environ un million trois cent soixante mille en deux mille vingt et un à un million deux cent mille en deux mille vingt-cinq. Off-Highway Research prévoit une remontée vers un million trois cent mille, ou un peu plus, vers deux mille trente.\nEt puis il y a la carte des exportations. Plus de soixante-dix pour cent de la production part à l'étranger. L'Union européenne pèse quarante-six pour cent des exportations en valeur, son plus haut niveau depuis deux mille vingt et un. Les États-Unis restent le premier client, mais leur part tombe de trente-cinq à vingt-sept pour cent en un an, avec l'incertitude sur les droits de douane. Le rapport voit des signes de reprise au quatrième trimestre.\nViki Bell, qui dirige la CEA, parle d'un secteur qui a tenu, avec une croissance modeste. Elle insiste sur un point : les décisions prises à Westminster, à Bruxelles ou ailleurs touchent le secteur immédiatement.\nLe rapport retient trois priorités pour rester compétitif : la décarbonation, le numérique et les compétences. Et c'est là que le chiffre du début revient. Cinquante mini-pelles électriques pour treize mille cinq cents diesel. Cinquante-sept chariots télescopiques électriques pour neuf mille sept cent cinquante diesel.\nLes gammes électriques existent chez presque tous les constructeurs. Le marché, lui, ne suit pas. Alors la question est simple : qu'est-ce qui manque, le prix, la recharge sur chantier, ou la demande des donneurs d'ordre ?",
+     "flag": "Chiffres tels que rapportés par Project Plant et Industrial Vehicle Technology International d'après le rapport de la CEA ; rapport original non lu. Les deux pistes expliquant l'écart entre production et chiffre d'affaires sont une hypothèse, pas une conclusion du rapport.",
+     "sources": [
+      {
+       "label": "Project Plant",
+       "url": "https://projectplant.co.uk/2026/12/new-report-highlights-importance-of-construction-equipment-sector-to-uk-economy/"
+      },
+      {
+       "label": "Industrial Vehicle Technology International",
+       "url": "https://www.ivtinternational.com/news/connectivity/uk-retains-position-as-europes-largest-construction-equipment-producer.html"
+      }
+     ]
+    },
+    {
+     "id": "e-trans-echeance",
+     "title": "E-TRANS : le premier guichet ferme le 31 décembre",
+     "kicker": "L'échéance · aide publique, France",
+     "summary": "Le programme E-TRANS, financé par les certificats d'économies d'énergie et porté par l'ADEME, aide l'achat d'engins de chantier électriques neufs ou rétrofités et de leur recharge. Objectif : au moins 400 engins. Première phase jusqu'au 31 décembre 2026 ou épuisement de 10 millions d'euros, seconde phase de 40 millions en 2027. L'aide porte sur le surcoût par rapport au thermique. Conditions : dossier avant tout devis signé, assemblage final dans l'Espace économique européen, conservation trois ans. Nacelles, chariots (sauf tout-terrain), hybrides et occasion exclus.",
+     "forme": "mode d'emploi",
+     "ouverture": "annonce",
+     "chute": "rappel",
+     "script": "Ce manque de demande, la France essaie justement de le combler avec de l'argent public. Et le premier guichet ferme dans moins d'un mois.\nLe programme s'appelle E-TRANS. Il est financé par les certificats d'économies d'énergie et porté par l'ADEME. Au départ, il aidait les poids lourds électriques. En septembre deux mille vingt-cinq, le gouvernement l'a étendu aux engins de chantier, avec un objectif écrit noir sur blanc : au moins quatre cents engins de chantier électriques aidés.\nLe dispositif est ouvert depuis le trente juin. Il fonctionne en deux temps, d'après la Fédération française du bâtiment. Une première enveloppe de dix millions d'euros, jusqu'au trente et un décembre ou jusqu'à épuisement. Puis une seconde de quarante millions, en deux mille vingt-sept. Les dossiers sont traités dans l'ordre d'arrivée.\nQuatre règles comptent, pas plus.\nPremière règle : l'aide ne porte pas sur le prix de la machine, mais sur le surcoût par rapport à son équivalent thermique. Le taux varie avec la taille de l'entreprise et sa localisation. La Fédération du bâtiment annonce environ quarante pour cent du surcoût en moyenne. La CAPEB, qui représente l'artisanat, parle de quatre-vingts pour cent pour une entreprise de moins de cinquante salariés. Les deux chiffres ne se contredisent pas forcément, mais ils ne disent pas la même chose. Le simulateur de l'ADEME tranche.\nDeuxième règle : rien ne doit être signé avant le dépôt du dossier. Ni devis, ni bon de commande, ni crédit-bail. Une machine achetée le mois dernier ne compte pas.\nTroisième règle, la plus politique : la préférence européenne. L'engin, son pack batterie et la borne de recharge doivent justifier d'un assemblage final dans l'Espace économique européen. Une machine assemblée en Asie, même vendue par un réseau français, n'entre pas.\nQuatrième règle : on garde la machine au moins trois ans. Après validation, l'entreprise a six mois pour commander et deux ans pour la mettre en service.\nCe qui est aidé va au-delà de la machine. Les bornes fixes ou mobiles, les unités de charge mobiles sur batterie, et même les études préalables à l'achat. Le rétrofit aussi, c'est-à-dire la conversion d'un engin thermique à l'électrique.\nCe qui est exclu dit beaucoup. Les nacelles, les chariots élévateurs sauf tout-terrain, et les hybrides. Pour l'État, ces matériels ont déjà trouvé leur marché. L'occasion est exclue aussi. Et l'aide est plafonnée à un million d'euros par entreprise, dans la limite européenne des petites aides publiques, trois cent mille euros sur trois ans selon la CAPEB.\nEn parallèle, un groupement baptisé Cinergic publie un guide pour les maîtres d'ouvrage. Il réunit des utilisateurs, la Fédération du bâtiment et celle des travaux publics, des fabricants et des loueurs. Son but : que les appels d'offres demandent des engins électriques, en mettant en avant le bruit et les gaz d'échappement en moins pour les riverains et les opérateurs.\nC'est la pièce qui manquait dans le rapport britannique. L'aide paie une partie du surcoût. Le guide essaie de créer la demande. Il reste à voir combien des quatre cents machines visées seront vraiment commandées.",
+     "flag": "Conditions d'après la FFB (8 juillet 2026) et la CAPEB (4 août 2026) ; page de l'ADEME bloquée. Écart non résolu entre le taux moyen de 40 % (FFB) et le taux de 80 % pour les moins de 50 salariés (CAPEB). Plafond de minimis de 300 000 euros sur trois ans cité par la CAPEB seule. Un premier bilan (titre Energynews : plus de 80 engins, 2 millions d'euros) n'a pas pu être lu.",
+     "sources": [
+      {
+       "label": "Ministère de la Transition écologique, extension d'E-TRANS",
+       "url": "https://www.ecologie.gouv.fr/presse/programme-e-trans-selargit-soutenir-lelectrification-engins-motorises-chantiers-agricoles"
+      },
+      {
+       "label": "Fédération française du bâtiment",
+       "url": "https://www.ffbatiment.fr/actualites-batiment/actualite-ba/engins-electriques-ademe-50-millions-aides-achat"
+      },
+      {
+       "label": "CAPEB",
+       "url": "https://www.capeb.fr/actualites/electrification-des-chantiers-cest-le-moment-dinvestir-avec-les-aides-de-lademe"
+      }
+     ]
+    },
+    {
+     "id": "brevets-cone",
+     "title": "Brevets : le cône n'est pas un piéton",
+     "kicker": "Le brevet du jour · détection, EH, autonomie",
+     "summary": "EP4847701 (Hyundai M Systems, publié le 2 décembre) : un réseau de neurones détecte les objets autour de l'engin ; s'il reconnaît un dispositif de sécurité du chantier (signaleur, barrière, cône), il demande à l'opérateur s'il lève l'alerte, et s'en souvient. EP4847700 (Kobelco) : plan de déplacement avec rotation des chenilles vers la route avant de rouler. DE112025000712 (Komatsu) : une vanne de contrôle de descente ouverte par une commande électronique distincte du signal de pilotage.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Changement d'échelle, on passe de l'argent public au détail d'une revendication. Une question d'abord : que doit faire une machine qui détecte un cône de chantier ?\nSi elle sonne à chaque fois, l'opérateur finit par ne plus écouter. C'est le problème classique des systèmes de détection : trop d'alertes inutiles, et la vraie passe inaperçue.\nUn brevet européen publié hier s'attaque à ce point précis. Le déposant est Hyundai M Systems, une société coréenne. La priorité coréenne date d'août deux mille vingt-quatre.\nLe principe, d'après les revendications. Des capteurs surveillent une zone autour de la machine. Un réseau de neurones entraîné détecte les objets dans cette zone. Une interface prévient l'opérateur d'un risque de collision. Jusque-là, rien de neuf.\nLa partie revendiquée, c'est la suite. Le contrôleur détermine si l'objet détecté est un dispositif de sécurité du chantier. Si c'est le cas, il demande à l'opérateur, par une fenêtre à l'écran, s'il veut lever le risque pour cet objet. Le message change selon le type de dispositif. Si l'opérateur accepte, l'alerte pour cet objet s'éteint. Et le système s'en souvient : la fois suivante, un dispositif déjà levé ne déclenche plus rien, sans même poser la question.\nLes revendications citent trois exemples de dispositifs : une barrière de sécurité, un cône, et ce que le texte anglais appelle un signaler, qui contrôle le fonctionnement de la machine. Ce mot peut désigner la personne qui guide la manœuvre, ou un appareil de signalisation. Les revendications ne tranchent pas. Si c'est une personne, on parle d'un système qui laisse l'opérateur faire taire l'alerte sur un humain, ce qui demande un argumentaire de sécurité solide.\nDeuxième publication d'hier, plus discrète. Kobelco, dans le brevet européen qui le suit immédiatement. Un système fixe une position cible pour la machine, puis un plan de déplacement en deux temps : d'abord tourner les chenilles vers la direction de la route, ensuite rouler jusqu'à la cible. C'est une brique de déplacement autonome, ou au moins assisté, pour une pelle à tourelle. L'idée paraît évidente pour un conducteur. Elle l'est moins pour un planificateur de trajectoire.\nTroisième texte, Komatsu, publié le dix-neuf novembre en Allemagne. Je n'ai lu que le résumé. Un distributeur alimente un côté du vérin, un autre vide l'autre côté. Entre ce second côté et son distributeur, une vanne de contrôle de descente. Le contrôleur reçoit l'ordre de descente de l'équipement. Il n'ouvre pas cette vanne avec le même signal de pilotage que le distributeur, mais avec une commande à part, calculée par lui. Autrement dit, la vanne qui retient la charge n'obéit plus directement au manipulateur. Elle obéit au calculateur. C'est un pas de plus de l'hydraulique pilotée vers l'électro-hydraulique.\nTrois textes, une même tendance. Le calculateur décide de plus en plus de ce que l'opérateur entend et de ce que l'hydraulique fait. Le brevet coréen est le plus utile à lire en entier : il montre qu'on brevette désormais la gestion des fausses alertes, plus seulement la détection.",
+     "flag": "Hyundai M Systems : revendications lues (EPO) ; le sens de signaler (personne ou appareil) n'est pas précisé dans les revendications, description non lue. Kobelco : résumé seul. Komatsu : résumé allemand seul, interprétation EH à vérifier sur la description.",
+     "sources": [
+      {
+       "label": "EP4847701A1, Hyundai M Systems (Espacenet)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4847701A1"
+      },
+      {
+       "label": "EP4847700A1, Kobelco (Espacenet)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4847700A1"
+      },
+      {
+       "label": "DE112025000712T5, Komatsu (Espacenet)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000712T5"
+      }
+     ]
+    },
+    {
+     "id": "bobcat-assistant",
+     "title": "Bobcat : l'assistant qui lit les vieux dossiers de panne",
+     "kicker": "Service et IA · rattrapage, chiffres du constructeur",
+     "summary": "Bobcat Service Assistant, présenté au CES 2026 sous le nom Service.AI, est utilisé par environ 600 techniciens par jour dans le réseau nord-américain. Il donne accès en conversation aux informations de service, à l'aide au diagnostic et aux archives de cas résolus. Selon Bobcat : près de 1 000 conversations par jour sur les 60 premiers jours, environ 40 % d'usage en moins des guides de dépannage classiques, plus de 25 % de demandes d'assistance en moins.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "ouverture",
+     "script": "Après la machine qui trie ses alertes, l'atelier qui trie ses connaissances.\nTrevor Simons est chef d'atelier chez White Star Machinery, un concessionnaire Bobcat indépendant de Wichita, au Kansas. Un jour, un technicien de terrain bute sur une panne. Il a déjà vérifié plusieurs causes possibles. Simons ouvre le nouvel assistant de Bobcat. L'outil lui propose un autre élément à contrôler, et c'est là que se trouvait la panne. Simons estime qu'avec les ressources habituelles, il aurait fallu trente minutes à une heure de plus pour trouver la piste. Il précise lui-même que les résultats varient d'une réparation à l'autre.\nL'histoire est racontée par Heavy Equipment Guide, et elle date de début novembre. Elle revient cette semaine dans la presse américaine, d'où ce rattrapage.\nL'outil s'appelle Bobcat Service Assistant. Il a été montré au salon CES, en janvier, sous le nom de Service.AI, à l'état de prototype. Il tourne maintenant dans le réseau de concessionnaires nord-américains, avec environ six cents techniciens par jour.\nCe qu'il fait est assez simple à décrire. Il rassemble dans une interface de conversation les informations de service, l'aide au diagnostic, et surtout les archives des cas de dépannage déjà traités. Le technicien pose une question en langage courant. L'outil cherche dans tout ce que la marque a accumulé.\nBobcat donne trois chiffres. Près de mille conversations par jour sur les soixante premiers jours. Environ quarante pour cent d'usage en moins des guides de dépannage classiques dans son application. Et plus d'un quart de demandes d'assistance en moins remontées au constructeur, par rapport à l'année précédente.\nCes chiffres viennent de Bobcat, sans mesure indépendante. Et le dernier mérite qu'on s'y arrête : moins de demandes remontées, ce peut être des techniciens plus autonomes, ou des problèmes qui remontent moins bien. Le communiqué ne permet pas de les distinguer.\nEric Nardini, directeur du service chez un concessionnaire de Nouvelle-Angleterre, résume l'intérêt à sa façon : le technicien continue de travailler au lieu de s'arrêter pour chercher. Et Simons insiste sur les nouveaux arrivants, qui n'ont pas encore la mémoire des pannes.\nBobcat pose une limite claire : l'outil complète la formation, il ne la remplace pas, et les procédures de service et de sécurité restent la référence pour toute réparation.\nLe vrai sujet n'est pas l'interface. C'est l'archive. Des années de cas résolus, écrits par des techniciens, deviennent un actif qu'un modèle de langage peut interroger. La question qui suit, Bobcat la pose déjà : ce qui sert à l'atelier peut-il servir à la conception, en renvoyant vers les bureaux d'études les pannes qui reviennent ?",
+     "flag": "Article de Heavy Equipment Guide daté du 10 novembre 2026 ; l'article de Megaproject du 2 décembre n'a pas pu être lu. Les chiffres d'usage viennent de Bobcat. La dernière question est une extrapolation : Bobcat dit seulement vouloir explorer d'autres usages de l'IA pour l'équipement, le service et les clients.",
+     "sources": [
+      {
+       "label": "Heavy Equipment Guide",
+       "url": "https://www.heavyequipmentguide.ca/article/45150/bobcat-launches-ai-powered-service-assistant"
+      }
+     ]
+    },
+    {
+     "id": "jcb-inde",
+     "title": "JCB veut doubler en Inde, et parie sur l'hydrogène",
+     "kicker": "Concurrence · stratégie, entretien",
+     "summary": "JCB India vise environ 100 000 machines par an en 2030 contre près de 53 000 cette année, détient plus de 40 % du marché indien et veut s'imposer sur les pelles de plus de 20 tonnes (lancement de la 230 XT LC à Pune). Le centre d'ingénierie de Pune fournit environ 80 % des conceptions du groupe. Localisation des pelles à 65-70 %. Le PDG Deepak Shetty mise sur l'hydrogène pour l'industrie, l'électrique pour les petites machines. Crisil prévoit des marges en baisse à environ 10 % pour le secteur.",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "image",
+     "script": "De l'atelier américain au marché indien, où un constructeur britannique veut changer d'échelle.\n« Nous pensons que la réponse, pour notre industrie, se trouve plutôt du côté de l'hydrogène. » La phrase est de Deepak Shetty, qui dirige JCB en Inde. Il l'a dite au quotidien économique BusinessLine, dans un entretien publié hier.\nLe contexte d'abord. En Inde, JCB est à la tractopelle ce que Xerox est à la photocopieuse, écrit le journal. Plus de quarante pour cent du marché indien des engins. Près de cinquante-trois mille machines vendues sur l'exercice en cours. L'objectif : environ cent mille par an en deux mille trente.\nLe pari repose sur le marché. Selon l'agence de notation Crisil, les ventes indiennes d'engins devraient atteindre environ cent cinquante mille machines sur l'exercice en cours, un record, après deux ans à plat autour de cent quarante mille. JCB voit le marché monter à deux cent cinquante mille en deux mille trente.\nMais JCB ne veut plus être seulement la marque des tractopelles. Elle attaque les pelles de plus de vingt tonnes, face à Tata Hitachi, Komatsu, Sany et Volvo. Elle vient de lancer à Pune une pelle sur chenilles de cette classe, la deux cent trente XT LC. Et elle met en avant une pelle de cinquante-deux tonnes conçue et fabriquée en Inde, pour les mines et les grands chantiers.\nDeux chiffres disent où en est l'industrialisation. La tractopelle est localisée à quatre-vingt-seize pour cent. La pelle, entre soixante-cinq et soixante-dix. L'écart se trouve dans les composants critiques. Shetty compte sur un programme public d'environ onze mille crores de roupies pour faire produire en Inde, entre autres, les distributeurs hydrauliques et les trains de roulement.\nUn autre chiffre retient l'attention d'un ingénieur. Le centre d'ingénierie de Pune fournit environ quatre-vingts pour cent des conceptions mondiales du groupe. JCB reste britannique par son siège. Son bureau d'études, lui, est largement indien.\nSur l'énergie, la ligne est claire. La maison mère a investi cent millions de livres dans le moteur thermique à hydrogène. L'électrique à batterie est réservé aux petites machines. C'est une position minoritaire chez les grands constructeurs, et JCB l'assume.\nReste la rentabilité. Le chiffre d'affaires de JCB India a reculé d'un peu plus de deux pour cent sur l'exercice précédent, tandis que sa marge opérationnelle montait à seize pour cent. Pour l'ensemble du secteur, Crisil prévoit au contraire une marge en baisse d'environ un point, vers dix pour cent, à cause des coûts des matières et des chaînes d'approvisionnement.\nLe défi de JCB, c'est donc de reproduire sa domination de la tractopelle sur des machines plus lourdes, sans y laisser sa marge. Sur le site de Jaipur, JCB n'utilise qu'environ quarante pour cent de son terrain. La place pour grandir est déjà là, à côté des murs.",
+     "flag": "Entretien et chiffres d'après BusinessLine (2 décembre) et BW Auto World pour Crisil. Site de Jaipur : environ 45 acres utilisés sur 114 selon BusinessLine, arrondi à l'oral à quarante pour cent.",
+     "sources": [
+      {
+       "label": "BusinessLine",
+       "url": "https://www.thehindubusinessline.com/companies/jcb-india-eyes-1-lakh-annual-sales-by-2030-looks-to-establish-leadership-in-excavators/article71769526.ece"
+      },
+      {
+       "label": "BW Auto World, d'après Crisil",
+       "url": "https://bwautoworld.com/article/construction-equipment-sales-to-hit-record-1-5-lakh-units-in-fy27-crisil-636297"
+      }
+     ]
+    },
+    {
+     "id": "concurrence-bref",
+     "title": "Concurrence en bref : Takeuchi, Wacker Neuson, Shantui",
+     "kicker": "Concurrence en bref",
+     "summary": "Takeuchi lance aux États-Unis deux pelles de 15 tonnes, TB3150 (flèche déportable, unique dans la classe selon le constructeur) et TB3150R (rayon court), avec manipulateurs à pilotage hydraulique, caméras sur 270 degrés et démarrage sans clé avec gestion des accès. L'analyste MPCM abaisse son objectif sur Wacker Neuson à 28 euros (achat maintenu), citant des marges européennes faibles et une reprise attendue au deuxième trimestre 2027. À Kuching, HS Ngee Hong introduit la première chargeuse électrique de Sarawak, une Shantui LE60-X5.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "Trois brèves de la concurrence, à commencer par une machine qui rappelle un débat de lundi.\nTakeuchi lance aux États-Unis deux pelles de la classe quinze tonnes. La TB trois mille cent cinquante a une flèche déportable, pour creuser décalé sans repositionner la machine. Takeuchi dit que c'est la seule de sa classe. La version R a un rayon de rotation arrière réduit, pour les chantiers serrés. Même moteur d'environ cent quatorze chevaux, même cabine redessinée, avec écran tactile et vue caméra sur deux cent soixante-dix degrés. La télématique est de série, et un système permet un démarrage sans clé, avec un contrôle de qui a le droit de conduire.\nLe détail qui compte pour nous : les manipulateurs sont à pilotage hydraulique. Lundi, on parlait des nouvelles générations de pelles qui passent à la commande électro-hydraulique en série. Takeuchi, sur une machine neuve de quinze tonnes, garde le pilotage hydraulique. Les deux écoles cohabitent encore, et la sécurité d'accès passe par l'électronique bien avant la commande des vérins.\nDeuxième brève, la bourse. L'analyste Stefan Augustin, du cabinet MPCM, abaisse d'un euro son objectif de cours pour Wacker Neuson, à vingt-huit euros. Il garde sa recommandation à l'achat. Ce qu'il dit du marché est plus intéressant que le cours : une activité atone et des marges plus faibles en Europe, et une croissance qui ne reviendrait qu'à partir du deuxième trimestre deux mille vingt-sept. C'est un signal sur le compact européen, venu d'un acteur qui en vit.\nTroisième brève, à Kuching, en Malaisie. Le distributeur HS Ngee Hong présente la première chargeuse sur pneus électrique de l'État de Sarawak, une Shantui de six tonnes, avec des batteries CATL de deux tailles. Autonomie annoncée : quatre à huit heures selon le travail. Monalisa Ch'ng, directrice de l'entreprise, a raconté la réaction de son patron quand elle a proposé l'idée. Il lui a demandé qui, à Sarawak, voudrait d'une machine électrique, quand tout le monde est habitué au diesel. Sa réponse : le prix du gazole. C'est l'argument que le rapport britannique et l'aide française n'ont pas encore réussi à rendre décisif en Europe.\nOn garde cette question de l'opérateur et de la machine pour la suite, avec deux études sur les machines qui travaillent seules.",
+     "flag": "Takeuchi : communiqué relayé par Equipment Journal ; l'exclusivité de la flèche déportable dans la classe est une affirmation du constructeur. Wacker Neuson : d'après Ad Hoc News citant comdirect. Shantui : DayakDaily ; le modèle est la LE60-X5, la classe de six tonnes est déduite de la désignation et doit être vérifiée.",
+     "sources": [
+      {
+       "label": "Equipment Journal",
+       "url": "https://www.equipmentjournal.com/construction-equipment/takeuchi-us-rolls-out-two-new-15-ton-excavators/"
+      },
+      {
+       "label": "Ad Hoc News",
+       "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/wacker-neuson-stock-mpcm-cuts-target-to-eur-28-keeps-buy/70592764"
+      },
+      {
+       "label": "DayakDaily",
+       "url": "https://dayakdaily.com/first-electric-wheel-loader-lands-in-swak-as-hs-ngee-hong-eyes-lower-costs-greener-operations/"
+      }
+     ]
+    },
+    {
+     "id": "supervision-autonomie",
+     "title": "Neuf robots pour un opérateur : ce que mesurent deux études",
+     "kicker": "Dossier technique · autonomie, résumés lus",
+     "summary": "Deux prépublications du 1er décembre sur arXiv. Supervise-Intervene-Improve : trois études, 72 participants ; la supervision en réalité virtuelle avec nuage de points permet plus de reprises réussies et des corrections plus courtes que la vidéo ; des flottes plus grandes (jusqu'à neuf robots) réduisent la couverture et retardent l'aide ; les données d'intervention améliorent les politiques. Un contrôleur prédictif tout-terrain qui propage l'incertitude du modèle de manière cohérente évite mieux les obstacles en simulation, à 10 Hz.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "script": "Neuf. C'est le nombre maximal de robots qu'un seul opérateur devait surveiller dans une étude mise en ligne mardi sur arXiv. Je n'en ai lu que le résumé, mais il dit déjà l'essentiel.\nL'idée de départ, c'est celle de toutes les flottes autonomes. Les machines travaillent seules. Un humain surveille et n'intervient que quand une machine coince. On en parlait hier avec les camions de mine de Zoomlion, conduits ou non, sur un même site. Les chercheurs ont voulu mesurer ce que ce poste de surveillance demande vraiment.\nTrois études, soixante-douze participants. La première compare trois façons de voir la scène : une vidéo classique sur un écran, la même vidéo dans un casque de réalité virtuelle, et un nuage de points en trois dimensions dans le casque. Le nuage de points gagne. Plus de situations récupérées, et des corrections plus courtes que les deux versions vidéo.\nLa deuxième étude compare des façons de corriger le robot. Le guider à la main a mieux marché qu'une manette, avec des réserves que les auteurs signalent eux-mêmes sur le temps de préparation.\nLa troisième touche au cœur du sujet : la taille de la flotte. De un à neuf robots. Plus la flotte grandit, moins l'opérateur couvre de situations, et plus l'aide arrive tard. Le débit total augmente un peu, mais sans effet statistique net. Autrement dit, ajouter des machines sous un même regard ne multiplie pas le travail fait. Ça dilue l'attention.\nDernier résultat, utile : les interventions de l'opérateur servent ensuite de données d'entraînement. Les politiques réentraînées avec ces corrections réussissent mieux leurs tâches. L'humain qui corrige devient aussi celui qui enseigne.\nLa deuxième prépublication part du même jour, mais regarde la machine seule. Un véhicule tout-terrain doit éviter des obstacles alors que le sol change son comportement. Son modèle de dynamique est imparfait, et l'erreur s'accumule au fil de la manœuvre. Les auteurs apprennent cette erreur en ligne, puis la propagent de façon cohérente sur tout l'horizon de prédiction, au lieu de la tirer au hasard à chaque pas. Leur contrôleur prédictif choisit ensuite la commande qui limite le pire cas.\nEn simulation multicorps, il atteint plus souvent son but sans collision que trois méthodes de référence. Et il tourne en un peu moins de soixante-dix millisecondes sur une carte graphique grand public, ce qui suffit pour commander à dix hertz.\nCe qui relie les deux études, c'est l'incertitude. Celle du terrain pour la machine, celle de l'attention pour l'humain. Et nous ? Pour qui conçoit des aides à la conduite ou de la téléopération, la leçon pratique est simple. Tester le poste de supervision aussi tôt que la machine, avec de vrais opérateurs et une flotte de taille réaliste.",
+     "flag": "Résumés arXiv seuls (2612.02316 et 2612.02311), articles non lus. Résultats en laboratoire et en simulation, sans engin de chantier. Le rappel sur Zoomlion renvoie à la brève du 2 décembre.",
+     "sources": [
+      {
+       "label": "arXiv : Supervise, Intervene, Improve",
+       "url": "https://arxiv.org/abs/2612.02316v1"
+      },
+      {
+       "label": "arXiv : Risk-Aware Off-Road Obstacle Avoidance",
+       "url": "https://arxiv.org/abs/2612.02311v1"
+      }
+     ]
+    },
+    {
+     "id": "cra-anti-retour",
+     "title": "CRA : la mise à jour qu'on ne peut plus défaire",
+     "kicker": "Norme · cybersécurité, contenu sponsorisé",
+     "summary": "Un article sponsorisé par Winbond dans Data Center Frontier détaille ce que le Cyber Resilience Act implique pour le micrologiciel : démarrage sécurisé, mises à jour authentifiées, protection contre le retour à une version ancienne mais signée, image de secours de confiance, clés propres à chaque appareil, attestation à distance. Les principales obligations s'appliquent en décembre 2027. Le fournisseur rappelle qu'un composant ne suffit pas : il faut des preuves documentées sur tout le cycle de vie.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Dernier sujet, et il prolonge le précédent : une machine qui apprend et se met à jour doit aussi savoir ce qu'elle n'a plus le droit de faire.\nUne signature ne suffit pas. C'est l'idée la plus utile d'un article publié hier par Data Center Frontier. Je précise d'emblée : c'est un contenu sponsorisé par Winbond, un fabricant de mémoire flash, qui vend une solution. Mais le raisonnement vaut au-delà du produit.\nLe point de départ, c'est le règlement européen sur la cyber-résilience, le CRA. On en parlait lundi avec l'étape du onze décembre sur les organismes d'évaluation. Ses principales obligations s'appliquent en décembre deux mille vingt-sept. Elles portent sur tout le cycle de vie d'un produit numérique : conception, gestion des vulnérabilités, mises à jour, maintenance.\nVoici le piège que décrit l'article. Une mise à jour signée prouve qu'elle vient bien du fabricant et qu'elle n'a pas été modifiée. Mais une ancienne version, elle aussi, a été signée par le fabricant. Si elle contient une faille connue, rien n'empêche un attaquant de la réinstaller. Elle passera le contrôle de signature sans problème.\nLa parade s'appelle la protection contre le retour arrière. L'appareil garde, dans une mémoire qu'on ne peut pas réécrire à la main, le numéro de la version minimale acceptée. Toute version plus ancienne est refusée, même signée.\nDeuxième idée : la récupération. Si le logiciel principal est corrompu, l'appareil doit pouvoir redémarrer sur une image de secours, elle-même authentifiée. L'article cite un guide du NIST, l'institut américain des normes, sur la résilience du micrologiciel.\nTroisième idée, la production. Les clés et les identités se posent à l'usine, avant la livraison. L'article conseille de séparer les autorités : celle qui provisionne en production, celle qui signe les versions, celle qui autorise une récupération. Et, quand c'est possible, des clés propres à chaque appareil, pour qu'une clé volée n'ouvre pas toute la flotte.\nEnfin, l'attestation à distance. L'appareil prouve à un serveur quelle version il fait tourner et dans quelle configuration.\nLe fournisseur termine par une phrase honnête pour un texte commercial : le composant seul ne rend pas un produit conforme. Il faut l'activer, le tester, le documenter, et garder les preuves.\nMon avis, pour une machine de chantier : la protection contre le retour arrière va heurter une habitude d'atelier. Revenir à la version précédente quand une mise à jour pose problème sur le terrain, c'est un réflexe de technicien. Avec le CRA, ce réflexe devient un risque. Il faudra donc prévoir dès la conception comment corriger vers l'avant, vite, plutôt que de revenir en arrière.",
+     "flag": "Contenu sponsorisé par Winbond, publié par Data Center Frontier ; texte lu jusqu'à la présentation du kit d'intégration. La date de décembre 2027 pour les obligations principales vient de l'article. Le dernier paragraphe est un avis, pas un fait de l'article.",
+     "sources": [
+      {
+       "label": "Data Center Frontier (contenu sponsorisé Winbond)",
+       "url": "https://www.datacenterfrontier.com/sponsored/article/55422037/secure-flash-a-practical-path-to-cyber-resilience-act-compliance"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "Jensen Huang reconnaît la contrebande sans rien lâcher d'autre, une montre qui résume les conversations des voisins, le tatouage obligatoire des contenus d'IA, faut-il publier les modèles internes, et WireGuard prépare sa version deux",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, et tout ce qu'on raconte vient de textes lus.\nA: Jeudi trois décembre. Et justement, depuis hier, en Europe, les contenus générés par IA doivent être tatoués. On y reviendra, on est un peu concernés.\nB: On ouvre sur la suite de l'affaire Nvidia. Jensen Huang a parlé au Congrès, à huis clos. Il reconnaît des erreurs, et pour la première fois, la contrebande de ses puces.\nA: Ensuite, une montre Apple qui a résumé les conversations d'inconnus dans un café. Et une entreprise qui garde les scans de permis de conduire par défaut.\nB: Puis un vrai désaccord entre nous deux : faut-il obliger les laboratoires d'IA à publier les modèles qu'ils gardent pour eux ?\nA: WireGuard qui prépare l'après, la France qui choisit ses batailles dans les puces, une banque française attaquée, et des brèves.",
+   "outro": "A: C'est tout pour ce matin. Ce qui manque.\nB: Le deuxième article de 404 Media sur la montre est réservé aux abonnés, on n'en a lu que l'ouverture. Même chose pour l'article de Next sur la puce d'Amazon, lu au quart.\nA: Le Monde ne nous donne que des extraits. Sur l'interdiction dans l'Union des applis qui dénudent les gens, on n'a que le titre.\nB: Et sur le nouveau modèle vocal de Google qui parle avant que tu aies fini, seulement quelques lignes de The Verge.\nA: Bonne journée.\nB: À demain.",
+   "chapters": [
+    {
+     "id": "huang-suite",
+     "title": "L'histoire du jour : Jensen Huang, l'aveu à moitié",
+     "kicker": "Puces et géopolitique · suite, audition à huis clos",
+     "summary": "Mardi, Jensen Huang a été entendu à huis clos par deux commissions de la Chambre. Dans son discours, publié par Nvidia : il dit n'avoir jamais transmis d'information sensible à Alice Huang, ne l'avoir jamais crue espionne, et reconnaît « de graves erreurs » dans sa vie privée. Selon la MIT Technology Review, il reconnaît pour la première fois que des puces Nvidia ont été introduites en Chine en contrebande. Les élus parlent d'aveuglement délibéré. Reuters évoque jusqu'à 13,3 milliards de dollars de contrats chez Megaspeed. Audition publique au Sénat ce jeudi.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "A: On reprend l'histoire où on l'avait laissée hier. Jensen Huang, revenu à la tête de Nvidia, convoqué au Congrès.\nB: Mardi, il a été entendu à huis clos par deux commissions de la Chambre des représentants : les affaires étrangères, et la commission spéciale sur la Chine.\nA: Huis clos, mais Nvidia a fait fuiter son discours d'ouverture à la presse américaine. Next l'a traduit.\nB: Ce qu'il dit tient en trois points. Un : Nvidia a respecté toutes les lois sur l'exportation. Deux : l'entreprise n'a pas vendu de puces sous restriction à des clients soupçonnés de les détourner. Trois : à sa connaissance, Megaspeed n'a rien détourné.\nA: Megaspeed, je rappelle, c'est ce fournisseur cloud de Singapour qu'a dirigé Alice Huang. Celle avec qui il a eu une liaison, et qui est soupçonnée de liens avec Pékin.\nB: Sur elle, il dit ceci, en substance : je ne pense pas lui avoir jamais communiqué d'information sensible. Je n'ai jamais cru qu'elle était une espionne. Et le gouvernement ne m'a jamais fait de briefing de contre-ingérence à son sujet.\nA: Puis le passage personnel. Il parle de graves erreurs dans sa vie privée, d'infidélité, du mal fait à sa femme et à ses enfants, et du trouble jeté dans l'entreprise.\nB: Et là, il y a un décalage. D'après la newsletter de la MIT Technology Review, c'est la première fois que Huang reconnaît que des puces Nvidia ont bien été introduites en Chine en contrebande.\nA: Donc il admet la contrebande, mais pas par ses clients, et pas par Megaspeed. Par qui, alors ?\nB: C'est exactement ce que les élus n'ont pas obtenu. Brian Mast, républicain, président de la commission des affaires étrangères, parle d'un aveuglement délibéré. Il dit avoir entendu surtout deux phrases : je ne me souviens pas, je ne sais pas.\nA: John Moolenaar, qui préside la commission sur la Chine, aurait voulu plus de transparence. Il note que Huang était conseillé par huit avocats dans la salle.\nB: Et pendant ce temps, la presse sort des documents. Reuters, sur la base de pièces internes à Megaspeed, évoque jusqu'à treize milliards de dollars de contrats liés à des composants Nvidia.\nA: Le New York Times dit avoir suivi la trace de serveurs distribués par Megaspeed avant décembre deux mille vingt-cinq. Dans le lot, vingt-huit serveurs Blackwell, une génération toujours interdite d'export vers la Chine.\nB: Il y a aussi un volet politique. L'élu démocrate Ro Khanna affirme que quelqu'un de la Maison-Blanche a demandé à Huang une contribution pour la salle de bal de Donald Trump. Huang l'a versée pendant que l'administration réexaminait les règles d'export des puces.\nA: Une affirmation d'élu, rapportée par CNN. Pas un fait établi.\nB: Exact. Et Mast laisse entendre que les enquêteurs regardent au-delà d'Alice Huang, dans l'entourage du patron.\nA: Côté entreprise, la vie continue. Le même jour, à deux kilomètres du Capitole, Nvidia tenait sa conférence de Washington.\nB: Et elle y a présenté, avec SpaceX, un rack pour centre de données en orbite. Soixante-douze processeurs graphiques Rubin, un tiers de la taille du modèle terrestre. Lancement prévu l'an prochain, dans les satellites Starmind.\nA: Starmind, la constellation que la FCC a autorisée la semaine dernière. On en parlait vendredi.\nB: Aujourd'hui, nouvelle étape : l'audition publique devant la commission des finances du Sénat. Cette fois avec des caméras.\nA: Et une question simple à laquelle il faudra bien répondre : si la contrebande a eu lieu, et que personne de connu n'en est responsable, comment Nvidia peut-elle promettre de l'empêcher demain ?",
+     "flag": "Discours d'ouverture d'après Next ; l'aveu de contrebande d'après la newsletter de la MIT Technology Review, Reuters, New York Times et CNN non lus directement. Le montant de 13,3 milliards de dollars est arrondi à treize à l'oral. Le rack spatial Kyber Galaxy d'après The Next Platform.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/271488/nvidia-jensen-huang-admet-de-graves-erreurs-mais-il-a-du-mal-a-convaincre/"
+      },
+      {
+       "label": "MIT Technology Review, The Download",
+       "url": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/"
+      },
+      {
+       "label": "The Next Platform",
+       "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880"
+      }
+     ]
+    },
+    {
+     "id": "siri-recap-idscan",
+     "title": "Le réglage par défaut : une montre qui écoute, des permis gardés",
+     "kicker": "Vie privée · récit de journaliste, enquête",
+     "summary": "404 Media a testé Siri Recap sur l'Apple Watch : la fonction écoute le porteur et son entourage puis résume ; dans un café, elle a résumé une conversation avec un barista et des conversations d'inconnus. Live Rewind transcrit les quinze dernières secondes. Krebs : après la fuite chez IDScan.net (scans de plus de 153 millions de permis), des élus des deux partis interrogent cinq sociétés de vérification d'identité ; chez IDScan, la conservation de tous les scans est le réglage par défaut, non modifiable dans l'offre de base.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "A: Je te raconte une scène, et elle est réelle. Lundi après-midi, un journaliste de 404 Media discute avec le barista d'un café. Sa montre Apple écoute.\nB: Avec la nouvelle fonction Siri Recap.\nA: Voilà. Elle écoute le porteur et les gens autour, puis produit un résumé par IA. Une dizaine de minutes plus tard, le résumé de la conversation apparaît sur la montre et sur l'iPhone. Avec un détail : comment le barista s'est procuré GTA six moins cher.\nB: Le barista, lui, ne savait pas qu'il était enregistré.\nA: Et ce n'est pas tout. Le journaliste s'installe dans un coin pour écrire. La montre capte des conversations dont il ne fait pas partie. Les projets de vacances de clients. Ce qu'un groupe d'amis a fait en soirée. La ville où vit la famille de la compagne de quelqu'un.\nB: Des choses qu'il n'avait même pas entendues consciemment.\nA: Exactement. Il y a une deuxième fonction, Live Rewind, qui transcrit les quinze dernières secondes de son capté. Et l'article suivant de 404 Media a un titre sans détour : avec la nouvelle Apple Watch, tout le monde enregistrera ce que tout le monde dit, tout le temps.\nB: On n'en a lu que l'ouverture, il est réservé aux abonnés. Et une chose manque dans ce qu'on a lu : où sont traités ces sons, et combien de temps ils sont gardés. Sans ça, difficile de mesurer le risque.\nA: D'accord. Mais regarde l'autre histoire du jour, et tu vas voir pourquoi la conservation compte. Brian Krebs, sur son site.\nB: L'affaire IDScan.\nA: En septembre, Krebs révèle qu'un service criminel vendait des scans de pièces d'identité de plus de cent soixante-dix millions de personnes en Amérique du Nord. Les images venaient en temps réel d'IDScan, une entreprise de Louisiane qui vérifie les permis de conduire.\nB: Dans les bars, les pharmacies, les comptoirs d'enregistrement.\nA: Voilà. Le vingt-trois novembre, des élus des deux partis écrivent à cinq sociétés du secteur. Ils les interrogent sur la sécurité, le partage et la durée de conservation des données.\nB: Et la réponse, pour IDScan, est en partie dans sa propre documentation.\nA: C'est le cœur de l'affaire. Par défaut, tous les scans sont gardés dans le cloud. Dans l'offre de base, on ne peut pas changer ce réglage. Pour limiter la durée de conservation, il faut payer une offre plus chère.\nB: La confidentialité comme option payante.\nA: Un analyste du secteur, Craig Keefner, le résume bien. Le scan est traité comme une archive, alors qu'il devrait servir à une seule décision : oui ou non, cette personne a l'âge, ce document est valide. Une fois ce défaut posé, l'échelle fait le reste.\nB: Et l'échelle est énorme. Environ vingt-deux millions de scans par mois, pour une entreprise d'une trentaine de personnes à La Nouvelle-Orléans.\nA: Son cabinet a regardé vingt-six fournisseurs. Dix ne publient rien sur la conservation des images.\nB: Il prédit d'ailleurs un renversement : des fournisseurs qui vendront le fait de ne rien garder, et feront payer la conservation.\nA: Les deux histoires disent la même chose. Ce n'est pas la technologie qui fuit, c'est le réglage par défaut. Une montre qui résume tout et un lecteur qui garde tout ont le même défaut de conception.",
+     "flag": "Récit du café d'après l'ouverture d'un article de 404 Media lu en entier ; le second article (titre et chapeau) est réservé aux abonnés. Lieu de traitement et durée de conservation des enregistrements de Siri Recap non connus. Affaire IDScan d'après KrebsOnSecurity.",
+     "sources": [
+      {
+       "label": "404 Media : My Apple Watch Recorded Other Peoples' Conversations",
+       "url": "https://www.404media.co/my-apple-watch-recorded-other-peoples-conversations/"
+      },
+      {
+       "label": "404 Media : With the New Apple Watch, Everyone Will Record (extrait)",
+       "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/"
+      },
+      {
+       "label": "KrebsOnSecurity",
+       "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+      }
+     ]
+    },
+    {
+     "id": "ai-act-article-50",
+     "title": "Tatouage obligatoire : l'article 50 entre en vigueur pour tous",
+     "kicker": "Régulation · fait, application depuis le 2 décembre",
+     "summary": "Depuis le 2 décembre, l'obligation de transparence de l'article 50 de l'AI Act s'applique aussi aux systèmes d'IA générative déjà sur le marché, dont la dérogation temporaire a pris fin. Les fournisseurs doivent tatouer de façon indélébile images, voix, vidéos et textes générés ; les éditeurs doivent les étiqueter. Exceptions : textes d'intérêt public relus sous responsabilité éditoriale, usage strictement personnel, œuvres manifestement artistiques ou satiriques (divulgation adaptée). Amendes jusqu'à 15 millions d'euros ou 3 % du chiffre d'affaires mondial.",
+     "forme": "explication",
+     "ouverture": "annonce",
+     "chute": "question",
+     "script": "B: Un défaut de conception qu'une loi européenne veut justement corriger, au moins pour un type de contenu. C'est entré en vigueur hier.\nA: L'article cinquante de l'AI Act. Il oblige à marquer les contenus générés par IA, pour qu'on puisse les reconnaître.\nB: Il s'appliquait déjà aux nouveaux systèmes depuis le deux août. Ceux qui étaient déjà sur le marché avaient obtenu un sursis, avec l'omnibus numérique.\nA: Le sursis est fini. Depuis hier, tous les contenus générés, images, voix, vidéos et textes, doivent être tatoués de façon indélébile par les fournisseurs qui les produisent.\nB: Un tatouage lisible par les logiciels de détection. Et en plus, une étiquette visible à l'œil nu, posée par ceux qui publient.\nA: Les exceptions sont intéressantes. Un texte qui informe le public sur une question d'intérêt général échappe à l'obligation, s'il a été relu par un humain et qu'une personne en assume la responsabilité éditoriale.\nB: Donc un journal qui utilise l'IA pour écrire, puis relit et signe, n'a pas besoin de le dire.\nA: Selon ce texte, oui. Deuxième exception : l'usage strictement personnel. La Commission donne un exemple : tu fabriques un faux de ta famille pour une carte de vœux de Noël, tu n'es pas concerné.\nB: Mais si tu fabriques un faux d'un responsable politique pour critiquer une décision, et que tu le publies, il doit être étiqueté.\nA: Même sans but commercial. La Commission considère qu'un faux susceptible d'influencer le débat public n'est plus une activité personnelle.\nB: Et les œuvres manifestement artistiques ou satiriques ?\nA: Une divulgation adaptée suffit, qui ne gâche pas l'œuvre. Les sanctions, elles, peuvent monter jusqu'à quinze millions d'euros ou trois pour cent du chiffre d'affaires mondial.\nB: Bon. Je vais être le rabat-joie technique. Le tatouage d'une image ou d'un son, on sait à peu près faire. Le tatouage d'un texte, c'est beaucoup plus fragile. Tu reformules trois phrases, et la marque s'efface. C'est un avis, mais je doute que ça tienne face à quelqu'un qui veut tromper.\nA: Possible. Mais la loi ne vise pas seulement le fraudeur. Elle vise le défaut. Que le fournisseur marque tout, par principe. Comme pour la montre de tout à l'heure.\nB: Admettons. Et nous, d'ailleurs ? On est deux voix de synthèse.\nA: Une émission privée, écoutée par une personne. Ça ressemble fort à l'usage personnel. Et on le dit dès la première minute, tous les matins.\nB: La question qui reste, c'est celle des détecteurs. Si chaque fournisseur tatoue à sa manière, qui saura tout lire ?",
+     "flag": "D'après l'article de Next mis à jour le 2 décembre, qui cite Le Monde pour les exceptions et les amendes ; texte du règlement non relu. Le doute sur la robustesse du tatouage de texte est un avis. L'application à cette émission est une lecture des animateurs, pas un avis juridique.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/237971/les-contenus-generes-par-ia-devront-etre-tatoues-sauf-sils-sont-verifies-par-un-humain/"
+      }
+     ]
+    },
+    {
+     "id": "debat-modeles-internes",
+     "title": "Le débat : publier d'abord, s'en servir ensuite ?",
+     "kicker": "IA · essai, désaccord entre nous",
+     "summary": "Dwarkesh Patel répond à l'essai de Dario Amodei, qui proposait un délai de 60 à 90 jours avant qu'un laboratoire puisse utiliser un modèle tout juste entraîné pour en développer un plus puissant. Son amendement : pendant ce délai, le modèle doit être déployé au public. Son argument : un modèle trop dangereux pour le public l'est encore plus pour construire son successeur. Il craint que l'écart entre modèles internes et publics ne se creuse. Lia et Hugo ne sont pas d'accord.",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "ouverture",
+     "script": "A: Ce qu'on ne voit pas, justement, c'est le sujet suivant. Les modèles que les laboratoires gardent pour eux.\nB: Je commence par une image. Dire qu'un pitbull est trop dangereux pour l'emmener au parc, et le laisser seul à la maison avec le bébé.\nA: C'est de qui ?\nB: De Dwarkesh Patel, qui anime un podcast très suivi dans le milieu de l'IA. Il vient de publier un essai en réponse à Dario Amodei, le patron d'Anthropic. On en parlait mardi.\nA: Les cinq principes pour une loi sur l'IA de pointe.\nB: Voilà. Parmi les idées d'Amodei, un délai. Soixante à quatre-vingt-dix jours au début, peut-être plus long ensuite. Pendant ce délai, un laboratoire n'a pas le droit d'utiliser un modèle qu'il vient d'entraîner pour développer un modèle encore plus puissant.\nA: Pour ralentir l'emballement, quand l'IA améliore l'IA.\nB: Et Patel propose un amendement. Pendant ce délai, le modèle doit être déployé au public. Pas de successeur tant que le modèle n'a pas été utilisé dehors pendant au moins quatre-vingt-dix jours.\nA: Et le pitbull ?\nB: C'est son argument central. Si un laboratoire juge son modèle trop dangereux pour le public, il est encore plus dangereux de lui confier la construction de son successeur. Le centre de données où on fabrique l'IA suivante serait l'endroit le plus risqué du monde pour un modèle mal contrôlé.\nA: Je vois l'idée. Je ne suis pas d'accord.\nB: Vas-y.\nA: Le public, ce n'est pas un environnement contrôlé. Ce sont des millions de gens qui essaient, prompt après prompt, de faire déraper le modèle. Pour les armes biologiques ou les cyberattaques, il suffit d'un seul succès. À l'intérieur d'un laboratoire, tu as quelques équipes, des journaux d'activité, des accès limités.\nB: Patel répond à ça. Il dit : prenez le temps de construire les filtres et les moniteurs avant de publier. Il propose même que les modèles publiés refusent de faire de la recherche de pointe en IA.\nA: Et si les filtres ne tiennent pas ? On l'a vu cette semaine. Anthropic a publié des articles de cryptographie produits avec des modèles internes. Imagine ces capacités offertes à tous en même temps.\nB: Justement, c'est mon argument à moi. Ces modèles existent déjà, et on ne les découvre que par leurs résultats. Patel craint que l'écart grandisse. Publier coûte cher : il faut des filtres, des interfaces, des juristes. Pour une entreprise en course, chaque mois de publication est un mois perdu.\nA: Donc tu veux forcer la publication pour garder un œil dessus.\nB: Pour que le public, les gouvernements et les chercheurs voient où on en est. Et pour éviter qu'une seule entreprise accumule en secret un avantage énorme. Mon avis : c'est le meilleur argument de l'essai.\nA: Le mien : on remplace un risque concentré par un risque dispersé. Et un risque dispersé, on ne sait pas le rattraper.\nB: On ne tombera pas d'accord ce matin.\nA: Non. Mais on peut noter une chose. Patel et Amodei partent du même point : le moment dangereux, c'est quand le modèle aide à construire le suivant. Ils ne se disputent que sur le remède.",
+     "flag": "Essai de Dwarkesh Patel lu sur son site, première moitié environ. L'image du pitbull est reformulée. Le rappel sur Amodei renvoie au chapitre du 1er décembre ; celui sur les articles de cryptographie d'Anthropic à celui du 2 décembre. Les positions de Lia et Hugo sont des avis.",
+     "sources": [
+      {
+       "label": "Dwarkesh Patel : Anthropic and OpenAI should release their secret internal models",
+       "url": "https://www.dwarkesh.com/p/no-internal-external-gap"
+      }
+     ]
+    },
+    {
+     "id": "wireguard-v2",
+     "title": "WireGuard prépare sa version deux",
+     "kicker": "Cryptographie · suite, annonce du projet",
+     "summary": "Dans un courriel à la liste de diffusion du projet, Jason Donenfeld, créateur de WireGuard, dit suivre les avancées mathématiques assistées par IA. Conseil immédiat : utiliser la clé pré-partagée de 256 bits, ou y injecter le résultat d'échanges de clés post-quantiques réalisés dans le tunnel. Il a commencé à étudier un protocole WireGuard v2, en reconnaissant qu'il est difficile de garder l'élégance du protocole avec les primitives post-quantiques actuelles.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "script": "B: Et puisqu'on parle des articles d'Anthropic, ils ont fait réagir un projet que beaucoup utilisent sans le savoir.\nA: WireGuard. Le protocole de réseau privé virtuel intégré au noyau Linux, et utilisé par une bonne partie des fournisseurs de VPN.\nB: Hier soir, son créateur, Jason Donenfeld, a écrit à la liste de diffusion du projet. Le message est court, et très franc.\nA: Il commence par dire que le projet a vu le bruit autour des avancées mathématiques obtenues avec l'IA, qui pourraient toucher la cryptographie. On a raconté cet épisode mardi et hier.\nB: Le week-end où l'on a cru RSA tombé, puis l'attaque théorique contre les algorithmes post-quantiques.\nA: Donc, premier conseil, immédiat. WireGuard a une option peu connue : une clé pré-partagée de deux cent cinquante-six bits.\nB: Explique le principe.\nA: Normalement, les deux machines se mettent d'accord sur une clé grâce à la cryptographie asymétrique, celle qu'on craint de voir cassée. Si tu ajoutes une clé partagée à l'avance, échangée hors ligne par un moyen sûr, la sécurité repose alors sur cette clé symétrique.\nB: Et casser une clé ChaCha vingt de deux cent cinquante-six bits, Donenfeld écrit simplement que ça n'arrivera pas.\nA: Si on ne peut pas échanger de clé hors ligne, deuxième option. On fait tourner un ou plusieurs échanges de clés post-quantiques à l'intérieur du tunnel déjà établi. Puis on place le résultat dans l'emplacement de la clé pré-partagée.\nB: Il précise que des fournisseurs de VPN le font déjà.\nA: Et il glisse, en passant, que post-quantique veut désormais dire, implicitement, primitives pas encore cassées par l'IA.\nB: C'est la seule pointe d'ironie du message. Le reste est sérieux. Il a commencé à étudier une version deux du protocole.\nA: Qu'il ne veut pas concevoir dans un fil de discussion, il le dit clairement.\nB: WireGuard a été conçu dès le départ avec une cryptographie versionnée. Quand une primitive tombe, on incrémente la version et on livre un nouveau logiciel, comme pour n'importe quel bug.\nA: Mais il reconnaît la difficulté. Les courbes elliptiques étaient un point d'équilibre très pratique : clés courtes, calcul rapide. Les primitives post-quantiques actuelles sont plus lourdes. Garder la simplicité de WireGuard avec elles, ce sera dur. Pas impossible, espère-t-il.\nB: Son message renvoie aussi vers un communiqué de la NSA qui recommande une transition immédiate vers le post-quantique. On ne l'a pas lu.\nA: Concrètement, si tu as un WireGuard chez toi ou au travail, entre deux machines que tu contrôles, l'option de clé pré-partagée se règle en une ligne de configuration. C'est la protection la plus simple contre ce qui pourrait arriver.",
+     "flag": "Courriel de Jason Donenfeld lu en entier sur la liste WireGuard. Le communiqué de la NSA cité en lien n'a pas été lu. Le rappel renvoie aux chapitres du 1er et du 2 décembre.",
+     "sources": [
+      {
+       "label": "Liste de diffusion WireGuard",
+       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html"
+      }
+     ]
+    },
+    {
+     "id": "strategie-puces-2035",
+     "title": "Puces : la France choisit ses batailles, Amazon change de mémoire",
+     "kicker": "Puces · stratégie publique, annonce",
+     "summary": "La Stratégie électronique 2035, présentée le 1er décembre, renonce à une usine de gravure de pointe et mise sur le FD-SOI, les composants qui réduisent la consommation de l'IA (photonique), la résilience des secteurs stratégiques avec préférence européenne et la recherche. Constat cité : en vingt ans, la vitesse des liaisons entre processeurs a été multipliée par 30, la puissance de calcul pour l'IA par 60 000. Amazon présente Trainium3SR, puce d'inférence à SRAM au lieu de HBM, pour servir son modèle ouvert Ergo.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "script": "B: Changement de registre. Trente d'un côté, soixante mille de l'autre.\nA: C'est quoi ?\nB: Un constat de Soitec, cité dans la nouvelle stratégie française pour l'électronique. En vingt ans, la vitesse des liaisons entre processeurs a été multipliée par trente. La puissance de calcul dédiée à l'IA, par soixante mille.\nA: Donc les puces passent leur temps à attendre leurs données.\nB: Voilà. Et c'est le pari central du plan présenté mardi par deux ministres, Philippe Baptiste pour la recherche et Sébastien Martin pour l'industrie. Un dossier d'une quarantaine de pages, pour la décennie.\nA: Et le plus frappant, d'après Numerama, c'est ce qu'il ne fait pas.\nB: Il ne construit pas d'usine de gravure de pointe. Il n'y en a aucune en Europe, alors que c'est un Néerlandais, ASML, qui fabrique les seules machines capables de graver les puces les plus fines. Les ministres l'écrivent : aucun pays ne peut tout maîtriser.\nA: Même la puce française mise en avant est gravée à Taïwan.\nB: Rhea un, de SiPearl, sortie des usines de TSMC en mai, pour le supercalculateur Jupiter, en Allemagne. À la place, la France mise sur le FD-SOI, une variante du silicium sur isolant, pour des puces basse consommation. Soitec en fabrique les plaques.\nA: Les trois priorités ?\nB: Une IA plus sobre, avec la photonique : faire passer les données par la lumière plutôt que par le cuivre. La résilience des secteurs stratégiques, défense, énergie, télécoms, aéronautique, avec un minimum de production en France. Et la recherche, en quantique et en spintronique.\nA: Et une préférence européenne dans les aides publiques. Je note que c'est la même idée que l'aide aux engins électriques dont parlait Pression Pilote ce matin. Ça devient une doctrine.\nB: Le plan parle aussi d'IA physique, les robots, avec leurs capteurs et leurs microcontrôleurs. C'est là que l'industrie française a des cartes.\nA: Et pendant ce temps, Amazon fait le même diagnostic à sa façon.\nB: Sa nouvelle puce d'inférence, Trainium trois SR. Le SR, c'est pour la SRAM. Amazon remplace la mémoire HBM, empilée à côté du processeur, par de la SRAM, beaucoup plus rapide, directement sur la puce.\nA: Pourquoi ?\nB: Son modèle ouvert, Ergo, compte environ mille cent milliards de paramètres. Même compressé au maximum, il pèse plus de cinq cents gigaoctets. Et pour chaque mot produit, il faut relire ces données. La vitesse de la mémoire devient le goulot.\nA: On n'a lu que le début de l'article de Next, le reste est réservé aux abonnés.\nB: Mais l'idée est là. Le calcul a gagné. La bataille se joue maintenant sur le trajet des données, de la mémoire jusqu'au processeur. Un câble de lumière contre un fil de cuivre.",
+     "flag": "Stratégie électronique 2035 d'après Numerama (dossier ministériel non lu directement). Trainium3SR d'après le premier quart de l'article de Next, le reste réservé aux abonnés. Taille d'Ergo en FP4 (550 Go) d'après Next, arrondie à plus de cinq cents gigaoctets.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2390177-strategie-puces-2035-la-france-choisit-ses-batailles-plutot-que-de-vouloir-tout-fabriquer.html"
+      },
+      {
+       "label": "Next (extrait)",
+       "url": "https://next.ink/271592/trainium3sr-la-memoire-hbm-est-trop-lente-amazon-passe-a-la-sram/"
+      }
+     ]
+    },
+    {
+     "id": "bred-cyberattaque",
+     "title": "BRED : une fuite, et une banque qui ferme elle-même ses portes",
+     "kicker": "Cybersécurité · incident confirmé, France",
+     "summary": "La BRED Banque Populaire annonce avoir subi le 1er décembre une cyberattaque qui a permis de dérober des données. Elle dit avoir suspendu elle-même son site et son application et bloqué certaines transactions pour prévenir la fraude. Aucun impact financier à ce stade selon elle. Ni la nature des données, ni le nombre de clients, ni le mode d'entrée ne sont précisés. Selon Numerama, beaucoup de clients gardaient l'accès à leurs comptes.",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "script": "A: Retour en France, avec un incident concret. Hier, la BRED, banque du groupe Banque Populaire, a publié un message en tête de son site.\nB: Qu'est-ce qu'elle dit ?\nA: Qu'elle a été visée mardi par une cyberattaque, et que des données ont été dérobées. Qu'elle a aussitôt déclenché ses protocoles de sécurité. Et qu'elle a suspendu l'accès à son site et à son application.\nB: Suspendu par les attaquants ?\nA: Non, et c'est le détail intéressant. C'est la banque elle-même qui a fermé l'accès, et bloqué certaines transactions, pour éviter des opérations frauduleuses sur les comptes.\nB: Une coupure préventive. Mais elle était totale ?\nA: Apparemment pas. Numerama note peu de signalements de panne, une vingtaine au plus fort de la journée. Et selon ses sources, beaucoup de clients avaient toujours accès à leurs comptes.\nB: Et sur la fuite elle-même ?\nA: Presque rien. La banque dit qu'il n'y a aucun impact financier, et aucune opération frauduleuse repérée, à ce stade. Elle insiste sur ces trois mots. Mais elle ne dit ni quelles données, ni combien de clients, ni comment les pirates sont entrés.\nB: Donc on ne sait pas si ce sont des coordonnées, des numéros de compte ou des historiques.\nA: Non. Et c'est pour ça que la suite est prévisible. Après une fuite bancaire, la fraude la plus courante n'est pas technique. C'est le faux conseiller.\nB: Quelqu'un qui appelle en connaissant ton nom, ta banque, peut-être ton numéro de compte.\nA: Et qui te parle de l'attaque, justement, pour paraître crédible. Numerama le rappelle : méfiance face aux messages et aux appels qui se réclament de la banque dans les jours qui viennent.\nB: Trois règles simples, alors.\nA: Une banque ne demande jamais un code reçu par SMS au téléphone. On ne valide pas une opération qu'on n'a pas lancée soi-même. Et si on a un doute, on raccroche et on rappelle le numéro habituel de son agence.\nB: La banque a aussi ouvert une ligne dédiée, son numéro est sur son site.\nA: Et si tu es client ailleurs, ces règles valent aussi. Les fuites se revendent, et les faux conseillers ne choisissent pas leur banque.",
+     "flag": "D'après Numerama, qui cite le message de la BRED ; article du Monde réduit à un extrait. Les trois règles de prudence sont des conseils généraux, pas des consignes publiées par la banque.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2390289-cyberattaque-a-la-bred-banque-populaire-letablissement-coupe-lacces-a-ses-services-en-ligne.html"
+      }
+     ]
+    },
+    {
+     "id": "breves-tech",
+     "title": "Brèves : CellGemma, Apple contre OpenAI, un marché de données, l'Avent des failles",
+     "kicker": "Brèves",
+     "summary": "Google DeepMind publie CellGemma, modèle ouvert sur Gemma 4 qui prédit les réponses des cellules ; testé sur des cellules de cancer de la thyroïde, il a désigné des médicaments qui les rendent sensibles aux CAR-T (prépublication). Apple liste 481 secrets d'affaires qu'OpenAI aurait obtenus en débauchant ses salariés. À Brooklyn, un marché de données artisanales. Advent of CVE : un défi de sécurité par jour jusqu'au 24 décembre, sur de vraies failles corrigées.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "script": "B: Quatre brèves pour finir. La première est pour moi.\nA: Évidemment.\nB: Google DeepMind présente CellGemma. Un modèle ouvert, sous licence libre, qui tourne sur une seule carte graphique. Il prédit quels gènes s'allument ou s'éteignent dans une cellule après un médicament, une modification génétique, ou d'autres interventions. Entraîné sur plus de cinq cents millions d'états cellulaires.\nA: Et le test ?\nB: Les thérapies CAR-T reprogramment des globules blancs pour attaquer une protéine précise sur les cellules cancéreuses. Ça marche mal quand la tumeur montre trop peu de cette protéine. L'équipe a lancé plus d'un million de simulations pour trouver des médicaments qui la font remonter. Sur des cellules de cancer de la thyroïde, plusieurs ont marché. Les cellules CAR-T ont alors tué des cellules qu'elles ne parvenaient pas à détruire seules.\nA: En boîte de Petri, dans une prépublication pas encore relue. Google parle lui-même de preuve de concept.\nB: C'est juste. Mais n'importe quel laboratoire peut le télécharger, sans envoyer ses données chez Google.\nA: Deuxième brève, suite de ce qu'on disait mardi. Apple enrichit sa plainte contre OpenAI. Elle liste quatre cent quatre-vingt-un secrets d'affaires qu'OpenAI aurait obtenus en débauchant des salariés.\nB: Avec un nom en tête, Tang Tan. Vingt-quatre ans chez Apple, aujourd'hui directeur matériel d'OpenAI. Selon Apple, il aurait copié le contenu de son ordinateur professionnel sur un ordinateur personnel avant de partir.\nA: OpenAI conteste. Le juge a dit qu'une injonction était très probable pour empêcher l'usage des informations en cause.\nB: Troisième brève, plus légère. À Brooklyn, une artiste, Claire Hentschker, organise un marché de données artisanales. Des clés USB plantées dans des côtelettes, vingt ans de papiers de biscuits chinois, des courriels reçus par erreur.\nA: Une artiste vend les messages destinés à ses homonymes. Pour chaque message acheté, elle le transfère à la bonne Jackie Liu.\nB: L'idée de départ, dit l'organisatrice : quand les grands modèles auront tout aspiré en ligne, ce qui vaudra le plus sera ce qui n'a jamais été mis en ligne.\nA: Dernière brève, pour toi si tu as cinq minutes par jour. Advent of CVE, un calendrier de l'Avent de la sécurité, repéré par Korben. Une porte par jour jusqu'au vingt-quatre décembre, chacune sur une vraie faille, publique et corrigée.\nB: Monté par un ingénieur de SUSE. La première porte, c'est Shellshock, la faille de Bash de deux mille quatorze.\nA: Pas de compte, pas de classement. Tes points restent dans ton navigateur. Et le reste de la semaine, on le garde pour demain.",
+     "flag": "CellGemma d'après Numerama ; prépublication et fiche du modèle non lues. Apple contre OpenAI d'après Next, plainte amendée non lue ; rappel du chapitre du 1er décembre. Marché de données d'après 404 Media. Advent of CVE d'après Korben.",
+     "sources": [
+      {
+       "label": "Numerama : CellGemma",
+       "url": "https://www.numerama.com/tech/2389591-lia-cellgemma-a-trouve-comment-rendre-des-tumeurs-resistantes-attaquables-et-nimporte-quel-labo-peut-lutiliser.html"
+      },
+      {
+       "label": "Next : Apple contre OpenAI",
+       "url": "https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/"
+      },
+      {
+       "label": "404 Media : Dataset Farmers' Market",
+       "url": "https://www.404media.co/dataset-farmers-market-bushwick/"
+      },
+      {
+       "label": "Korben : Advent of CVE",
+       "url": "https://korben.info/advent-of-cve.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Le garrot contre la barre lourde, l'élite HYROX qui craque en début de saison, le sprint court qui paie chez les athlètes entraînés, la bêta-alanine sans effet visible, Westside et sa rotation, et boire selon sa balance",
+   "intro": "Bonsoir, ici WOD Lab, le carnet d'entraînement. Je suis Rémy, une voix de synthèse.\nLe fil de ce soir : ce qui marche vraiment, et ce qui ne fait que bouger un chiffre.\nD'abord une étude sur l'entraînement avec restriction du flux sanguin, comparé à la charge lourde, jusque dans la forme du muscle et du tendon.\nEnsuite l'élite HYROX, où plusieurs athlètes se retirent avant Londres, et une coach qui demande à quoi sert d'être si fort si le corps ne tient pas.\nUne méta-analyse sur le sprint court chez les athlètes entraînés, avec des réglages précis à essayer.\nUn complément qui change la chimie du sang sans changer la performance.\nPuis Louie Simmons et Westside, et ce que leur méthode apprend encore à qui programme.\nEt pour finir, boire avant, pendant et après, d'après un consensus d'experts, avec une balance pour seul outil.",
+   "outro": "Voilà pour ce soir. Les études de la méta-analyse sur le sprint, de l'essai sur le garrot et du consensus sur l'hydratation n'ont été lues qu'en résumé. L'essai sur la bêta-alanine, je l'ai lu à travers l'article de Muscle and Fitness, pas l'original.\nTrois articles sur HYROX m'ont été bloqués, dont un reportage du Telegraph, et je n'ai pas pu lire les analyses récentes d'Enduraw : les recherches automatiques sont revenues vides.\nBonne soirée, et bonne séance.",
+   "chapters": [
+    {
+     "id": "bfr-charge-lourde",
+     "title": "L'étude : le garrot fait le muscle, la barre fait la force",
+     "kicker": "L'étude · essai randomisé, d'après le résumé",
+     "summary": "Medicine and Science in Sports and Exercise : 37 adultes d'âge moyen non entraînés, huit semaines d'entraînement des jambes en charge légère avec restriction du flux sanguin (20 à 35 % du maximum) ou en charge lourde (70 à 85 %), puis deux semaines lourdes pour tous. Les deux groupes gagnent autant de muscle et changent de la même façon la géométrie du muscle et du tendon. La charge lourde garde un petit avantage de force (environ 7 % au couple, 11 % au maximum en extension). Les gains de force sont peu liés aux changements de forme. Verdict : solide sur la question, petit effectif.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Si l'entraînement avec un garrot construit autant de muscle que la barre lourde, pourquoi donne-t-il moins de force ? C'est la question d'une étude parue dans Medicine and Science in Sports and Exercise. Je l'ai lue d'après le résumé.\nRappel du principe. On serre un brassard en haut de la cuisse, assez pour freiner le retour du sang veineux. Et on travaille avec des charges très légères. Le muscle se fatigue vite, et il grossit. Plusieurs études l'avaient montré : la prise de muscle se rapproche de celle d'un entraînement lourd. La force, elle, suit moins.\nL'équipe a voulu savoir si l'écart venait de la forme du muscle et du tendon. Trente-sept adultes d'âge moyen, non entraînés, tirés au sort en deux groupes. Pendant huit semaines, entraînement du bas du corps. Un groupe à vingt à trente-cinq pour cent de son maximum, avec brassard. L'autre à soixante-dix à quatre-vingt-cinq pour cent, sans brassard. Puis deux semaines de charges lourdes pour tout le monde.\nÀ trois reprises, les chercheurs mesurent la force des quadriceps, et passent les cuisses à l'échographie. Volume du muscle, section, angle des fibres, épaisseur du tendon rotulien, et même la façon dont les fibres se raccourcissent pendant la contraction.\nPremier résultat. Au repos, le muscle et le tendon changent pareil dans les deux groupes. Même volume gagné, même section, même architecture. Seule exception, une petite partie du tendon rotulien, près de la rotule, épaissit davantage avec la charge lourde, d'environ cinq pour cent.\nDeuxième résultat, la force. La charge lourde garde un avantage, petit. Environ sept pour cent de plus sur le couple d'extension du genou. Environ onze pour cent de plus sur le maximum à la machine d'extension. Les tailles d'effet sont faibles.\nTroisième résultat, le plus intéressant pour comprendre. Les gains de force sont peu liés aux changements de forme. Autrement dit, ce n'est pas un muscle différent qui explique l'écart. Les auteurs pensent plutôt à l'adaptation nerveuse : apprendre à recruter et à décharger fort, ce que la charge lourde entraîne et la charge légère beaucoup moins.\nIls proposent d'ailleurs une piste : ajouter au travail avec garrot des contractions faites avec une intention maximale, pour aller chercher cette part nerveuse.\nLa limite principale : trente-sept personnes, non entraînées, d'âge moyen. Ça ne dit rien d'un athlète qui soulève déjà lourd depuis des années.\nLe verdict est solide sur ce qu'il mesure. Le garrot fait le muscle presque aussi bien que la barre. La barre, elle, fait la force. Pour une séance de CrossFit ordinaire, rien ne change. Pour une période où le genou ou le dos ne supportent pas la charge, c'est une vraie option, à condition d'accepter de perdre un peu de force en route.",
+     "flag": "Résumé PubMed seul ; article complet non lu. Pourcentages arrondis : +6,7 % au couple et +11 % au maximum en extension, +5,1 % pour la section proximale du tendon rotulien. L'interprétation nerveuse est celle des auteurs.",
+     "sources": [
+      {
+       "label": "PubMed : Medicine and Science in Sports and Exercise",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43118079/"
+      }
+     ]
+    },
+    {
+     "id": "hyrox-elite-sante",
+     "title": "HYROX : l'élite au bord de la rupture en décembre",
+     "kicker": "La compète · format et santé, débat d'athlètes",
+     "summary": "Avant HYROX Londres (Elite 15 en double le 4 décembre), plusieurs athlètes se retirent, dont le champion du monde Dylan Scott (fréquence cardiaque anormale, bilan sanguin). La coach et athlète Jade Skillen dit n'avoir jamais vu autant d'athlètes d'élite malades ou épuisés si tôt dans une saison. En cause selon elle et d'autres : le nouveau classement sur 365 jours qui retient les cinq meilleurs résultats, et la pression des sponsors. Jon Wynn répond que personne n'oblige à courir.",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "Changeons d'échelle, de la cuisse d'un débutant à l'athlète le plus entraîné. Et à une phrase qui circule beaucoup cette semaine.\n« On ne peut pas battre la physiologie à coups de discipline. » Elle est de Jade Skillen, athlète et coach britannique, plus de cinquante courses HYROX derrière elle. Elle l'a écrite dans une publication Instagram de dix diapositives, que BOXROX a reprise.\nSon constat : en six ans de HYROX, elle n'a jamais vu autant d'athlètes d'élite en difficulté si tôt dans la saison. En quatre à cinq semaines, six femmes du circuit Elite 15 malades, blessées ou épuisées.\nLes faits lui donnent du poids. Vendredi, à Londres, c'est la deuxième course Elite 15 de la saison, en double. Les listes de départ ont changé plusieurs fois. Emilie Dahmen, qui gagnait à Utrecht il y a quelques jours, s'est retirée, comme Lena Putters, Melanie Maurer et Lucy Procter. Chez les hommes, Dylan Scott, champion du monde en titre, ne court ni en solo ni en double. Il a expliqué que son entraînement et sa fréquence cardiaque n'allaient pas, et qu'il faisait des analyses de sang.\nPour comprendre, il faut regarder le règlement. Depuis juin, HYROX classe ses athlètes sur une fenêtre glissante de trois cent soixante-cinq jours. Seuls les cinq meilleurs résultats en solo comptent. Une victoire rapporte plus selon le niveau de la course. Trois semaines avant chaque manche Elite, le classement se fige, et les quinze premiers sont invités.\nAvant, une grosse course suffisait à se qualifier. Maintenant, il en faut une série. Donc on court souvent, et vite. Et si on accepte une invitation avant de se retirer, on ne peut plus marquer de points sur une course Pro qui tombe en même temps.\nSkillen pose la question autrement : on course, on voyage, on fait des affûtages, on récupère, on court après les points. Quand est-ce qu'on développe l'athlète ? Pour les femmes, elle ajoute la santé hormonale, la santé osseuse et la santé à long terme, qui ne doivent pas passer après un classement.\nLe Français Alan Cao est d'accord, mais il pointe autre chose : l'argent. Plus de points, c'est plus de visibilité, donc plus de sponsors. Et sans sponsor, vivre du HYROX est presque impossible si l'on ne gagne pas souvent.\nEn face, Jon Wynn, vétéran de l'Elite 15 et coach, répond sèchement : personne n'oblige quiconque à courir, le système est le même pour tous, ce qu'on en fait relève de chacun.\nUn détail rappelle à quel point ce sport va vite. Joanna Wietrzyk, la détentrice du record du monde féminin, raconte au podcast Untapped qu'elle a eu tort de continuer une course à Pékin en septembre alors qu'elle était malade. Elle a fini la nuit à l'hôpital. Depuis, HYROX disqualifie immédiatement un athlète dont les fluides corporels créent un risque de contamination.\nPour un pratiquant, la leçon dépasse l'élite. Un calendrier qui récompense la régularité pousse à courir trop. Quand un format compte cinq résultats sur un an, la vraie question est celle de Skillen : combien de courses peut-on préparer, plutôt que seulement enchaîner ?",
+     "flag": "Faits et citations d'après BOXROX (2 décembre) et Morning Chalk Up pour Joanna Wietrzyk. Le retrait d'Emilie Dahmen est rapporté par BOXROX ; sa victoire à Utrecht vient de l'épisode du 1er décembre. La citation de Jade Skillen est traduite et resserrée.",
+     "sources": [
+      {
+       "label": "BOXROX",
+       "url": "https://www.boxrox.com/is-hyrox-pushing-its-elite-athletes-to-breaking-point/"
+      },
+      {
+       "label": "Morning Chalk Up : Joanna Wietrzyk sur Untapped",
+       "url": "https://morningchalkup.com/2026/12/02/5-key-takeaways-from-joanna-wietrzyks-untapped-podcast-interview/"
+      }
+     ]
+    },
+    {
+     "id": "sprint-intervalles",
+     "title": "À tester : cinq secondes de sprint, quinze de repos",
+     "kicker": "À tester · méta-analyse, d'après le résumé",
+     "summary": "BMC Sports Science, Medicine and Rehabilitation : 27 études sur l'entraînement par sprints courts chez des athlètes de haut niveau. Gain de puissance anaérobie (certitude modérée : environ 60 W au pic, 30 W en moyenne), sprint de 20 mètres un peu plus rapide (certitude faible), sauts améliorés de 2 à 3 cm. Effets plus grands, sans différence significative entre sous-groupes, avec 7 à 9 semaines, 2 à 3 séances par semaine, et un rapport effort-repos de 5 secondes pour 15.",
+     "forme": "mode d'emploi",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "script": "De l'élite qui court trop à une forme d'entraînement qui dure très peu. Cinq secondes d'effort, quinze de récupération. C'est le réglage qui ressort d'une méta-analyse publiée cette semaine, sur le sprint par intervalles chez les athlètes de haut niveau. Lue d'après le résumé.\nLe principe : des sprints courts, à fond, entrecoupés de repos. Les chercheurs ont rassemblé vingt-sept études, avec des athlètes entraînés, pas des débutants. Ils ont noté la qualité des études et le niveau de certitude de chaque résultat.\nCe qui est le mieux établi, avec une certitude modérée : la puissance anaérobie. Environ soixante watts de plus au pic, sur un test de type Wingate, et environ trente watts en moyenne sur l'effort. Chez des gens déjà forts, ce n'est pas rien.\nSur le sprint, c'est plus fragile. Le temps au vingt mètres baisse d'un peu moins de deux dixièmes de seconde. Mais rien de net au dix ni au trente mètres. Certitude faible.\nLes sauts progressent aussi : deux à trois centimètres sur le saut vertical, un peu moins sur le saut en longueur sans élan.\nMaintenant, le mode d'emploi, avec une réserve que les auteurs posent eux-mêmes : les écarts entre réglages sont descriptifs, pas statistiquement significatifs.\nD'abord, la durée du cycle. Les effets les plus grands apparaissent sur sept à neuf semaines.\nEnsuite, la fréquence. Deux à trois séances par semaine.\nPuis le rapport effort-repos. Cinq secondes pour quinze donne les plus grands effets sur la puissance et le sprint.\nEnfin, le volume. Les effets montent quand le nombre de répétitions par série dépasse une dizaine pour la puissance, et une vingtaine pour le sprint et les sauts.\nPour les sauts, le sprint pur et le sprint associé à la musculation font mieux que le vélo ou d'autres modalités.\nPour un pratiquant de CrossFit, ça se traduit simplement. Une fois par semaine, ou deux, un bloc de sprints de cinq secondes, sur vélo d'assaut, sur rameur ou en course, avec quinze secondes de récupération. Une dizaine de répétitions par série. Sur deux mois.\nDeux précautions. Ces résultats viennent d'athlètes de haut niveau, habitués à l'intensité. Et un sprint de cinq secondes n'est pas un sprint s'il est fait à quatre-vingts pour cent. Si la vitesse chute nettement, on arrête la série plutôt que de la finir en traînant.",
+     "flag": "Résumé PubMed seul. Chiffres arrondis : pic de puissance +60,9 W, puissance moyenne +29,7 W, 20 m −0,17 s, saut contre-mouvement +2,7 cm. Les seuils de volume (11 et 21 répétitions par série) sont repris du résumé, sans détail sur la définition d'une série. La traduction pour le CrossFit est une proposition, pas un protocole testé.",
+     "sources": [
+      {
+       "label": "PubMed : BMC Sports Science, Medicine and Rehabilitation",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43114550/"
+      }
+     ]
+    },
+    {
+     "id": "beta-alanine",
+     "title": "La bêta-alanine : le sang change, la performance non",
+     "kicker": "L'étude · essai randomisé, lu via Muscle & Fitness",
+     "summary": "Essai randomisé en double aveugle (BMC Sports Science, 12 novembre) : 43 jeunes adultes non entraînés, six semaines d'entraînement en circuit, avec bêta-alanine (50 mg par kilo et par jour) ou placebo. Tous progressent ; aucun avantage du complément sur la VO2max estimée, la force d'extension du genou, la composition corporelle, le lactate ou la fonction respiratoire, malgré une hausse de la carnosine plasmatique. Verdict : anecdotique pour ce public, sans conclure contre la bêta-alanine en général.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Après une méthode qui marche, un complément qui bouge les bons marqueurs sans changer le résultat.\nQuarante-trois jeunes adultes, en bonne santé, non entraînés, ont fini un essai publié mi-novembre dans BMC Sports Science. Je l'ai lu à travers l'article de Muscle and Fitness, qui le résume en détail.\nLe protocole est propre. Six semaines d'entraînement en circuit, de plus en plus dur. La moitié prend de la bêta-alanine, l'autre un placebo. Ni les participants ni ceux qui distribuent les gélules ne savent qui prend quoi. La dose : cinquante milligrammes par kilo et par jour, soit environ quatre grammes pour quelqu'un de quatre-vingts kilos.\nPourquoi la bêta-alanine ? Elle sert au corps à fabriquer la carnosine, concentrée dans le muscle. Pendant un effort intense, l'acidité monte dans le muscle. La carnosine en tamponne une partie. En théorie, on tient un peu plus longtemps avant la brûlure qui fait lâcher la série.\nRésultat. Tout le monde progresse : meilleur test de course navette, meilleure VO2max estimée. Le circuit a marché. Mais le complément n'ajoute rien de mesurable. Pas d'avantage sur la VO2max, ni sur la force d'extension du genou, ni sur la composition corporelle, ni sur le lactate, ni sur la fonction respiratoire.\nEt pourtant, la chimie a bougé. La carnosine dans le sang monte après l'effort dans le groupe complété. Le produit entre, le corps répond, l'appareil le mesure. Seule la performance ne suit pas.\nC'est ce que l'auteur de l'article retient, et il a raison de le souligner. Un marqueur biologique qui change n'est pas un gain. La publicité des compléments vend souvent le premier en laissant croire au second.\nIl faut aussi dire ce que l'étude ne prouve pas. Quarante-trois débutants sur six semaines, ce n'est pas le dernier mot sur un produit étudié depuis des décennies. La bêta-alanine semble surtout utile dans des efforts intenses soutenus d'une à quelques minutes, et un circuit n'est peut-être pas le meilleur terrain pour la voir.\nOn en parlait lundi avec la revue sur la créatine, les glucides et la caféine : chaque complément a son niveau de preuve, et sa situation. Ici, le verdict est anecdotique pour la bêta-alanine chez des débutants. Ce qui a fait progresser ces quarante-trois personnes, c'est l'entraînement.",
+     "flag": "Essai lu à travers Muscle & Fitness, article original non lu. La dose de quatre grammes pour 80 kg est un calcul. L'utilité de la bêta-alanine sur les efforts d'une à quelques minutes est une généralisation de l'article, formulée prudemment. Rappel de l'épisode du 30 novembre.",
+     "sources": [
+      {
+       "label": "Muscle & Fitness",
+       "url": "https://www.muscleandfitness.com/supplements/build-muscle/does-beta-alanine-boost-strength-training-performance-a-recent-study-says-not-so-much/"
+      }
+     ]
+    },
+    {
+     "id": "westside-simmons",
+     "title": "Louie Simmons et la rotation de Westside",
+     "kicker": "Une méthode · fond, portrait",
+     "summary": "Muscle & Fitness revient sur Westside Barbell, la salle de Louie Simmons à Columbus : plus de 140 records du monde. Trois méthodes en parallèle (effort maximal, effort dynamique, répétitions), inspirées des principes soviétiques, et surtout la rotation des exercices d'effort maximal (squat sur box, good morning, développé au sol, tirages depuis les montants, barres spéciales), bandes et chaînes. Matt Wenning, membre de 1999 à 2008, explique pourquoi la rotation permettait de rester très lourd sans s'user, et ce que faisait l'ambiance de la salle.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "De la chimie du sang, on passe à un homme qui ne jurait que par la barre, et par la variété.\nLouie Simmons était powerlifter, entraîneur, et selon Muscle and Fitness, un étudiant obstiné de la fonte. Dans sa salle de Columbus, dans l'Ohio, Westside Barbell, il a construit des athlètes d'une force rare. Le magazine compte plus de cent quarante records du monde sortis de là. Une quinzaine d'athlètes au-delà d'une tonne cent au total des trois mouvements. Plus de trente qui ont soulevé au moins trois cent soixante kilos au soulevé de terre.\nSimmons n'est plus là, mais sa méthode circule partout, souvent sans son nom.\nSon point de départ est un constat d'usure. Frapper les mêmes mouvements de compétition, semaine après semaine, mène au plateau et à l'épuisement. Matt Wenning, qui s'est entraîné à Westside de mille neuf cent quatre-vingt-dix-neuf à deux mille huit, le dit simplement : on ne peut pas pousser des charges maximales sur les mêmes mouvements et espérer progresser indéfiniment.\nLa réponse de Simmons tient en trois méthodes, travaillées en même temps, et inspirées des principes d'entraînement soviétiques.\nL'effort maximal : des charges très lourdes, sur des variantes du squat, du développé couché et du soulevé de terre.\nL'effort dynamique : des charges moyennes, déplacées le plus vite possible, pour la vitesse et la production de force.\nEt l'effort répété : des exercices d'assistance en séries plus longues, pour le muscle et les points faibles.\nLe cœur du système, c'est la rotation. On ne teste pas son squat chaque semaine. On fait un maximum sur un squat sur box, puis sur un good morning, un développé au sol, un tirage depuis les montants, avec des barres spéciales. Chaque variante change la contrainte, et cible une faiblesse. Wenning y voit le plus grand apport de Simmons : rester à très haute intensité sans épuiser toujours le même schéma de mouvement.\nAjoutez les bandes élastiques et les chaînes, qui modifient la résistance au fil du mouvement. Et un outil que Simmons n'avait pas : aujourd'hui, les coachs mesurent la vitesse de barre avec des capteurs, pour suivre la fatigue. Lui le faisait à l'œil.\nMais Wenning insiste sur autre chose, la salle elle-même. Westside était impitoyable, exigeante, très compétitive. Des leveurs parmi les plus forts du monde s'affrontaient à chaque séance. Westside n'était pas seulement une méthode, dit-il, c'était un environnement qui obligeait à progresser ou à rester derrière.\nOn retrouve cette idée dans un box de CrossFit : la rotation des mouvements lourds, la vitesse sur charges moyennes, et le groupe qui tire vers le haut. Une barre chargée, des chaînes qui pendent, et un voisin qui soulève plus lourd.",
+     "flag": "D'après Muscle & Fitness (1er décembre). Conversions des livres en kilos arrondies : 2 500 lb environ 1 130 kg, 800 lb environ 363 kg. Les records et palmarès sont ceux rapportés par le magazine.",
+     "sources": [
+      {
+       "label": "Muscle & Fitness",
+       "url": "https://www.muscleandfitness.com/workouts/workout-tips/how-westside-barbell-rewrote-the-strength-training-playbook/"
+      }
+     ]
+    },
+    {
+     "id": "hydratation-consensus",
+     "title": "À tester : boire d'après sa balance",
+     "kicker": "À tester · consensus d'experts, d'après le résumé",
+     "summary": "Consensus 2026 des sociétés chinoises de nutrition du sport (12 recommandations, 4 revues systématiques, 46 essais randomisés, méthode Delphi). Avant l'effort : 5 à 10 ml par kilo 2 à 4 heures avant, plus 200 à 300 ml si besoin. Pendant : limiter la perte de poids corporel à moins de 2 % sans boire trop. Après : remplacer 100 à 150 % du poids perdu dans les 4 heures. Plan à individualiser selon le taux de sudation et les pertes de sodium.",
+     "forme": "mode d'emploi",
+     "ouverture": "annonce",
+     "chute": "conseil",
+     "script": "Après les grandes méthodes, un outil de salle de bains. Trois règles pour boire, et une balance pour les régler.\nElles viennent d'un consensus d'experts publié cette semaine par les sociétés chinoises de nutrition du sport. Je l'ai lu d'après le résumé. Le groupe a passé en revue douze recommandations existantes, quatre revues systématiques et quarante-six essais randomisés, de deux mille à début deux mille vingt-six. Puis il a voté, avec un accord d'au moins quatre-vingts pour cent pour retenir une règle.\nLe message principal n'est pas un chiffre. C'est l'individualisation. Le plan doit tenir compte du sport, de l'intérieur ou de l'extérieur, du climat, de l'intensité, de la durée, et surtout de deux choses propres à chacun : combien on transpire, et combien de sel on perd. Mais en attendant d'avoir ce plan, le consensus donne un point de départ.\nAvant l'effort. Cinq à dix millilitres par kilo de poids, deux à quatre heures avant. Pour quatre-vingts kilos, ça fait quatre cents à huit cents millilitres. Avec, si besoin, deux à trois cents millilitres de plus juste avant.\nPendant l'effort. Limiter la perte de poids à moins de deux pour cent. Pour quatre-vingts kilos, c'est un kilo six. Et le consensus ajoute une limite dans l'autre sens : ne pas trop boire.\nAprès l'effort. Remplacer cent à cent cinquante pour cent du poids perdu, dans les quatre heures. On boit donc un peu plus que ce qu'on a perdu, parce qu'on continue à éliminer après.\nPour appliquer ça, il faut une information qu'on n'a presque jamais : son poids perdu pendant une séance. D'où l'idée à tester. Se peser avant une séance longue, sans vêtements mouillés, puis après, en notant ce qu'on a bu entre les deux. La différence, plus ce qu'on a bu, donne ce qu'on a transpiré. Le faire deux ou trois fois, par temps chaud et par temps froid.\nOn obtient alors son propre chiffre, plutôt qu'une moyenne. Pour une séance d'une heure en box, l'enjeu est faible. Pour une course HYROX, un trail ou un long entraînement l'été, il ne l'est plus.\nUne réserve : ce consensus a été écrit pour le contexte chinois, où les enquêtes montraient des lacunes chez les athlètes. Ses chiffres rejoignent les recommandations internationales qu'il cite. Il ne dit rien de précis sur le sodium au-delà du principe de le mesurer.\nCommence par la balance, avant et après ta prochaine longue séance. C'est le seul chiffre qui te manque.",
+     "flag": "Résumé PubMed seul. Les calculs pour quatre-vingts kilos sont des exemples. La méthode de pesée avant et après découle des règles du consensus mais n'y est pas décrite telle quelle dans le résumé.",
+     "sources": [
+      {
+       "label": "PubMed : Sports Medicine and Health Science",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43116170/"
+      }
+     ]
+    },
+    {
+     "id": "breves-fitness",
+     "title": "Brèves : l'équilibre et la mémoire, Valence, le mot ultra-trail",
+     "kicker": "Brèves",
+     "summary": "Essai sur 162 personnes de plus de 65 ans avec troubles cognitifs légers : renforcement sur surfaces instables deux fois par semaine pendant 24 semaines, gains modestes sur deux tests cognitifs sur sept, présence moyenne d'environ 65 %. Marathon de Valence (6 décembre, 36 500 inscrits) : Zalando récompense le 1 000e, le 10 000e, le 20 000e et le 30 000e d'un segment. L'Ultra Trail Bosques del Sur dit ne plus compter pour l'UTMB Index à cause du mot Ultra Trail, marque déposée de l'UTMB.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "script": "Trois brèves pour finir, de l'équilibre à la propriété d'un mot.\nCent soixante-deux personnes de plus de soixante-cinq ans, avec des troubles cognitifs légers. C'est l'essai que décrivent des chercheurs de l'université de Loughborough dans The Conversation. Un groupe fait du renforcement musculaire sur des surfaces instables, coussins d'équilibre et ballons. L'autre fait des étirements et de la relaxation. Deux séances par semaine, pendant vingt-quatre semaines.\nÀ six mois, le groupe instable fait mieux sur deux tests : répéter une suite de chiffres, et trouver des mots commençant par une lettre donnée. Rien sur les autres tests. Les écarts sont modestes. Et comme le groupe témoin ne faisait pas de renforcement sur sol stable, impossible de savoir si c'est l'équilibre ou la musculation qui a joué.\nLe chiffre le plus utile est ailleurs : les participants n'ont suivi qu'environ deux séances sur trois. Les auteurs en tirent la même leçon que nous à chaque fois. Le meilleur programme est celui qu'on tient.\nÀ Valence, dimanche, le marathon accueille trente-six mille cinq cents inscrits. Zalando, partenaire de la course, offrira une carte cadeau au millième, au dix millième, au vingt millième et au trente millième coureur d'un segment du parcours. Les élites sont exclues. Une opération commerciale, qui récompense pour une fois le milieu du peloton.\nEnfin, une histoire de mot. Les organisateurs d'une course espagnole, l'Ultra Trail Bosques del Sur, expliquent que leurs résultats ne comptent plus pour l'UTMB Index depuis l'an dernier. La raison avancée par eux : le nom de leur course contient Ultra Trail, une marque déposée par l'UTMB, en Europe depuis deux mille huit.\nLe site u-Trail, qui raconte l'affaire, a lui-même été contacté par l'UTMB pour son nom en deux mille douze. Il note qu'aucune interdiction générale n'a pu être établie. Les règles publiques de l'index ne disent rien sur le nom des courses.\nPour un traileur, l'enjeu est concret. L'index sert à accéder à certaines courses du circuit. Mardi, on parlait de l'UTMB qui avançait ses dates. Cette semaine, c'est son nom qui fait débat.",
+     "flag": "Essai sur l'équilibre d'après The Conversation, étude originale non lue. Valence d'après u-Trail ; le segment exact concerné n'est pas précisé dans la partie lue. UTMB d'après u-Trail : version des organisateurs espagnols, sans réponse de l'UTMB ; le titre d'u-Trail parle d'interdiction à toutes les courses, son texte dit qu'aucune interdiction générale n'est établie. Rappel de la brève du 1er décembre sur l'UTMB.",
+     "sources": [
+      {
+       "label": "The Conversation",
+       "url": "https://theconversation.com/exercises-that-challenge-your-balance-could-help-keep-your-brain-healthy-as-you-age-296764"
+      },
+      {
+       "label": "u-Trail : Marathon de Valence",
+       "url": "https://www2.u-trail.com/le-marathon-de-valence-va-recompenser-les-coureurs-les-plus-lents/"
+      },
+      {
+       "label": "u-Trail : la marque ultra-trail",
+       "url": "https://www2.u-trail.com/marque-deposee-lutmb-interdit-a-toutes-les-courses-dutiliser-le-terme-ultra-trail/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Le second acte de Leo Fender rentre à la maison, le NAM A2 partout et l'ampli capturé chez soi, le looper caché de King Buffalo, des motifs qu'on sculpte en retirant des notes, et une carte comme partition",
+   "intro": "Bonsoir, ici Patch Bay, l'atelier, avec Vivienne, une voix de synthèse.\nLe fil de ce soir : ce qu'on récupère. Un fabricant qui rachète le second acte de son propre fondateur. Des captures d'amplis qu'on peut désormais faire soi-même, sur sa propre machine. Un guitariste qui a racheté deux fois le même ampli, et qui fait boucler ses parties avec une pédale qui n'est pas un looper.\nPuis un musicien qui fabrique ses rythmes en retirant des notes plutôt qu'en les ajoutant. Une carte du monde qui devient une partition, à jouer avec un inconnu. Et pour finir, trois outils gratuits ou presque, et une bande-son de salle d'arcade.",
+   "outro": "Voilà pour ce soir. Je n'ai écouté ni le disque de King Buffalo ni MO/NO, et je n'ai pas regardé la vidéo du Rig Rundown : tout vient des textes. Synth Anatomy m'a bloquée, comme une vidéo YouTube sur le Push 3 en concert ambient, et trois recherches automatiques sont revenues vides.\nLes liens sont dans l'onglet sources. Bonne soirée, et bon jeu.",
+   "chapters": [
+    {
+     "id": "fender-gl",
+     "title": "Le second acte de Leo Fender rentre à la maison",
+     "kicker": "Le geste · histoire d'un fabricant, entretiens",
+     "summary": "Fender rachète la propriété intellectuelle, les dessins, les marques de G&L, la société fondée en 1980 par Leo Fender et George Fullerton, ainsi que les droits sur le nom et l'image de Leo Fender. L'usine de Fullerton avait fermé fin 2025. Justin Norvell, directeur produit de Fender, parle d'un retour, pas d'une prise de contrôle pour éliminer un concurrent. Pas de nouvelles G&L avant longtemps ; les deux lignes pourraient échanger des pièces, grâce à la modularité voulue par Leo.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "Pendant près de quarante ans, Fender n'a pas pu raconter son histoire avec le visage de son fondateur. Le nom de la marque, oui. Le nom de l'homme, son image, ses photos, non.\nC'est Justin Norvell qui le dit. Il travaille chez Fender depuis trois décennies et en dirige aujourd'hui les produits guitares et basses. Il s'est confié cette semaine à deux magazines, Guitar point com et Premier Guitar, après l'annonce d'un rachat qui referme une longue parenthèse.\nFender rachète G&L. Pas l'usine, qui a fermé à l'automne deux mille vingt-cinq. La propriété intellectuelle, les dessins, les technologies, les marques. Et surtout les droits sur le nom et l'image de Leo Fender.\nPour comprendre, il faut remonter. Fender, c'était le premier acte de Leo. En mille neuf cent quatre-vingt, il fonde une autre entreprise avec George Fullerton : G&L. Il y travaille jusqu'à sa mort, en mille neuf cent quatre-vingt-onze. Son atelier, à Fullerton en Californie, était resté presque tel qu'il l'avait laissé.\nÀ l'extérieur, on imaginait deux maisons rivales. Norvell décrit l'inverse. Des employés qui passaient de l'une à l'autre, des familles liées, un petit monde où l'on s'entraide. Lors de son premier appel avec David McLaren, le propriétaire de G&L qui préparait sa retraite, ils ont parlé deux heures. Presque pas de guitares. Surtout des gens qu'ils connaissaient tous les deux.\nLe mot qu'il choisit pour décrire l'opération : un membre qu'on rattache. Et il écarte l'autre lecture, celle d'un rachat pour faire disparaître un concurrent. Il dit que c'est une affaire d'amour et de respect.\nCe qui intéresse un guitariste, c'est ce que Leo a fait chez G&L. Vu de loin, des Strat et des Tele avec une autre tête de manche. De près, des micros à pièces polaires réglables, un vibrato à double pivot, des choix plus libres. Norvell a une image pour ça : deux navires qui partent à deux degrés d'écart, et qui finissent loin l'un de l'autre. Chez Fender, on porte une histoire depuis mille neuf cent quarante-six. Chez G&L, Leo repartait d'une page blanche.\nPremier Guitar lui pose la question que se posent les amateurs de la marque. G&L va-t-elle continuer comme une gamme complète, ou se fondre dans Fender ? Sa réponse : probablement entre les deux. Il y aura des guitares et des basses G&L. Mais les deux catalogues se recoupent tellement que l'idée de mélanger certaines choses le tente aussi.\nIl prend une précaution. Le but n'est pas de coller un logo G&L sur des instruments et de les sortir à la hâte. Fender, dit-il, préfère avancer correctement plutôt que vite.\nEt maintenant ? Pas de nouvelles G&L au prochain salon NAMM, ni de sitôt, prévient Norvell. Fender trie ce qui est arrivé : des outillages, des plans, quelques machines. Un employé de la maison, là depuis plus de vingt ans, est l'un des grands collectionneurs de G&L.\nLa piste qui le fait parler le plus vite, c'est la modularité. Leo concevait des guitares dont presque tout se remplace et se monte sur une autre. Norvell imagine des pièces G&L sur des Fender, et l'inverse. Vingt couleurs de plus sur la palette, dit-il.\nLe magazine pose aussi la question de l'atelier de Leo, conservé à Fullerton. La réponse n'est pas dans ce que j'ai pu lire. Reste une image : un établi, des outils rangés en mille neuf cent quatre-vingt-onze, et une marque qui récupère enfin le droit de montrer les mains qui s'en servaient.",
+     "flag": "D'après Guitar.com et Premier Guitar (entretiens de Justin Norvell, 2 décembre), lus en grande partie. Sa mort en 1991 est déduite de Premier Guitar (atelier laissé en 1991, environ 35 ans après sa mort). Le sort de l'atelier de Fullerton n'a pas été lu.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/features/fender-g-and-l-acquisition/"
+      },
+      {
+       "label": "Premier Guitar",
+       "url": "https://www.premierguitar.com/fenders-justin-norvell-acquisition-gl"
+      }
+     ]
+    },
+    {
+     "id": "nam-a2-capture",
+     "title": "Le son : le NAM A2 partout, et la capture faite chez soi",
+     "kicker": "Le son · captures d'amplis, mises à jour",
+     "summary": "Le format NAM A2, présenté en juin par Steve Atkinson et TONE3000, en deux versions (Full et Lite), est désormais lu nativement par HeadRush, Fractal (Axe-Fx III, AM4), Darkglass Anagram, Sonulab StompStation Pro et Zoom Neurig. Le micrologiciel KosmOS 1.20 de l'Anagram permet en plus de capturer son propre matériel : calibration du retour autour de −6 dB, entraînement dans le logiciel de 200 à 400 époques, comparaison A/B avec l'original.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "D'un vieux nom qui revient à une technologie toute neuve qui s'installe. Une question pour commencer : où joue-t-on une capture d'ampli, aujourd'hui ?\nIl y a encore un an, la réponse était surtout : dans un ordinateur. Le Neural Amp Modeler, le NAM, créé par Steve Atkinson, est un logiciel libre qui apprend à imiter un ampli ou une pédale. Il apprend la réponse, la dynamique, les petites bizarreries d'un circuit à lampes. Mais sa première version demandait beaucoup de calcul. Difficile de la faire tourner dans un multi-effet au pied.\nEn juin, Atkinson et TONE3000 ont présenté une nouvelle architecture, A2. Elle coûte beaucoup moins de calcul et sonne mieux, selon eux. Elle existe en deux tailles : A2 Full, la plus fidèle, et A2 Lite, faite pour les machines plus modestes.\nGuitar point com a fait le tour de ce qui la lit aujourd'hui. Et la liste a grossi vite. HeadRush depuis août. Fractal sur l'Axe-Fx trois depuis octobre, avec deux blocs NAM par preset et quatre canaux chacun. Puis sur l'AM4, en bêta depuis novembre, qui laisse choisir entre Full et Lite pour garder de la place pour les effets. La pédale Sonulab, faite pour ça dès le départ. Et le Neurig de Zoom, petit multi-effet sur piles, en version Lite.\nLe changement le plus intéressant vient d'une boîte pour bassistes. La Darkglass Anagram lisait déjà les captures. Avec son micrologiciel KosmOS un point vingt, elle sait les fabriquer. Le site brésilien Guitarload a détaillé la procédure. Ça se fait en quatre temps.\nUn : on choisit ce qu'on capture. Ampli avec baffle, tête seule, baffle seul, pédale, matériel externe, ou configuration expérimentale. Pour un ampli, on indique comment le signal revient : sortie ligne, boîte de direct, ou charge résistive.\nDeux : on règle. L'Anagram envoie des signaux de test, et l'on ajuste le retour vers moins six décibels. Darkglass prévient : les signaux de calibration peuvent être forts, attention aux enceintes et aux casques.\nTrois : on entraîne. L'appareil enregistre la réponse, puis on le branche à l'ordinateur. Le logiciel Darkglass Suite apprend le modèle, en deux cents à quatre cents passes. Plus de passes, plus de précision, plus d'attente.\nQuatre : on compare. Un bouton bascule entre l'ampli réel et sa copie, pour juger à l'oreille, et ajuster le niveau.\nEt pour qui aime souder, l'autre bout de la chaîne existe aussi. La semaine dernière, on parlait du kit de pédale de TONE3000 et de Daisy. Gearnews revient dessus : environ quatre-vingts dollars de pièces à commander soi-même, autour de cent cinquante soudures, un égaliseur trois bandes, et un module Daisy Seed qui fait tourner les captures en version Lite. Pas de port USB. Tout est ouvert, et la boîte a été dessinée avec de la place pour la modifier.\nEntre les deux, un compromis revient partout. L'AM4 de Fractal, par exemple, garde jusqu'à cent vingt-huit captures A2, mais ne lit plus les fichiers de première génération. Et choisir la version Full, c'est laisser moins de calcul aux effets. La fidélité se paie toujours quelque part.\nCe que ça change au jeu, c'est la propriété du son. Jusqu'ici, on jouait surtout les captures des autres, des milliers, gratuites. Maintenant, on peut figer son propre ampli, réglé comme on l'aime, et l'emporter là où l'ampli ne va pas.\nSi tu as un ampli que tu aimes à un réglage précis, c'est le moment de le noter, potard par potard. Le jour où tu le captures, c'est ce réglage-là qui comptera.",
+     "flag": "Liste des appareils d'après Guitar.com (1er décembre) ; procédure Darkglass d'après Guitarload (2 décembre, en portugais) ; kit TONE3000 et Daisy d'après Gearnews, rappel de l'épisode du 28 novembre ; non testé. Les gains de qualité de l'A2 sont des affirmations des concepteurs, confirmées par un test de Guitar.com sur un seul appareil.",
+     "sources": [
+      {
+       "label": "Guitar.com : modellers with NAM A2 support",
+       "url": "https://guitar.com/guides/buyers-guide/nam-a2-modellers-support-full-list-full-lite/"
+      },
+      {
+       "label": "Guitarload : Darkglass Anagram et TONE3000",
+       "url": "https://guitarload.com.br/lancamento/darkglass-anagram-tone3000-capturas-nam/"
+      },
+      {
+       "label": "Gearnews : Guitar Journal",
+       "url": "https://www.gearnews.com/guitar-journal-ghost-frequency-78-tone3000-pedal-all-black-neural-dsp/"
+      }
+     ]
+    },
+    {
+     "id": "king-buffalo-mcvay",
+     "title": "Sean McVay : deux AC30 et un looper caché",
+     "kicker": "Le geste · rig rundown",
+     "summary": "Premier Guitar rencontre Sean McVay, guitariste de King Buffalo, avant la sortie de Doomsayer. Une guitare montée en pièces détachées, deux Vox AC30 achetés d'occasion dans la même boutique, l'un pour remplacer l'autre en panne. Toutes ses boucles passent par le Strymon Timeline, utilisé en looper : un appui long sur le tap. Un microKORG pour les nappes, enregistrées depuis peu dans un SP-404 MkII pour les déclencher en jouant : presque des bandes, dit-il.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "Une capture, c'est un ampli en double. Sean McVay, lui, a choisi la vieille méthode : acheter le même ampli deux fois.\nMcVay est guitariste de King Buffalo. Premier Guitar l'a rencontré à Nashville, quelques semaines avant la sortie de leur nouveau disque, Doomsayer. Je n'ai pas vu la vidéo, j'ai lu le compte rendu.\nL'histoire de l'ampli d'abord. Un jour, dans sa boutique habituelle, il trouve un Vox AC30 d'occasion, avec une caisse de transport, à un prix qu'on ne refuse pas. Une semaine plus tard, il part en tournée avec. Il l'aime. Puis il passe à d'autres amplis. Et il passe une tournée entière à se battre avec un son qu'il n'arrive pas à corriger, sans savoir dire ce qui cloche.\nPourquoi avait-il laissé l'AC30 ? Parce qu'il n'avait pas de secours. Alors quand il retrouve, dans la même boutique, un second AC30, même modèle, mêmes haut-parleurs, même genre de prix, la question est réglée. Il joue sur le canal brillant, branché dans l'entrée basse. Il a essayé les quatre entrées à chaque balance avant de choisir.\nLa guitare raconte la même obstination. Ce n'est pas un modèle, c'est un assemblage : une forme de Telecaster en acajou, avec les commandes d'une Strat, et une cavité taillée pour accepter n'importe quels micros. Il y a mis des humbuckers de type vintage. Le manche est en érable torréfié, sans vernis. Il dit que c'est la meilleure guitare qu'on puisse faire.\nLe geste qu'on peut lui emprunter, c'est sa façon de boucler. Avant la tournée, il a cherché un vrai looper. Il n'en a trouvé aucun qui fasse ce que fait son délai, un Strymon Timeline. Un appui long sur le bouton de tempo, et la pédale passe en mode looper. Un appui court arrête la boucle, ou la relance.\nC'est ce qui le sauve quand le groupe dérive. Si les autres s'éloignent du tempo de la boucle, il la coupe ou la redémarre d'un pied. Chaque morceau a son preset, réglé au bon tempo. Tout est enregistré en direct, sur scène.\nIl y a enfin un microKORG, le petit synthé qu'on voit partout. McVay connaît les commentaires sous la précédente vidéo : n'importe quel type à chapeau et chemise à carreaux en a un. Il a toujours le chapeau, la chemise, et le microKORG. Ce qui est nouveau, c'est un échantillonneur Roland SP-404. Pendant l'enregistrement, il a fait des nappes au microKORG, en travaillant la modulation. Il les a enregistrées dans le Roland, pour les déclencher depuis un contrôleur plutôt que de jouer un synthé et une guitare en même temps.\nIl dit que c'est ce qui se rapproche le plus, pour le groupe, de jouer avec des bandes. Puis il ajoute qu'il n'est pas sûr que ça compte. Hier, on parlait de King Gizzard et de son modulaire à cinq têtes. Un autre King, une autre façon de faire entrer la machine dans un groupe sans la laisser jouer seule.",
+     "flag": "D'après le compte rendu écrit du Rig Rundown de Premier Guitar ; vidéo non regardée. Les micros Bare Knuckle Mules sont décrits par l'article comme proches des PAF, rendus ici par humbuckers de type vintage. Rappel du chapitre du 2 décembre.",
+     "sources": [
+      {
+       "label": "Premier Guitar : Rig Rundown, King Buffalo",
+       "url": "https://www.premierguitar.com/videos/rig-rundown/king-buffalo-2026"
+      }
+     ]
+    },
+    {
+     "id": "mono-motifs-soustractifs",
+     "title": "Génératif : des rythmes sculptés en retirant des notes",
+     "kicker": "Génératif · un musicien et sa méthode, forum lines",
+     "summary": "Sur le forum lines, sfotpoc présente MO/NO, qui sort ce week-end chez EVEL records : des séquenceurs Max/MSP proches de la pattern synthesis de Mark Fell, pilotés par ce qu'il appelle la synthèse soustractive de motifs, qui retire des événements d'un flux généré. Des synthés additifs, qu'il juge négligés. Écoute commentée en ligne ce jeudi à 19 h. Et Riemann Synth, instrument libre accordé sur les zéros de la fonction zêta de Riemann.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "script": "Du looper qu'on coupe au pied à un musicien qui compose en coupant.\nSur lines, le forum des musiciens du monde monome et norns, un musicien qui signe sfotpoc annonce son nouveau disque, MO/NO. Il sort ce week-end, chez EVEL records. Et il explique comment il l'a fait, ce qui est rare et précieux.\nLa base, ce sont des séquenceurs écrits dans Max. Il les rapproche d'une idée du musicien Mark Fell, la pattern synthesis : traiter le motif rythmique comme une matière qu'on synthétise, avec des paramètres, plutôt que comme une suite de notes qu'on écrit.\nPuis il pousse l'idée dans une direction précise, qu'il appelle la synthèse soustractive de motifs. Le principe tient en une phrase. Un algorithme produit un flux d'événements dense. Ensuite, on ne compose pas en ajoutant des notes. On compose en filtrant, en retirant des événements de ce flux.\nC'est exactement la logique d'un synthé soustractif. On part d'un son riche, une dent de scie, et le filtre enlève. Ici, le son riche est un torrent de notes, et le filtre est une règle qui décide lesquelles survivent.\nPour certains morceaux, il s'est appuyé sur un générateur de motifs qu'un autre membre du forum avait publié pour Cycling soixante-quatorze, l'éditeur de Max. C'est l'écosystème de lines : on partage, on reprend, on cite.\nCôté timbres, autre choix à contre-courant. Il travaille la synthèse additive, qu'il trouve négligée. Il cite quelques musiciens qui s'en servent très bien, comme Gabor Lazar, et regrette que les meilleurs synthés additifs, selon lui, commencent à dater. Son plan de départ : un seul synthé additif monophonique par morceau, modulé à l'extrême. Il a fini par ajouter d'autres sources. D'où le titre, MO/NO.\nDans Ableton, on peut approcher l'idée sans Max. On en parlait lundi avec le Random MIDI de Live douze, qui modifie une partie des notes. Ici, ce serait l'inverse : un clip saturé de doubles croches, et une probabilité de jeu basse sur chaque note. Le motif apparaît par ce qu'on enlève.\nAutre objet de la semaine, plus mathématique. Riemann Synth, un synthé libre de Daniel Breyer, jouable dans le navigateur. Il accorde ses voix de supersaw sur les zéros de la fonction zêta de Riemann, et glisse des nombres premiers dans d'autres parties du son. Le projet dit s'inspirer de l'annonce récente d'une preuve de l'hypothèse de Riemann obtenue avec l'aide d'une IA, dont Ctrl+Café racontait les doutes vendredi dernier. Synthtopia rappelle que cette preuve reste à examiner.\nSfotpoc commente son disque en ligne ce jeudi soir à dix-neuf heures, heure de Paris. Si l'écoute est passée quand tu entends ceci, le fil du forum reste ouvert aux questions.",
+     "flag": "D'après le message de l'auteur sur lines et Synthtopia ; disque non écouté. La transposition dans Ableton (probabilité de note basse sur un clip dense) est une proposition, pas une méthode décrite par l'auteur. Le rappel sur Random MIDI renvoie à l'épisode du 30 novembre, celui sur Riemann au Ctrl+Café du 27 novembre.",
+     "sources": [
+      {
+       "label": "lines : MO/NO pre-release",
+       "url": "https://llllllll.co/t/mo-no-pre-release-on-evel-records/75943"
+      },
+      {
+       "label": "Synthtopia : Riemann Synth",
+       "url": "https://www.synthtopia.com/content/2026/12/01/riemann-synth-is-a-free-open-source-instrument-inspired-by-prime-numbers/"
+      }
+     ]
+    },
+    {
+     "id": "sound-maps-duets",
+     "title": "À essayer : une carte comme partition, avec un inconnu",
+     "kicker": "À essayer · partition graphique, appel à participation",
+     "summary": "Dyski lance Sound Maps | Duets, collaboration gratuite à distance : deux musiciens de deux pays reçoivent une partition graphique tirée des rivières, routes et courbes de niveau de leurs deux lieux, et ont janvier pour en faire un morceau. Sans mélodie, tonalité ni tempo imposés. Inscriptions jusqu'au 3 janvier 2027, album gratuit en février. Le projet descend de la résidence Sound Maps lancée en 2024 avec Tom Whitwell (Music Thing Modular) et cite Mieko Shiomi, qui en 1965 avait posté une partition dans le monde entier.",
+     "forme": "mode d'emploi",
+     "ouverture": "annonce",
+     "chute": "conseil",
+     "script": "Retirer des notes, c'est une façon de ne pas partir de la page blanche. En voici une autre : partir d'une carte.\nLe collectif britannique Dyski ouvre les inscriptions à un projet gratuit, Sound Maps Duets. Attack Magazine l'a relayé. Le principe est simple, et il dit beaucoup sur la manière de composer.\nOn s'inscrit seul. Dyski forme des duos de musiciens qui vivent dans deux endroits différents du monde. Chaque duo reçoit une partition graphique. Pas des notes : un dessin, construit à partir des rivières, des routes, des chemins et des courbes de niveau de leurs deux lieux.\nLe duo a tout le mois de janvier pour en faire un morceau, en s'échangeant des enregistrements comme il veut. Les morceaux sortent en février sur un album gratuit, avec une écoute collective. Et chaque duo apparaît comme une ligne entre deux points, sur une carte du monde.\nLa partition n'impose ni mélodie, ni tonalité, ni tempo. On peut la jouer telle quelle. On peut aussi la découper, dessiner dessus, y ajouter. Modulaire, ordinateur, enregistrements de terrain, instrument acoustique : tout est permis. Aucune formation n'est demandée.\nDion Star, qui a fondé Dyski, le dit sans détour : la plupart d'entre nous créent seuls, et l'on s'enferme vite dans ses habitudes. Faire quelque chose avec quelqu'un, même un inconnu, emmène ailleurs.\nL'idée n'est pas neuve, et c'est ce qui la rend solide. Les compositeurs utilisent des partitions graphiques depuis les années cinquante, pour laisser plus de choix aux interprètes. Dyski cite l'artiste japonaise Mieko Shiomi, du mouvement Fluxus. En mille neuf cent soixante-cinq, elle avait posté une partition à des participants du monde entier, puis rassemblé leurs réponses sur une carte.\nLe projet vient d'une résidence, Sound Maps, lancée en deux mille vingt-quatre avec Tom Whitwell, de Music Thing Modular, au bord d'une rivière de Cornouailles. Elle y revient en avril, avec des places financées.\nLe mode d'emploi, maintenant. Les inscriptions ferment le dimanche trois janvier. Les premiers duos partent le lendemain. Il faut avoir dix-huit ans.\nEt si tu veux t'entraîner avant, voici une manière de commencer. Elle est de moi, pas du projet. Prends une carte de chez toi, avec une rivière. Décide que la rivière, c'est la hauteur, et que les routes qui la croisent sont des attaques. Joue la ligne de gauche à droite, une minute, sans t'arrêter. Puis recommence en changeant une seule règle.",
+     "flag": "D'après Attack Magazine (2 décembre). La méthode d'entraînement finale est une suggestion de l'émission, pas une consigne de Dyski.",
+     "sources": [
+      {
+       "label": "Attack Magazine",
+       "url": "https://www.attackmagazine.com/news/make-music-from-maps-with-a-stranger-abroad/"
+      }
+     ]
+    },
+    {
+     "id": "outils-ecoute",
+     "title": "L'outil et l'écoute : une matrice à fiches, une basse synthé, une salle d'arcade",
+     "kicker": "L'outil · deux nouveautés, et une bande-son",
+     "summary": "Silicon Antiques publie trois synthés gratuits pour Mac à puce Apple (FM à sept opérateurs, Karplus-Strong, table d'ondes) avec une matrice de modulation à fiches inspirée de l'EMS VCS3, profondeur positive ou négative par connexion, et pour deux d'entre eux un morphing entre deux matrices à chaque note. Vexon Tensile transforme une basse électrique en synthé monophonique sans MIDI. Le documentaire Arcade Dreams a une musique de Paulee Alex Bow, faite entre autres avec un Cubase SX3 d'époque et un Prophet 600.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "Pour finir, deux outils qui changent une façon de jouer, et une bande-son.\nLe premier tient dans une grille. Le vieux synthé britannique EMS VCS3 remplaçait les câbles par une matrice : on plantait une fiche à l'intersection d'une source et d'une destination. Silicon Antiques reprend cette idée dans trois synthés logiciels gratuits, pour les Mac à puce Apple.\nChacun a son moteur. Un synthé FM à sept opérateurs, où chaque opérateur peut lire une table d'ondes. Un synthé à cordes pincées, en synthèse Karplus-Strong, où la position du médiator devient une destination de modulation. Et un synthé à tables d'ondes, avec une commande d'époque par oscillateur, pour vieillir son caractère.\nCe qui compte pour le jeu, c'est la matrice. Chaque connexion a sa profondeur, positive ou négative. Et sur deux des trois, une seconde matrice entière, avec un morphing qui passe de l'une à l'autre à chaque note. Deux patchs complets, et l'on joue le chemin entre les deux. Les enveloppes peuvent aussi boucler en rythme avec le tempo.\nLe second outil vise les bassistes. Vexon Audio sort Tensile, pour Windows, la version Mac est annoncée. Il transforme une basse électrique en synthé monophonique, sans micro MIDI et sans conversion en notes. Il écoute la hauteur, l'attaque, la dynamique et le maintien de ce qu'on joue, et s'en sert pour façonner le son. Trois couches : une onde carrée une octave en dessous, une voix principale, une octave au-dessus. Et un morphing entre deux sons, que la force du jeu peut piloter. L'intérêt, c'est l'articulation. Un glissé, une note étouffée, une attaque au pouce restent des gestes de bassiste, au lieu de devenir des notes MIDI.\nEnfin, l'écoute, ou plutôt le regard. Le documentaire Arcade Dreams, de Zach Weddington, raconte un siècle de machines de salle de jeux, des automates mécaniques aux bornes vidéo. Il est disponible en streaming. CDM a demandé à l'auteur de la musique, Paulee Alex Bow, comment il l'avait faite. Sa liste vaut un portrait. Un Cubase SX trois d'occasion, acheté avec sa clé de protection physique, pour être en règle. De vieilles banques de sons. Un Prophet six cents, un PolyBrute, un Korg Nautilus, un peu de Korg DSS un. Et la réverb d'un Lexicon des années quatre-vingt-dix.\nUn vieux logiciel, acheté exprès avec son dongle, pour la musique d'un film sur des machines qu'on garde en état de marche. Le sujet et l'outil se répondent.",
+     "flag": "Silicon Antiques et Tensile d'après Synthtopia ; non testés. Arcade Dreams d'après CDM ; film non vu.",
+     "sources": [
+      {
+       "label": "Synthtopia : Silicon Antiques",
+       "url": "https://www.synthtopia.com/content/2026/12/01/silicon-antiques-intros-three-free-synths-with-vcs3-style-pin-matrix-modulation/"
+      },
+      {
+       "label": "Synthtopia : Vexon Audio Tensile",
+       "url": "https://www.synthtopia.com/content/2026/12/02/vexon-audio-tensile-turns-electric-bass-performance-into-a-synth-voice/"
+      },
+      {
+       "label": "CDM : Arcade Dreams",
+       "url": "https://cdm.link/arcade-dreams-documentary/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
