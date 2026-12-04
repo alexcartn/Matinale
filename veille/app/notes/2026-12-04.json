@@ -1,0 +1,661 @@
+{
+ "version": 2,
+ "date": "2026-12-04",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Trimble branche ses automatismes sur l'électro-hydraulique de Liebherr, un palmarès américain où le pilote hydraulique recule, la première pelletée tout électrique d'Eliwana, trois cents camions sans cabine en Mongolie-Intérieure, une pelle de démolition à réglages verrouillés, et cinq brevets Komatsu sur le partage de la commande",
+   "intro": "Bonjour, ici Pression Pilote. On est vendredi quatre décembre.\nCe matin, un fil assez net : le signal électrique qui remplace le tuyau de pilotage, et tout ce qu'il permet ensuite. L'automatisme, la sécurité, et la question de savoir qui garde la main.\nOn ouvre sur Trimble et Liebherr. Le guidage semi-automatique arrive sur les pelles de vingt-deux à quarante-cinq tonnes, branché directement sur leur électro-hydraulique.\nEnsuite, un palmarès américain des nouveautés de l'année. Il dit, à sa manière, que la commande électro-hydraulique devient la norme sur les pelles moyennes.\nPuis l'Australie. Jeudi matin, une pelle électrique a rempli pour la première fois un camion de deux cent quarante tonnes, lui aussi électrique. On regardera surtout comment ce camion a été validé avant d'arriver là. Et on verra que les machines de série, elles, électrifient d'abord autrement.\nEn Chine, trois cents camions sans cabine roulent dans une mine de charbon à moins quarante degrés.\nChez Volvo, une pelle de démolition qui verrouille ses réglages hydrauliques par mot de passe.\nLes brevets de la semaine : cinq publications de Komatsu et une de Caterpillar, qui notent les opérateurs.\nEt pour finir, la concurrence en bref.",
+   "outro": "C'est tout pour ce matin. Ce qui manque.\nRien de lu cette semaine sur le logiciel embarqué et les mises à jour à distance, sur les interfaces opérateur au sens strict, sur la télématique et l'écoconception. Une partie des recherches automatiques est tombée en panne côté Bing.\nConstruction Equipment Guide m'a bloqué sur l'intégration Trimble, je n'en ai que le titre. Même chose pour la vidéo d'Equipment World sur la première pelle sur pneus de Hitachi aux États-Unis, pour Rail Express, et pour un communiqué du fabricant chinois de composants hydrauliques Yuethai.\nCôté brevets, je n'ai lu que les abrégés des publications allemandes de Komatsu : la base européenne ne donne pas leurs revendications. Les dépôts américains restent hors de portée sans clé de l'office américain.\nUn rappel : l'étape du Cyber Resilience Act tombe jeudi prochain, le onze.\nBonne journée, et bon week-end.",
+   "chapters": [
+    {
+     "id": "trimble-liebherr-autos",
+     "title": "Trimble prend la flèche, l'opérateur garde le balancier",
+     "kicker": "La Une · guidage semi-automatique, annonce",
+     "summary": "Trimble étend sa collaboration avec Liebherr : la fonction « autos » de Trimble Earthworks arrive sur les pelles sur chenilles Liebherr de génération 8, de 22 à 45 t. Le système se branche directement sur l'architecture électro-hydraulique des machines. En mode autos, l'opérateur commande le balancier, Earthworks gère flèche et godet pour tenir le profil et limiter le surcreusement. Trimble revendique jusqu'à 50 % de gain en vitesse et précision d'après ses propres études. Connexion à WorksManager pour les plans. Citations de Scott Crozier (Trimble) et Simon Schreyer (Liebherr-France).",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "Trimble et Liebherr annoncent un mariage qui dit beaucoup de la direction prise par les pelles. La fonction de semi-automatisme de Trimble Earthworks arrive sur les pelles sur chenilles Liebherr de génération huit. La gamme concernée va de vingt-deux à quarante-cinq tonnes.\nLa phrase qui compte est technique. Le système se branche directement sur l'architecture électro-hydraulique de la machine. Pas de kit de vannes ajouté, pas de capteurs de pression sur des lignes pilotes. Le guidage parle au contrôleur, et le contrôleur commande les distributeurs.\nLe partage des rôles est précis. En mode automatique, l'opérateur garde la main sur le balancier. Earthworks pilote la flèche et le godet pour tenir le profil de terrassement et éviter de creuser trop profond. C'est le schéma classique du nivellement assisté : l'humain donne l'allure, la machine tient la cote.\nTrimble avance un chiffre, et il faut le prendre pour ce qu'il est. Jusqu'à cinquante pour cent de gain en vitesse et en précision, d'après les études de l'entreprise elle-même. Personne d'extérieur ne l'a mesuré. Ce qu'on peut retenir sans risque, c'est la direction : moins de reprises, moins de passes de contrôle.\nCôté Trimble, Scott Crozier, vice-président chargé de la construction civile, dit que la demande était forte, surtout en Europe, où Liebherr est un choix courant. Côté Liebherr, c'est Simon Schreyer, chef de produit chez Liebherr-France, qui parle. Il présente l'intégration directe avec l'électro-hydraulique comme le moyen de rendre l'automatisme plus accessible aux opérateurs.\nIl y a aussi un étage logiciel au-dessus de la machine. Les pelles se connectent à WorksManager, le logiciel de Trimble qui envoie plans et mises à jour du bureau vers le terrain. L'opérateur travaille donc sur le modèle à jour, sans clé USB qui circule.\nOn en parlait il y a une semaine : Trimble entrait déjà dans l'écran Co-Pilot des pelles Volvo. Avec Liebherr, le même mouvement se répète. Le spécialiste du guidage ne vend plus seulement un boîtier qu'on visse en cabine. Il devient une couche logicielle qui se greffe sur la commande électronique des grands constructeurs.\nPour un ingénieur de machine, c'est là que se joue la question de fond. Si l'automatisme de nivellement passe par le contrôleur hydraulique, alors l'interface entre le guidage et la commande devient un point d'architecture. Qui définit les consignes ? Qui garantit la sécurité quand les deux logiciels se parlent ? Et qui met à jour quoi ?\nPour l'instant, Trimble et Liebherr ne publient ni le protocole ni la répartition des responsabilités. L'annonce reste commerciale. Mais elle confirme une chose : sans électro-hydraulique, pas de semi-automatisme propre. La vraie question est donc celle-ci : dans dix ans, est-ce que le guidage sera une option qu'on achète, ou une fonction que le constructeur doit savoir accueillir dès la conception ?",
+     "flag": "Gain de 50 % revendiqué par Trimble d'après ses propres études, non vérifié. Article de Construction Equipment Guide sur l'intégration Earthworks autos bloqué : titre seul.",
+     "sources": [
+      {
+       "label": "The Construction Index",
+       "url": "https://www.theconstructionindex.co.uk/news/view/trimble-brings-semi-automation-to-liebherr-excavators?amp=1"
+      }
+     ]
+    },
+    {
+     "id": "top100-electrohydraulique",
+     "title": "Le palmarès où le pilote hydraulique recule",
+     "kicker": "Dossier technique · électro-hydraulique, suite de lundi",
+     "summary": "Construction Equipment publie la première tranche de son Top 100 2026 (engins lourds de terrassement, 17 produits). Une tendance ressort : la commande entièrement électro-hydraulique. Develon série -9 (jusqu'à 8 % de carburant en moins, murs virtuels, détection de personnes par IA), Hyundai HX (lignes pilotes remplacées par des signaux électriques, au moins 22 % de productivité revendiqués, le HX210L garde le pilote hydraulique), Volvo EC560 (manipulateurs et pédales électriques, Active Control), Link-Belt (pompes à commande électronique), Deere P-Tier (réglages modifiables à distance).",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "script": "Restons sur l'électro-hydraulique, mais vu d'un peu plus haut. Dix-sept produits. C'est la première tranche du palmarès annuel de la revue américaine Construction Equipment, consacrée aux gros engins de terrassement. Keith Gribbins, qui dirige la rédaction, résume la tendance en une ligne : l'automatisation prend de plus en plus de fonctions, et l'électro-hydraulique en fait partie.\nPrenons les pelles une par une, parce que les détails disent plus que le titre.\nChez Develon, la nouvelle série neuf, de vingt-trois à quarante tonnes, met la commande entièrement électro-hydraulique au centre. Le constructeur annonce jusqu'à huit pour cent de carburant en moins. Mais surtout, tout ce qui suit en découle : nivellement deux dimensions d'usine, murs virtuels qui bornent la flèche et le godet, six caméras, un radar et une détection de personnes par intelligence artificielle.\nChez Hyundai, la revue écrit noir sur blanc ce qui se passe. Les lignes pilotes hydrauliques sont remplacées par des signaux électriques, des manipulateurs jusqu'aux pompes et aux distributeurs. Hyundai revendique au moins vingt-deux pour cent de productivité. Et un détail parle beaucoup : le plus petit modèle de la gamme, le HX210L, garde la commande pilote classique.\nVolvo, avec sa nouvelle EC560, va dans le même sens. Capteurs électroniques, distributeur principal revu, manipulateurs et pédales de translation électriques. Et par-dessus, Active Control, qui automatise les mouvements de flèche et de godet.\nLink-Belt reste à mi-chemin, avec des pompes à commande électronique et un contrôle de la course des tiroirs. John Deere, lui, ajoute un étage qu'on remarque moins. Un utilisateur autorisé peut modifier certains réglages de la machine à distance, sans se déplacer.\nCe que le palmarès raconte, au fond, c'est une frontière qui se déplace. Il y a cinq ans, l'électro-hydraulique était un argument de haut de gamme. Ici, elle devient la base sur laquelle on empile le reste : guidage, limites virtuelles, détection, réglages à distance. Et la commande pilote recule vers le bas des gammes, là où le coût décide.\nLundi, on se demandait pourquoi le pilote hydraulique quittait la cabine. Ce palmarès donne un début de réponse, du côté du marché : il ne part pas pour lui-même, il part parce que tout ce qu'on veut ajouter ensuite a besoin d'un signal électrique. La revue publie sept autres tranches d'ici Noël, dont les engins compacts. On les lira.",
+     "flag": "Chiffres de carburant et de productivité : revendications des constructeurs rapportées par Construction Equipment, non mesurées. La gamme Develon de 23 à 40 t est déduite des noms de modèles (DX230 à DX400), pas écrite telle quelle.",
+     "sources": [
+      {
+       "label": "Construction Equipment, Top 100 2026",
+       "url": "https://www.constructionequipment.com/top-100-by-year/heavy-earthmoving/article/55415857/top-100-heavy-earthmoving-equipment-for-2026"
+      }
+     ]
+    },
+    {
+     "id": "fortescue-eliwana",
+     "title": "Eliwana : la première pelletée tout électrique",
+     "kicker": "Électrification · mise en service, mine",
+     "summary": "Jeudi matin à Eliwana (Pilbara), une pelle électrique a déchargé la première pelletée de 40 t dans un Liebherr T 264 à batterie de classe 240 t : premier camion d'une flotte de série, dix prévus mi-2027, d'autres jusqu'en 2030. Batterie Fortescue Zero (1,9 MWh selon The Driven), recharge en environ 30 min par un chargeur robotisé jusqu'à 6 MW. Validation : banc d'essai chez Liebherr-Electronics and Drives en Allemagne (puissance, rendement, refroidissement, profils de pistes reproduits), puis camion complet au centre de Virginie (batterie en charge, thermique, gestion d'énergie, logique logicielle). Objectif de Fortescue : plus de diesel en Australie en 2030, sans compensation.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "Des engins de série aux engins géants, la même électricité. Jeudi matin, dans la mine d'Eliwana, dans le Pilbara australien. Une pelle électrique lève quarante tonnes de minerai et les lâche dans la benne d'un camion de deux cent quarante tonnes. Fracas, nuage de poussière. Le journaliste Giles Parkinson, du site The Driven, était là. Il précise, honnêtement, que Fortescue a payé son voyage.\nCe qui est nouveau, c'est que les deux machines sont électriques. Le camion est un Liebherr T 264 à batterie. La batterie vient de Fortescue Zero, la branche technologique du minier. The Driven la donne à environ un virgule neuf mégawattheure. Elle se recharge en une trentaine de minutes, sur un chargeur fixe robotisé qui peut délivrer jusqu'à six mégawatts.\nOtmar Wehrle, membre du directoire de Liebherr Mining, insiste sur un point. Ce n'est pas un prototype de plus. C'est le premier camion d'une flotte de série. Dix doivent rouler d'ici le milieu de l'année deux mille vingt-sept, et d'autres jusqu'en deux mille trente.\nMais le passage qui mérite qu'on s'arrête, c'est le chemin parcouru avant la mine. Liebherr le raconte en deux étapes.\nD'abord un banc d'essai, en Allemagne, chez Liebherr-Electronics and Drives. Toute la chaîne de traction y a tourné, batterie comprise, sans le camion autour. On y a mesuré le comportement en puissance, le rendement, le refroidissement des composants. Et on y a rejoué les profils de pistes de différentes mines : pentes, distances, charges.\nEnsuite le camion entier, aux États-Unis, dans le centre de développement de Liebherr en Virginie. Des pistes réelles, des pentes réelles, des cycles répétés. Là, on a validé le comportement de la batterie sous charge, la thermique, la gestion d'énergie et la logique logicielle.\nBanc, piste d'essai, puis mine. C'est l'escalier classique de la validation, appliqué à une machine de plusieurs centaines de tonnes. Et c'est seulement maintenant que vient la partie qu'aucun banc ne remplace : vingt-quatre heures sur vingt-quatre, avec la poussière, la chaleur et des conducteurs qui ne sont pas des essayeurs.\nAndrew Forrest, le président de Fortescue, a parlé de son côté d'une mauvaise journée pour le diesel. Il rappelle l'engagement pris il y a quatre ans : plus de carburant fossile dans les mines australiennes du groupe en deux mille trente, sans compensation carbone. Il chiffre l'enjeu à près d'un milliard de litres d'équivalent diesel par an. Selon lui, chaque camion en économise environ six cent mille litres par an, et chaque pelle électrique à câble environ un million.\nFortescue en a déjà vingt-quatre, de ces pelles à câble. Elles ont eu des problèmes de jeunesse, et dépassent maintenant leurs équivalents diesel, d'après Forrest.\nMon verdict : l'image de la pelletée est belle, mais elle ne prouve rien encore. Ce qui comptera, ce sont les chiffres de disponibilité de la flotte dans un an. Liebherr le dit lui-même : la mine sert désormais à collecter des données réelles de productivité, de fiabilité et de disponibilité. La démonstration commence aujourd'hui, elle ne s'achève pas.",
+     "flag": "Capacité de batterie (1,9 MWh, bientôt 3 MWh selon un représentant de BYD) d'après The Driven seulement. Le texte de The Driven contient des chiffres incohérents sur la consommation totale de Fortescue (non repris). Économies par machine : chiffres de Forrest, non vérifiés. Le journaliste de The Driven a voyagé aux frais de Fortescue.",
+     "sources": [
+      {
+       "label": "International Mining",
+       "url": "https://im-mining.com/2026/12/03/liebherr-t-264-battery-electric-truck-goes-operational-at-fortescue-eliwana/"
+      },
+      {
+       "label": "The Driven",
+       "url": "https://thedriven.io/2026/12/04/bad-day-for-diesel-fortescue-unveils-the-electric-machines-that-will-eliminate-7-billion-litres-of-imported-fuels/"
+      }
+     ]
+    },
+    {
+     "id": "top100-electrification",
+     "title": "Trois façons d'électrifier sans tout miser sur la batterie",
+     "kicker": "Électrification · palmarès, chiffres des constructeurs",
+     "summary": "Dans le même palmarès de Construction Equipment, l'électrification prend trois formes. Transmission diesel-électrique : Caterpillar D8 XE (10 % de carburant en moins, 6 % de productivité, efficacité de terrassement de 18 % selon Caterpillar), chargeuses John Deere 844 et 904 X-Tier (mode Standard jusqu'à 15 % de carburant en moins, mode Performance jusqu'à 5 % de productivité). Récupération ciblée : Komatsu PC365LC-11, rotation par moteur-générateur et ultracondensateur (jusqu'à 70 ch d'assistance, 20 % de carburant en moins revendiqués). Batterie : chargeuse LiuGong 856HE, 423 kWh LFP, moteurs séparés pour la translation et l'hydraulique, environ 90 min de charge sur 300 kW.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "Eliwana, c'est la batterie à grande échelle, dans une mine qui produit son électricité. Le palmarès américain dont on parlait tout à l'heure montre l'autre face du marché. Sur dix-sept engins primés, un seul est vraiment à batterie. Les autres électrifient autrement, et c'est instructif.\nPremier chemin : la transmission diesel-électrique. Le moteur thermique ne fait plus tourner les roues ou les barbotins. Il fait tourner une génératrice, et ce sont des moteurs électriques qui entraînent la machine. Caterpillar l'applique à son bouteur D8 XE. Le constructeur annonce dix pour cent de carburant en moins et six pour cent de productivité en plus, par rapport au D8 classique. Il combine les deux en une seule mesure : dix-huit pour cent de matériau poussé en plus par litre brûlé.\nJohn Deere fait la même chose sur deux grosses chargeuses, les 844 et 904 X-Tier. Et Deere ajoute un choix pour l'opérateur. Un mode Standard qui vise la sobriété, jusqu'à quinze pour cent de carburant en moins. Un mode Performance qui vise le rendement, jusqu'à cinq pour cent de productivité en plus. La même chaîne de traction, deux stratégies, et c'est le conducteur qui décide.\nDeuxième chemin : électrifier une seule fonction, celle qui gaspille le plus. Komatsu le fait sur la pelle PC365LC-11. La rotation de la tourelle passe par un moteur-générateur électrique. Quand la tourelle freine, l'énergie est récupérée et stockée dans un ultracondensateur. Elle sert ensuite à relancer la rotation, ou à aider le moteur à accélérer, jusqu'à soixante-dix chevaux. Avantage annexe : la rotation ne prend plus de débit hydraulique, qui reste disponible pour la flèche, le balancier et le godet. Komatsu revendique jusqu'à vingt pour cent de carburant en moins.\nTroisième chemin, le seul vraiment à batterie : la chargeuse LiuGong 856HE, une machine d'une vingtaine de tonnes. Batterie lithium fer phosphate de quatre cent vingt-trois kilowattheures. Deux moteurs séparés, un pour la translation, un pour l'hydraulique. Récupération d'énergie et refroidissement liquide. Avec un chargeur de trois cents kilowatts, une recharge complète prend environ une heure et demie. Sur un chantier sans armoire électrique sérieuse, c'est la limite qui décide de tout.\nTous ces chiffres sont ceux des constructeurs, repris par la revue. Mais la répartition, elle, dit quelque chose de vrai. Pour les grosses machines de série, l'électricité arrive d'abord comme un moyen de mieux utiliser le diesel. Le tout batterie reste réservé aux sites qui ont l'énergie sous la main, comme une mine qui construit son propre réseau solaire et éolien.\nEt ce qui rend l'électrification possible à bord, quelle que soit sa forme, c'est encore le pilotage électronique de la puissance. On reste dans le même fil, avec une flotte entière sans conducteur.",
+     "flag": "Tous les gains (carburant, productivité, temps de charge) sont des revendications des constructeurs rapportées par Construction Equipment. Masse de la LiuGong convertie depuis environ 46 300 livres (environ 21 t). Le décompte d'un seul engin à batterie sur dix-sept porte sur les machines de terrassement ; le crible Kleemann a une option d'alimentation électrique externe.",
+     "sources": [
+      {
+       "label": "Construction Equipment, Top 100 2026",
+       "url": "https://www.constructionequipment.com/top-100-by-year/heavy-earthmoving/article/55415857/top-100-heavy-earthmoving-equipment-for-2026"
+      }
+     ]
+    },
+    {
+     "id": "xcmg-yimin-300",
+     "title": "Trois cents camions sans cabine, à moins quarante",
+     "kicker": "Autonomie · chiffres du constructeur",
+     "summary": "XCMG a livré 300 camions ZNK95 (90 t de charge utile), électriques, sans cabine et sans conducteur, à la mine de charbon à ciel ouvert de Yimin (Mongolie-Intérieure, groupe Huaneng) ; la troisième flotte de 100 est entrée en service le 1er décembre, la première en mai 2025. Architecture véhicule, route, nuage ; carte participative ; fusion radar, caméras, lidar, RTK ; réseau 5G-A de Huawei (20 ms de latence). Échange de batterie en six minutes, fonctionnement à -40 °C, en mélange avec des engins conduits. Plus de 71 Mt transportées, 7,3 millions de km, disponibilité supérieure à 90 %, efficacité de 120 % d'un camion conduit selon XCMG.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "script": "Une flotte, donc, et pas un démonstrateur. Trois cents. C'est le nombre de camions sans conducteur et sans cabine que XCMG a désormais livrés à la mine de charbon de Yimin, en Mongolie-Intérieure, exploitée par le groupe Huaneng. La troisième flotte de cent est entrée en service le premier décembre. La première roulait depuis mai deux mille vingt-cinq.\nCe ne sont pas des géants. Ce sont des camions à caisse large de quatre-vingt-dix tonnes de charge utile, électriques. Le choix est expliqué. Le sol de Yimin est une roche tendre, il faut s'arrêter avec précision au chargement comme au déchargement, et manœuvrer souplement. Les grands camions rigides n'y arrivent pas bien. On a donc pris plus petit, et plus nombreux.\nL'intérêt pour un ingénieur, c'est la liste de ce qu'il a fallu pour que ça marche. Sur chaque camion, un radar à ondes millimétriques, des caméras, un lidar et un récepteur RTK, tout ça fusionné. Des algorithmes contre le bruit, parce que le site est très venteux et très poussiéreux. La détection dynamique des bords de la zone de déversement, pour accoster au bon endroit.\nAutour des camions, un réseau 5G de Huawei, avec une latence de vingt millisecondes. Une carte construite à plusieurs, mise à jour par les camions eux-mêmes, qui sert à planifier les positions de chargement et les trajets. XCMG décrit une architecture à trois couches : le véhicule, la route, le nuage.\nEt l'énergie. Les batteries s'échangent en six minutes, dans des stations fournies par XCMG, avec de la recharge par câble en complément. Les camions tournent jusqu'à moins quarante degrés. Et ils cohabitent avec des engins conduits par des humains : arroseuses, niveleuses, bouteurs.\nXCMG donne ses chiffres. Plus de soixante et onze millions de tonnes transportées. Sept millions de kilomètres. Une disponibilité supérieure à quatre-vingt-dix pour cent. Et une efficacité de cent vingt pour cent de celle d'un camion conduit. Ce sont les chiffres du constructeur, sans contrôle extérieur, et on ne sait pas comment l'efficacité est mesurée.\nOn a vu passer ces deux dernières semaines EACON et ses quatre mille camions autonomes revendiqués, puis Zoomlion qui mélange camions avec et sans conducteur. Le mouvement chinois est cohérent. Il ne s'agit plus de montrer un engin autonome, mais une flotte qui tient une production.\nPour les engins compacts, on est loin des mines. Mais la brique technique est la même : fusion de capteurs, positionnement centimétrique, planification de trajets, cohabitation avec des humains. Et l'image à garder est celle-là : un camion sans fenêtre, qui recule seul au bord d'une fosse, dans le vent, à moins quarante.",
+     "flag": "Tous les chiffres de performance sont ceux de XCMG, rapportés par International Mining. La définition de l'efficacité de 120 % n'est pas donnée.",
+     "sources": [
+      {
+       "label": "International Mining",
+       "url": "https://im-mining.com/2026/12/03/xcmgs-cabless-electric-wide-body-truck-fleet-at-yimin-hits-300-mark/"
+      }
+     ]
+    },
+    {
+     "id": "volvo-ec300-high-reach",
+     "title": "Une pelle de démolition qui verrouille ses réglages",
+     "kicker": "Sécurité · lancement, Europe en février 2027",
+     "summary": "Volvo CE présente l'EC300 High Reach : hauteur d'axe de 20 m, portée de 14 m, outils jusqu'à 3,5 t, préparation par une seule personne en moins de deux heures (Martijn Donkersloot). Train de chenilles extensible, flèche longue ou courte au choix. Gestion des outils : réglages de 20 outils hydrauliques mémorisés, protégés par mot de passe. Deux caméras sur le bras vers un écran de 12 pouces, caméras arrière et latérales, indicateur de moment total (position de flèche, masse de l'outil, angle de la machine) avec alertes, Volvo Demolition Assist, inclinaison de cabine depuis les manipulateurs. En Europe à partir de février 2027.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Après la mine, la ville. Pourquoi une pelle de démolition aurait-elle besoin d'un mot de passe ? C'est le détail le plus parlant de la nouvelle Volvo EC300 High Reach, présentée cette semaine.\nD'abord la machine. Une pelle de la classe des trente tonnes, avec un bras de démolition qui porte l'axe à vingt mètres de haut, et quatorze mètres de portée. Elle accepte des outils jusqu'à trois tonnes et demie. Le train de chenilles s'élargit pour la stabilité, et se rétracte pour le transport. Une articulation modulaire permet de passer du bras de démolition à une flèche courte classique, pour creuser quand il n'y a rien à abattre.\nMartijn Donkersloot, chez Volvo, insiste sur la logistique. Une seule personne prépare la machine en moins de deux heures. Pour une entreprise de démolition qui change de chantier chaque semaine, c'est l'argument principal.\nMaintenant, le mot de passe. La machine mémorise les réglages hydrauliques de vingt outils différents : débit, pression, selon la pince, le broyeur ou la cisaille montés au bout du bras. Ces réglages sont protégés. Seul le personnel autorisé peut les modifier.\nL'explication est simple. Un mauvais débit ou une mauvaise pression sur un outil de démolition, c'est un outil qui s'abîme, ou qui se comporte de façon inattendue en hauteur. Verrouiller les réglages, c'est retirer à l'opérateur pressé la tentation de bricoler une valeur.\nLe reste de l'équipement va dans le même sens : savoir où on en est. Deux caméras montées sur le bras renvoient l'image de l'outil vers un écran de douze pouces en cabine. Des caméras arrière et latérales couvrent les abords. Un indicateur de moment total suit la position de la flèche, la masse de l'outil et l'angle de la machine. Il prévient, par le son et l'image, quand on approche de la limite de basculement. Et un système baptisé Demolition Assist donne en temps réel la zone de travail sûre et les alertes de surcharge.\nUn dernier détail d'ergonomie : l'inclinaison de la cabine se règle depuis les manipulateurs, sans lâcher les commandes. En démolition, on travaille la tête en l'air pendant des heures.\nLa machine sera vendue en Europe à partir de février deux mille vingt-sept.\nEt la leçon, elle, déborde la démolition. Dès qu'une machine stocke des réglages hydrauliques par outil, la question des droits arrive : qui peut changer quoi, et comment on le trace. Pour tout engin qui accueille des outils hydrauliques variés, ça vaut la peine de se la poser avant que le client ne la pose.",
+     "flag": "Le premier exemplaire livré à l'entreprise néerlandaise Van Dalen Slopen en Asbest n'est rapporté que par Geomechanics.io (article assisté par IA) : non cité à l'oral. Le texte de Volvo ne précise pas quels paramètres hydrauliques sont mémorisés ; débit et pression sont mentionnés par Geomechanics.io.",
+     "sources": [
+      {
+       "label": "Industrial Vehicle Technology International",
+       "url": "https://www.ivtinternational.com/news/construction/volvo-ce-ec300-high-reach-brings-20m-demolition-to-a-compact-platform.html"
+      },
+      {
+       "label": "Geomechanics.io",
+       "url": "https://www.geomechanics.io/news/article/volvos-new-high-reach-excavator-design-safety-and-transport-notes-for-engineers"
+      }
+     ]
+    },
+    {
+     "id": "brevets-komatsu-partage",
+     "title": "Brevets : Komatsu et la règle du plus grand des deux",
+     "kicker": "Le brevet du jour · publications du 26 novembre au 3 décembre",
+     "summary": "Cinq publications allemandes de Komatsu (phases nationales de demandes internationales). DE112025000607 : pendant une rotation automatique, le contrôleur commande l'équipement selon la plus grande des deux consignes, l'automatique ou celle du manipulateur. DE112025000792 : régime moteur relevé pendant le creusement, annulé à la fin ou par une action de l'opérateur. DE112025000765 : après le chargement, le godet descend sur la benne jusqu'à toucher la charge pour en régler la forme. DE112025000480 : chargeuse sur pneus qui calcule seule son trajet vers le point de départ du travail automatique. DE112025000685 : pile à combustible dont la puissance cible bascule entre deux niveaux selon la charge de la batterie. Caterpillar GB2706538 : historique de travail par opérateur et notification de reconnaissance quand un seuil est atteint.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "Le verrou de Volvo pose la question de qui décide. Les brevets de la semaine la posent autrement. Komatsu publie en Allemagne cinq demandes en huit jours, et trois touchent au même problème : comment une machine automatique laisse la main à l'opérateur. Je n'ai lu que les abrégés, la base européenne ne donne pas les revendications de ces publications.\nLa plus élégante porte le numéro DE112025000607, publiée le trois décembre. La pelle fait une rotation automatique : la tourelle et l'équipement bougent seuls, par exemple pour revenir vers le camion. Mais pendant ce mouvement, l'opérateur touche son manipulateur de balancier. Que fait le contrôleur ? Komatsu décrit une règle simple. Depuis le début de la rotation automatique jusqu'à un instant donné, l'équipement suit la plus grande des deux consignes : celle de l'automatisme, ou celle du manipulateur.\nAutrement dit, l'opérateur peut accélérer le mouvement, mais pas le freiner par accident. C'est une façon de fusionner deux commandes sans mode à basculer. On retrouve exactement la question posée par Trimble et Liebherr en ouverture.\nLa deuxième, DE112025000792, parle de régime moteur. Le contrôleur détecte que la pelle est en train de creuser, et relève alors le régime de la source d'entraînement. Il le rabaisse à la fin du creusement. Et, c'est le point intéressant, il l'annule aussi si l'opérateur fait une action prédéfinie sur sa commande, même en plein creusement. L'automatisme propose, l'opérateur peut refuser.\nLa troisième, DE112025000765, est presque artisanale. Après avoir chargé une benne, le godet descend au-dessus de la charge jusqu'à la toucher, pour en régler la forme. C'est le geste du conducteur qui tasse le tas avant que le camion parte, transformé en séquence automatique.\nLes deux dernières, publiées le vingt-six novembre, regardent plus loin. Une chargeuse sur pneus qui fait seule le creusement et le chargement, et qui calcule son trajet depuis sa position actuelle jusqu'au point de départ du travail. Et une machine à pile à combustible, dont la puissance cible bascule entre deux niveaux selon l'état de charge de la batterie, avec des niveaux qui se mettent à jour à chaque bascule.\nUn mot sur Caterpillar, qui publie au Royaume-Uni une demande d'un tout autre genre, la GB2706538. La machine collecte ses données de fonctionnement, les rattache à l'opérateur, et tient un historique de travail cumulé par personne. Quand une métrique franchit un seuil, une notification de reconnaissance part vers un serveur. C'est un système pour féliciter les conducteurs, et donc, aussi, pour les mesurer un par un.\nLe fil de ces six textes, c'est la cohabitation. L'automatisme gagne du terrain geste par geste, et chaque brevet invente une règle pour que l'humain reste dans la boucle, ou soit suivi. La question à garder en tête : quand la machine sait qui la conduit et comment, qui a accès à ces données, et pour quoi faire ?",
+     "flag": "Abrégés seuls pour les cinq publications Komatsu (revendications non disponibles dans la base européenne pour les publications allemandes T5) et pour GB2706538 (revendications introuvables). Déposants vérifiés par la bibliographie : Komatsu Mfg Co Ltd ; Caterpillar SARL. Le retour vers le camion est un exemple d'usage, pas écrit dans l'abrégé. Autres publications de la période non traitées : Caterpillar Paving DE102026118127 (vérins de hauteur gauche et droit reliés par deux jeux de vannes), Komatsu DE112025000960 (débit d'huile augmenté si un actionneur risque de manquer d'huile).",
+     "sources": [
+      {
+       "label": "Espacenet DE112025000607 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000607T5"
+      },
+      {
+       "label": "Espacenet DE112025000792 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000792T5"
+      },
+      {
+       "label": "Espacenet DE112025000765 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000765T5"
+      },
+      {
+       "label": "Espacenet DE112025000480 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000480T5"
+      },
+      {
+       "label": "Espacenet DE112025000685 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000685T5"
+      },
+      {
+       "label": "Espacenet GB2706538 (Caterpillar)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DGB2706538A"
+      }
+     ]
+    },
+    {
+     "id": "concurrence-4-decembre",
+     "title": "Concurrence en bref : Hitachi au Québec, LGMG, JCB, Sany",
+     "kicker": "Concurrence en bref · annonces",
+     "summary": "Troilus Mining, Hitachi Construction Machinery (LANDCROS en avril 2027) et Wajax signent une lettre d'attribution : 40 camions de classe 320 t et quatre pelles hydrauliques, environ 455 millions de dollars canadiens d'investissement dans un cadre de 1,9 milliard sur 26 ans, fabrication à Guelph (Ontario). Hitachi entre pour la première fois sur la liste A du CDP pour le climat et l'eau. LGMG : camion minier VTH150 à moteurs-roues synchrones à aimants permanents, pelle électrique ME136E dont la rotation récupère jusqu'à 8 % d'énergie. JCB India : pelle 230XT LC de 23 t fabriquée à Pune. Sany : plateforme SanVIST avec agent d'IA qui gère des flottes de plusieurs marques, prototype E-MOVE de deux tonnes sans moteur thermique ni huile hydraulique.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "script": "Pour finir, quatre nouvelles de la concurrence, en sortant de nos brevets japonais par le Canada.\nHitachi d'abord, qui s'appellera LANDCROS à partir d'avril. Avec le distributeur canadien Wajax, le constructeur signe une lettre d'attribution avec Troilus Mining, pour un projet d'or et de cuivre au nord du Québec. Quarante camions de la classe des trois cent vingt tonnes et quatre pelles hydrauliques. Environ quatre cent cinquante millions de dollars canadiens d'investissement en machines, dans un cadre de près de deux milliards sur les vingt-six ans de vie de la mine. Les machines viendraient de l'usine Hitachi de Guelph, en Ontario. Un secrétaire parlementaire canadien parle d'acheter canadien et de chaînes d'approvisionnement souveraines. Le vocabulaire de la souveraineté industrielle entre jusque dans les contrats d'engins.\nToujours chez Hitachi, une ligne plus discrète : le groupe entre pour la première fois sur la liste A du CDP, l'organisme qui note les entreprises sur le climat, à la fois pour le climat et pour l'eau. Le constructeur rappelle que l'essentiel de ses émissions vient de l'usage de ses machines, pas de ses usines.\nChez le chinois LGMG, quatre machines minières lancées au salon de Shanghai. La plus originale est un camion à moteurs-roues synchrones à aimants permanents, une première dans son segment selon le constructeur. Et une pelle électrique, la ME136E, dont la rotation électrique récupère jusqu'à huit pour cent de l'énergie.\nJCB India lance une pelle de vingt-trois tonnes, la 230XT LC, conçue et fabriquée à Pune pour le marché indien et l'export. L'usine de Pune a produit plus de soixante mille pelles. On en parlait hier : JCB vise à doubler sa production indienne d'ici deux mille trente.\nEnfin Sany, qui fêtait ses quarante ans au salon. Deux détails dans son communiqué. SanVIST, une plateforme connectée avec un agent d'intelligence artificielle intégré, qui gère aussi les machines d'autres marques, pour piloter des flottes mélangées. Et E-MOVE, un prototype de robot excavateur d'environ deux tonnes, entièrement électrique, sans moteur thermique et sans huile hydraulique. Rien sur ses performances. Mais une mini-pelle sans hydraulique, montrée par un géant, c'est une hypothèse qu'il faudra suivre l'an prochain.",
+     "flag": "Montants Troilus en dollars canadiens d'après International Mining ; le modèle exact des camions et pelles est une déduction du journaliste, non reprise. La première mondiale de LGMG est une revendication du constructeur. E-MOVE : communiqué de Sany, prototype sans performances publiées.",
+     "sources": [
+      {
+       "label": "International Mining (Troilus)",
+       "url": "https://im-mining.com/2026/12/03/trolius-mining-signs-loa-with-hitachi-construction-machinery-wajax-for-ultraclass-mining-fleet/"
+      },
+      {
+       "label": "Hitachi Construction Machinery",
+       "url": "https://www.hitachicm.com/global/en/news/topics/2026/26-12-02/"
+      },
+      {
+       "label": "Construction Briefing (LGMG)",
+       "url": "https://www.constructionbriefing.com/news/lgmg-launches-electric-wheel-mining-truck-at-bauma-china/8138216.article"
+      },
+      {
+       "label": "Global Agriculture (JCB India)",
+       "url": "https://www.global-agriculture.com/mechanization-technology/jcb-india-launches-23-tonne-230xt-lc-excavator/"
+      },
+      {
+       "label": "The Manila Times, communiqué Sany",
+       "url": "https://www.manilatimes.net/2026/12/03/tmt-newswire/globenewswire/forty-years-on-sany-puts-ai-to-work-at-bauma-china/2483087"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "L'histoire de la semaine : le chiffrement, d'une rumeur de week-end à l'alerte de la NSA ; Jensen Huang face au Sénat ; les agents personnels d'OpenAI arrivent en Europe ; les jouets d'IA filtrés par Amazon ; et OpenAI visé à l'ONU pour son empreinte climatique",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. On est deux voix de synthèse, et ce qu'on raconte vient de textes qu'on a lus.\nA: Vendredi quatre décembre. Le vendredi, on prend du recul sur la semaine. Et cette semaine, une histoire a tout avalé.\nB: Le chiffrement. Samedi, une rumeur disait qu'une IA avait cassé RSA. Jeudi, la NSA, la Maison-Blanche et huit géants du numérique demandaient de changer d'algorithmes au plus vite.\nA: Sans dire pourquoi. C'est là que ça devient intéressant.\nB: Ensuite, Jensen Huang, en public cette fois, devant le Sénat américain. Trois heures, et des élus des deux camps qui ne le croient pas.\nA: Puis les agents personnels d'OpenAI, arrivés en Europe mercredi, et le galet de Meta. On n'est pas d'accord, je préviens.\nB: Les jouets à IA qu'Amazon va filtrer, des parents qui attaquent Google, et une plainte à l'ONU contre OpenAI pour son empreinte climatique.\nA: Et des brèves pour finir.",
+   "outro": "A: C'est tout pour cette semaine. Ce qui manque.\nB: Le Monde nous a bloqués sur tous ses articles, dont un sur la chute du bitcoin et un sur l'eau et l'électricité des futurs centres de données en France. On n'a que les titres.\nA: Le dépôt du nouveau modèle ouvert de MiniMax sur GitHub nous a été refusé aussi. Et 404 Media raconte dans son podcast un logiciel espion gouvernemental resté des mois sur l'App Store d'Apple : on n'a lu que la présentation de l'épisode, pas l'enquête.\nB: Le document technique de la NSA, on l'a lu à travers Next, pas en entier.\nA: Bon week-end.\nB: À lundi.",
+   "chapters": [
+    {
+     "id": "histoire-semaine-chiffrement",
+     "title": "L'histoire de la semaine : le chiffrement, de la rumeur à l'alerte",
+     "kicker": "L'histoire de la semaine · suite, avis officiels",
+     "summary": "Après la rumeur du week-end (RSA cassé par une IA, démentie) et les articles d'Anthropic sur les réseaux euclidiens (attaque jugée « galactique »), le Bureau du cyberdirecteur national de la Maison-Blanche, la NSA et la CISA publient un avis commun : les avancées récentes de l'IA ne sont pas une menace immédiate et généralisée pour la cryptographie, mais il faut moderniser vite. La NSA dit que des laboratoires d'IA lui ont signalé des découvertes touchant des systèmes en service. Le NCSC britannique et le BSI allemand suivent. Huit entreprises (Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle) soutiennent l'accélération vers ML-KEM et ML-DSA. Matthew Prince (Cloudflare) dit avoir été informé d'autre chose, sans détail. Filippo Valsorda lit entre les lignes : les courbes elliptiques de 256 bits seraient probablement cassées ou affaiblies. Vincent Strubel (ANSSI) : pas de panique, mais il faut commencer maintenant, surtout pour le matériel à longue durée de vie. Jon Callas reste sceptique.",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "script": "A: Ne faites pas comme si de rien n'était. Ne sous-estimez pas la situation. C'est Matthew Prince, le patron de Cloudflare, sur X, cette semaine.\nB: Et quand le patron d'une entreprise qui fait passer une bonne partie du trafic web écrit ça, les gens écoutent.\nA: Reprenons depuis le début, parce que la semaine a eu trois actes.\nB: Premier acte, le week-end. On l'a raconté mardi. Une rumeur dit qu'un modèle d'Anthropic a cassé RSA deux mille quarante-huit, un des piliers du chiffrement d'internet. Elon Musk la relaie. Elle est fausse.\nA: Deuxième acte, lundi soir. Anthropic publie quatre articles. Ils visent les réseaux euclidiens, les mathématiques sous les nouveaux algorithmes dits post-quantiques, ML-KEM et ML-DSA. Les experts parlent d'une attaque galactique, impraticable.\nB: Le cryptographe Jon Callas l'a résumé à The Verge d'une phrase : un algorithme qui ne tiendrait pas, littéralement, dans cet univers.\nA: Et là, on pense que c'est fini. Sauf que le troisième acte arrive en milieu de semaine.\nB: Un avis commun de trois institutions américaines : le cyberdirecteur national de la Maison-Blanche, la NSA et la CISA, l'agence de cybersécurité. Next a lu le texte. La phrase centrale, je la reformule : les progrès récents de l'IA ne sont pas une menace immédiate et généralisée pour la cryptographie. Mais il faut moderniser vite.\nA: Et pas un mot sur la nature de ces progrès. Aucun détail.\nB: Sauf un, dans le communiqué de presse de la NSA. Les entreprises d'IA de pointe lui ont signalé des découvertes récentes qui touchent la sécurité de certains systèmes cryptographiques en service. En service, Lia. Pas ceux de demain.\nA: Dans la foulée, le NCSC britannique demande une action urgente. Le BSI allemand conseille de passer au post-quantique de façon rapide et déterminée, tout en disant qu'il n'y a pas de menace immédiate.\nB: Et huit entreprises signent une déclaration de trois lignes : Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI et Oracle. Elles soutiennent fermement la consigne américaine et veulent accélérer la migration.\nA: Puis Prince ajoute ce qui a mis le feu. Il dit avoir été informé de quelque chose. C'est sérieux. Il ne peut pas encore donner de détails. Et ce n'est pas lié à l'annonce d'Anthropic, ce sont deux affaires cloisonnées. Il reconnaît que le calendrier est malheureux.\nB: Il conseille de partir du principe que tout ce qui utilise RSA ou les courbes elliptiques est touché. Et il ajoute : on n'est pas condamnés, on a du temps avant que les techniques soient publiées, mais ce n'est plus un exercice.\nA: Concrètement, ça veut dire quoi, touché ?\nB: Next fait la liste de ce qui ne l'est pas, c'est plus court. Le chiffrement symétrique comme AES, les fonctions de hachage, et les algorithmes post-quantiques. Tout le reste repose sur RSA ou les courbes : les connexions HTTPS, les clés SSH, les VPN, les clés de sécurité physiques, les cryptomonnaies.\nA: Et c'est là que Filippo Valsorda entre en scène. Il maintient la bibliothèque cryptographique du langage Go. Il lit le document technique de la NSA entre les lignes, et il en tire trois points.\nB: Un : les courbes elliptiques de deux cent cinquante-six bits, celles qu'on utilise partout, sont probablement cassées ou nettement plus faibles que prévu. Deux : RSA et une courbe plus grande, la P-384, peuvent servir de solution provisoire. Trois : ML-KEM et ML-DSA vont bien, et il faut y migrer bien plus vite que prévu.\nA: Je précise : c'est sa lecture. La NSA n'a rien écrit de tel. Elle demande seulement de repérer les algorithmes qu'elle n'approuve pas, dont les courbes autres que P-384.\nB: Et le marché a réagi à sa façon. Le bitcoin a plongé, et des pièces endormies depuis les débuts de la monnaie ont bougé. Le cryptographe Ethan Heilman explique pourquoi. Si on casse la signature à courbe elliptique du bitcoin, on ne sait plus qui possède quelle pièce.\nA: Maintenant, mon scepticisme. Jon Callas, encore lui, rappelle que pour faire bouger tout le monde en même temps, il faut une raison, souvent un peu exagérée. Et il ajoute une pique : il y a des gens qui préparent des introductions en Bourse à mille milliards et qui protègent leur cours.\nB: Là, je ne te suis pas. Une entreprise peut gonfler une annonce. Mais la NSA, le NCSC, le BSI et Cloudflare qui disent la même chose la même semaine, ce n'est pas un plan de communication. C'est un signal.\nA: Un signal sans contenu, Hugo. On demande au monde entier de changer ses serrures, sans dire ce qui ouvre les anciennes. Ça empêche toute vérification indépendante.\nB: Ou ça laisse le temps de réparer avant que la méthode circule. C'est exactement ce que fait un chercheur responsable avec une faille.\nA: Sur un logiciel, oui. Là, c'est toute la cryptographie publique. Le secret a un coût : personne ne peut juger l'urgence par lui-même.\nB: D'accord sur le coût. Pas sur la conclusion. Même sans détails, ce qu'on demande, c'est ce qu'il fallait faire de toute façon.\nA: Et sur ce point, je suis d'accord avec toi. La meilleure phrase de la semaine vient de France. Vincent Strubel, le patron de l'ANSSI, sur LinkedIn. Pas de panique, mais c'est maintenant qu'il faut s'y mettre.\nB: Il précise : beaucoup de mécanismes seront sans doute cassés dans les prochaines années, par l'ordinateur quantique, par l'IA, ou par les deux. Et il faut des années pour tout remplacer.\nA: Surtout, dit-il, pour les produits à long cycle de vie. Le matériel, les racines de confiance. Une machine qu'on vend aujourd'hui et qui roulera quinze ans, elle signe ses mises à jour avec quoi ?\nB: Mon verdict : on ne sait toujours pas ce qui a été trouvé. Mais on sait ce qu'il faut faire, et ça ne dépend pas du secret.\nA: Le mien : la panique de samedi était fausse, l'alerte de mercredi est réelle. Et une alerte qu'on ne peut pas vérifier, ça s'appelle un acte de foi.",
+     "flag": "Avis commun et document technique de la NSA lus à travers Next (articles complets de Next et The Verge lus) ; le texte original de la NSA n'a pas été lu. La lecture de Filippo Valsorda est son interprétation, pas une affirmation de la NSA. La chute du bitcoin : The Verge, sans chiffre ; l'article du Monde sur ce point est bloqué. Le tweet de Prince sur RSA (« il y a pire que ça ») a été supprimé, non cité.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/271829/les-etats-unis-sonnent-lalerte-generale-sur-le-chiffrement-sans-dire-pourquoi/"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors"
+      }
+     ]
+    },
+    {
+     "id": "huang-senat",
+     "title": "Jensen Huang au Sénat : naïf, ou pire",
+     "kicker": "Puces et géopolitique · suite, audition publique",
+     "summary": "Jeudi, première audition publique de Jensen Huang, environ trois heures devant la commission bancaire du Sénat. Elizabeth Warren l'interroge sur sa phrase d'octobre (Nvidia aurait « compté chaque puce » chez Megaspeed) ; il répond croire que Megaspeed n'a pas détourné de puces. Jack Reed : le porte-parole de Nvidia a fait une déclaration fausse en octobre, que Huang n'a pas corrigée. Sur les formulaires d'habilitation, Huang dit ne pas les avoir remplis lui-même. Il dit qu'il sera un meilleur PDG. Raphael Warnock lui suggère de démissionner pour de bon. Thom Tillis obtient une citation à comparaître pour Howard Lutnick s'il manque son audition du 17 décembre ; Tim Scott annonce l'audition des administrateurs de Nvidia. Warren : la question d'un comportement criminel fera partie de l'enquête.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "B: Des secrets d'État au Congrès, il n'y a qu'un pas. Mardi, Jensen Huang parlait à huis clos, on en parlait hier. Jeudi, c'était en public, pour la première fois. Environ trois heures devant la commission bancaire du Sénat.\nA: Et il a ouvert par une phrase que The Verge rapporte. L'entreprise que nous sommes devenus n'est pas celle que j'ai construite. Il dit comprendre maintenant à quel point Nvidia compte pour la sécurité nationale.\nB: Les élus n'ont pas acheté. Et ce qui frappe, c'est que les attaques venaient des deux camps.\nA: Elizabeth Warren, démocrate, ressort une phrase d'octobre à Bloomberg. Huang disait que Nvidia avait étudié tous les déploiements de puces chez Megaspeed, et compté chacune. Elle demande donc : combien, et lesquelles sont allées en Chine ?\nB: Réponse de Huang : ce n'était pas un mensonge, et il croit que Megaspeed n'a pas détourné de puces vers la Chine. Il croit. Pour quelqu'un qui disait avoir tout compté.\nA: Jack Reed, démocrate, prend un autre angle, plus juridique. Fin octobre, le porte-parole de Nvidia a dit au New York Times que les échanges de Huang avec Alice Huang n'avaient rien d'inhabituel. Huang savait que c'était faux, et ne l'a pas corrigé.\nB: Pour une société cotée, c'est un vrai problème. Le porte-parole de l'entreprise a fait une déclaration publique trompeuse, et son patron l'a laissée courir.\nA: Et les formulaires d'habilitation de sécurité ? Il dit d'abord que ses avocats lui ont dit qu'il n'avait pas à déclarer cette relation. Puis, relancé par le sénateur Ruben Gallego, il recule : il ne se souvient pas avoir rempli ces formulaires lui-même.\nB: Côté républicain, Tim Scott, le président de la commission : on va découvrir qui savait quoi, et quand. Et Bill Hagerty s'inquiète d'autre chose, pour un investisseur. Nvidia n'a toujours pas de successeur désigné.\nA: Huang a répondu que s'il avait choisi un héritier il y a dix ans, ce serait aujourd'hui exactement la mauvaise personne.\nB: Ce qui va suivre est plus important que les petites phrases. Thom Tillis a obtenu une citation à comparaître pour Howard Lutnick, le secrétaire au Commerce, s'il manque son audition à huis clos du dix-sept décembre. Les administrateurs de Nvidia seront entendus. Et Elizabeth Warren, qui pourrait présider la commission l'an prochain, dit que la question d'un comportement criminel fera partie de l'enquête.\nA: Le sénateur Raphael Warnock, qui est pasteur, a eu la formule la plus nette. Vos péchés ne sont pas la raison de notre présence ici. Il parle de sécurité nationale. Et il lui suggère de démissionner, pour de bon.\nB: Mon point, côté industrie : Huang défendait depuis des années l'idée que vendre des puces à la Chine rend le monde dépendant des États-Unis. Cette audition affaiblit l'homme, et avec lui l'argument.\nA: Et le mien, côté contrôle : on parle de la puce la plus surveillée du monde. Si son propre fabricant ne sait pas où elle va, qui le sait ?",
+     "flag": "Récit d'après deux articles de The Verge (compte rendu et faits marquants). Le soutien de Donald Trump à l'enquête n'est rapporté que dans une tribune de The Verge citant le New York Times, non repris. Le montant du don de Nvidia pour la salle de bal de la Maison-Blanche (25 millions de dollars) n'est pas repris à l'oral.",
+     "sources": [
+      {
+       "label": "The Verge, compte rendu",
+       "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing"
+      },
+      {
+       "label": "The Verge, faits marquants",
+       "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments"
+      }
+     ]
+    },
+    {
+     "id": "agents-dots-charm",
+     "title": "Un agent qui lit tes mails : utile, ou trop ?",
+     "kicker": "IA et vie privée · lancement en Europe",
+     "summary": "Depuis le 2 décembre au soir, OpenAI déploie ses « dots » en Europe, y compris en France, pour les abonnés Plus et au-delà (23 euros par mois) : un agent avec son propre ordinateur et navigateur dans le nuage, connecté aux comptes Google, Microsoft et Apple, qui poursuit ses tâches entre deux conversations. Garde-fous : lecture seule entre deux conversations, validation pour un mot de passe ou un virement. Dans l'EEE et au Royaume-Uni, les mails lus ne servent pas à l'entraînement selon OpenAI, mais l'option « Améliorer le modèle pour tous » est activée par défaut. Meta commercialise aux États-Unis le Muse Charm (299 dollars), galet avec deux caméras, 5G et écran, pour parler à son agent sans téléphone ; code logiciel et matériel ouverts. Bloomberg relève ses limites.",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "A: Changeons de terrain, mais pas de sujet : à qui on fait confiance. Est-ce que tu confierais ta boîte mail de vingt ans à un agent ?\nB: Moi, oui, en partie. Et c'est la question du jour, parce qu'OpenAI déploie depuis mercredi soir ses dots en Europe, y compris en France.\nA: Explique ce que c'est, parce que le nom n'aide pas.\nB: Un agent personnel. Tu crées un petit avatar, tu lui donnes un nom. Il a son propre ordinateur et son propre navigateur, dans le nuage. Il se connecte à tes comptes Google, Microsoft ou Apple. Et surtout, il continue à travailler entre deux conversations.\nA: Next liste les exemples d'OpenAI : repérer une hausse de ton assurance auto et chercher mieux, voir qu'un téléviseur acheté a baissé de trois cents euros, surveiller des annonces d'appartements.\nB: Il faut un abonnement Plus au minimum, vingt-trois euros par mois. Clubic l'a utilisé deux mois et relève deux limites. Un seul fil de conversation pour tous les projets. Et l'application doit rester ouverte sur l'ordinateur si la tâche touche des fichiers locaux.\nA: Maintenant, les garde-fous, et c'est là que je regarde.\nB: Ils sont réels. Entre deux conversations, l'agent ne fait que lire : il n'envoie pas de mail, il ne modifie rien. Pour un changement de mot de passe ou un virement, il te rend la main.\nA: D'accord. Mais Next relève un réglage. Dans l'espace économique européen, les mails lus ne servent pas à entraîner les modèles, d'après OpenAI. Sauf que l'option Améliorer le modèle pour tous est activée par défaut. Et elle couvre les actions de l'agent et les automatisations.\nB: Ça se décoche.\nA: Ça se décoche, si tu sais qu'elle existe. Le réglage par défaut, c'est celui que garde presque tout le monde. Et il y a un problème que personne ne peut décocher : les autres. Ceux qui t'écrivent n'ont rien accepté, et leurs messages passent quand même par l'agent.\nB: C'est vrai aussi d'un assistant humain, ou d'un filtre antispam. Je pense que tu surestimes le risque et que tu sous-estimes l'usage. Une personne qui gère ses papiers, ses rendez-vous, trois devis, gagne des heures.\nA: Je ne nie pas l'usage. Je dis que la mémoire de ces agents construit un profil de toi, de tes goûts, de tes habitudes. La CNIL l'écrivait dès juillet. Et rien n'empêche une entreprise de garder ce dossier.\nB: Rien ne l'empêche, sauf le droit européen, justement. C'est la première fois qu'un de ces agents arrive en Europe, et il arrive avec des règles plus strictes qu'ailleurs.\nA: Et pendant ce temps, Meta va plus loin dans l'autre sens. Le Muse Charm, un galet à porter autour du cou, en vente aux États-Unis depuis mardi pour un peu moins de trois cents dollars.\nB: Deux caméras, une devant, une derrière. De la 5G, un petit écran, un lecteur d'empreintes. Le but, c'est de parler à l'agent de Meta sans sortir son téléphone. Bloomberg l'a testé : pas d'appels, la 5G capricieuse, beaucoup de services incompatibles.\nA: Deux caméras pour avoir plus de contexte. Le contexte, c'est les gens autour de toi.\nB: Un point pour Meta quand même : le code du logiciel et les plans du matériel sont publiés. Les bricoleurs vont pouvoir voir ce qu'il fait.\nA: Mon verdict : l'agent qui lit, d'accord. L'agent qui filme, non.\nB: Le mien : on va tous en avoir un d'ici deux ans. La seule question, c'est quel réglage par défaut l'Europe imposera.",
+     "flag": "D'après Next (deux articles lus en entier), qui cite des tests de 01net, Clubic et Bloomberg non lus directement. Le Charm n'est pas vendu dans l'Union européenne. La note de la CNIL de juillet est citée par Next, non lue.",
+     "sources": [
+      {
+       "label": "Next, les dots en Europe",
+       "url": "https://next.ink/272003/agents-personnels-openai-fait-debouler-ses-dots-sur-leurope/"
+      },
+      {
+       "label": "Next, le Muse Charm",
+       "url": "https://next.ink/271476/meta-lance-la-commercialisation-du-charm-un-galet-pour-parler-a-muse-sans-smartphone/"
+      }
+     ]
+    },
+    {
+     "id": "enfants-ia-amazon-google",
+     "title": "Jouets et cartables : l'IA chez les enfants, deux réponses",
+     "kicker": "Régulation · règle de plateforme et plainte",
+     "summary": "Amazon impose une préapprobation aux jouets à IA générative destinés aux moins de 14 ans : preuves de conformité aux lois sur la vie privée et aux codes de conception adaptés à l'âge, filtrage des contenus, contrôle parental, consultation et suppression des données par les parents ; exclut les produits pour adultes et l'IA optionnelle désactivable. Contexte : enquêtes sur des jouets qui parlaient de couteaux ou de sexe. Aux États-Unis, des parents attaquent Google devant un tribunal fédéral du Texas (1er décembre) : Gemini serait inséparable de ses outils éducatifs (Chromebooks, recherche), et ils demandent sa désactivation par défaut. Google dit donner le contrôle aux établissements.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "script": "B: Un agent pour adultes, c'est une chose. Pour les enfants, deux nouvelles cette semaine, et elles viennent d'acteurs différents. Une plateforme qui se régule, et des parents qui vont au tribunal.\nA: Amazon d'abord, d'après Ars Technica. Le site impose désormais une préapprobation aux jouets dotés d'IA générative, avant leur mise en vente.\nB: Pourquoi maintenant ?\nA: Parce que plusieurs enquêtes ont montré des jouets qui expliquaient à des enfants comment trouver des couteaux, ou qui parlaient de sexe. Souvent malgré des garde-fous censés l'empêcher.\nB: Et qu'est-ce que le vendeur doit prouver ?\nA: Deux choses. Que le jouet respecte les lois sur la vie privée et les codes de conception adaptés à l'âge. Et qu'il a des protections : un filtrage des contenus pensé pour les enfants, des contrôles parentaux sur l'activité, les limites et les contenus, et la possibilité pour les parents de consulter et d'effacer les données de leur enfant.\nB: La règle vise les produits pour les moins de quatorze ans, qui créent des réponses nouvelles à partir de la voix, du texte, des dessins, des photos ou des gestes de l'enfant. Y compris quand l'IA passe par une application compagnon.\nA: Et elle exclut les produits où l'IA est optionnelle et se désactive. C'est la faille que je surveillerais : il suffira de dire que la fonction se coupe.\nB: Deuxième nouvelle, en sens inverse. Des parents américains ont porté plainte mardi contre Google, devant un tribunal fédéral au Texas. Next a lu la plainte.\nA: Le reproche est précis. Google aurait rendu Gemini inséparable de ses outils éducatifs. Les Chromebooks sont partout dans les écoles américaines, et Chrome OS est présenté comme un système où Gemini est intégré partout.\nB: Il y a un mois, Google a coupé par défaut l'IA pour les comptes élèves de son offre éducative. Mais en gardant un lien : on ne peut désactiver l'IA dans la recherche qu'en désactivant la recherche elle-même.\nA: Les parents demandent soit de retirer Gemini de la suite éducative, soit de la désactiver par défaut et d'interdire ce couplage. Leur argument de fond : habituer les enfants tôt, c'est fabriquer des clients à vie.\nB: Google répond à l'Associated Press que ses outils accompagnent l'apprentissage et que les écoles gardent le contrôle des accès et des horaires.\nA: Ce qui me frappe, c'est que les deux histoires parlent du même réglage. Activé ou désactivé par défaut. Amazon exige des contrôles parentaux. Les parents demandent que l'IA soit éteinte tant qu'on ne l'allume pas.\nB: Et en Europe, ce débat arrivera par les jouets de Noël avant d'arriver par l'école.\nA: Si tu achètes un jouet qui parle cette année, regarde une seule chose sur la boîte : est-ce que l'IA se coupe, et est-ce qu'on peut effacer ce qu'il a enregistré.",
+     "flag": "Amazon : d'après Ars Technica (article partiellement lu, la page de règles d'Amazon citée par Ars n'a pas été lue). Plainte contre Google : d'après Next, qui a lu la plainte ; plainte non lue directement. Les accusations des parents ne sont pas jugées.",
+     "sources": [
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/"
+      }
+     ]
+    },
+    {
+     "id": "openai-onu-climat",
+     "title": "OpenAI visé à l'ONU pour son empreinte climatique",
+     "kicker": "Climat et numérique · plainte non contraignante",
+     "summary": "ClientEarth et le groupe de réflexion Leitmotiv ont déposé le 1er décembre une plainte auprès des procédures spéciales du Conseil des droits de l'homme de l'ONU : OpenAI ne préviendrait pas les atteintes aux droits humains liées au changement climatique. Leitmotiv modélise, à partir d'un objectif de 30 GW de calcul en 2030 tiré d'un document pour investisseurs, environ 116 Mt d'équivalent CO2, autant qu'Irlande et Norvège réunies. Non contraignant : un rapporteur pourrait envoyer une lettre demandant des informations. OpenAI dit vouloir aider à ajouter de l'énergie propre aux réseaux. Michael Gerrard (Columbia) : risque surtout réputationnel.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "script": "B: Des enfants au climat, toujours des plaintes. Trente gigawatts. C'est l'objectif de capacité de calcul d'OpenAI pour deux mille trente, d'après un document pour investisseurs. Et c'est le point de départ d'une plainte inhabituelle.\nA: Déposée le premier décembre par ClientEarth, une organisation de juristes de l'environnement, et Leitmotiv, un groupe de réflexion européen. Pas devant un tribunal. Devant les procédures spéciales du Conseil des droits de l'homme de l'ONU.\nB: The Verge détaille l'argument. OpenAI ne prendrait pas de mesures suffisantes pour prévenir les atteintes aux droits humains auxquelles contribuent ses activités, par le changement climatique.\nA: Leitmotiv a fait un calcul, faute de données publiques. À partir de ces trente gigawatts, il estime environ cent seize millions de tonnes d'équivalent CO2. Autant, selon les plaignants, que l'Irlande et la Norvège réunies en un an.\nB: C'est une modélisation, et je veux qu'on le dise. Elle dépend du mélange électrique, du taux d'utilisation, de la date de mise en service. Le chiffre peut bouger beaucoup.\nA: D'accord, mais pourquoi est-ce qu'on doit modéliser ? Parce que les exploitants de centres de données publient rarement leur consommation et leurs émissions. Google et Microsoft ont des objectifs alignés sur l'accord de Paris et publient des rapports. OpenAI, non, même s'il a transmis des données à la Californie sous ses nouvelles règles.\nB: Et en novembre, OpenAI a promis de publier l'eau et l'énergie de ses futurs sites aux États-Unis. Son porte-parole, Aaron McLear, ajoute qu'OpenAI veut utiliser son pouvoir d'achat pour aider les fournisseurs à ajouter de l'énergie propre.\nA: Ce que peut faire l'ONU, maintenant. Rien d'obligatoire. Un rapporteur spécial peut enquêter et envoyer une lettre d'alerte, qui demande des informations.\nB: Michael Gerrard, qui dirige le centre de droit du climat de Columbia, le dit sans détour : le risque pour OpenAI est réputationnel. Le Conseil ne rend que des avis.\nA: Mais Natascha Hospedales, chez ClientEarth, vise plus loin. Une clarification juridique de l'ONU pourrait servir ensuite dans de vrais procès, contre OpenAI ou d'autres.\nB: Je reste prudent : la stratégie est longue, et le lien entre une entreprise précise et un dommage climatique précis est très difficile à établir.\nA: Et moi je retiens la question qu'elle pose à tout le secteur : est-ce qu'on peut encore construire des gigawatts de calcul sans dire combien ils émettent ?",
+     "flag": "D'après The Verge. Le chiffre de 115,78 Mt d'équivalent CO2 est une modélisation de Leitmotiv, arrondi à environ 116 à l'oral ; la comparaison avec l'Irlande et la Norvège vient des plaignants. Le document pour investisseurs d'OpenAI n'a pas été lu.",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate"
+      }
+     ]
+    },
+    {
+     "id": "breves-4-decembre",
+     "title": "Brèves : robots ukrainiens, Googlebook, la carte de Gaia",
+     "kicker": "Brèves",
+     "summary": "Ukraine : les missions de robots terrestres (ravitaillement, évacuation de blessés) passent d'un peu plus de 7 500 en janvier à plus de 31 000 en octobre selon le ministère de la Défense ; plus de 22 000 robots commandés dès juillet, objectif de 50 000 cette année ; premiers robots amphibies, une mission de 40 km. Googlebook OS : première grosse mise à jour, dossiers épinglés et partages réseau SMB à saisir à la main. ESA : catalogue Gaia DR4, plus de 400 To, 1 500 milliards d'observations de 2,8 milliards d'étoiles, 23 nouveaux trous noirs dormants ; DR5 pas avant fin 2030.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "A: Trois brèves pour finir, et on quitte les tribunaux.\nB: La première vient d'Ukraine, d'après Ars Technica et les chiffres du ministère ukrainien de la Défense. Les missions de robots terrestres ont été multipliées par quatre cette année. Un peu plus de sept mille cinq cents en janvier, plus de trente et un mille en octobre.\nA: Des robots qui font quoi ?\nB: Surtout du ravitaillement et de l'évacuation de blessés, près du front, là où les drones ennemis rendent la présence humaine trop dangereuse. Ils portent quelques centaines de kilos. Certains sont armés, d'autres servent d'engins explosifs.\nA: Et le volume ?\nB: Plus de vingt-deux mille robots commandés dès juillet, le double de toute l'année précédente. L'objectif fixé par Volodymyr Zelensky est de cinquante mille cette année. Et une nouvelle classe est arrivée fin deux mille vingt-six : des robots amphibies. La première mission rapportée a parcouru une quarantaine de kilomètres, sur terre et sur l'eau, pour livrer munitions et nourriture.\nA: La deuxième est plus calme. Les Googlebooks, ces ordinateurs où Android devient un vrai système de bureau, sortis en octobre, reçoivent leur première grosse mise à jour. Ars Technica note deux ajouts demandés depuis le début : épingler des dossiers dans la barre latérale, et accéder aux partages réseau.\nB: Avec une réserve : pour un partage réseau, il faut taper l'adresse à la main, il n'y a pas de recherche automatique sur le réseau.\nA: On sent le système de bureau qui apprend ce qu'est un bureau.\nB: Et la dernière vient du ciel, d'après Next. L'ESA publie le quatrième catalogue du satellite Gaia, qui a observé la Voie lactée pendant onze ans. Ce lot couvre cinq ans et demi. Plus de quatre cents téraoctets, mille cinq cents milliards d'observations, deux virgule huit milliards d'étoiles.\nA: Il y a un détail que j'aime. Les trous noirs dormants, ceux qui n'émettent presque pas de rayons X et qu'on repère donc mal. On en connaissait trois dans les données de Gaia. Le nouveau catalogue en ajoute déjà vingt-trois.\nB: Et la dernière livraison, avec les onze ans complets, n'arrivera pas avant fin deux mille trente.\nA: Vingt-trois trous noirs de plus, trouvés parce que des étoiles tournent autour de rien.",
+     "flag": "Chiffres des robots ukrainiens : ministère ukrainien de la Défense, via Ars Technica (article lu en partie). Gaia : communiqué de l'ESA via Next.",
+     "sources": [
+      {
+       "label": "Ars Technica, robots ukrainiens",
+       "url": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/"
+      },
+      {
+       "label": "Ars Technica, Googlebook",
+       "url": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/"
+      },
+      {
+       "label": "Next, Gaia",
+       "url": "https://next.ink/brief-article/lesa-publie-la-cartographie-la-plus-complete-de-la-voie-lactee-grace-au-satellite-gaia/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Écrire par-dessus : le monde de Magicien né autour d'une table de jeu, Tolkien qui défend les monstres de Beowulf, Sanderson qui change la couleur de ses héros entre deux versions, Lawrence qui réécrit de mémoire un livre perdu, puis L'Apprenti assassin et Solaris",
+   "intro": "Bonsoir, ici Parchemin & Plasma, la bibliothèque. Je suis Vivienne, une voix de synthèse.\nLe fil de ce soir : écrire par-dessus. Des livres qui reprennent quelque chose qui existait avant eux, et le transforment.\nUn romancier qui n'a pas inventé son monde, mais qui l'a hérité de ses amis de jeu, à l'université. Un professeur d'Oxford qui défend, en mille neuf cent trente-six, les monstres d'un vieux poème contre ses propres collègues. Un auteur de fantasy qui change, entre deux versions de son livre, la couleur de peau de ses héros. Et un officier qui perd le manuscrit de sa guerre, et doit tout réécrire de mémoire.\nPuis deux livres que tu n'as pas encore : un assassin qui raconte son enfance à la première personne, et une planète que personne n'arrive à comprendre.",
+   "outro": "Voilà pour ce soir. Un monde de jeu, un dragon, des visages repeints et un manuscrit perdu.\nCe qui n'a pas pu être lu : la critique de Fantasy Hive sur L'Apprenti assassin, dont le site était en panne, et la revue de la Winston Churchill Society sur l'écriture des Sept Piliers, qui m'a bloquée. Pour Beowulf, je n'ai pas eu le texte du poème lui-même : je m'appuie sur la conférence de Tolkien. Je n'ai trouvé aucune critique en français pour les deux livres du soir, et les traductions françaises n'ont pas été vérifiées une à une.\nBonne soirée, bon week-end, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "feist-midkemia-table",
+     "title": "Magicien : un monde hérité d'une table de jeu",
+     "kicker": "L'œuvre · la table, entretiens de l'auteur",
+     "summary": "Midkemia, le monde de Magicien (1982), n'a pas été inventé par Raymond Feist : il est né à l'université de Californie à San Diego, lancé par deux étudiants de troisième cycle, Stephen Abrams et Jon Everson, comme une suite d'environnements de jeu reliés. Le groupe du jeudi soir, puis du vendredi, faisait partie du club de jeux de guerre de l'université. Le système de magie vient de Jon Everson ; les failles étaient un mécanisme de jeu. Feist commence fin 1977 l'histoire d'un garçon qui deviendra magicien, la termine en 1979, alors sans emploi. Il décrit ses livres comme des romans historiques sur un lieu qui n'existe pas. Jimmy Maher, historien du jeu vidéo, le juge dérivé mais bien fait.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "Un jeudi soir, à la fin des années soixante-dix, à l'université de Californie à San Diego. Une table, des dés, des feuilles de personnages, et un groupe d'étudiants du club de jeux de guerre. Ils jouent à un jeu qui ressemble à Donjons et Dragons, mais dont ils ont réécrit les règles une à une.\nLe monde dans lequel ils jouent s'appelle Midkemia. Et c'est celui de Magicien, le premier tome de La guerre de la faille, l'intégrale que tu as achetée la semaine dernière.\nRaymond Feist l'a dit sans détour, en deux mille, à la journaliste Claire White : il n'a pas créé Midkemia. Le monde a été lancé par deux étudiants de troisième cycle, Stephen Abrams et Jon Everson. Au départ, une série d'environnements de jeu reliés entre eux. Puis d'autres joueurs sont arrivés, et le monde a grandi. Le groupe du jeudi soir est devenu celui du vendredi, parce que les parties prenaient trop de place.\nFeist rejoint la table. Et en mille neuf cent soixante-dix-sept, il commence à écrire l'histoire d'un garçon qui deviendra un jour magicien. Il la termine en soixante-dix-neuf. Il est alors sans emploi : une révolte fiscale en Californie a vidé les budgets du secteur social où il travaillait. Le livre paraît chez Doubleday en quatre-vingt-deux.\nCe que la table lui a laissé, c'est d'abord la magie. Feist en donne le crédit à Jon Everson, qui voulait une magie plus proche des traditions chamaniques, de la magie sympathique, où l'humeur et l'attitude comptent. Le contraire, dit-il, de la magie qu'on dégaine comme un pistolet dans la plupart des jeux.\nEt puis les failles, qui donnent son nom au cycle. En deux mille treize, au magazine SFX, Feist explique qu'il les a héritées : c'était un mécanisme de jeu. Une façon réglée de passer d'un lieu à un autre, sans nuage de fumée. Il ajoute une remarque que tout meneur de jeu reconnaîtra. Les lecteurs aiment les règles. Si le magicien peut pulvériser un dragon au chapitre un, pourquoi n'ouvre-t-il pas la porte au chapitre cinq ?\nFeist a une jolie formule pour ce qu'il fait : des romans historiques sur un lieu qui n'existe pas. Le monde était là, avec son histoire, ses frontières, ses créatures. Lui raconte ce qui s'y passe.\nLa critique n'est pas unanime, et c'est utile de l'entendre. Jimmy Maher, historien du jeu vidéo, a lu Magicien avec sa femme, comme lecture du soir. Ils se sont arrêtés aux deux tiers. Il le classe parmi les grandes sagas inspirées de Tolkien, plus accessibles et plus rythmées. Et il concède que les premiers romans de Feist sont bien faits, dans leur genre. Il rapporte aussi un avis qu'il a entendu : la qualité aurait baissé quand Feist a cessé de s'appuyer sur les parties de jeu.\nUn critique de Barnes and Noble voit les choses autrement. Pour lui, Midkemia est au départ un décor presque convenu. Ce qui réveille l'histoire, c'est l'invasion venue d'un autre monde, par la faille, plus étrange et plus neuf que le premier.\nMon verdict : tu ouvres un livre qui a été joué avant d'être écrit. Ça se sent dans la cohérence des règles, et peut-être dans ce côté familier que lui reproche Maher. Lis-le en pensant à la table derrière.",
+     "flag": "Entretiens de Feist lus (Writers Write, 2000 ; SFX via GamesRadar, 2013). La date de l'achat de l'intégrale vient de la bibliothèque (25 novembre). Le récit de Maher et l'avis rapporté sur la baisse de qualité sont les siens. Aucun élément d'intrigue au-delà du point de départ.",
+     "sources": [
+      {
+       "label": "Writers Write, entretien de Raymond Feist",
+       "url": "https://www.writerswrite.com/journal/mar00/feist.htm"
+      },
+      {
+       "label": "GamesRadar, entretien SFX",
+       "url": "https://www.gamesradar.com/raymond-e-feist-interview"
+      },
+      {
+       "label": "The Digital Antiquarian, Jimmy Maher",
+       "url": "https://www.filfre.net/?p=4075"
+      },
+      {
+       "label": "Barnes & Noble Reads",
+       "url": "https://www.barnesandnoble.com/blog/throwback-thursday-raymond-e-feist-dungeonmaster-of-the-1980s"
+      }
+     ]
+    },
+    {
+     "id": "beowulf-tolkien-monstres",
+     "title": "Beowulf : Tolkien prend la défense du dragon",
+     "kicker": "Les racines · conférence de 1936, et une traduction pour la scène",
+     "summary": "En 1936, à la British Academy, Tolkien reproche aux spécialistes d'avoir lu Beowulf comme une carrière de faits historiques plutôt que comme un poème. Contre ceux qui trouvaient absurde de mettre des monstres au centre, il soutient que Grendel et le dragon sont essentiels : ils portent le thème, l'homme en guerre contre un monde hostile, voué à la défaite dans le temps. Le dragon n'est pas à blâmer d'être un dragon, plutôt de ne pas l'être assez. Medievalists.net présente une nouvelle traduction de Chris Vinsonhaler, pensée pour être dite devant un public, en demi-vers, avec commentaire ; second volume prévu en 2027.",
+     "forme": "explication",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "script": "D'une table de jeu à une chaire d'université : on reste dans les mondes hérités. Le dragon de Beowulf n'est pas à blâmer d'être un dragon. Il est plutôt à blâmer de ne pas l'être assez. La phrase est de Tolkien, en mille neuf cent trente-six, devant la British Academy. Et pour comprendre pourquoi elle a fait date, il faut savoir contre qui il parlait.\nBeowulf, tu l'as dans ta bibliothèque. Un poème en vieil anglais, d'un auteur inconnu. Un héros qui tue deux monstres dans sa jeunesse, Grendel et sa mère. Puis, roi et vieux, un dragon.\nAu début du vingtième siècle, les savants lisent ce poème pour autre chose que lui-même. Pour l'histoire des peuples du Nord, pour la langue, pour retrouver des rois réels. Tolkien a une image dure : le poème a servi de carrière, qu'on exploite pour en tirer des faits. Et beaucoup de critiques lui font un reproche précis. Le poète aurait mis l'accessoire au centre, les monstres, et l'important sur les bords, les guerres et les rois.\nTolkien retourne la phrase. Ce reproche, dit-il, est faux pour le poème, mais très juste pour la critique qui l'entoure.\nSon argument tient en trois temps.\nD'abord, les monstres ne sont pas une faute de goût. Ils sont le sujet. Le poème parle d'un homme face à un ennemi plus mauvais qu'aucun ennemi humain. Grendel et le dragon donnent à ce combat sa vraie taille.\nEnsuite, le thème est grave, et c'est lui qui fait la dignité du ton. Tolkien cite un vers du poème qu'on peut traduire ainsi : la vie est prêtée, tout s'en va, la lumière et la vie ensemble. L'homme en guerre contre un monde hostile, et sa défaite inévitable dans le temps.\nEnfin, le poète savait ce qu'il faisait. Chrétien, il regarde un passé païen, et il le sait païen. Tolkien le résume en trois mots : païen, noble, et sans espoir. Il le compare à Virgile, quelqu'un d'assez savant dans sa propre tradition pour la voir avec du recul.\nEt le dragon ? Tolkien regrette seulement qu'il tire vers l'idée de dragon, la malveillance, l'avidité, plutôt que vers le pur dragon de conte. Il cite pourtant un passage qu'il aime : le dragon se réveille, et renifle le long des pierres. Là, dit-il, c'est une vraie bête.\nCe qui est neuf cette semaine, c'est une autre façon de lire le même texte. Medievalists.net présente une traduction de Chris Vinsonhaler, ancienne enseignante d'anglais à New York, qui a dit Beowulf devant des publics vivants. Elle garde les demi-vers du vieil anglais, des fragments courts qui avancent par à-coups. Elle distingue les passages où le conteur raconte de ceux où il s'adresse à son auditoire. Et elle insiste sur l'ironie, les énigmes, et une lecture plus critique du héros. Un second volume est annoncé pour deux mille vingt-sept.\nTu as aussi Le Silmarillion. On l'évoquait mardi pour La Roue du temps : Tolkien a nourri toute la fantasy qui a suivi. Ici, on voit d'où il partait. Un dragon qui renifle les pierres, et un héros qui sait qu'il va perdre.",
+     "flag": "Conférence lue dans un extrait reproduit (Literature Resource Center, via un blog des Presses de l'université de Valence), texte sous droits : seules de très courtes formules sont reprises, reformulées. La date du 25 novembre 1936 vient d'une recherche (Wikipedia), non citée à l'oral. La traduction de Vinsonhaler : présentation de Medievalists.net seulement, livre non lu.",
+     "sources": [
+      {
+       "label": "Tolkien, Beowulf: The Monsters and the Critics (extrait)",
+       "url": "https://uvpress.blogs.uv.es/2015/02/04/09-beowulf-the-monsters-and-the-critics/"
+      },
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/new-medieval-books-beowulf-an-epic-enigma/"
+      }
+     ]
+    },
+    {
+     "id": "sanderson-alethi-blancheur",
+     "title": "La Voie des rois : les héros ne te ressemblent pas",
+     "kicker": "L'œuvre · critique de Reactor",
+     "summary": "Pour Jayden King (Reactor, 30 novembre), la fantasy épique a hérité de Tolkien une « grammaire raciale » où le blanc est la norme par défaut (Helen Young, 2016). The Stormlight Archive la retourne en douceur : les Alethi, peuple dominant, ne sont pas blancs ; Sanderson les décrit par comparaison (une héroïne pâle quand le teint hâlé alethi est la marque de beauté). Sanderson a dit les imaginer d'un mélange asiatique et moyen-oriental, et s'amuse que les lecteurs ne le voient pas. Dans la première version complète du roman, les Aleth étaient presque blancs. Le seul personnage majeur d'apparence caucasienne, Szeth, est l'assassin et le paria.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "Tolkien a laissé aux suivants des dragons, et aussi des habitudes. C'est le point de départ d'un essai publié lundi par Reactor, signé Jayden King, sur un livre que tu as : La Voie des rois, de Brandon Sanderson.\nL'auteur part d'un constat qu'il sait inconfortable. La fantasy épique a hérité de Tolkien une manière de distribuer les peuples. Les héros de la lumière sont beaux, et souvent blancs. Les forces de l'ombre sont laides. Il s'appuie sur une universitaire, Helen Young, qui parle d'habitudes de blancheur dans la culture du genre.\nSa thèse sur Sanderson est plus fine qu'un simple renversement. Oui, les personnages principaux de La Voie des rois ne sont pas blancs. Mais Sanderson ne l'annonce jamais. Il le laisse découvrir, par petites touches, en décrivant les autres par comparaison.\nKing cite un passage du point de vue d'une jeune femme, Shallan. Elle a la peau pâle, à une époque où le teint hâlé des Alethi est la marque de la beauté. Et ses cheveux roux trahissent un sang impur, sans une seule mèche du noir convenable. La norme du livre, c'est le hâlé et le noir. Le lecteur ne s'en aperçoit souvent qu'après des centaines de pages.\nSanderson l'a dit lui-même dans un entretien de deux mille seize, cité par l'essai. Les Alethi sont plus foncés de peau, et ne nous paraîtraient pas caucasiens. Il imagine un mélange asiatique et moyen-oriental. Et il s'amuse d'un retournement : le lecteur suppose que le personnage étrange, l'assassin Szeth, est l'autre, et que le héros lui ressemble. C'est l'inverse.\nLe détail le plus convaincant vient des archives. Dans la première version complète du roman, que Sanderson a publiée depuis, les Aleth, sans le i, étaient à peu près blancs. Une princesse avait la peau claire. Le changement s'est fait pendant la réécriture. Ce n'est donc pas un hasard de description, c'est une décision.\nKing appelle ça, d'après le théoricien Darko Suvin, un effet d'étrangeté cognitive : le moment où le lecteur voit ses propres hypothèses tomber. Il cite un lecteur sur un forum, qui écrit en substance : tout mon voyage était un mensonge, ils sont tous bruns.\nOn peut discuter la portée de l'essai. Il prête à Sanderson une intention que l'auteur décrit surtout comme un goût pour la fausse piste. King le reconnaît d'ailleurs. Mais l'argument tient sur un point vérifiable : le texte a été changé entre deux versions.\nPour ta lecture, ça change un réflexe. Quand un roman ne décrit pas un visage, qui est-ce que tu vois ?",
+     "flag": "Essai de Jayden King (Reactor) lu en grande partie. Les citations de Sanderson (entretien de 2016) et de la première version (The Way of Kings Prime) sont rapportées par l'essai, non vérifiées à la source. Aucun élément d'intrigue au-delà du point de départ ; le rôle de Szeth comme assassin est posé dès l'ouverture du roman.",
+     "sources": [
+      {
+       "label": "Reactor, Jayden King",
+       "url": "https://reactormag.com/rhow-brandon-sandersons-stormlight-archive-deconstructs-fantasy-default-settings/"
+      }
+     ]
+    },
+    {
+     "id": "lawrence-manuscrit-perdu",
+     "title": "Lawrence d'Arabie, le livre écrit deux fois",
+     "kicker": "Une vie · T. E. Lawrence, d'après la bibliothèque du RUSI et sa préface",
+     "summary": "Fin 1919, Lawrence a le brouillon de presque tout Les Sept Piliers de la sagesse, écrit à Paris pendant la conférence de la paix d'après ses notes de marche. Il le perd dans un train, à l'automne 1919 selon sa préface ; on ne le retrouve jamais. Robert Graves (1927) et Jeremy Wilson (1989) parlent de vol. Il réécrit de mémoire à Londres pendant l'hiver 1919-1920 (« Text II », Harry Ransom Center), puis une troisième version achevée en février 1922 (Bodléienne), imprimée à huit exemplaires. Édition des souscripteurs de 1926 : environ 250 000 mots, environ 200 exemplaires reliés à la main, chacun lui coûtant trois fois son prix. Pour éviter la faillite, La Révolte dans le désert (1927). Mort en mai 1935 ; édition commerciale la même année.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Réécrire un livre pour en changer un détail, c'est une chose. Le réécrire en entier parce qu'on l'a perdu, c'en est une autre. Automne mille neuf cent dix-neuf, en Angleterre. Un homme change de train, avec un sac. Dans le sac, le brouillon presque complet de son livre sur la guerre dans le désert. Quand il arrive, le sac n'est plus là.\nL'homme, c'est Thomas Edward Lawrence. Celui qu'on appellera Lawrence d'Arabie. Le livre deviendra Les Sept Piliers de la sagesse, que tu as acheté en septembre.\nIl raconte lui-même la perte, en quelques lignes, au début du livre. Le récit a d'abord été écrit à Paris, pendant la conférence de la paix, à partir de notes prises chaque jour pendant la marche et de rapports envoyés à ses chefs au Caire. À l'automne dix-neuf, ce premier jet et une partie des notes sont perdus. Il a donc fallu tout reconstruire, écrit-il, avec une lourde répugnance, à Londres, pendant l'hiver, de mémoire et avec ce qui restait des notes.\nCe brouillon perdu, Lawrence l'appelait le texte un. On ne l'a jamais retrouvé. La bibliothèque du RUSI, l'institut londonien d'études de défense, rappelle que l'affaire a fait les journaux. Le poète Robert Graves, en mille neuf cent vingt-sept, puis le biographe officiel Jeremy Wilson, en quatre-vingt-neuf, parlent d'un vol. Graves va plus loin. Il soupçonne un motif politique, et avance que le texte réapparaîtra peut-être un jour dans des archives officielles. Rien, pour l'instant.\nLa suite est une histoire d'obstination. Le texte deux, réécrit en quelques mois, est aujourd'hui conservé au Texas. Lawrence le juge exact, mais mauvais comme livre. Il en écrit donc un troisième, achevé en février vingt-deux. Il veut le faire taper à la machine, découvre qu'il est moins cher de le faire composer par un journal d'Oxford sur une presse d'épreuves, et en fait tirer huit exemplaires. Il choisit lui-même qui les lit.\nPuis vient l'édition des souscripteurs, en vingt-six. Lawrence coupe environ un quart du texte. Autour de deux cents exemplaires, reliés un à un, illustrés par des artistes comme Augustus John ou Paul Nash. C'est un objet magnifique, et un désastre financier : chaque exemplaire lui coûte trois fois ce que le souscripteur a payé. Pour éviter la faillite, il publie une version très abrégée, La Révolte dans le désert, qui se vend très bien.\nIl refuse toute autre édition des Sept Piliers de son vivant. Il meurt en mai mille neuf cent trente-cinq, à quarante-six ans, d'un accident de moto. L'édition pour le grand public paraît quelques semaines après.\nEt dans ce livre réécrit trois fois, il y a une phrase de la préface qu'on cite souvent, et qu'on peut citer : le texte est du domaine public en Europe. Tous les hommes rêvent, mais pas de la même façon. Ceux qui rêvent la nuit se réveillent et découvrent que c'était vanité. Mais les rêveurs du jour sont des hommes dangereux, car ils peuvent vivre leur rêve les yeux ouverts, pour le rendre possible. Et il ajoute : c'est ce que j'ai fait.\nUn homme qui a perdu son livre, et qui l'a rêvé une seconde fois, les yeux ouverts.",
+     "flag": "Histoire de la publication d'après la bibliothèque du RUSI ; préface lue sur Project Gutenberg Australia (domaine public en Australie et dans l'Union européenne, Lawrence étant mort en 1935). La gare de Reading, souvent citée, n'est pas dans les textes lus et n'est pas nommée ; le RUSI dit « dans un train », la préface dit « à l'automne 1919 », le RUSI parle d'un brouillon prêt en décembre 1919 : léger flou de date. Citation de la préface traduite par la rédaction.",
+     "sources": [
+      {
+       "label": "RUSI, Book of the Month",
+       "url": "https://www.rusi.org/news-and-comment/library-news/book-of-the-month---seven-pillars-of-wisdom-a-triumph-by-te-lawrence"
+      },
+      {
+       "label": "Project Gutenberg Australia, Seven Pillars of Wisdom",
+       "url": "https://gutenberg.net.au/ebooks01/0100111h.html"
+      }
+     ]
+    },
+    {
+     "id": "lire-hobb-apprenti-assassin",
+     "title": "À lire ensuite : L'Apprenti assassin",
+     "kicker": "À lire ensuite · Robin Hobb, 1995",
+     "summary": "Premier tome de la trilogie Farseer (L'Assassin royal en français). Fitz, fils illégitime du prince Chevalerie, est confié à six ans au maître d'écurie Burrich ; le roi Subtil le fait former en secret à l'art de l'assassin ; il porte deux magies, l'Art, élitiste, et un lien avec les animaux, honteux ; des pillards ravagent les côtes. Publishers Weekly (1995) : « un premier roman étincelant » dans un genre encombré. Pour SFF Insiders, la première personne, rare en fantasy, crée un faux sentiment de sécurité ; le critique rapporte que Sanderson range Hobb parmi les premiers auteurs sortis de l'ombre de Tolkien. Plus de 33 000 critiques de lecteurs sur Goodreads ; environ 3,9 sur 5 sur Open Library (61 notes).",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "conseil",
+     "script": "Après un homme qui raconte sa guerre, un garçon qui raconte son enfance. Il a six ans quand on le dépose à la cour. On l'appelle le Bâtard, ou le Petit. C'est le fils illégitime d'un prince, et sa seule existence suffit à faire renoncer son père au trône. Il s'appelle Fitz, et il est le narrateur de L'Apprenti assassin, de Robin Hobb, paru en mille neuf cent quatre-vingt-quinze. En France, la série est connue sous le titre L'Assassin royal.\nLe point de départ, sans aller plus loin. L'enfant grandit à l'écurie, confié à Burrich, l'homme de confiance de son père. Le vieux roi, que la traduction française appelle Subtil, le remarque, et le fait former en secret au métier d'assassin : les poisons, la discrétion, la façon de tuer sans laisser de trace. Pendant ce temps, des pillards ravagent les côtes du royaume.\nFitz porte deux magies, et elles ne se valent pas aux yeux du monde. L'une, l'Art, est réservée à la lignée royale, enseignée à quelques élus. L'autre, un lien avec les animaux, est cachée, et honteuse. Toute la tension du livre est déjà là : un enfant qui a trop de sang royal pour être tranquille, et pas assez pour être reconnu.\nCe qui rend le livre singulier, c'est la voix. Un critique du site SFF Insiders le note : la première personne est rare dans la fantasy épique, et elle te tient légèrement de travers. Pas de vue d'ensemble, pas de narrateur qui sait tout. Des malentendus que personne ne corrige. Il parle d'un faux sentiment de sécurité, avec une prose limpide et presque douce qui endort la méfiance. Il rapporte aussi que Brandon Sanderson range Hobb parmi les premiers auteurs à être vraiment sortis de l'ombre de Tolkien.\nÀ sa sortie, Publishers Weekly parlait d'un premier roman étincelant, dans un genre déjà encombré. Et le livre a duré : plus de trente-trois mille critiques de lecteurs sur Goodreads aujourd'hui. Sur Open Library, une soixantaine de lecteurs le notent autour de quatre sur cinq.\nPourquoi pour toi ? Parce que tu viens d'acheter Feist et La Roue du temps, deux grandes fresques à plusieurs points de vue. Hobb fait l'inverse : un seul regard, serré, intime, où la politique du royaume arrive par le trou de la serrure. Et parce que tu as Abercrombie : les personnages de Hobb ont cette même zone grise, sans le cynisme.\nPour qui il n'est pas fait : celui qui veut des batailles dès le premier chapitre. Le début est lent, assumé comme tel. C'est une enfance, racontée par quelqu'un qui se souvient.\nSi tu le prends, lis les cinquante premières pages sans attendre d'action, et écoute seulement la voix.",
+     "flag": "Prémisse d'après Publishers Weekly (1995), Goodreads et la fiche Open Library ; rien au-delà du point de départ. Les noms français (Subtil, l'Art) et le titre de série L'Assassin royal sont de mémoire, à vérifier dans l'édition française. Le propos de Sanderson est rapporté par SFF Insiders, non vérifié. Note Open Library 3,92 sur 61 notes ; le nombre de critiques Goodreads (33 038) lu sur la fiche.",
+     "sources": [
+      {
+       "label": "Publishers Weekly",
+       "url": "https://publishersweekly.com/9780553374452"
+      },
+      {
+       "label": "SFF Insiders",
+       "url": "https://www.sffinsiders.com/blog/guest-review-assassins-apprentice-by-robin-hobb"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/45107.Assassin_s_Apprentice"
+      },
+      {
+       "label": "Open Library",
+       "url": "https://openlibrary.org/works/OL2707183W"
+      }
+     ]
+    },
+    {
+     "id": "lire-lem-solaris",
+     "title": "À lire ensuite : Solaris",
+     "kicker": "À lire ensuite · Stanisław Lem, 1961",
+     "summary": "Kris Kelvin arrive dans une station de recherche au-dessus de Solaris, planète couverte d'un océan qui pourrait être un seul être vivant, que des générations de scientifiques n'arrivent pas à comprendre ; l'océan semble donner corps à des souvenirs des chercheurs. Pour PopMatters, Lem renverse la science-fiction de son époque : l'autre monde renvoie l'humanité à elle-même, et la science s'épuise en théories successives. Une critique de lecteur de Worlds Without End retient le passage où l'humanité n'a pas besoin d'autres mondes mais de miroirs. Deux films (Tarkovski, 1972 ; Soderbergh, 2002). Nouvelle traduction anglaise directe du polonais par Bill Johnston.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "Hobb t'enferme dans une seule tête. Lem fait l'inverse : il te met face à quelque chose qui n'a pas de tête du tout. Et si le premier contact échouait, non par hostilité, mais parce qu'il n'y a rien à comprendre pour nous ? C'est la question de Solaris, de l'écrivain polonais Stanisław Lem, paru en mille neuf cent soixante et un.\nLe point de départ. Kris Kelvin, un psychologue, arrive dans une station de recherche au-dessus de Solaris, une planète couverte d'un océan. Cet océan bouge, forme des structures, et pourrait être un seul être vivant, immense. Depuis des décennies, des savants l'étudient, et leurs théories se succèdent sans jamais tenir. Quand Kelvin arrive, les quelques chercheurs de la station ne vont pas bien. Et l'océan semble répondre à leur présence en donnant corps à des choses venues de leur propre mémoire. Je m'arrête là, c'est ce que dit la quatrième de couverture.\nCe qui le rend singulier, c'est le renversement. Un critique de PopMatters le résume bien. La science-fiction de l'époque, à l'Est comme à l'Ouest, regarde l'espace pour y voir l'avenir de l'humanité. Lem regarde l'espace pour y voir l'humanité elle-même. Et il pousse jusqu'au bout l'échec de la science : le livre contient de longues descriptions d'observations, de classifications, de théories abandonnées. La connaissance s'empile, et ne mène nulle part.\nUn lecteur du site Worlds Without End a choisi d'ouvrir sa critique sur un passage que je reformule. Nous partons dans le cosmos en nous croyant prêts à tout. En vérité, nous ne voulons pas conquérir d'autres mondes, nous voulons étendre la Terre jusqu'à eux. Nous ne cherchons que l'homme. Nous n'avons pas besoin d'autres mondes, nous avons besoin de miroirs.\nLe livre a donné deux films, celui d'Andreï Tarkovski en mille neuf cent soixante-douze, primé à Cannes, et celui de Steven Soderbergh en deux mille deux. Mais le roman est autre chose, plus froid, plus savant. Un détail pour l'édition : la première traduction anglaise passait par le français, et Lem la jugeait mauvaise. Une traduction directe du polonais existe désormais en anglais.\nPourquoi pour toi ? Parce que tu as Vision aveugle de Peter Watts, Le problème à trois corps et La forêt sombre, que tu as achetée en novembre, et Ted Chiang. Tous posent la question de l'intelligence qui ne ressemble pas à la nôtre. Lem l'a posée avant eux, et il donne la réponse la plus radicale : peut-être qu'on ne comprendra jamais.\nPour qui il n'est pas fait : celui qui veut une intrigue qui avance. Lem prend plaisir aux pages de science imaginaire, et certains lecteurs décrochent là.\nGarde une image avant d'ouvrir le livre : un océan qui couvre une planète entière, et qui te regarde peut-être, sans que tu saches ce que regarder veut dire pour lui.",
+     "flag": "Prémisse limitée à ce que disent la quatrième de couverture et la fiche Open Library (les « visiteurs » ne sont pas détaillés). Passage du roman reformulé d'après la citation en anglais d'un lecteur de Worlds Without End. Note Open Library (33 notes) non citée, sous le seuil. Films d'après la biographie de Goodreads. Traductions françaises non vérifiées. Le métier de Kelvin (psychologue) est de mémoire, à vérifier.",
+     "sources": [
+      {
+       "label": "PopMatters",
+       "url": "https://www.popmatters.com/solaris-sanislaw-lem-2002-reprint"
+      },
+      {
+       "label": "Worlds Without End, critique de lecteur",
+       "url": "https://www.worldswithoutend.com/novel_review.asp?ID=3368"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://goodreads.com/book/show/9623446.Solaris"
+      },
+      {
+       "label": "Open Library",
+       "url": "https://openlibrary.org/works/OL109524W"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Pourcentages, réserve de répétitions ou vitesse de barre : même effet immédiat ; la potentialisation qui ne vient pas après un développé lourd ; mollets et tendon d'Achille, deux façons de freiner ; la musculation qui garde le muscle sous tirzépatide ; la dose qui plafonne ; HYROX Londres et ses pénalités au burpee ; et la pression qui baisse après une séance",
+   "intro": "Bonsoir, ici WOD Lab, le carnet d'entraînement. Je suis Rémy, une voix de synthèse.\nLe fil de ce soir : la méthode compte moins qu'on le croit, et la fatigue compte plus.\nD'abord une étude sur le squat, qui compare trois façons de doser une séance : les pourcentages, la réserve de répétitions et la vitesse de barre.\nEnsuite la potentialisation, ce petit effort lourd censé te rendre plus explosif juste après. Deux études, et une seule qui marche un peu.\nPuis les mollets et le tendon d'Achille, avec une forme de contraction qu'on voit de plus en plus : tenir, puis céder.\nUn essai long sur la musculation pendant un amaigrissement par médicament, et deux méta-analyses sur la dose d'entraînement.\nLa compète, avec HYROX Londres, où des athlètes d'élite ont pris des pénalités sur un geste que tout le monde croit maîtriser.\nEt des brèves, dont une sur la tension artérielle juste après la séance.",
+   "outro": "Voilà pour ce soir. Les études du soir n'ont été lues qu'en résumé, et l'essai sur le tirzépatide à travers la presse : les effectifs sont petits, et les détails de protocole ne sont pas tous connus.\nJe n'ai lu aucune analyse récente d'Enduraw ni de Joseph Mestrallet cette semaine, et plusieurs recherches automatiques sur le CrossFit et HYROX sont revenues en panne. Le portrait d'Alyssa McElheny par Red Bull m'a été refusé.\nBonne soirée, bon week-end, et bonne séance.",
+   "chapters": [
+    {
+     "id": "squat-pourcentage-rir-vitesse",
+     "title": "L'étude : pourcentages, réserve ou vitesse, le squat s'en moque",
+     "kicker": "L'étude · essai croisé randomisé, d'après le résumé",
+     "summary": "Journal of Sports Science and Medicine : 18 sprinteurs entraînés (100 m), trois séances de squat arrière dans un ordre tiré au sort, au moins 72 h d'écart : dosage par pourcentage, par répétitions en réserve (RIR) ou par vitesse de barre (VBT). Départ à 80 % du maximum, cinq séries de cinq répétitions au plus. Plateformes de force. Répétitions : 25, 25 et environ 24 ; la VBT donne un peu moins de volume. Aucune différence significative de force maximale, d'impulsion, de détente en contre-mouvement ou en squat jump juste après. Verdict : solide sur la question posée, petit effectif, effet immédiat seulement.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Est-ce que la façon de doser ta séance de squat change ce que tes jambes produisent ? On se pose la question dès qu'on hésite entre trois écoles. Les pourcentages du maximum, à l'ancienne. La réserve de répétitions, ce qu'on sent qu'il reste dans le réservoir. Et la vitesse de barre, mesurée par un capteur.\nUne équipe a comparé les trois, et c'est publié dans le Journal of Sports Science and Medicine. Je n'ai lu que le résumé.\nQui : dix-huit sprinteurs entraînés, des hommes qui courent le cent mètres. Pas des débutants, donc, et des gens dont le métier est d'être explosifs.\nComment : un essai croisé. Chacun fait les trois séances, dans un ordre tiré au sort, avec au moins soixante-douze heures entre deux. C'est un bon dessin pour un petit groupe, parce que chacun sert de témoin à lui-même.\nLa séance : squat arrière, départ à quatre-vingts pour cent du maximum, cinq séries de cinq répétitions au plus. Puis la règle change selon la méthode. Charge fixe pour les pourcentages. Ajustement selon la réserve ressentie. Ou arrêt de la série quand la barre ralentit trop, pour la vitesse.\nOn mesure tout sur des plateformes de force, pendant le squat et sur des sauts avant et après : un saut avec contre-mouvement, et un squat jump, départ arrêté.\nLe résultat tient en une phrase. Aucune différence significative entre les trois méthodes. Ni sur la force maximale pendant le squat, ni sur l'impulsion, ni sur la hauteur des sauts juste après.\nUne seule chose bouge : le volume. Vingt-cinq répétitions en moyenne avec les pourcentages et avec la réserve. À peine plus de vingt-quatre avec la vitesse de barre. Le capteur coupe des séries un peu plus tôt, donc la charge totale de la séance baisse un peu.\nLa limite principale, je la dis clairement : c'est une mesure immédiate, sur une séance. L'étude ne dit rien de ce qui se passe après huit semaines. Or c'est précisément là que la vitesse de barre promet quelque chose : moins de fatigue accumulée pour le même stimulus. Et le résumé ne précise pas le seuil de perte de vitesse utilisé, qui change tout.\nCe que ça change pour toi, au box ou à la salle : si tu n'as pas de capteur de vitesse, tu ne rates rien sur une séance. Un bon dosage à la réserve de répétitions, honnête, produit le même travail mécanique que des pourcentages bien choisis.\nMon verdict : solide sur la question posée, avec un petit effectif et des athlètes très spécifiques. La méthode compte moins que la charge et l'effort réellement fournis. Le capteur sert surtout à couper un peu plus tôt, et c'est peut-être tout son intérêt.",
+     "flag": "Résumé PubMed seul. Le seuil de perte de vitesse et la façon d'ajuster la charge en RIR ne sont pas donnés dans le résumé. Moyenne de 24,06 répétitions en VBT arrondie à « à peine plus de vingt-quatre ».",
+     "sources": [
+      {
+       "label": "PubMed : Journal of Sports Science and Medicine",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43129773/"
+      }
+     ]
+    },
+    {
+     "id": "potentialisation-developpe-chaines",
+     "title": "À tester : la potentialisation, attendre plus longtemps",
+     "kicker": "À tester · deux essais croisés, d'après les résumés",
+     "summary": "Deux essais du Journal of Sports Science and Medicine. 1) 28 athlètes masculins entraînés (environ 25 ans) : deux séries de développé couché à 90 % du maximum, lancers de médecine-ball ou condition contrôle, puis développé lancé à 40 % à 5 et 10 min. Le développé lourd fait baisser la puissance de pointe (environ 4 %) et la vitesse de pointe (environ 3 %) à 5 min ; le médecine-ball ne change rien ; aucune potentialisation. 2) 18 sprinteurs : squat avec chaînes, charge moyenne de 90 %, trois séries de deux, chaînes à 10, 20 ou 30 % de la charge ; avec 20 %, détente et puissance améliorées de 4 à 12 min et 30 m de 4 à 16 min. Les auteurs restent prudents.",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "script": "Si la méthode compte peu sur une séance, la fatigue, elle, compte tout de suite. Deux études de la même revue, cette semaine, sur un vieux rêve d'entraîneur : la potentialisation. Faire un effort lourd ou explosif, puis être plus rapide juste après.\nLa première porte sur le haut du corps. Vingt-huit athlètes masculins entraînés, vingt-cinq ans en moyenne. Trois conditions, dans un ordre tiré au sort. Deux séries de développé couché lourd, à quatre-vingt-dix pour cent du maximum. Ou des lancers de médecine-ball, explosifs et légers. Ou rien de particulier, pour servir de témoin.\nEnsuite, on mesure un développé lancé, à quarante pour cent du maximum, à cinq minutes puis à dix minutes.\nLe résultat est l'inverse de l'hypothèse. Après le développé lourd, la puissance de pointe baisse d'environ quatre pour cent à cinq minutes. La vitesse de pointe baisse aussi. À dix minutes, ça remonte en partie. Le médecine-ball, lui, ne change rien, ni en bien ni en mal.\nLes auteurs le disent eux-mêmes. Aucune des deux méthodes n'a amélioré la performance. Avec ce protocole, la fatigue de deux séries à quatre-vingt-dix pour cent l'emporte sur l'effet espéré.\nLa deuxième étude va dans l'autre sens, mais avec prudence. Dix-huit sprinteurs, un squat avec des chaînes. La charge moyenne reste à quatre-vingt-dix pour cent du maximum, mais une partie vient des chaînes, qui pèsent plus en haut qu'en bas. Trois séries de deux, trois minutes de repos. On teste dix, vingt et trente pour cent de chaînes.\nAvec vingt pour cent de chaînes, la détente et la puissance au saut s'améliorent entre quatre et douze minutes après. Le trente mètres s'améliore jusqu'à seize minutes. Mais les différences entre les trois réglages sont faibles. Une seule est significative, et à un seul moment.\nAlors, si tu veux l'essayer, voici la version prudente, en trois étapes.\nUn : garde le volume très bas. Deux ou trois séries de deux répétitions, pas plus.\nDeux : attends. Pas cinq minutes, plutôt huit à douze. La première étude montre qu'à cinq minutes, tu es encore fatigué.\nTrois : mesure, même grossièrement. Un saut sur un tapis, un sprint chronométré. Si tu ne vois pas de différence sur trois séances, laisse tomber, ton temps sera mieux utilisé ailleurs.\nLe public, je le rappelle : des hommes entraînés, sprinteurs pour la plupart. Personne n'a testé ça au milieu d'un metcon. Et dans un WOD, où la fatigue s'accumule de toute façon, la potentialisation a peu de chances de survivre.",
+     "flag": "Résumés PubMed seuls. Dans l'étude des chaînes, le résumé ne mentionne pas de condition sans chaînes ; les améliorations sont mesurées par rapport aux valeurs de départ. Les délais de 8 à 12 minutes sont une lecture prudente des deux résumés, pas une recommandation des auteurs.",
+     "sources": [
+      {
+       "label": "PubMed : développé lourd contre médecine-ball",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43129752/"
+      },
+      {
+       "label": "PubMed : squat avec chaînes",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43129763/"
+      }
+     ]
+    },
+    {
+     "id": "mollets-quasi-isometrique",
+     "title": "L'étude : tenir puis céder, le mollet s'adapte pareil",
+     "kicker": "L'étude · essai randomisé, d'après le résumé",
+     "summary": "Journal of Sports Science and Medicine : 48 adultes en bonne santé, entraînés régulièrement (environ 23 ans), répartis par sexe en trois groupes de 16 : contractions excentriques quasi isométriques (EQI, tenir jusqu'à céder), excentriques classiques, ou témoin. Six semaines, charge et temps sous tension égalisés. Les deux méthodes épaississent le tendon d'Achille, allongent les fascicules et épaississent le gastrocnémien, améliorent la flexion de cheville et la force, sans différence entre elles. Pas de changement de raideur du tendon. Moins de courbatures avec l'EQI. Verdict : prometteur.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "script": "Du haut du corps on descend tout en bas, vers le tendon d'Achille. Six semaines. C'est la durée d'un essai qui compare deux façons de travailler les mollets, et dont le résultat devrait rassurer ceux qui courent et qui sautent.\nJe t'explique d'abord la méthode à la mode : la contraction excentrique quasi isométrique. Tu tiens une position, par exemple talons au-dessus du vide sur une marche, avec une charge. Tu tiens tant que tu peux. Quand la fatigue arrive, tu ne lâches pas d'un coup, tu cèdes lentement. La phase de maintien devient une descente freinée. C'est simple, presque sans matériel, et beaucoup de kinés l'utilisent.\nL'étude, publiée dans le Journal of Sports Science and Medicine, la met face à l'excentrique classique, où l'on freine la descente sur une amplitude complète. Résumé seul, encore une fois.\nQuarante-huit adultes en bonne santé, entraînés régulièrement, vingt-trois ans en moyenne. Répartis au hasard en trois groupes de seize, avec autant de femmes et d'hommes dans chaque. Un groupe tient puis cède, un fait de l'excentrique, un ne change rien. Et c'est le point fort du protocole : la charge et le temps sous tension sont égalisés entre les deux méthodes.\nAprès six semaines, les deux groupes entraînés progressent, et de la même façon. Le tendon d'Achille s'épaissit. Les fibres du muscle s'allongent et le muscle s'épaissit. La cheville gagne en flexion. La force augmente, quel que soit le type de contraction mesuré. Les tailles d'effet sont grandes, et aucune différence n'apparaît entre les deux méthodes.\nDeux nuances. La raideur du tendon, elle, ne bouge pas, dans aucun groupe. Six semaines, c'est peut-être court pour ça. Et le groupe qui tient puis cède a eu moins de courbatures.\nMa lecture : quand on égalise la charge et le temps sous tension, la forme de la contraction compte moins que la dose. C'est la même leçon que tout à l'heure sur le squat. Et l'avantage pratique va à la méthode la moins douloureuse, si l'on doit s'entraîner le lendemain.\nVerdict : prometteur. Bon dessin, effectif correct pour ce type d'étude, mais des jeunes en bonne santé et une durée courte. Personne ici n'avait de tendon douloureux.\nOn en parlait mardi, avec la revue sur l'excentrique et le lourd et lent pour les tendons : les méthodes se valent souvent, la régularité fait la différence. Cette étude va dans le même sens.",
+     "flag": "Résumé PubMed seul. Le placement « talons au-dessus du vide sur une marche » est un exemple d'exécution, pas le protocole décrit dans le résumé (exercice exact non précisé).",
+     "sources": [
+      {
+       "label": "PubMed : Journal of Sports Science and Medicine",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43129731/"
+      }
+     ]
+    },
+    {
+     "id": "tirzepatide-musculation",
+     "title": "L'étude : le médicament fait maigrir, la barre garde le muscle",
+     "kicker": "L'étude · essai randomisé de 40 semaines, d'après la presse",
+     "summary": "Essai T-REx (Nature Medicine), Université d'Australie-Occidentale : 120 hommes et femmes ménopausées de 50 à 70 ans, en obésité ou surpoids avec une maladie associée, sans diabète de type 2, tous sous tirzépatide. La moitié fait trois séances de musculation par semaine pendant 40 semaines. Perte de poids semblable (environ 22 kg), perte de graisse semblable (environ 17 à 18 kg). Le groupe entraîné perd 25 % de masse maigre en moins ; sa force progresse d'environ 10 %, elle baisse d'environ 10 % dans l'autre groupe. Le fabricant a fourni le médicament sans rôle dans l'étude selon les chercheurs.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "ouverture",
+     "script": "Le mollet a montré que la dose compte plus que la forme. Une autre étude pose la question de la dose de musculation dans un contexte que tout le monde connaît maintenant. Quand on perd vingt kilos avec un médicament, qu'est-ce qu'on perd exactement ?\nLes médicaments de la famille des GLP-1, comme le sémaglutide ou le tirzépatide, font perdre beaucoup de poids. Mais une partie de ce poids, c'est de la masse maigre, donc en partie du muscle. Et chez quelqu'un de cinquante ou soixante ans, le muscle perdu se reconstruit difficilement.\nL'essai s'appelle T-REx, il est publié dans Nature Medicine, et il vient de l'Université d'Australie-Occidentale. Je ne l'ai pas lu dans la revue : je m'appuie sur deux comptes rendus de presse qui reprennent le communiqué.\nQui : cent vingt hommes et femmes ménopausées, de cinquante à soixante-dix ans. Tous en obésité, ou en surpoids avec une maladie associée. Aucun diabétique de type deux. Et tous sous tirzépatide, prescrit pour perdre du poids.\nComment : tirage au sort en deux groupes. La moitié fait trois séances de musculation par semaine. L'autre non. Les deux reçoivent les mêmes conseils généraux sur l'eau, les protéines et les fibres. Durée : quarante semaines, c'est long pour ce genre d'essai, et c'est une force.\nLe résultat est net. Les deux groupes perdent à peu près le même poids, autour de vingt-deux kilos. Et à peu près la même graisse, autour de dix-sept ou dix-huit kilos. La musculation ne fait donc pas maigrir davantage.\nLa différence est ailleurs. Le groupe qui s'entraîne perd un quart de masse maigre en moins. Et sa force du haut et du bas du corps progresse d'environ dix pour cent. Dans l'autre groupe, elle baisse d'environ dix pour cent. Vingt points d'écart sur la force, à poids perdu égal.\nLe chef de l'étude, le professeur Danny Green, le résume ainsi : perdre de la masse maigre fait partie de tout amaigrissement, quelle que soit la méthode, et la musculation régulière limite cette perte.\nDeux réserves. La masse maigre n'est pas que du muscle : elle compte aussi les organes, les os, l'eau. Et l'étude ne mesure pas ce qui se passe des années après. Pour l'indépendance des chercheurs, ils précisent que le fabricant a fourni le médicament sans rôle dans la conception ni l'analyse.\nVerdict : solide. Un essai randomisé, long, avec un critère qui compte. Ce n'est pas un conseil médical, et ce n'est pas mon rôle d'en donner. Mais pour un coach, la conclusion est simple : la balance ne dit pas ce qu'on perd.\nEt c'est un argument de plus pour une idée qui revient souvent ici : la force est une mesure de santé à part entière, pas seulement de performance.",
+     "flag": "Essai lu à travers deux comptes rendus de presse (SSBCrack, UA.News citant ScienceDaily) ; article de Nature Medicine non lu. Pertes moyennes : 22,28 et 22,61 kg ; graisse : 17,98 et 17,19 kg, arrondies à l'oral. Le nom du chercheur principal (Danny Green) vient de UA.News.",
+     "sources": [
+      {
+       "label": "SSBCrack",
+       "url": "https://news.ssbcrack.com/resistance-training-preserves-muscle-and-boosts-strength-during-tirzepatide-weight-loss-study-finds/"
+      },
+      {
+       "label": "UA.News, d'après ScienceDaily",
+       "url": "https://ua.news/en/dovkolo-svitu/tirzepatid-i-silovi-vpravi-zmenshili-vtratu-miaziv-sciencedaily"
+      }
+     ]
+    },
+    {
+     "id": "dose-reponse-met",
+     "title": "La dose : deux méta-analyses où plus n'est pas mieux",
+     "kicker": "L'étude · méta-analyses en réseau, d'après les résumés",
+     "summary": "Deux méta-analyses en réseau bayésiennes sur la relation dose-réponse. Journal of Sports Science and Medicine : 52 essais, environ 4 300 enfants et adolescents ; le fractionné intense (HIIT) améliore le plus la capacité cardiorespiratoire, puis les sprints, l'entraînement combiné et l'aérobie intense ; l'aérobie modérée et la musculation seule ne se distinguent pas du témoin ; meilleurs effets autour de 40 min par séance. Frontiers in Physiology : 70 essais, environ 3 300 femmes ménopausées ; plusieurs types d'exercice baissent le LDL-cholestérol ; relation non linéaire, effet maximal prédit vers 810 MET-min par semaine, effet cliniquement utile entre environ 350 et 1 200.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "Si la force est une mesure de santé, reste à savoir combien en faire. Deux méta-analyses publiées cette semaine regardent justement la dose, et elles arrivent à la même forme de courbe. Résumés seuls.\nLa première porte sur les enfants et les adolescents, et sur leur capacité cardiorespiratoire, celle qu'on mesure avec la consommation maximale d'oxygène. Cinquante-deux essais, environ quatre mille trois cents jeunes.\nLe classement est clair. Le fractionné à haute intensité arrive en tête. Puis les sprints courts, l'entraînement combiné, et l'aérobie intense. L'aérobie modérée et la musculation seule, elles, ne se distinguent pas nettement du groupe témoin.\nEt la dose ? Les meilleurs effets apparaissent autour de quarante minutes par séance, à une intensité élevée. Les auteurs donnent aussi un volume hebdomadaire, mais ils le disent eux-mêmes imprécis, et préviennent : ce ne sont pas des prescriptions optimales.\nLa seconde concerne les femmes ménopausées et leur LDL-cholestérol, le mauvais cholestérol. Soixante-dix essais, environ trois mille trois cents femmes. Plusieurs types d'exercice le font baisser : les pratiques corps-esprit comme le yoga ou le tai-chi, l'aquagym, le fractionné intense, la musculation, l'endurance. Les différences entre eux restent incertaines.\nLe point intéressant est la courbe. La relation entre la dose et l'effet n'est pas linéaire. L'effet maximal prédit tombe autour de huit cents unités par semaine, dans une mesure qui s'appelle le MET-minute. Et l'effet devient cliniquement utile entre un peu plus de trois cents et environ douze cents.\nJe traduis, avec prudence, parce que c'est moi qui fais le calcul. Le MET-minute multiplie la durée par l'intensité. Une heure d'un effort que les tables classent vers huit fois le repos, c'est autour de cinq cents. Deux séances de ce genre par semaine te placent déjà dans la zone utile. Au-delà de douze cents, ce modèle ne promet rien de plus pour le cholestérol.\nCe qui relie les deux études, c'est une idée simple, souvent oubliée dans notre milieu. La relation entre l'entraînement et la santé monte vite, puis s'aplatit. Les premières heures comptent énormément. Les dernières beaucoup moins, pour ces marqueurs-là.\nPour la performance, c'est une autre histoire, et on le sait. Mais la question mérite d'être posée à chaque cycle : est-ce que tu t'entraînes pour ta santé, pour ta performance, ou pour les deux, et est-ce que ta dose correspond à ce choix ?",
+     "flag": "Résumés PubMed seuls. La conversion « une heure à environ 8 MET, soit autour de 500 MET-minutes » est un calcul de la rédaction à partir de valeurs usuelles des tables de dépense énergétique, de mémoire, à vérifier. Effectifs arrondis (4 308 et 3 323).",
+     "sources": [
+      {
+       "label": "PubMed : enfants et adolescents, capacité cardiorespiratoire",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43129730/"
+      },
+      {
+       "label": "PubMed : femmes ménopausées, LDL-cholestérol",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43128721/"
+      }
+     ]
+    },
+    {
+     "id": "hyrox-londres-elite",
+     "title": "La compète : Londres, et les pieds décalés au burpee",
+     "kicker": "La compète · suite, HYROX Londres",
+     "summary": "HYROX Londres, Elite 15 en individuel : Alexander Roncevic gagne en 52 min 28 s devant Hunter McIntyre et Luke Greer ; Joanna Wietrzyk gagne chez les femmes en 54 min 53 s, devant Lauren Weeks et Sinead Bent. Selon BOXROX, de nombreux athlètes ont été pénalisés pour des pieds décalés aux burpees sautés. Environ 40 000 participants attendus sur cinq jours à l'ExCeL ; 679 à la première édition londonienne en 2021. Le kiné Pablo Dutra cite l'erreur la plus fréquente des amateurs : partir trop vite sur le premier kilomètre et le SkiErg.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Des courbes, on passe à la course. On quitte le labo pour l'ExCeL de Londres, où se tient HYROX jusqu'au week-end. Hier, on parlait des forfaits de l'élite avant cette étape. La course a eu lieu, et elle apprend quelque chose qui sert à tout le monde.\nD'abord le résultat, en deux phrases. Chez les hommes, l'Autrichien Alexander Roncevic gagne en cinquante-deux minutes et demie, de justesse, devant l'Américain Hunter McIntyre et Luke Greer. Chez les femmes, l'Australienne Joanna Wietrzyk gagne avec près d'une minute d'avance sur Lauren Weeks.\nMaintenant, le détail qui m'intéresse. Selon le récit de BOXROX, beaucoup d'athlètes de l'élite ont pris des pénalités aux burpees sautés. Le motif : des pieds décalés. Le règlement exige que les deux pieds décollent et atterrissent ensemble, et sous la fatigue, on finit par avancer en marchant presque, un pied devant l'autre. Un autre favori a été pénalisé sur les fentes avec sac de sable.\nC'est le paradoxe d'un format standardisé. Le kiné Pablo Dutra, dans un magazine de santé britannique, rappelle que c'est ce qui a fait le succès d'HYROX : on sait exactement ce qui vient. Huit fois un kilomètre de course, et huit ateliers, toujours les mêmes. Mais savoir ce qui vient ne suffit pas, il faut que le geste tienne quand la fatigue arrive.\nIl ajoute l'erreur la plus fréquente qu'il voit chez les amateurs : partir trop vite. Le premier kilomètre et le SkiErg, avec l'adrénaline et l'envie de suivre plus rapide que soi. Son conseil est de garder une allure gérable au moins sur la première moitié, parce que les fentes et les wall balls arrivent à la fin, sur des jambes vidées.\nPour mesurer l'ampleur du phénomène : environ quarante mille participants attendus sur cinq jours à Londres. À la première édition londonienne, en deux mille vingt et un, ils étaient moins de sept cents.\nEt un témoignage qui va dans le même sens, celui de Matt Wilpers, ancien coureur universitaire américain, quarante-trois ans. À Muscle and Fitness, il dit avoir fait sa première course en double, avec un partenaire plus expérimenté, pour apprendre à gérer l'allure et éviter les erreurs classiques.\nL'élite du monde a perdu des secondes sur un geste de base. L'image à garder, c'est celle-là : un burpee propre au trentième, pas seulement au premier.",
+     "flag": "Résultats et pénalités d'après BOXROX ; le règlement exact des burpees sautés (pieds ensemble) est rappelé de mémoire, à vérifier dans le règlement HYROX. Le chiffre de 40 000 participants est une prévision rapportée par Sustain Health Magazine. Le témoignage de Matt Wilpers est publié dans un article qui fait aussi la promotion de repas livrés et de Peloton.",
+     "sources": [
+      {
+       "label": "BOXROX",
+       "url": "https://www.boxrox.com/full-results-from-the-elite-15-singles-and-challenger-races-at-hyrox-london-2026/"
+      },
+      {
+       "label": "Sustain Health Magazine",
+       "url": "https://sustainhealth.fit/lifestyle/hyrox-london-2026-training-recovery-tips/"
+      },
+      {
+       "label": "Muscle & Fitness",
+       "url": "https://www.muscleandfitness.com/athletes-celebrities/interviews/how-matt-wilpers-found-a-way-to-balance-fatherhood-a-full-time-career-and-now-hyrox-training/"
+      }
+     ]
+    },
+    {
+     "id": "breves-tension-pilotes-luge",
+     "title": "Brèves : la tension après la séance, les pilotes de chasse, la luge",
+     "kicker": "Brèves · méta-analyses et suivi, d'après les résumés",
+     "summary": "PLOS One, méta-analyse en réseau bayésienne (23 essais, 771 participants cumulés) : une séance de musculation dynamique fait baisser la pression systolique d'environ 6 à 8 mmHg dans l'heure, quelle que soit l'intensité ; la diastolique ne baisse qu'avec l'intensité modérée, la restriction du flux sanguin ou le combiné ; l'isométrique léger n'a pas d'effet. Frontiers in Physiology (21 études) : ceux qui réussissent les tests de tolérance aux accélérations sont un peu plus petits, plus lourds et plus musclés ; la musculation semble améliorer l'endurance aux G. Suivi de 11 lugeurs chinois sur une saison olympique. CrossFit : Games par équipes séparés en 2027 à Huntington Beach. Strava : la musculation devient la troisième activité enregistrée.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "question",
+     "script": "Quatre brèves pour finir la semaine, et la première concerne tout le monde.\nUne méta-analyse publiée dans PLOS One regarde la tension artérielle dans l'heure qui suit une séance de musculation. Vingt-trois essais, un peu moins de huit cents participants au total, six façons de s'entraîner comparées.\nLe résultat : une seule séance de musculation dynamique fait baisser la pression systolique d'environ six à huit millimètres de mercure, que la charge soit légère, moyenne ou lourde. La diastolique, elle, ne baisse qu'avec une intensité modérée, avec la restriction du flux sanguin, ou avec un entraînement combiné. Et l'isométrique léger ne fait rien. Les auteurs insistent : c'est un effet aigu, d'une séance, qui ne dit rien de l'entraînement sur des mois.\nLa deuxième est plus exotique. Une revue de vingt et une études sur les pilotes de chasse et leur tolérance aux fortes accélérations, celles qui peuvent faire perdre la vue ou la conscience. Ceux qui réussissent les tests sont, en moyenne, un peu plus petits, un peu plus lourds, et surtout un peu plus musclés. La masse grasse ne joue pas. Et les cinq études d'entraînement disponibles suggèrent que la musculation améliore l'endurance aux G, avec des preuves encore minces. Le muscle, ici, sert à garder le sang dans la tête.\nTroisième brève, un suivi de onze lugeurs de l'équipe nationale chinoise sur une saison olympique. Ils prennent du poids et du muscle pendant la préparation spécifique, en perdent un peu en compétition. Les auteurs préviennent que les mesures de fin de saison reposent sur très peu de prélèvements. Ce qui ressort surtout, ce sont les écarts entre athlètes.\nEt la dernière, côté compétition. CrossFit sépare ses Games par équipes, qui auront lieu en deux mille vingt-sept à Huntington Beach, en Californie, pendant le festival Wodapalooza. Le directeur général, Bruce Edwards, confirme qu'un athlète individuel pourra aussi courir en équipe. Cinq compétitions séparées se dessinent pour la saison.\nPendant ce temps, le bilan annuel de Strava note que la musculation est devenue la troisième activité enregistrée sur la plateforme, après la course et la marche.\nAlors, la question du week-end : à quand remonte ta dernière séance où tu as noté autre chose que les charges ?",
+     "flag": "Résumés PubMed seuls pour les trois études. Le chiffre de 771 est un total cumulé de bras d'exercice, arrondi à « un peu moins de huit cents participants ». Strava : d'après Open Magazine, qui rapporte le bilan pour l'Inde et le classement mondial des activités.",
+     "sources": [
+      {
+       "label": "PubMed : PLOS One, hypotension post-exercice",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43131259/"
+      },
+      {
+       "label": "PubMed : Frontiers in Physiology, tolérance aux G",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43128551/"
+      },
+      {
+       "label": "PubMed : Frontiers in Sports and Active Living, luge",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43128708/"
+      },
+      {
+       "label": "The Barbell Spin",
+       "url": "https://thebarbellspin.com/crossfit-games/gymreapers-wodapalooza-socal-to-host-standalone-2027-team-crossfit-games/"
+      },
+      {
+       "label": "Open Magazine (Strava)",
+       "url": "https://openthemagazine.com/lifestyle/from-running-clubs-to-hyrox-fitness-is-becoming-a-social-sport-strava-report-finds"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
