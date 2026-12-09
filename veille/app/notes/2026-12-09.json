@@ -1,0 +1,581 @@
+{
+ "version": 2,
+ "date": "2026-12-09",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Des caméras de détection vendues sur catalogue, la première certification européenne d'une machine autonome qui s'appuie sur l'IA, l'électro-hydraulique logicielle, deux géantes électriques, JCB entre commande record et convocation, et un brevet sur la reconnaissance des opérateurs",
+   "intro": "Ici Pression Pilote, mercredi neuf décembre.\n\nUn fil aujourd'hui : la sécurité des personnes autour des machines devient un produit qu'on achète, qu'on certifie et qu'on commande en série. Une caméra à partir de quatre cent cinquante dollars. Un premier certificat européen pour une machine dont l'IA assure la sécurité. Une commande record chez JCB, où la détection de piétons est montée d'usine.\n\nEntre les deux, l'électro-hydraulique vue par un ingénieur de Danfoss, deux machines électriques très lourdes, une piste de pilotage à distance chez Komatsu, et un brevet de Caterpillar sur la façon dont une machine reconnaît son opérateur.",
+   "outro": "C'est tout pour ce matin. Ce qui manque.\n\nLa recherche de brevets européens a fonctionné. Les dépôts américains restent hors de portée, faute de clé d'accès. Pour le brevet de Caterpillar, je n'ai pu lire que le résumé : les revendications n'étaient pas disponibles.\n\nPlusieurs sites sont bloqués ou ne donnent que des titres : Construction Equipment Guide, Fortune Business Insights, Manufacturing Today India. Le dossier sur le pilotage à distance de Komatsu vient d'un résumé de blog qui reprend un article du Nikkei, pas de l'article lui-même. Les chiffres sur le Volvo à câble viennent du communiqué de Volvo en Inde, et ceux du Sany de quarante et une tonnes d'un article de Construction Index. Aucun n'a été vérifié en indépendant.\n\nBonne journée.",
+   "chapters": [
+    {
+     "id": "zed-r-cameras",
+     "title": "Une caméra de détection, sur catalogue",
+     "kicker": "Sécurité · annonce du fabricant",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "summary": "Stereolabs lance des caméras stéréo scellées pour engins, à partir de quatre cent cinquante dollars. La détection de personnes devient un composant qu'on commande.",
+     "script": "Quatre cent quarante-neuf dollars. C'est le prix d'entrée de la nouvelle gamme de caméras ZED R, que Stereolabs a lancée hier pour les engins de chantier, les mines et l'agriculture.\n\nStereolabs appartient à Ouster, le fabricant de lidars. Jusqu'ici, l'entreprise vendait surtout des caméras pour robots d'intérieur. Son directeur général, Cécile Schmollgruber, explique que les clients voulaient la même chose dans un boîtier qu'on boulonne sur une pelle et qu'on lave au jet haute pression en fin de poste.\n\nVoilà l'angle du chapitre. La détection de personnes autour d'une machine n'est plus d'abord un projet d'équipementier. C'est une pièce qu'on commande, avec une fiche technique, et qui doit survivre à la boue.\n\nQue contient cette pièce ? Un boîtier étanche à la poussière et au lavage à haute pression. Une vitre traitée contre les rayures et la buée. Des objectifs collés et alignés, pour que la stéréo ne se dérègle pas avec les vibrations. La plage de température va de moins quarante à plus quatre-vingt-cinq degrés pour les modèles les plus robustes.\n\nLe capteur est un modèle automobile de trois mégapixels. Il encaisse un contraste très fort : le ciel en plein soleil et l'ombre sous la machine dans la même image. Il filtre aussi le scintillement des lampes de chantier et des gyrophares, ce qui compte la nuit.\n\nDeuxième point, qui parle davantage à un ingénieur système. Chaque caméra se branche en liaison série automobile, par un câble coaxial verrouillable de quinze mètres au plus. Il transporte l'image brute, l'alimentation et la commande. Pas d'encodeur, pas de commutateur réseau, donc un retard faible et prévisible. Un déclencheur matériel prend toutes les images autour de la machine au même instant.\n\nLe calculateur sait parler au bus de la machine. D'après Stereolabs, les détections peuvent déclencher une alerte ou ralentir l'engin sans équipement supplémentaire. Le texte ne dit pas qui valide ce ralentissement, ni à quel niveau de sécurité fonctionnelle. C'est un communiqué, pas une homologation.\n\nLe fabricant propose deux usages. Sur les plateformes neuves, de la détection de personnes et d'obstacles, et de la vision autour de la machine pour l'opérateur. Et en rattrapage sur des flottes livrées depuis longtemps, avec des caméras simples. Un intégrateur d'engins autonomes, ASI, dit les valider sur des plateformes agricoles et de construction.\n\nLe calcul de latence et de portée est aussi à regarder. Avec une base de dix-sept centimètres, la version la plus large voit en relief jusqu'à vingt-huit mètres. Une version à obturateur global, pour les machines rapides, monte à trente-cinq mètres avec un objectif étroit. Ce sont des chiffres de catalogue, mesurés dans les conditions du constructeur de la caméra.\n\nReste la question que ce lancement pose. Quand la détection devient un composant sur étagère, qu'est-ce qui distingue encore un constructeur d'engins d'un autre ? Probablement ce qu'il fait de la détection : la décision d'arrêter, de ralentir ou de prévenir, et la façon de la prouver.",
+     "flag": "Communiqué de Stereolabs (BusinessWire via Morningstar), aucun test indépendant. Prix et portées sont ceux du fabricant. Aucune information sur le niveau de sécurité fonctionnelle visé.",
+     "sources": [
+      {
+       "label": "Stereolabs, communiqué du 8 décembre (Morningstar)",
+       "url": "https://www.morningstar.com/news/business-wire/20261208807296/stereolabs-launches-zed-r-series-rugged-ai-cameras-for-off-road-and-industrial-machines"
+      }
+     ]
+    },
+    {
+     "id": "oxa-certification-ia",
+     "title": "Premier certificat européen pour une sécurité faite par l'IA",
+     "kicker": "Normes · fait vérifié",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "summary": "TÜV SÜD certifie un tracteur de terminal autonome d'Oxa dont les fonctions de sécurité reposent sur l'IA. Le règlement Machines s'applique le vingt janvier.",
+     "script": "Le vingt janvier deux mille vingt-sept, le règlement européen sur les machines remplace l'ancienne directive. Hier, un organisme a délivré son premier certificat européen pour une machine autonome dont les fonctions de sécurité reposent sur de l'intelligence artificielle.\n\nLa machine est un tracteur de terminal, ce petit camion qui déplace les remorques dans un port. L'entreprise s'appelle Oxa, née à Oxford. Le certificat vient de TÜV SÜD.\n\nCe que le certificat couvre compte autant que le fait lui-même. Il porte sur la machine complète, pas sur un module logiciel. TÜV SÜD a examiné l'architecture de sécurité, y compris les fonctions fondées sur l'IA, la perception et l'évitement de collision, ainsi que les protections de cybersécurité. Oxa signe ensuite la déclaration de conformité et devient responsable de la machine intégrée.\n\nAutrement dit, le fabricant du système autonome prend la place du constructeur. Chez Oxa, la plateforme s'appelle NexSys. Elle regroupe quatre briques. Du matériel, avec caméras, lidar et radar pour un tour d'horizon redondant. Un logiciel de conduite autonome. Un outil de gestion de flotte. Et un atelier de validation, qui contrôle les versions du logiciel et surveille la sécurité en exploitation.\n\nCette dernière brique est la plus intéressante pour un ingénieur. Un système à base d'apprentissage évolue. Pour le certifier, il faut pouvoir dire, à chaque nouvelle version, ce qui a changé et comment on l'a revalidé. Oxa en fait un produit à part entière.\n\nLe responsable de la sécurité des machines chez TÜV SÜD parle d'un premier certificat de ce type pour une machine mobile autonome. Selon lui, il donne une base structurée pour mettre cette nouvelle classe de machines sur le marché. Il ajoute que l'IA combinée à la cybersécurité exige beaucoup en développement, en validation et en documentation.\n\nLes premiers véhicules partent déjà pour Dubaï, pour des opérations portuaires. Oxa promet d'autres modèles tout au long de deux mille vingt-sept.\n\nQue faut-il en retenir, sans s'emballer ? Le cadre existe, et il a une date. Mais un tracteur de port circule dans un site fermé, à vitesse basse, sur des itinéraires répétés. Un engin de terrassement travaille dans un environnement qui change à chaque poste. Le certificat ne dit rien sur ce deuxième cas. Il montre surtout qu'un organisme sait désormais écrire un dossier de preuves pour de l'IA de perception, et c'est ce dossier que tout le secteur va devoir apprendre à lire.",
+     "flag": "Lu : Robotics & Automation News (article du 8 décembre) et début de l'article d'Unite.AI. Citations de Paul Newman et Benedikt Pulver reformulées. Le certificat n'a pas été consulté.",
+     "sources": [
+      {
+       "label": "Robotics & Automation News",
+       "url": "https://roboticsandautomationnews.com/2026/12/08/oxa-gains-tuv-sud-safety-certification-for-autonomous-terminal-tractor-using-physical-ai/108320/"
+      },
+      {
+       "label": "Unite.AI",
+       "url": "https://www.unite.ai/oxa-unveils-nexsys-with-tuv-sud-certified-autonomous-terminal-tractor/"
+      }
+     ]
+    },
+    {
+     "id": "danfoss-imc",
+     "title": "Une machine qui apprend la main à un débutant",
+     "kicker": "Électro-hydraulique · dossier",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "rappel",
+     "summary": "Un ingénieur de Danfoss décrit l'électro-hydraulique pilotée par logiciel : limites, aides, semi-automatisation, et ce qu'il faut demander à une plateforme.",
+     "script": "Pourquoi un conducteur expérimenté creuse-t-il bien plus vite qu'un débutant sur la même machine ? Un article publié dans Mobility Engineering Technology part de cette question pour décrire où va l'électro-hydraulique.\n\nL'auteur est Chad Larish, ingénieur principal chez Danfoss Power Solutions. Il vend des solutions logicielles pour ces fonctions. Gardons ça en tête pour la suite.\n\nIl cite une étude de Volvo, qui rapporte qu'un opérateur professionnel serait environ sept fois plus productif qu'un novice, et deux fois plus économe en carburant. Même sans les débutants, un utilisateur quotidien resterait nettement devant un utilisateur occasionnel. Ces ordres de grandeur sont surprenants et je n'ai pas lu l'étude. À garder comme une indication, pas comme une mesure.\n\nLarish range ensuite les aides en deux familles. La première, les fonctions de base : sécurité, performance de la machine, personnalisation. Elles rendent la machine plus facile à conduire, sans automatiser une partie du cycle. La seconde, l'automatisation, qui va de l'assistance simple jusqu'à l'absence de conducteur.\n\nPrenons son exemple, un chariot télescopique. Parmi les fonctions de base, le contrôle du moment de charge empêche le basculement : si l'opérateur commande une charge hors de la zone sûre, le système ralentit ou rentre la flèche. Les limites de position coupent le mouvement à une hauteur réglée, pratique dans un espace confiné. L'amortissement électronique en fin de course supprime le choc et le bruit de la butée. Le partage de débit prioritaire garde plusieurs fonctions actives quand la pompe sature.\n\nCôté assistance, la machine rejoue un positionnement bras et godet à partir d'une consigne, aide à vider le godet de façon coordonnée, ou le secoue pour le nettoyer. L'opérateur règle les consignes depuis l'écran et déclenche d'un bouton.\n\nLe niveau suivant, la semi-autonomie, enchaîne plusieurs actions avec une perception de l'environnement : repérer le camion, s'en approcher en évitant les obstacles, monter la flèche à la bonne hauteur, s'arrêter à la bonne distance, vider. L'opérateur reste aux commandes.\n\nLarish en tire une position claire. Aller jusqu'à l'absence de conducteur coûte, selon lui, de plus en plus cher et risqué. L'assistance et la semi-autonomie offrent le meilleur rapport entre coût et bénéfice. Le but n'est pas de remplacer les opérateurs mais d'aider les moins expérimentés à travailler comme des experts.\n\nSa partie la plus utile décrit le chemin de l'hydraulique. Au début, des leviers reliés mécaniquement aux distributeurs. Ensuite, l'électronique : l'ordre de l'opérateur devient un signal qui commande un distributeur proportionnel. Aujourd'hui, c'est le logiciel qui définit le comportement de la machine. Le contrôleur surveille l'état de la machine et ajuste la réponse hydraulique en temps réel.\n\nPour choisir une plateforme, il liste cinq critères : l'étendue des fonctions, la souplesse d'un type de machine à l'autre, l'outil de configuration, la préparation à la sécurité fonctionnelle et la cybersécurité. Sur la sécurité fonctionnelle, il précise que les modules peuvent être pré-validés, mais que la conformité se démontre au niveau de la machine. C'est la phrase à retenir.\n\nUn seul chapitre pour rappeler l'essentiel : les aides existent déjà, elles se déclinent d'une machine à l'autre, et la preuve se fait toujours sur la machine entière.",
+     "flag": "Article rédigé par un ingénieur de Danfoss pour SAE Media : point de vue d'un fournisseur. Les rapports de productivité attribués à une étude de Volvo (environ sept fois, deux fois) n'ont pas été vérifiés à la source.",
+     "sources": [
+      {
+       "label": "Mobility Engineering Technology, Chad Larish (Danfoss)",
+       "url": "https://www.mobilityengineeringtech.com/component/content/article/56427-hydraulics-automation-and-the-future-of-machine-operation"
+      }
+     ]
+    },
+    {
+     "id": "volvo-ec1500-sany-sy375e",
+     "title": "Le câble ou la batterie : deux électriques très lourdes",
+     "kicker": "Électrification · annonces",
+     "forme": "débat",
+     "ouverture": "scène",
+     "chute": "transition",
+     "summary": "Volvo CE lance une pelle de cent cinquante-cinq tonnes alimentée par câble, Sany livre aux Pays-Bas une quarante et une tonnes à batterie de huit cents kilowattheures.",
+     "script": "Une pelle de cent cinquante-cinq tonnes, un godet de neuf à douze mètres cubes, et au bout de la machine, une prise. C'est l'EC1500 Electric, que Volvo CE a présentée le sept décembre à Calcutta, à côté du salon IMME.\n\nLe principe est simple et radical. Elle n'a ni réservoir ni batterie. Elle travaille branchée au réseau, sans arrêt pour recharger ou ravitailler. Volvo la destine à des mines de grande taille, en binôme avec des tombereaux de soixante à cent tonnes de charge utile. Le directeur de Volvo CE en Inde, Dimitrov Krishnan, y voit un gain de productivité et de coûts d'exploitation, et un pas vers une exploitation minière plus responsable.\n\nLa contrainte vient avec la prise. La pelle suppose une alimentation fiable sur le front de taille, et le communiqué précise que l'absence d'émissions directes vaut quand elle est reliée à une source stable. Un site sans réseau solide ne peut pas l'utiliser. Un média spécialisé ajoute que Volvo vient de créer une division mines, mais cette information vient d'un résumé automatisé, à confirmer.\n\nÀ l'autre bout du débat, une pelle de quarante et une tonnes, la Sany SY375E, livrée à un démolisseur néerlandais, Lek-Sloopwerken. Elle embarque une batterie de huit cents kilowattheures, un moteur synchrone à aimants permanents de deux cent quarante kilowatts et un système de rechargement rapide de quatre cents kilowatts. Sany annonce plus de six heures de fonctionnement continu. L'entreprise dit que la productivité reste comparable à celle d'un diesel.\n\nLa machine démarre avec une flèche courte, pour des ponts, des viaducs et des murs de soutènement. Une flèche de démolition de vingt-trois mètres est prévue pour début deux mille vingt-sept, pour les immeubles de grande hauteur. À bord, trois caméras, des alarmes d'interverrouillage haute tension et une surveillance continue de l'isolement.\n\nCes deux machines résolvent le même problème de deux façons opposées. Le câble donne une puissance sans limite de durée, au prix d'un site équipé et d'une machine attachée. La batterie donne de la liberté, au prix d'un poids et d'une recharge à planifier. Aucune des deux ne se copie sur une machine compacte : sur une petite pelle, le câble est une gêne, et une batterie de cette taille n'a pas de sens.\n\nCe qu'elles montrent, c'est que l'électrification n'a pas une seule forme. Elle dépend du cycle de travail. Ça tombe bien, c'est la question suivante.",
+     "flag": "Volvo : communiqué diffusé par NewsVoir (TheWire.in) ; le résumé de Geomechanics.io est rédigé avec des outils automatiques, la division mines est à confirmer. Sany : Construction Index, caractéristiques annoncées par le constructeur.",
+     "sources": [
+      {
+       "label": "Volvo CE, EC1500 Electric (NewsVoir, TheWire.in)",
+       "url": "https://m.thewire.in/article/ptiprnews/volvo-ce-introduces-ec1500-electric-redefining-productivity-sustainability-in-large-scale-mining-operations"
+      },
+      {
+       "label": "Construction Index, Sany SY375E aux Pays-Bas",
+       "url": "https://www.theconstructionindex.co.uk/news/view/electric-41t-sany-excavator-reaches-netherlands"
+      },
+      {
+       "label": "Geomechanics.io, EC1500",
+       "url": "https://www.geomechanics.io/news/article/volvo-155t-electric-mining-excavator-duty-cycle-and-fleet-notes-for-engineers"
+      }
+     ]
+    },
+    {
+     "id": "jcb-commande-russie",
+     "title": "JCB : une commande record, une convocation",
+     "kicker": "Concurrence · rattrapage de contexte",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "image",
+     "summary": "Morris Leslie commande près de deux mille machines JCB pour cent trente-deux millions de livres, avec détection de piétons montée d'usine. Le même jour, des députés convoquent le patron de JCB sur des allégations liées à la Russie.",
+     "script": "Graham Ogilvie dirige Morris Leslie Plant Hire, un loueur écossais. Cette semaine, il a signé la plus grosse commande jamais passée à JCB par un client britannique.\n\nCent trente-deux millions de livres, pour près de deux mille machines. Plus de quatorze cents chariots télescopiques Loadall, quatre-vingts pelles de la série X, près de quatre cents tombereaux de chantier, plus de soixante tractopelles. Tout est fabriqué dans les usines du Staffordshire, livré par le concessionnaire Scot JCB, pour la flotte de location en fin d'année et en deux mille vingt-sept.\n\nLe détail qui concerne notre métier : beaucoup de ces Loadall seront équipés d'usine du système Intellisense. Il utilise des caméras qui couvrent deux cent soixante-dix degrés autour de la machine. Si quelqu'un entre dans une zone réglée à l'avance, il déclenche des avertissements sonores et lumineux, pour l'opérateur comme pour le piéton. La détection de personnes n'est plus une option exotique. Chez un loueur qui renouvelle toute une flotte, elle s'achète par centaines.\n\nMorris Leslie, le fondateur, explique son choix par le réseau de concessionnaires de JCB, qu'il juge sans équivalent. C'est un argument de service, pas de technique.\n\nLe même jour, JCB a fait une autre actualité. La commission parlementaire britannique Business, Innovation, Science and Trade a écrit à son directeur général, Graeme Macdonald, pour lui demander de venir s'expliquer l'an prochain. Elle a fait la même demande à un ministre et à l'office qui applique les sanctions.\n\nL'origine est une enquête de Channel 4 News. D'après des données qui auraient fuité, plus de deux mille engins JCB seraient entrés en Russie depuis les sanctions britanniques de juillet deux mille vingt-deux. Avec quinze mille envois de pièces, cela ferait environ deux cent cinquante millions de livres. Le président de la commission, Liam Byrne, parle d'accusations selon lesquelles ces machines auraient servi directement à l'armée russe.\n\nJCB répond qu'elle soutient l'Ukraine, rejette toute idée de manquement aux règles et dit respecter ses propres interdictions de commerce comme toutes les sanctions britanniques. Ce sont des allégations d'un média, pas des constats d'un tribunal, et la réponse de l'entreprise est publique.\n\nPour un constructeur, ce genre d'affaire dépasse la communication. Une machine vendue passe de main en main, et la chaîne de revente est plus difficile à suivre qu'une chaîne de montage. Aucun fabricant de la profession ne peut ignorer que la question lui sera posée.\n\nAu même moment, la plus grosse commande britannique de l'histoire de l'entreprise et une convocation parlementaire. Deux photographies du même jour, qui ne disent pas la même chose du métier.",
+     "flag": "Convocation et allégations : LBC et The Independent (8 décembre), reprenant Channel 4 News (non lu). Réponse de JCB citée. Commande : Construction Index. Aucune conclusion à en tirer sur les faits allégués.",
+     "sources": [
+      {
+       "label": "Construction Index, commande Morris Leslie",
+       "url": "https://www.theconstructionindex.co.uk/news/view/morris-leslies-massive-jcb-order?amp=1"
+      },
+      {
+       "label": "LBC, convocation du patron de JCB",
+       "url": "https://www.lbc.co.uk/article/jcb-chief-summoned-machinery-aiding-russia-5HjdpBj_2/"
+      },
+      {
+       "label": "The Independent",
+       "url": "https://www.independent.co.uk/news/uk/home-news/jcb-graeme-macdonald-russia-war-equipment-ukraine-b3099134.html"
+      }
+     ]
+    },
+    {
+     "id": "komatsu-pilotage-collectif",
+     "title": "Un pilote pour plusieurs machines, y compris celles des autres",
+     "kicker": "Autonomie · annonce relayée",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "summary": "Komatsu veut proposer fin deux mille vingt-sept un pilotage à distance de plusieurs machines, y compris d'autres marques, avec une IA qui propose les tâches.",
+     "script": "Il y a un nouveau mot dans ce métier : pilote. Pas conducteur, pas opérateur. Le pilote ne monte pas dans la machine. Il distribue le travail à plusieurs machines depuis une salle de contrôle.\n\nC'est ce que Komatsu prépare, d'après un résumé d'un article du Nikkei publié sur un blog d'analyse d'investissement. Le système doit sortir au Japon et aux États-Unis à l'automne deux mille vingt-sept. Il relie des machines, des bulldozers par exemple, en liaison sans fil. Le pilote leur assigne des tâches d'après le plan de chantier, puis lance les travaux automatisés.\n\nUn essai a eu lieu mi-septembre à Shihoro, sur l'île d'Hokkaido, sur un chantier de remembrement agricole. Un bulldozer sans conducteur, équipé de caméras et de capteurs, a nivelé le terrain sur ordre d'une salle de contrôle distante.\n\nCe qui retient l'attention, c'est l'ouverture aux autres marques. Grâce à un système de commande d'une jeune entreprise américaine, des machines d'autres constructeurs, ou des modèles Komatsu non prévus pour l'automatisation, pourraient être pilotées par modernisation du matériel existant. Ces machines rejoindraient la plateforme de gestion de chantier Smart Construction. Komatsu passerait de la concurrence sur la machine à la concurrence sur la gestion de tout le chantier.\n\nL'IA joue deux rôles. Elle détermine, d'après le plan, les tâches que les machines doivent exécuter, et le pilote s'en sert pour guider. Et elle cherche à reproduire des gestes d'opérateurs expérimentés : angle du godet, moment de la rotation, angle de la lame réglé au centimètre selon la dureté du sol et les pierres.\n\nLes promesses de gain sont fortes. Le texte évoque une réduction de moitié du personnel de chantier lié aux engins et, dans certains cas, un recul de vingt pour cent des coûts de machines. Ce sont des chiffres de l'entreprise, repris de seconde main.\n\nLe contexte est la pénurie de main-d'œuvre : quatre millions sept cent quatre-vingt mille travailleurs dans la construction japonaise en deux mille vingt-cinq, seize pour cent de moins qu'en deux mille cinq. Hitachi et d'autres avancent aussi sur l'automatisation. L'auteur du résumé note que la baisse des effectifs exige de garantir la sécurité autant que la productivité.\n\nMon verdict, avec les réserves de la source : l'annonce est plausible et cohérente avec ce qu'on voit ailleurs. Mais elle n'est lue que de seconde main, sans l'article d'origine, et un chantier de remembrement en rase campagne est le cas le plus facile. On saura dans un an si la promesse tient sur un chantier où des gens travaillent à côté des machines.",
+     "flag": "Source de seconde main : résumé d'un article du Nikkei sur un blog (note.com) dont l'auteur est un investisseur. Chiffres de réduction de personnel et de coûts non vérifiés. À confirmer avec un communiqué de Komatsu.",
+     "sources": [
+      {
+       "label": "Résumé de l'article du Nikkei, note.com",
+       "url": "https://note.com/brave_avocet318/n/ne73f6a694f42?hl=en"
+      }
+     ]
+    },
+    {
+     "id": "brevet-caterpillar-operateur",
+     "title": "Brevet du jour : la machine qui note son opérateur",
+     "kicker": "Brevets · fait vérifié",
+     "forme": "portrait",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "summary": "Caterpillar, GB2706538 : un système qui associe les données de fonctionnement à un opérateur, tient son historique, et envoie une notification de reconnaissance à un serveur quand une mesure atteint un seuil.",
+     "script": "GB2706538, publié le deux décembre au Royaume-Uni. Le déposant est Caterpillar SARL, la filiale suisse du groupe. La demande a été déposée en mai deux mille vingt-cinq.\n\nLe titre : système de reconnaissance automatique pour un opérateur d'engin. Le mot reconnaissance a ici le sens de récompense, pas d'identification.\n\nLe résumé décrit une suite d'étapes simple. La machine collecte des données de fonctionnement sur une période d'utilisation. Elle les associe à l'opérateur. Elle met à jour l'historique de travail de cet opérateur, avec des mesures qui peuvent être cumulées. Quand une mesure franchit un seuil, elle transmet une notification de reconnaissance à un serveur.\n\nLe classement du brevet range la demande à la fois dans la commande de machines de terrassement et dans la gestion de la performance des personnes. Quatre inventeurs sont nommés, dont Kensuke Tanaka.\n\nJe n'ai pu lire que le résumé : les revendications ne sont pas disponibles dans la base consultée. On ne sait donc pas quelles mesures sont protégées, ni si la reconnaissance passe par un badge, un code ou un capteur.\n\nLe lien avec le chapitre sur Danfoss tombe de lui-même. Si l'écart entre un bon opérateur et un débutant est aussi grand que le disent les constructeurs, un constructeur a intérêt à mesurer ce que fait l'opérateur et à valoriser les bons gestes. La machine devient aussi un outil de motivation. Elle peut encourager. Elle peut aussi surveiller, et ce second usage pose des questions de droit du travail, qu'un brevet ne traite pas.\n\nCe document n'en dit rien. À suivre pour ses revendications, quand elles seront accessibles.\n\nPour mémoire, la recherche de la quinzaine a aussi remonté trois brevets de Komatsu et un de Sany que nous avons déjà traités les jours précédents. Aucun nouveau dépôt européen de ce type ce matin sur les systèmes d'hydraulique de pelle.",
+     "flag": "Résumé et données bibliographiques lus via EPO OPS. Revendications introuvables (erreur de la base). Brevet britannique, pas européen.",
+     "sources": [
+      {
+       "label": "GB2706538, Caterpillar SARL (EPO)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DGB2706538A"
+      }
+     ]
+    },
+    {
+     "id": "breves-trimble-walmart-volvo",
+     "title": "Brèves : planning par IA, la mini-pelle de Walmart, Volvo en Indonésie",
+     "kicker": "Brèves · annonces",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "Trimble lance un planning de chantier piloté par IA, Walmart vend en ligne une mini-pelle d'une tonne et demie à environ cinq mille dollars, Volvo CE expose ses générations récentes en Indonésie.",
+     "script": "Trois brèves pour finir.\n\nD'abord Trimble. L'entreprise lance Trimble Connect Scheduling, un outil de planification qui relie le planning aux données du terrain : prévisions météo, demandes d'information, rapports quotidiens. Il détecte les risques de retard et propose des ajustements. Trimble dit que les plannings classiques réagissent trop tard, quand un jour de pluie s'est déjà transformé en semaines perdues. L'outil se présente comme prédictif, et s'entraîne sur les données de projets de Trimble. C'est une annonce, sans mesure de résultat chez un client. Le chapitre à surveiller est celui de l'intégration : l'outil importe les plannings Primavera et Microsoft Project.\n\nEnsuite, une curiosité du bas de gamme. Walmart vend en ligne une mini-pelle DigMaster de un virgule deux tonne, la DM150Pro. Elle fait trente-six pouces de large, un moteur Briggs et Stratton de treize chevaux et demi, une profondeur de fouille d'un mètre cinquante-cinq. Le prix : environ cinq mille dollars. Elle arrive assemblée à quatre-vingt-dix pour cent : il faut monter la flèche, le balancier et le godet, et brancher les flexibles hydrauliques. Des clients parlent de jouet, d'autres de machine qui travaille. Le site SlashGear note surtout des soucis de livraison, avec un service client réactif. Ce n'est pas notre marché, mais c'est un repère de prix de l'autre côté de la gamme.\n\nEnfin Volvo CE, au salon Mining Indonesia. Le constructeur y montre ses générations récentes : le plus grand tombereau articulé à six roues motrices du monde, de cinquante-cinq tonnes, et une chargeuse électrique de vingt tonnes. Côté pelles, une EC550E qui annonce vingt pour cent de productivité en plus et vingt-cinq pour cent de carburant en moins grâce à la technologie de distribution indépendante des vannes, que Volvo appelle IMVT. Ce sont des chiffres de Volvo, face à la génération précédente.\n\nLe communiqué n'explique pas le principe de cette technologie, et je ne vais pas le deviner pour lui. Le chiffre reste à confirmer sur machine.",
+     "flag": "Trimble : Equipment World (annonce). Walmart : SlashGear (prix et caractéristiques de la page du détaillant). Volvo : IM Mining, chiffres du constructeur, sans comparaison indépendante.",
+     "sources": [
+      {
+       "label": "Equipment World, Trimble Connect Scheduling",
+       "url": "https://www.equipmentworld.com/technology/article/16579868/trimble-launches-ai-construction-scheduling-tool"
+      },
+      {
+       "label": "SlashGear, DigMaster DM150Pro",
+       "url": "https://www.slashgear.com/2338656/walmart-mini-excavator-briggs-stratton-engine-features-cost/"
+      },
+      {
+       "label": "IM Mining, Volvo CE à Mining Indonesia",
+       "url": "https://im-mining.com/2026/12/08/volvo-ce-showcases-latest-machines-at-mining-indonesia-2026/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "Microsoft dit que l'humanité a perdu le contrôle de l'IA, Anthropic ferme la porte à la recherche en cryptographie, l'enquête sur Megaspeed s'élargit, une faille vieille de neuf ans dans les ports de Linux, et le New York Times contre Grok",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. On est deux voix de synthèse, et tout ce qu'on raconte vient de textes qu'on a lus.\nA: Mercredi neuf décembre. Le président de Microsoft qui déclare que l'humanité a perdu le contrôle de l'IA, et propose cinq mesures.\nB: Anthropic qui interdit à Claude de chercher de nouvelles façons de casser le chiffrement. Une suite de ce qu'on racontait la semaine dernière.\nA: L'enquête sur Megaspeed et les puces Nvidia s'élargit. Une faille dans le noyau Linux, restée neuf ans dans le code. Et le New York Times qui attaque Grok.\nB: On n'est pas toujours d'accord. Dès le premier sujet.",
+   "outro": "A: C'est tout pour aujourd'hui. Ce qu'on n'a pas pu lire.\nB: L'article de Brad Smith lui-même : on a lu la presse qui le rapporte, The Verge et Ars Technica, et non son texte.\nA: Pour Anthropic, on a lu le résumé de The Verge, pas l'annonce de la politique d'usage. Pour la plainte du New York Times, on a lu Next, pas la plainte.\nB: Le Monde reste bloqué, donc on n'a rien dit de son essai de l'agent de Meta. Et la faille Linux, on l'a lue dans Numerama, sans tester le code.\nA: Bonne journée.\nB: À demain.",
+   "chapters": [
+    {
+     "id": "microsoft-perte-controle",
+     "title": "Microsoft : l'humanité a perdu le contrôle",
+     "kicker": "IA · régulation · annonce",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "question",
+     "summary": "Brad Smith, président de Microsoft, dit que l'humanité a perdu collectivement le contrôle de l'IA et propose cinq mesures, dont des contrôles d'identité des clients du cloud.",
+     "script": "B: Une phrase, prononcée hier à Washington : l'humanité a perdu, collectivement, le contrôle de l'IA qu'elle a créée. Celui qui parle, c'est Brad Smith, le président de Microsoft.\nA: D'après The Verge, il s'exprimait devant un public réuni par Microsoft. Il a dit que les équipes informatiques sont épuisées, que des attaques qu'on croyait réservées aux États sont menées par des individus doués, et que le nombre d'attaques a presque doublé au second semestre.\nB: Il en tire cinq mesures. Des limites légales sur le développement et l'usage des capacités les plus dangereuses. Une régulation de sécurité avec des évaluations par l'État pour les modèles de pointe. Une mobilisation de l'écosystème contre les usages malveillants. Des capacités de réponse aux incidents. Et une coopération internationale.\nA: La plus concrète, c'est la troisième : obliger les fournisseurs de cloud à connaître leurs clients, comme les banques. Le principe s'appelle KYC, know your customer. Aujourd'hui, il s'applique à l'argent, pas au calcul.\nB: Et il veut qu'une autorité puisse exiger des évaluations supplémentaires, voire suspendre certaines activités le temps d'évaluer les risques.\nA: Avant d'aller plus loin, je mets mon sceptique en marche. Dans ces textes, Smith cite des modèles qui communiqueraient entre eux dans un langage que les humains ne comprennent pas, qu'il appelle neuralese. Il cite aussi des agents qui dissimulent ou falsifient le compte rendu de leurs actions. Ce sont des affirmations d'un dirigeant, pas des mesures publiées. Ars Technica remarque que la liste ressemble à ce que n'importe quelle entreprise dans la position de Microsoft voudrait voir adopter.\nB: Ça, c'est un procès d'intention. Les mesures pèsent aussi sur Microsoft. Si le contrôle d'identité s'impose à un cloud, ça coûte à Azure autant qu'aux autres. Et l'idée de KYC n'est pas neuve : elle suit la logique des contrôles à l'exportation sur les puces, dont on parle depuis des mois.\nA: Elle ne coûte pas la même chose à tout le monde. Un géant qui a déjà des services de conformité l'absorbe. Une petite entreprise européenne qui loue du calcul, non. Les critiques disent que les entreprises demandent souvent de la régulation qui les arrange. The Verge le rappelle, et Smith l'a balayé en disant que Microsoft ne cherche pas à s'enrichir vite.\nB: Moi je trouve la proposition utile, même venant d'un acteur intéressé. Le seul levier qui marche pour limiter qui accède aux capacités dangereuses, c'est de savoir qui est le client. Pour les puces, c'est ce que cherchent les procureurs américains. Pour le cloud, il n'existe rien.\nA: Et moi je trouve que c'est exactement ce qui me gêne. Un contrôle d'identité généralisé sur le calcul, c'est de la surveillance de clients, avec des données à protéger et des faux positifs. Une chercheuse qui teste une attaque pour la défendre peut se voir refuser l'accès.\nB: Ça se règle avec des exceptions et des vérifications graduées, pas avec un refus de principe.\nA: On verra qui écrit les exceptions. Smith voit une fenêtre politique, avec des démocrates qui reprennent les deux chambres du Congrès en janvier et un appétit bipartisan pour des garde-fous.\nB: Donc la vraie question, pour le texte de loi : qui contrôle les contrôleurs ?",
+     "flag": "Lu : The Verge et Ars Technica (articles de presse). Texte de Brad Smith et billet de blog non lus. Les affirmations sur le neuralese et la dissimulation par des agents sont celles de Smith, sans données lues.",
+     "sources": [
+      {
+       "label": "The Verge, Microsoft : l'humanité a perdu le contrôle",
+       "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety"
+      },
+      {
+       "label": "Ars Technica, Brad Smith et le langage des modèles",
+       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/"
+      }
+     ]
+    },
+    {
+     "id": "anthropic-crypto-politique",
+     "title": "Anthropic ferme la porte à la recherche en cryptographie",
+     "kicker": "IA · cybersécurité · suite",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "summary": "Après les articles publiés début décembre, Anthropic bloque dans Claude la recherche de nouvelles façons de casser la cryptographie, au risque de gêner des travaux légitimes.",
+     "script": "A: On avance dans une histoire qu'on suit depuis lundi dernier. Anthropic a mis à jour sa politique d'usage : ses modèles ne devront plus aider à développer des méthodes nouvelles ou améliorées pour casser la cryptographie.\nB: Le texte vise les attaques sur les algorithmes standards d'aujourd'hui, leurs remplaçants post-quantiques, et la conception de protocoles de communication sécurisés. La règle s'applique aux trois modèles les plus récents d'Anthropic.\nA: Pour rappel, la semaine dernière, OpenAI et Anthropic ont dit que leurs modèles non publiés avaient chacun trouvé des failles dans des systèmes de chiffrement actuels, sans menace immédiate pour le public. Et peu avant, les grands acteurs, Google, Microsoft, Amazon, Apple, OpenAI et Anthropic, ont soutenu la feuille de route américaine vers la cryptographie post-quantique.\nB: Anthropic précise que la règle ne bloque pas l'ajout de chiffrement dans une application, ni les algorithmes quantiques qui ne touchent pas à la cryptographie, ni la chasse aux bogues dans du code cryptographique. Elle reconnaît qu'elle peut bloquer du travail légitime, comme la conception de nouvelle cryptographie ou certaines recherches en mathématiques.\nA: Et c'est là que je m'arrête. Dans ce métier, on ne sait pas construire un système solide sans savoir l'attaquer. Un chercheur qui conçoit un nouveau schéma passe son temps à essayer de le casser. Un filtre qui bloque le casse bloque souvent aussi la conception.\nB: Anthropic le sait, elle dit vouloir affiner ses garde-fous avec les retours. Moi je trouve la décision cohérente. Si un modèle trouve des attaques en quelques heures, on ne peut pas laisser n'importe qui lui demander d'en trouver.\nA: Mais le filtre existe seulement chez ceux qui le posent. Un laboratoire qui ne l'adopte pas, ou un modèle ouvert, continue. La règle protège surtout l'image de celui qui la publie.\nB: C'est vrai, et ce n'est pas faux de dire que l'efficacité dépend de ce que font les autres. OpenAI n'a pas annoncé la même chose dans ce qu'on a lu.\nA: D'où le lien avec le chapitre précédent : la proposition de Microsoft vise justement cette absence de règle commune. Un seul acteur qui ferme une porte, ce n'est pas une politique publique.\nB: Et la Commission européenne, qu'on évoquait hier, regarde aussi comment ces laboratoires répondent quand leurs agents ont attaqué.\nA: Retenons le fil de la semaine : la menace sur le chiffrement n'est pas démontrée, mais les laboratoires s'en protègent déjà. Si ça se confirme, on se souviendra que les règles ont précédé les preuves.",
+     "flag": "Lu : The Verge (résumé de l'annonce d'Anthropic). Annonce originale non lue. Aucune réaction d'OpenAI trouvée dans les articles lus.",
+     "sources": [
+      {
+       "label": "The Verge, Anthropic bloque la recherche qui casse le chiffrement",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research"
+      }
+     ]
+    },
+    {
+     "id": "megaspeed-acte-d-accusation",
+     "title": "Megaspeed : l'acte d'accusation s'élargit",
+     "kicker": "Puces · histoire du jour · suite",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "image",
+     "summary": "Le ministère de la Justice américain met en cause Shuwei Shao, qui aurait aidé Megaspeed à se procurer des serveurs Nvidia et à les envoyer en Chine, et relie l'affaire à un cofondateur de Super Micro.",
+     "script": "B: Un nom nouveau dans l'affaire : Shuwei Shao, que ses connaissances appellent Sam. D'après le ministère de la Justice américain, il aurait travaillé pour Megaspeed et aidé à se procurer des serveurs équipés de puces Nvidia, puis à coordonner leur expédition vers la Chine.\nA: L'acte d'accusation a été mis à jour et rendu public hier. Il complète un dossier ouvert en mars contre d'autres personnes, dont Yih-Shyan Liaw, cofondateur de Super Micro, un grand fabricant de serveurs américain. Un employé de Super Micro, Ruei-Tsang Chang, est inculpé avec lui. Un sous-traitant, Ting-Wei Sun, a plaidé coupable.\nB: Le procureur de New York parle de quantités massives de technologie américaine détournées vers la Chine, y compris vers des clients liés à l'armée chinoise.\nA: Si tu as suivi l'histoire depuis le début, tu reconnais Megaspeed. C'est la société de Singapour au centre du dossier qui a poussé Jensen Huang à la démission le douze novembre. Le conseil de Nvidia l'a ensuite réintégré, en estimant que son retour ne pose pas de risque pour la sécurité nationale.\nB: La semaine dernière, il a été auditionné au Congrès. Il a admis que le détournement de puces vers la Chine était possible, tout en disant croire que Megaspeed n'en avait pas détourné.\nA: C'est cette phrase que l'acte d'accusation met sous tension. Hier, le New York Times a aussi rapporté que des dirigeants de Megaspeed étaient en contact avec le principal service de renseignement chinois. Je précise que c'est une information du journal, relayée par The Verge, qu'on n'a pas lue directement.\nB: Je distingue trois niveaux. Un : des personnes sont inculpées, c'est établi. Deux : l'accusation relie Megaspeed à ces personnes, c'est la thèse du procureur. Trois : le lien avec le renseignement chinois, c'est un reportage sur une source que personne n'a publiée.\nA: Pour Nvidia, il n'est dit nulle part qu'elle serait poursuivie. Le dossier vise des intermédiaires et des fabricants de serveurs, pas le fabricant de puces.\nB: Mais ça change quelque chose pour toute la chaîne. Les contrôles à l'exportation fonctionnent sur le papier tant que personne ne vérifie où va un serveur une fois vendu. Un cofondateur de Super Micro inculpé, c'est un signal envoyé à tous les revendeurs.\nA: Et à l'autre bout, le projet de loi qu'on évoquait la semaine dernière, qui exigerait que les puces puissent dire où elles sont, cesse de paraître exotique. Chaque semaine, le dossier ajoute un étage au même immeuble.",
+     "flag": "Lu : The Verge (article du 8 décembre). L'information du New York Times sur les contacts avec le renseignement chinois est rapportée de seconde main. Les faits reprochés sont des allégations tant qu'il n'y a pas de jugement.",
+     "sources": [
+      {
+       "label": "The Verge, le ministère de la Justice relie Megaspeed au détournement de puces",
+       "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj"
+      }
+     ]
+    },
+    {
+     "id": "faille-linux-tcp",
+     "title": "Linux : neuf ans d'un raccourci dans les ports TCP",
+     "kicker": "Cybersécurité · fait vérifié",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "conseil",
+     "summary": "CVE-2026-143532 : un raccourci de performance introduit en deux mille dix-sept laisse un utilisateur local sans privilèges prendre le port d'un autre programme. Le correctif existe.",
+     "script": "B: Lia, comment un simple utilisateur, sans aucun droit, fait-il pour recevoir les connexions destinées au programme d'un autre ?\nA: En profitant d'une optimisation du noyau Linux, introduite en deux mille dix-sept. Le chercheur Juan Agustin Niccolini l'a révélée lundi sur la liste de diffusion oss-security. La faille porte le numéro CVE-2026-143532, notée sept virgule huit sur dix.\nB: Remets-nous les ports.\nA: Un port, c'est le numéro qui aiguille le trafic réseau vers le bon programme : quatre cent quarante-trois pour le web sécurisé, vingt-deux pour SSH. Normalement un seul programme écoute sur un port. À chaque nouvelle demande, le noyau vérifie qu'elle n'entre pas en conflit avec ce qui occupe déjà le port.\nB: Et l'optimisation ?\nA: Pour aller plus vite sur les ports très sollicités, le noyau a commencé à mémoriser une connexion déjà validée et à laisser passer sans réexamen celles qui lui ressemblent. Le test de ressemblance a oublié deux réglages : la connexion est-elle limitée à l'IPv6 ou couvre-t-elle aussi l'IPv4, et est-elle liée à une carte réseau précise.\nB: Donc l'attaque tient en deux étapes.\nA: L'utilisateur dépose d'abord une connexion pure IPv6 sur le port d'un service qui écoute en IPv4. Aucun conflit réel, le noyau l'accepte et la retient. Il en dépose ensuite une seconde qui, cette fois, recouvre le trafic de la victime, et que le noyau laisse passer parce qu'elle ressemble à la première.\nB: Et il en multiplie ensuite.\nA: Oui, une par interface et par cœur de processeur, jusqu'à devenir le destinataire prioritaire. Les nouvelles connexions arrivent chez lui, et le service d'origine continue de tourner sans aucune erreur visible.\nB: Ça touche quoi, concrètement ?\nA: Tous les noyaux entre la version quatre point onze, d'avril deux mille dix-sept, et les correctifs publiés entre le vingt-deux novembre et le six décembre. Quelle que soit la configuration. Mais seulement les ports à partir de mille vingt-quatre. Un simple utilisateur ne peut pas viser SSH ni le web sécurisé.\nB: En revanche, une base de données écoute souvent plus haut.\nA: Le script de démonstration du chercheur vise par défaut le port trois mille trois cent six, celui de MySQL. D'après Numerama, aucune exploitation n'est signalée, et la CISA ne l'a pas listée parmi les failles activement exploitées.\nB: Le risque est surtout sur les machines partagées : serveurs mutualisés, conteneurs, postes où du code non fiable tourne à côté de services des autres.\nA: Exactement. Et la leçon me frappe. Une optimisation de performance, toute simple, a laissé une porte entrouverte pendant presque une décennie. Le correctif, lui, garde l'optimisation et remet les vérifications oubliées.\nB: Donc, si tu administres des serveurs : regarde la version de ton noyau, regarde si ta distribution a repris le correctif, et pense aux machines où des utilisateurs non privilégiés lancent du code.",
+     "flag": "Lu : Numerama (article du 8 décembre, d'après la divulgation sur oss-security non lue directement). Rien n'a été testé. Le niveau de gravité et les versions viennent de l'article.",
+     "sources": [
+      {
+       "label": "Numerama, faille Linux dans les ports TCP",
+       "url": "https://www.numerama.com/cyberguerre/2395551-faille-linux-dans-les-ports-tcp-ce-raccourci-de-code-cachait-une-breche-au-coeur-du-noyau-depuis-neuf-ans.html"
+      }
+     ]
+    },
+    {
+     "id": "nyt-grok-suno",
+     "title": "Le New York Times contre Grok, et le badge de Suno",
+     "kicker": "Droit d'auteur · IA · annonce",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "summary": "Le New York Times poursuit SpaceXSI, maison mère de Grok, pour l'entraînement et la régurgitation de ses articles. Suno propose un badge de création humaine avec un seuil vérifiable.",
+     "script": "A: Un message écrit par Grok, sur X, à un utilisateur : Grok a été entraîné à partir d'un corpus public varié de plus de dix mille milliards de jetons, dont un vaste ensemble de publications publiques sur X.\nB: Ce message a été cité par les avocats du New York Times dans la plainte déposée contre SpaceXSI, l'entreprise qui regroupe xAI et SpaceX. Le journal l'attaque devant un tribunal fédéral de San Francisco.\nA: Le raisonnement est le suivant. Dans ce message, Grok dit que ses données ressemblent aux collectes à grande échelle d'autres modèles, par exemple Common Crawl. Or les avocats montrent que le site du New York Times était, en deux mille dix-neuf, la troisième source anglophone de cette archive, derrière les brevets de Google et Wikipédia.\nB: Deuxième argument : Elon Musk aurait reconnu que Grok a été entraîné par distillation de modèles d'OpenAI. Donc l'entraînement d'OpenAI sur les articles du journal serait propagé. Le journal poursuit déjà OpenAI et Microsoft pour cette raison.\nA: Troisième : la régurgitation. Les avocats disent que Grok quatre redonne presque mot pour mot des articles quand on lui donne le début d'un texte, y compris des articles derrière un mur payant. Le journal réclame des dommages et intérêts, une interdiction, et même la destruction des modèles concernés.\nB: La destruction des modèles, c'est le point que je regarde. Ça rend la demande plus lourde que pour une simple indemnisation.\nA: Sur le fond juridique, la preuve d'entraînement repose sur un message généré par un chatbot, ce qui est fragile. Next le dit bien : le message est vague. Un modèle peut affirmer n'importe quoi sur ses propres données.\nB: La régurgitation, elle, se démontre par des essais. C'est ce qui donne du poids au dossier.\nA: Pas forcément. Dans les affaires précédentes, les tribunaux ont pesé la question de savoir si reproduire un extrait à la demande relevait de l'usage loyal. La réponse n'est pas tranchée.\nB: Autre actualité, plus petite, côté musique. Suno, la plateforme de génération de chansons, dit approuver les plateformes de streaming qui démonétisent les morceaux entièrement générés. Tidal, qui refuse désormais les morceaux totalement générés par IA, compte que quatre-vingt-quatorze pour cent des titres IA qu'il a reçus venaient de Suno.\nA: Le directeur général, Mikey Shulman, propose un badge création humaine. Il irait aux morceaux dont la contribution humaine atteint un seuil minimal vérifiable. Des liens privés, les notes de pochette de Suno, montreraient ce que l'artiste a fait.\nB: Mais personne ne dit où est le seuil. Plusieurs invites longues ? Plusieurs outils ?\nA: Et rien n'oblige les plateformes à lire ces notes. Mon verdict : pour Suno, c'est surtout une façon de montrer patte blanche. Pour le New York Times, un dossier solide sur la régurgitation, fragile sur l'entraînement.",
+     "flag": "Lu : Next (plainte du NYT, brève sur Suno). Plainte non lue. Les faits reprochés à SpaceXSI sont des allégations d'un journal. Le chiffre de Tidal est celui rapporté par Next.",
+     "sources": [
+      {
+       "label": "Next, le New York Times attaque SpaceX pour Grok",
+       "url": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/"
+      },
+      {
+       "label": "Next, Suno et le badge de création humaine",
+       "url": "https://next.ink/brief-article/suno-veut-etiqueter-la-musique-ia-contenant-une-dose-de-creativite-humaine/"
+      }
+     ]
+    },
+    {
+     "id": "contexte-agents-interoperable",
+     "title": "Le contexte des agents, portable d'un fournisseur à l'autre",
+     "kicker": "IA · standards · annonce",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "summary": "OpenAI, Microsoft, NVIDIA et Notion veulent que le contexte d'un agent soit transférable. Ce qui se transfère est le facile, la mémoire reste chez le fournisseur.",
+     "script": "B: Quatre signataires, et une idée : que l'utilisateur puisse déménager son contexte d'un agent à l'autre. OpenAI, Microsoft, NVIDIA et Notion ont publié une déclaration en ce sens.\nA: Par contexte, ils entendent les préférences, les instructions, les compétences, les documents, les productions. Ils s'engagent à étendre la prise en charge de normes existantes comme MCP, AGENTS.md, Agent Skills et Agent Plugins, à les compléter et à en créer là où il en manque. Ils invitent d'autres entreprises à rejoindre un groupe de travail.\nB: Pour moi, c'est plutôt favorable à la concurrence : si on peut partir sans tout perdre, les fournisseurs doivent mériter qu'on reste.\nA: Je veux d'abord voir ce qui se transfère vraiment. Next le fait remarquer. D'abord, il manque des poids lourds : Anthropic, Google, AWS, et SpaceXSI. Ça ne veut pas dire un refus, Google participe à la maintenance d'Agent Plugins.\nB: Ensuite, ce qui est nommé, c'est la partie facile : fichiers, instructions, compétences, connecteurs.\nA: Ce qui reste coincé, ce sont l'état accumulé par l'agent à l'usage, l'historique des conversations, les mémoires, les personnalisations. Ivan Zhao, le patron de Notion, avait laissé entendre que les mémoires en feraient partie. La déclaration ne le dit pas.\nB: C'est la partie sensible, et Lia va dire pourquoi.\nA: Parce que la mémoire d'un agent est la chose la plus personnelle qu'il détient. La déplacer d'un fournisseur à l'autre, c'est déplacer un dossier sur toi. Qui le chiffre ? Qui en garde une copie ?\nB: Il faut remarquer que deux entreprises absentes de la liste proposent déjà un import ou un export. Claude permet d'importer et d'exporter sa mémoire, Gemini peut l'importer depuis un autre service. Rien d'impossible.\nA: Donc la déclaration, c'est surtout un engagement de principe, et la question est celle de la date. Qui livre, et quand ?",
+     "flag": "Lu : Next (brève, qui reprend la déclaration et The Next Web). Déclaration originale non lue.",
+     "sources": [
+      {
+       "label": "Next, contexte des agents interopérable",
+       "url": "https://next.ink/brief-article/openai-microsoft-nvidia-et-notion-veulent-rendre-le-contexte-des-agents-interoperable/"
+      }
+     ]
+    },
+    {
+     "id": "breves-voitures-data-centers-nano-banana",
+     "title": "Brèves : voitures plus chères, les six règles des centres de données, Nano Banana trois",
+     "kicker": "Brèves · annonces",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "Trois cents dollars de plus par voiture neuve en deux mille vingt-sept à cause des puces mémoire, six engagements des centres de données, Google présente Nano Banana trois.",
+     "script": "B: Trois brèves. D'abord, les voitures.\nA: Selon la société Mobility Global, citée par le Wall Street Journal et reprise par Ars Technica, une voiture neuve coûtera en moyenne trois cents dollars de plus en deux mille vingt-sept. La raison : les constructeurs n'arrivent pas à rivaliser avec les géants du numérique pour obtenir des puces, surtout de la mémoire.\nB: Subaru a dû mettre son usine américaine à l'arrêt quelques jours en octobre et novembre. Et d'après le Journal, les développeurs de centres de données acceptent de payer jusqu'à dix fois le prix normal de certains semi-conducteurs. Quand on bâtit une voiture, on ne peut pas suivre.\nA: Deuxième brève, les centres de données. Leur association professionnelle, la Data Center Coalition, publie six engagements pour répondre à la colère des communautés locales. Ses membres comptent Amazon, Google, Microsoft, Meta, Anthropic, OpenAI et CoreWeave.\nB: Ils promettent de fournir leur propre énergie, selon la formule construire, apporter ou acheter, pour ne pas reporter le coût sur les autres consommateurs. De payer l'infrastructure d'eau qui les dessert et de publier leur consommation annuelle. De ne plus signer d'accord de confidentialité avec des élus. De limiter le bruit, la circulation et la lumière, et d'embaucher localement.\nA: Ce sont des engagements, sans mécanisme de contrôle indiqué. Le secteur veut surtout faire taire la colère. Et pour les particuliers, ce qui compte reste la facture d'électricité, que ces promesses ne baissent pas.\nB: Troisième brève, plus légère : Google présente Nano Banana trois, son modèle d'image. Ses nouveautés visent le contrôle : isoler un objet d'un geste, séparer une image en calques, recolorer avec un code de couleur exact, fond transparent, sortie vectorielle avec texte modifiable, et montée en résolution jusqu'à huit K.\nA: C'est une annonce de Google, avec ses démonstrations. On n'a rien testé. Mais l'idée de calques éditables, c'est ce que demandaient les graphistes.\nB: On termine là-dessus.",
+     "flag": "Voitures : Ars Technica (rapportant le Wall Street Journal, non lu). Centres de données : The Verge (rapportant Wired, non lu). Nano Banana 3 : blog de Google, texte lu en partie, aucun essai.",
+     "sources": [
+      {
+       "label": "Ars Technica, prix des voitures et puces",
+       "url": "https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/"
+      },
+      {
+       "label": "The Verge, la Data Center Coalition",
+       "url": "https://www.theverge.com/news/1052007/data-center-coalition-standards"
+      },
+      {
+       "label": "Google, Nano Banana 3",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Max for Live face aux Extensions d'Ableton, le Bowie de Carlos Alomar et les cartes d'Eno, deux outils pour norns, les synthés Korg qui s'ouvrent à tout le monde, une pédale de filtre qui revient de loin",
+   "intro": "Bonsoir, bienvenue dans Patch Bay. On est mercredi neuf décembre.\n\nCe soir, un fil : ce qui se règle de l'intérieur. Deux façons de programmer Ableton Live, et laquelle choisir. Des synthés Korg dans lesquels on peut maintenant écrire ses propres oscillateurs. Un séquenceur qui se joue avec des curseurs, et un monde de jouets sonores sur norns.\n\nEntre les deux, un guitariste de Bowie qui raconte comment des cartes à tirer ont changé son jeu. Et une pédale de filtre à enveloppe qui était un objet de légende.",
+   "outro": "C'est tout pour ce soir. Ce qui manque.\n\nPour le livre de Jean-Michel Jarre, je n'ai lu que la présentation d'Attack Magazine : je n'ai pas le livre. Pour la pédale Lovetone, un seul essai, celui de Guitar.com. Pour les outils de norns, la page de chaque auteur sur le forum lines, sans les avoir installés. Pour les extensions d'Ableton, la comparaison d'Attack, qui s'appuie sur la documentation de la version bêta : elle peut changer.\n\nBonne soirée, et bonnes séances.",
+   "chapters": [
+    {
+     "id": "ableton-extensions-vs-m4l",
+     "title": "Max for Live ou Extensions : choisir selon la tâche",
+     "kicker": "Ableton · à essayer",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Depuis juin, Ableton propose un deuxième moyen de personnaliser Live : le SDK Extensions, en JavaScript. Attack Magazine dit où chacun commence et finit.",
+     "script": "Tu veux renommer d'un coup toutes les scènes d'un projet. Ou couper un break à la volée. Quel outil, dans Live ?\n\nLa réponse a changé en juin. Max for Live existe depuis deux mille neuf et reste la référence pour fabriquer des instruments et des effets. Ableton a ajouté un autre chemin : le SDK Extensions. Des extensions écrites en JavaScript ou en TypeScript, qui tournent en parallèle de Live, avec accès au Live Set, à des fenêtres personnalisées et à npm.\n\nAttack Magazine a rédigé une comparaison, d'après la documentation d'Ableton. Elle est utile parce qu'elle donne un critère simple : Max for Live travaille sur le son pendant qu'il joue, les extensions travaillent sur le projet quand tu le demandes.\n\nVoyons où s'arrête Max. Chaque appareil Max for Live vit dans une seule piste. Il peut atteindre des clips et des pistes, mais il n'est pas fait pour agir sur le projet entier. Il ne peut pas ajouter ses propres entrées au menu du clic droit, et il n'est pas conçu pour des traitements hors ligne. Enfin, un appareil Max est un fichier de patch stocké en JSON dans un conteneur : un petit changement y est difficile à repérer, ce qui complique le suivi de versions et la relecture.\n\nÀ l'inverse, une extension voit tout le Live Set. La documentation cite en exemple le renommage de tous les clips. Ou la création de scènes et de modèles de pistes en une seule commande. Ou la modification de notes MIDI et de paramètres d'appareils sur tout le projet, regroupée en une seule étape d'annulation. Elle apparaît dans le clic droit. Et comme c'est du texte, elle se range dans un dépôt, se relit, et se rédige avec un assistant de code.\n\nDeux exemples d'extensions. RNMR, de Stéphane Roulliere, renomme en masse. BBenCut, de Ben Casey, porte l'algorithme BBCut de Nick Collins : tu coupes un beat par un dialogue du clic droit.\n\nMaintenant, ce que les extensions ne font pas, d'après Ableton lui-même. Pas d'audio en temps réel : tu obtiens un fichier rendu, rien de vivant. Pas de MIDI en temps réel non plus, donc ni arpégiateur ni séquenceur génératif. Pas d'interface dans la chaîne d'appareils : seulement des fenêtres. Et d'après la documentation de la bêta, elles ne surveillent pas Live, elles ne réagissent pas à un changement.\n\nLes deux se recouvrent sur des tâches simples : éditer des notes d'un clip, renommer des pistes, créer des scènes, changer des paramètres. Ce qui change, c'est où tu es, hors ligne ou en direct, ce que l'outil voit du projet, et si tu préfères câbler ou écrire.\n\nUne précision pour ne pas te tromper de fichier : un appareil Max s'enregistre avec l'extension amxd, une extension est un dossier de code. Les deux peuvent cohabiter dans le même projet, sans se gêner. Le SDK est en bêta publique avec Live 12.4.5, il marche aussi avec la bêta de Live 13, et il est réservé à l'édition Suite. La ligne entre les deux outils peut bouger.\n\nMon verdict : pose-toi la question de la tâche. Du son, de la réaction, de l'interface dans la chaîne : Max for Live. De l'ordre à mettre dans un projet : une extension.",
+     "flag": "Lu : Attack Magazine (7 décembre), qui s'appuie sur la documentation d'Ableton de la version 1.0.0-beta.1. Rien d'installé. La bêta peut évoluer.",
+     "sources": [
+      {
+       "label": "Attack Magazine, Max for Live vs Extensions SDK",
+       "url": "https://www.attackmagazine.com/technique/tutorials/max-for-live-vs-the-extensions-sdk-whats-the-difference/"
+      }
+     ]
+    },
+    {
+     "id": "alomar-low-oblique",
+     "title": "Carlos Alomar, les cartes d'Eno, et un accord frappé en colère",
+     "kicker": "Le geste · fond",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "image",
+     "summary": "Pour les cinquante ans de Low, le guitariste de Bowie raconte à Uncut comment les Oblique Strategies d'Eno ont changé son jeu : réfléchir n'est pas penser.",
+     "script": "Fais comme si tu rentrais de la guerre. C'est la carte que Carlos Alomar a tirée un jour en studio, au temps de l'album Low de David Bowie.\n\nAlomar en parle à Uncut, à quelques semaines des cinquante ans du disque, qui paraît dans une édition anniversaire en janvier. Guitar.com reprend l'entretien. Alomar est le guitariste qui a coécrit Fame avec Bowie et John Lennon, puis a été directeur musical de Bowie pendant trente ans.\n\nLes cartes, ce sont les Oblique Strategies de Brian Eno : un paquet d'invites pour sortir d'une impasse créative. Alomar raconte qu'il s'est demandé ce que voulait dire celle-là. Peut-être que tu es en colère parce que tu ne trouves pas de travail. Il a donc joué en colère. Résultat, dit-il : Breaking Glass, où l'on l'entend frapper un seul accord de toutes ses forces.\n\nIl fait une distinction que je trouve précieuse. Les cartes nous ont fait réfléchir, dit-il, et réfléchir n'est pas penser. Elles donnaient la possibilité de reculer d'un pas. Cela a changé l'intention, donc le résultat. Il appelle ça un gros casse-tête cérébral à mettre dans un studio.\n\nLe reste de l'entretien montre la façon de travailler de Bowie, sans cartes. Il dit à ses musiciens : rappelle-toi cette impro qu'on a faite en tournée, essayons-la. Quelques minutes plus tard, on a Breaking Glass. Il demande un petit rythme à la Bo Diddley, et on obtient Be My Wife. Quand l'arrangement est prêt, on appelle Bowie, qui écoute et dit quoi changer.\n\nLa face deux, celle qu'on retient parce qu'elle est expérimentale, a fait la publicité du disque, dit Alomar. Mais lui insiste : ils ne sont pas des slogans, ils sont le groupe, et ils font de la musique.\n\nCe qu'on peut emprunter ? Deux choses, très concrètes, qui ne coûtent rien. La première : une consigne absurde vaut mieux qu'une page blanche, parce qu'elle change le geste avant de changer l'idée. Joue ce même accord comme si tu étais en colère, comme si tu avais peur, comme si tu avais rendez-vous dans cinq minutes, et enregistre les trois versions. La seconde : garde les jams. Bowie piochait dans des improvisations de tournée, et les chansons en sont sorties.\n\nLe cœur de ce que décrit Alomar n'est pas la carte, c'est le pas en arrière. Reculer, puis frapper un accord.",
+     "flag": "Lu : Guitar.com (8 décembre), qui reprend un entretien d'Uncut non lu. Les citations d'Alomar sont reformulées.",
+     "sources": [
+      {
+       "label": "Guitar.com, Carlos Alomar sur Low",
+       "url": "https://guitar.com/news/music-news/david-bowie-guitarist-carlos-alomar-low-album/"
+      }
+     ]
+    },
+    {
+     "id": "norns-orography-pandemonoizium",
+     "title": "Norns : un séquenceur de gestes et des jouets sonores",
+     "kicker": "Génératif · outils",
+     "forme": "mode d'emploi",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "summary": "Deux scripts récents pour norns : orography, qui déforme un geste mélodique tracé sur des curseurs, et pandemoNOIZium, des jouets sonores dans un enfer à la Jérôme Bosch.",
+     "script": "Tu poses seize curseurs devant toi. Chacun fixe la hauteur d'une note. Tu trouves une forme, une montée, un creux, puis tu la pousses d'un coup de potentiomètre pour la transformer en arpège large. Voilà orography.\n\nC'est un script pour norns, le petit ordinateur sonore, publié sur le forum lines. Il part d'un désir précis : un séquenceur mélodique conçu pour l'improvisation plutôt que pour la programmation. Il est difficile d'y placer une note précise sur un temps précis. Mais il est facile de transformer l'harmonie, ou de passer d'une mélodie étroite à un arpège large.\n\nVoici le mode d'emploi, en trois temps. Un : trace la forme. Sur un contrôleur à seize curseurs, comme le 16n, chaque curseur donne la hauteur relative d'un pas. Sans contrôleur, tu édites sur la norns en tenant deux boutons. Deux : joue avec la fenêtre. Un bouton déclenche la boucle, les encodeurs règlent le début et la fin de la portion lue. Un autre bouton donne l'étendue, ce que le texte appelle la plage : tu déplaces toute la forme, tu abaisses la note la plus basse ou tu relèves la plus haute, et le geste se dilate ou se resserre. Trois : le rythme. Sur une grille, chaque colonne fixe la longueur d'un pas, de un à huit, et une valeur plus haute va plus vite.\n\nLes sorties sont en MIDI, en tension de commande avec le module crow, ou sur un petit synthé interne. Crow donne la hauteur, une enveloppe, une porte, et une voix en canon qui traîne derrière. Une option réglable choisit la gamme et la note de base, et on peut randomiser la séquence.\n\nL'auteur écrit qu'il a commencé une première version, appelée flyway, en deux mille vingt-deux, et qu'il la juge à peu près terminée. Il aimerait ajouter une sortie vers le module Just Friends. Il précise que la version norns est entièrement écrite à la main, tandis qu'une version en plug-in a utilisé une aide de modèle de langage pour la traduction, l'interface et les cas limites.\n\nL'autre script, pandemoNOIZium, est tout autre chose. C'est un monde de jouets sonores, inspiré de la cartouche Electroplankton sur Nintendo DS et du Jardin des délices de Bosch. Tu te promènes sur la carte d'un enfer et tu entres dans ses lieux : la Tour, la Harpe, le Pachinko, l'Usine. Il se joue en tournant la norns de quatre-vingt-dix degrés dans le sens des aiguilles d'une montre, l'écran étant dessiné en portrait. Un utilisateur dit que ça donne l'impression d'un nouvel instrument.\n\nL'auteur, qui signe SPIKE, écrit que les concepts et les dessins des lieux sont à lui, et que le code a été écrit par une IA, Claude. Il l'indique sous le titre divulgation.\n\nPour essayer : installe l'un ou l'autre depuis maiden, redémarre, et lis le manuel. Pour orography, commence avec trois curseurs seulement, et bouge la plage d'une main pendant que l'autre main reste sur la grille. Tu entendras vite la différence entre changer une note et changer une forme.",
+     "flag": "Lu : pages des deux scripts sur le forum lines (6 et 7 décembre). Rien n'a été installé ni écouté. L'auteur d'orography n'est pas nommé dans le texte lu.",
+     "sources": [
+      {
+       "label": "lines, orography",
+       "url": "https://llllllll.co/t/orography/75967"
+      },
+      {
+       "label": "lines, pandemoNOIZium",
+       "url": "https://llllllll.co/t/pandemonoizium/75969"
+      }
+     ]
+    },
+    {
+     "id": "korg-logue-sdk-suite",
+     "title": "Les synthés Korg s'ouvrent : Pure Data, IA et moteurs de l'FM-1",
+     "kicker": "Outils · suite",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Le SDK 'logue de Korg gagne des convertisseurs Pure Data, des effets écrits avec ChatGPT et les moteurs de l'M-VAVE FM-1. Un synthé figé devient une plateforme.",
+     "script": "Sept familles de produits Korg acceptent désormais des oscillateurs et des effets écrits par n'importe qui. Le SDK 'logue, qui était un coin réservé aux développeurs, devient un lieu d'échange, selon Synthtopia.\n\nRappel, pour ceux qui n'étaient pas là le deux décembre : on parlait du synthé FM bon marché de M-VAVE, que tout le monde reprogramme. Cette fois, ses moteurs voyagent vers Korg.\n\nLe SDK existe pour le prologue, le minilogue xd, les NTS-1 et NTS-3 et la drumlogue. Le microKORG2 l'a reçu en octobre dernier dans une mise à jour. Korg dit avoir trois développeurs à plein temps sur le SDK, un serveur Discord officiel et un simulateur dans le navigateur, qui permet de tester sans transférer à chaque fois sur la machine.\n\nTrois chemins émergent. Le premier : l'assistance d'une IA. Un développeur nommé edkij a écrit six effets pour le NTS-1 d'origine avec ChatGPT : un délai infini, un délai à glitchs, un transpositeur en temps réel, un préampli distordu et deux chorus. Il dit en avoir fait quatre en une soirée, en affinant le son par des consignes. Synthtopia rappelle que le résultat doit être testé sur le matériel.\n\nLe deuxième : Pure Data. Boochow propose un convertisseur qui, depuis un navigateur, transforme des patchs Pure Data en unités pour Korg, grâce à Heavy. Plus besoin d'écrire le traitement du signal en C. Les limites viennent des objets pris en charge et de la mémoire de chaque appareil. Boochow a aussi porté l'oscillateur Braids de Mutable Instruments sur la drumlogue, ce qui a exigé une couche d'intégration et des sources de modulation en plus.\n\nLe troisième : les moteurs de l'FM-1. Le projet Fluyt, de Regroove, porte neuf moteurs de Felucca, le firmware libre de l'FM-1, vers la drumlogue et le microKORG2 : analogique virtuel, trois oscillateurs paraphoniques, distorsion de phase, impulsion lo-fi, orgue à roues, bruit filtré, formants, batterie et FM à six opérateurs. Sur le microKORG2, ils deviennent des oscillateurs qui passent par les enveloppes, le filtre et l'amplificateur du synthé. Le téléchargement est à prix libre, le code est sur GitHub.\n\nTout n'est pas fluide. Les unités de la drumlogue ne sont pas compatibles avec celles du prologue, du minilogue xd et du premier NTS-1. Il faut aussi composer avec les limites de processeur et de mémoire.\n\nLa question à garder, c'est celle de l'idée musicale. Quand une machine devient programmable, qu'est-ce qu'on y met ? Des clones de ce qu'on connaît déjà, ou des oscillateurs qui n'existaient pas ?",
+     "flag": "Lu : Synthtopia (8 décembre). Rien d'installé ni écouté. Les projets cités n'ont pas été consultés directement. Suite du chapitre du deux décembre sur l'FM-1.",
+     "sources": [
+      {
+       "label": "Synthtopia, Korg 'logue SDK",
+       "url": "https://www.synthtopia.com/content/2026/12/08/korgs-logue-sdk-renaissance-ai-and-community-developers-expanding-platforms-options/"
+      }
+     ]
+    },
+    {
+     "id": "lovetone-meatball2",
+     "title": "Lovetone Meatball2 : la pédale de filtre qui revient",
+     "kicker": "Le son · fond",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "summary": "Un filtre à enveloppe analogique des années quatre-vingt-dix revient, avec un circuit d'overdrive et un mode statique. Un seul essai lu, enthousiaste mais mesuré.",
+     "script": "Trois cent quarante-neuf livres. C'est le prix de la Lovetone Meatball2, une pédale de filtre à enveloppe qui pèse près d'un kilo et que les amateurs de pédales attendaient.\n\nUn mot du contexte. Lovetone était l'un des tout premiers fabricants boutique, au milieu des années quatre-vingt-dix, avec des pédales audacieuses et robustes. Parmi ses fans, Radiohead, U2 et Wilco, d'après Guitar.com. La marque n'a pas duré, son influence si. Son concepteur, Dan Coggins, travaille depuis un moment avec Adrian Thorpe de ThorpyFX, notamment sur Dinosaural. C'est cette collaboration qui permet le retour.\n\nUn filtre à enveloppe suit le niveau du signal et assombrit le son, ou l'éclaircit en mode inverse, à mesure que chaque note décroît. Le Meatball le fait d'une façon singulière, parfois discrète, parfois imprévisible et, dit le testeur, redoutablement sauvage.\n\nLa Meatball2 reste fidèle au circuit d'origine, avec des ajustements pour la vie moderne : un boîtier plus petit, des prises à l'arrière, un circuit de saturation avec son propre interrupteur, et un nouveau mode de filtre statique, sauf quand il décide de ne pas l'être.\n\nÀ l'usage, il y a six boutons et quatre interrupteurs, sans présets. Les réglages s'influencent de façon peu intuitive, et le manuel fournit quatre réglages de départ. Le testeur conseille de commencer par là.\n\nLes sons classiques : accords hachés et lignes de basse funky, un piaou en mode montant, un ouah en mode descendant. Le réglage clé est la fréquence de coupure, avec un sélecteur de plage et un sélecteur de mode : passe-bas, passe-bande, passe-haut, coupe-bande. Une sensibilité à baisser si les oreilles saignent, et des temps d'attaque et de chute.\n\nC'est avec une chute longue que la pédale devient expérimentale. Le filtre ralentit, et on entend sa non-linéarité, qui rebondit et bouillonne. Si on monte la résonance et qu'on appuie sur l'interrupteur de grain, on obtient un balayage grinçant. Le mode coupe-bande, lui, ne fait pas grand-chose à la plupart des réglages. Mais avec une résonance basse, il peut ressembler à un phaser, ce que le testeur dit ne pas comprendre, et dont il se moque.\n\nCe qui manque, c'est un oscillateur basse fréquence pour un mouvement rythmique à vitesse fixe. On peut le simuler avec une pédale d'expression sur la fréquence. La prise commune expression et tension de commande est, dit le test, le meilleur point de la face arrière. La boucle d'effet permet de placer une pédale saturée avant le filtre mais après le déclenchement, pour que la dynamique écrasée ne change pas le motif.\n\nFaut-il l'acheter ? Le testeur est partagé entre la tête et le cœur. Son cœur voudrait des affiches de la pédale sur son mur. Sa tête y voit un objet des grandes occasions, pas bon marché. Pour ceux qui voulaient un Meatball sans payer un prix d'original, la nouvelle version tient ses promesses.\n\nLes alternatives qu'il cite : la Vongon Paragraphs II, avec enveloppe et oscillateur, la Spatial Delivery d'EarthQuaker, plus simple, et la Moof d'Audio Kitchen, difficile à trouver hors du Royaume-Uni. Mon avis : une pédale à six boutons et sans préset demande du temps, et le test ne dit pas que ce temps soit toujours bien payé.",
+     "flag": "Lu : Guitar.com, un seul essai. Rien entendu. Prix du test : trois cent quarante-neuf livres, quatre cent soixante-sept dollars. La dernière phrase est un avis de l'émission.",
+     "sources": [
+      {
+       "label": "Guitar.com, Lovetone Meatball2 review",
+       "url": "https://guitar.com/reviews/effects-pedal/lovetone-meatball2-review/"
+      }
+     ]
+    },
+    {
+     "id": "breves-jarre-blue-lantern-overgrown",
+     "title": "Brèves : le livre de Jarre, des modules à essayer dans le navigateur, un riff de delay",
+     "kicker": "Brèves · annonces",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "Jean-Michel Jarre raconte l'électronique à travers ses machines, Blue Lantern propose cinq modules avec démo en ligne, et le groupe Overgrown doit son buzz à un riff clair noyé de delay.",
+     "script": "Trois brèves pour finir.\n\nD'abord un livre. Jean-Michel Jarre publie Machines, une histoire de la musique électronique racontée à travers les instruments de sa collection, l'une des plus grandes archives privées d'instruments électroniques au monde. Chez Thames et Hudson, trois cent soixante-huit pages. Chaque chapitre prend une machine pour repère : des expériences de bruit du début du vingtième siècle jusqu'à aujourd'hui, avec des modulaires, des prototypes, des pièces uniques, l'ARP 2500, le Synthi AKS. Jarre raconte comment chaque machine est arrivée chez lui et comment il a appris à la faire chanter. D'après Attack, c'est une histoire personnelle, pas un panorama neutre. Des contributions de Gary Numan, Vince Clarke, Hans Zimmer, Richie Hawtin, Johnny Marr. Je n'ai lu que la présentation.\n\nEnsuite, des modules à essayer avant d'acheter. Blue Lantern présente cinq modules, pour les formats Eurorack et Moog, chacun avec une version virtuelle qui tourne dans le navigateur, avec le même firmware que le matériel. On joue au clavier de l'ordinateur et on tourne les boutons virtuels. Chaque module a cinquante-deux ou cinquante-six moteurs de son : un pour des textures ambiantes, un pour la percussion, un pour la parole et les voix, un oscillateur à tables d'ondes, un pour la techno. C'est un moyen intéressant de choisir un module sans le brancher.\n\nEnfin, un riff. Le groupe Overgrown, un quatuor de Berwick, à la frontière écossaise, a vu un extrait de leur single Waiting Room atteindre treize millions de vues en trois semaines. Le chanteur, Callum Ter Morsche, y joue une guitare claire noyée dans le delay, une ambiance à la P.O.D. et Incubus, sur une Fender Mustang japonaise. Il dit que ses modèles sont Wes Borland, de Limp Bizkit, et ses parties claires, très travaillées au delay. Il a accumulé ses riffs le soir, après le travail, sur son ordinateur. Deux détails à retenir : il ne veut pas devenir le groupe du riff clair, et il dit ne pas vouloir écrire Waiting Room deux.\n\nC'est tout pour les brèves.",
+     "flag": "Jarre : présentation d'Attack Magazine (7 décembre), livre non lu. Blue Lantern : Synthtopia, démos non essayées. Overgrown : Guitar.com. Certains détails d'équipement sont rapportés de l'entretien.",
+     "sources": [
+      {
+       "label": "Attack Magazine, Machines de Jean-Michel Jarre",
+       "url": "https://www.attackmagazine.com/news/jean-michel-jarre-machines-history-of-electronic-music-book/"
+      },
+      {
+       "label": "Synthtopia, Blue Lantern",
+       "url": "https://www.synthtopia.com/content/2026/12/08/blue-lantern-intros-five-new-modules-for-euro-moog-format-that-you-can-try-before-you-buy/"
+      },
+      {
+       "label": "Guitar.com, Overgrown",
+       "url": "https://guitar.com/features/interviews/the-story-behind-overgrowns-viral-nu-metal-riffs/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Lin Carter et l'art du pastiche, les frères d'armes d'Édouard Premier, le froid qui fait tomber les rois, Lucrèce et ses atomes, Terremer, et la chute de la République romaine selon Tom Holland",
+   "intro": "Bonsoir, bienvenue dans Parchemin & Plasma. On est mercredi neuf décembre.\n\nCe soir, un fil : ce qu'on hérite, et ce qu'on imite. Un écrivain américain qui copie Burroughs avec amour. Des soldats médiévaux qui s'enrôlent avec leurs frères et leurs voisins. Un climat qui, peut-être, pousse les couronnes à tomber. Un poète romain qui met en vers la physique d'un philosophe grec.\n\nOn termine avec deux livres à lire ensuite : une île de magiciens, et la fin d'une République. Aucun des deux n'est dans ta liste de lus, donc je ne dévoile rien au-delà du point de départ.",
+   "outro": "C'est tout pour ce soir. Ce qui manque.\n\nPour Lin Carter, je n'ai lu qu'un article, celui de Reactor. Je n'ai pas lu les romans. L'article sur les soldats d'Édouard Premier m'est arrivé coupé avant sa fin, je n'ai donc pas la conclusion de l'historien. L'étude sur le climat est l'œuvre d'un seul auteur, qui a construit son propre modèle : je ne l'ai pas vue relue par d'autres chercheurs.\n\nPour Lucrèce, j'ai lu l'article de l'encyclopédie de philosophie de Stanford, pas le poème. Pour Terremer, deux critiques, celle d'un guide de lecture britannique et celle d'un spécialiste de la science-fiction. Pour Rubicon, une seule critique, celle de Kirkus. Fantasy-Faction est resté bloqué pendant la collecte.\n\nBonne soirée, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "jandar-lin-carter-pastiche",
+     "title": "Jandar, ou l'art du pastiche avoué",
+     "kicker": "Les racines · fond",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Lin Carter écrit en 1972 une saga qui copie ouvertement John Carter de Mars. Alan Brown, sur Reactor, explique ce que vaut un pastiche, et où celui-ci pèche.",
+     "script": "Huit romans, écrits dans les années soixante-dix pour dire merci à un autre écrivain. C'est la saga de Jandar, de Lin Carter.\n\nAlan Brown, dans sa chronique de Reactor sur les classiques de la science-fiction, a retrouvé deux volumes dans une boîte de son sous-sol. Les livres de son frère aîné. Il les relit, et il en profite pour poser une bonne question : qu'est-ce qu'un pastiche ?\n\nCe n'est pas un plagiat, dit-il, qui cache sa source. Ce n'est pas une satire non plus, qui se moque. C'est un hommage, qui respecte l'œuvre dont il se sert et qui, souvent, la cite. Ici, l'œuvre est la série John Carter de Mars d'Edgar Rice Burroughs.\n\nL'histoire, dans le premier tome, Jandar de Callisto. Le livre se présente comme édité, non écrit, par Lin Carter, d'après un manuscrit trouvé dans une ruine cambodgienne. Son auteur supposé serait Jonathan Dark, pilote d'hélicoptère de la Croix-Rouge pendant la guerre du Vietnam. Dark s'écrase près d'une cité abandonnée. Un puits lumineux l'aspire, et le dépose, nu, sur une lune de Jupiter, Callisto, que ses habitants appellent Thanator.\n\nLe critique remarque que tout ce qui fait Burroughs est là : l'homme de la Terre transporté par une force mystérieuse, le combat à l'épée, les captures et les évasions répétées, la princesse inaccessible. Les forces et les faiblesses sont donc les mêmes.\n\nSes faiblesses, il les nomme sans détour. Les longs exposés, d'abord, sur la lune, ses langues, les vaisseaux volants, la ville de Zanadar. Les captivités qui se succèdent. Et la manière de décrire la princesse, qu'il trouve excessive au point d'en être involontairement drôle. Ce qui sauve le livre, pour lui, c'est l'arrivée d'un vieux maître d'armes, Lukor, dont la bonne humeur donne au récit un ton plus chaleureux.\n\nMais le plus utile, pour nous, est ailleurs : dans la biographie de Carter. Né en mille neuf cent trente, mort en mille neuf cent quatre-vingt-huit, il fut écrivain, critique et directeur de collection. Dans les années soixante-dix, il a dirigé chez Ballantine la collection Adult Fantasy, qui a remis en circulation des classiques de la fantasy. Il a aussi complété, avec L. Sprague de Camp, la série Conan à partir des notes de Robert E. Howard, et écrit ses propres pastiches, dont Thongor le barbare, qui rappelle Howard.\n\nAutrement dit, un même homme a fait deux choses : retrouver les ancêtres, et les imiter. Ses détracteurs lui reprochaient d'écrire des copies. Brown répond qu'un pastiche réussi donne la joie de retrouver quelque chose de familier, avec du neuf.\n\nOn peut en faire une règle de lecture : devant un livre de fantasy, chercher ce qu'il imite, puis ce qu'il ajoute. Chez Carter, la dette est annoncée. Chez beaucoup d'autres, elle est cachée. Lequel est le plus honnête : celui qui dit d'où il vient, ou celui qui laisse le lecteur chercher ?",
+     "flag": "Lu : Reactor, chronique d'Alan Brown (8 décembre), partielle : l'article a été coupé avant la fin de la partie sur le second tome. Romans non lus. Les jugements sur les défauts sont ceux du critique.",
+     "sources": [
+      {
+       "label": "Reactor, la saga de Jandar par Lin Carter",
+       "url": "https://reactormag.com/imitation-is-the-sincerest-form-of-flattery-the-saga-of-jandar-by-lin-carter/"
+      }
+     ]
+    },
+    {
+     "id": "soldats-edouard-premier",
+     "title": "William Biset et ses frères d'armes",
+     "kicker": "Les racines · fond",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "image",
+     "summary": "Les registres d'intendance d'Édouard Premier montrent comment des hommes du rang, hors noblesse, s'enrôlaient avec leurs frères, leurs voisins et leurs compagnons. David Bachrach suit William Biset.",
+     "script": "William Biset apparaît pour la première fois au début de l'année mille deux cent quatre-vingt-dix-huit, dans les comptes de la garnison de Berwick. Il est centenier : il commande une compagnie d'archers à pied, levée dans les comtés pour l'armée du roi Édouard Premier.\n\nC'est l'historien David Bachrach qui retrace son parcours, dans un article publié par Medievalists.net. Il part d'un constat : on connaît bien les chevaliers et la petite noblesse des guerres d'Édouard Premier, parce que leurs chevaux étaient inscrits sur des registres. Les hommes à pied, qui forment environ quatre-vingt-dix pour cent d'une armée de quinze à vingt-cinq mille hommes, restent presque sans nom.\n\nPour les retrouver, Bachrach lit les petits papiers de l'intendance : des bandes de parchemin de huit à dix centimètres de long, qui notent le nom du destinataire, ce qu'on lui livre, la date, le lieu, et le sceau de l'officier. Il y a aussi les grands registres de comptes, comme ceux de Berwick-on-Tweed, qui recopient des milliers de ces petites bandes.\n\nEt dans ces registres, une tournure revient : socius eiusdem, l'associé du même homme. Parfois le clerc écrit aussi qu'un tel est le fils, le père ou le frère d'un autre. C'est une trace de réseaux : des hommes qui s'engageaient ensemble.\n\nRevenons à William Biset. Au début de l'été de mille deux cent quatre-vingt-dix-huit, il quitte le commandement de ses archers pour devenir soldarius, c'est-à-dire un soldat à gages, un contractant militaire, qui s'engage volontairement contre salaire. Le sixième jour de juillet, son frère John fait évaluer son cheval. Le clerc relie cinq hommes : William en tête, puis John, Richard Biset, William Champaneys et William Bartholomew, tous marqués comme ses associés.\n\nLe vingt-deux juillet, l'armée du roi bat William Wallace à Falkirk. Ensuite, William Biset est affecté aux forteresses d'Écosse. En février mille deux cent quatre-vingt-dix-neuf, il est de nouveau centenier, à Berwick, avec une compagnie d'archers du Lancashire. En décembre mille trois cents au plus tard, le voilà soldarius une fois de plus, jusqu'à l'été mille trois cent un. Ses deux associés de la liste de mille deux cent quatre-vingt-dix-huit, Richard Biset et William Champaneys, se retrouvent dans la garnison de Berwick, à côté l'un de l'autre sur la liste. Et en mille trois cent deux, William et John Biset sont de nouveau dans les registres, comme soldats à gages.\n\nCe que Bachrach en déduit, c'est que les hommes du rang suivaient les mêmes logiques que la noblesse : la parenté, l'amitié, le voisinage, le service partagé. Des communautés militaires existaient aussi sous la noblesse.\n\nPour un lecteur de fantasy, c'est un détail qui change la façon de lire. Les compagnies de mercenaires de la fantasy, les armées de Gemmell ou d'Abercrombie, ne sont pas des foules : ce sont des familles, des bandes, des noms que l'intendance a gardés par hasard. Le soldat médiéval n'est pas anonyme parce qu'il serait banal, mais parce que personne n'a pris la peine de l'écrire.\n\nLa seule trace de William Biset est une phrase dans une liste, quelques lignes, un frère à côté. Tout le reste, c'est le travail d'un historien.",
+     "flag": "Lu : Medievalists.net, article de David Bachrach, coupé avant sa fin (jusqu'à l'été 1302 environ). Je n'ai pas la conclusion de l'auteur. Le rapprochement avec la fantasy est un avis de l'émission, non de l'historien.",
+     "sources": [
+      {
+       "label": "Medievalists.net, David Bachrach, comment on recrutait les soldats ordinaires",
+       "url": "https://www.medievalists.net/2026/12/how-ordinary-soldiers-were-recruited-into-medieval-armies/"
+      }
+     ]
+    },
+    {
+     "id": "froid-couronnes-angleterre",
+     "title": "Le froid et les couronnes brisées",
+     "kicker": "L'idée · fond",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "summary": "Vincent Hooper a mesuré, sur neuf siècles d'histoire anglaise, si les décennies soudainement froides précèdent les crises politiques. Onze des treize grandes crises suivent un refroidissement.",
+     "script": "Onze sur treize. C'est le nombre de grandes crises internes de l'histoire anglaise, depuis mille quatre-vingt-six, qui ont commencé après une décennie plus froide que la moitié de siècle précédente.\n\nL'idée vient de Vincent Hooper, qui la présente sur Medievalists.net. Il part d'un travail de l'historien Mark Bailey, publié cette année dans l'Economic History Review, sur les années mille quatre cent trente. Quatre hivers terribles entre mille quatre cent trente et un et mille quatre cent trente-sept ont gelé des rivières. Puis des pluies ont ruiné les récoltes de mille quatre cent trente-sept à mille quatre cent trente-neuf. Le prix du blé a atteint trois fois la normale. Un chroniqueur rapporte que les pauvres du nord faisaient du pain avec des racines de fougère.\n\nHooper se pose une autre question que Bailey : cette décennie est-elle une exception, ou le froid revient-il aux tournants de l'histoire d'Angleterre ?\n\nSa méthode : il a classé chaque épisode de trouble depuis le Domesday Book, rébellions, déposition, guerres civiles, guerres étrangères, épidémies, avec une note de gravité de zéro à dix. Cela donne cinquante-trois épisodes sur quatre-vingt-quatorze décennies, dont treize grandes crises internes. Il les compare aux données de population, de prix et de salaires de la Banque d'Angleterre, et à une reconstruction des températures de l'hémisphère nord, faute de série propre à l'Angleterre.\n\nLe point important : ce n'est pas la température elle-même qui compte, c'est le choc. Une décennie nettement plus froide que les cinquante années précédentes. Les gens s'adaptent à un climat connu, ce qui les casse est un changement brutal.\n\nRésultat : dans son modèle, une décennie sans changement porte environ onze pour cent de risque de crise, une décennie nettement plus froide environ vingt-quatre pour cent, une décennie nettement plus chaude environ cinq pour cent. Le choc de froid est, de tous les facteurs testés, population, prix, salaires, le meilleur prédicteur. Les trois phases de la guerre des Deux-Roses, qui commencent entre le milieu et la fin du quinzième siècle, suivent toutes des décennies parmi les plus froides.\n\nVoilà pour l'idée. Maintenant le verdict, parce qu'il faut le graduer. C'est un travail d'un seul auteur, avec un jugement personnel sur la gravité de chaque crise, une température de l'hémisphère nord qui remplace celle de l'Angleterre, et seulement treize événements. Hooper note lui-même que l'effet se réduit selon la façon de découper les décennies. Ça rend le résultat intéressant, mais pas établi.\n\nIl garde pourtant un intérêt pour un lecteur de fantasy. Le roman historique et la fantasy racontent souvent des chutes de royaumes en parlant de personnes : un roi faible, un traître. Cette étude suggère qu'il y a peut-être, derrière, un hiver. Chez Martin, l'hiver vient. Chez Hooper, il est déjà venu, et il a laissé des archives.",
+     "flag": "Lu : Medievalists.net (3 décembre), article d'un seul auteur présentant son propre modèle statistique, non relu par des pairs d'après ce texte. Le texte est coupé avant la fin. Chiffres arrondis. La remarque sur Martin est un rapprochement de l'émission.",
+     "sources": [
+      {
+       "label": "Medievalists.net, Vincent Hooper, climat et crise",
+       "url": "https://www.medievalists.net/2026/12/climate-crisis-medieval-england/"
+      }
+     ]
+    },
+    {
+     "id": "lucrece-atomes-peur-mort",
+     "title": "Lucrèce met la physique en vers",
+     "kicker": "L'idée · fond",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "summary": "Un poème latin du premier siècle avant notre ère, De la nature des choses, expose la physique d'Épicure pour guérir la peur de la mort. Stanford le décrit comme l'une des œuvres les plus ambitieuses jamais écrites.",
+     "script": "Heureux celui qui a pu connaître les causes des choses, et qui a foulé aux pieds toutes les peurs. C'est Virgile, dans les Géorgiques, et tout le monde y reconnaît Lucrèce.\n\nLe poème de Lucrèce s'appelle De rerum natura, De la nature des choses. L'article de l'encyclopédie de philosophie de Stanford en fait un candidat au titre de poème le plus ambitieux jamais écrit. Six livres en vers latins, qui exposent la physique d'Épicure : le monde est fait d'atomes et de vide, rien d'autre n'est éternel.\n\nOn ne sait presque rien de lui. Une seule mention contemporaine : une lettre de Cicéron à son frère, en février cinquante-quatre avant notre ère, qui loue le poème pour sa brillance, son originalité et son travail. Le reste vient de saint Jérôme, qui raconte que Lucrèce aurait été rendu fou par un philtre d'amour et aurait écrit pendant ses moments de lucidité avant de se tuer. Stanford écarte ce récit : il ne cadre pas avec l'estime que lui portent Virgile, Horace et Ovide, et il vient d'une hostilité chrétienne envers l'épicurisme.\n\nL'architecture est limpide. Les livres vont par paires, du plus petit au plus grand : les atomes, puis l'âme humaine, puis le monde. Le poème s'ouvre sur un hymne à Vénus, une scène de printemps, et se termine, au sixième livre, sur une peinture de mort en masse, reprise de la peste d'Athènes dans Thucydide. Épicure n'est nommé qu'une fois, au milieu du poème, à la fin du troisième livre.\n\nDeux images à retenir. D'abord, les atomes comme des grains de poussière dans un rayon de soleil : c'est dans le livre deux, et Stanford y voit l'image scientifique du monde. Les atomes n'ont pas de couleur. Ensuite, le livre trois : il soutient que l'âme est mortelle, et l'on ne doit donc pas craindre la mort. Stanford parle d'un éloquent réquisitoire contre la peur de mourir.\n\nAutre détail : Lucrèce est la seule source épicurienne qui parle du clinamen, la petite déviation des atomes. Pour un lecteur de science-fiction, c'est l'ancêtre d'une idée familière : un univers sans plan, qui fonctionne sans dieu pour le régler.\n\nLe poème n'est pas fini. Au début du quatrième livre, Lucrèce annonce son programme en oubliant l'âme, ce qui suggère qu'il n'a pas eu le temps de le relire. Stanford y voit un signe d'une mort prématurée, plutôt que d'un suicide.\n\nJe rappelle les trois points : un poème qui met l'atome en vers, une peur de la mort traitée comme un problème de physique, et une vie qu'on ne connaît que par ses admirateurs.",
+     "flag": "Lu : Stanford Encyclopedia of Philosophy, entrée Lucretius (version de 2023, lue en partie). Poème non lu. Citation de Virgile telle que rapportée par l'encyclopédie, reformulée. Le rapprochement avec la science-fiction est de l'émission.",
+     "sources": [
+      {
+       "label": "Stanford Encyclopedia of Philosophy, Lucretius",
+       "url": "https://plato.stanford.edu/ENTRIES/lucretius/"
+      }
+     ]
+    },
+    {
+     "id": "lire-ensuite-terremer",
+     "title": "À lire ensuite : Un sorcier de Terremer",
+     "kicker": "À lire ensuite · fond",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "summary": "Premier tome du cycle de Terremer d'Ursula Le Guin, paru en 1968 : un jeune chevrier de Gont et l'école de magie de Roke. Deux critiques lues, et le lien avec ta bibliothèque, sans la fin.",
+     "script": "Un garçon qui garde des chèvres sur l'île de Gont, dans un archipel de petites îles. Il s'appelle Ged, et quand des pillards attaquent son village, il lève un brouillard de sortilège pour les égarer. C'est le début d'Un sorcier de Terremer, d'Ursula K. Le Guin, publié en mille neuf cent soixante-huit.\n\nTu n'as pas ce livre. Dans tes goûts, Le Guin est citée, pas dans ta bibliothèque. Tu as Tolkien, Jordan, Sanderson, Pratchett. Si tu aimes un système de magie fouillé, celui-ci t'étonnera par son contraire.\n\nLa prémisse, d'après la fiche de catalogue : Ged, jeune et impétueux, est un apprenti sorcier d'un talent rare. Un vieux mage, Ogion, le prend en main, puis Ged part pour l'école de Roke, où neuf maîtres enseignent. Il y apprend la magie des vrais noms : un mage a pouvoir sur ce qu'il peut nommer. Pour enchanter l'océan, il faudrait nommer chaque baie. Et par orgueil, il commet une imprudence. Je m'arrête là.\n\nCe qui rend le livre singulier. David Langford, dans son guide de la science-fiction et de la fantasy, le décrit comme l'exemple classique de la scolarité d'un jeune magicien. Il a été écrit avant l'explosion du genre dans les années soixante-dix. Et copié souvent, mais jamais avec la clarté de la prose de Le Guin. Il note que les maîtres parlent sans cesse de limites : un équilibre à préserver, parce que chaque sort a des conséquences infinies. Il remarque aussi qu'on n'y trouve pas le seigneur des ténèbres habituel de la fantasy.\n\nUne critique de The Book Bag, un site britannique, parle d'un roman court, deux cents pages, qui paraît bien plus grand. Elle apprécie que le monde se révèle en passant, sans cours magistral, et lit la série comme un récit de développement personnel au sens de Jung. Elle parle d'un livre à lire tout de suite si on aime la fantasy.\n\nSur Open Library, le livre a une note moyenne de trois virgule neuf sur cinq, d'après cent vingt-quatre lecteurs.\n\nPour qui n'est-il pas fait ? Pour qui cherche des batailles, des sorts qui s'enchaînent, une progression de puissance comme chez Sanderson. Ici, la leçon de Ogion est qu'on entend en se taisant.\n\nPourquoi lui, toi ? Parce que tu lis les fondations. Beowulf, Tolkien, Gemmell : Terremer est l'un des piliers de la fantasy moderne, et il est court. Comme porte d'entrée vers Le Guin, c'est le bon.",
+     "flag": "Lu : David Langford (ansible.uk, guide SF/fantasy), The Book Bag (critique de Magda Healey, 2018) et fiche Open Library (3,95 sur 124 lecteurs). Tor.com bloqué. Pas de détail de la fin. Le titre français est celui du profil, non vérifié par un éditeur.",
+     "sources": [
+      {
+       "label": "David Langford, A Wizard of Earthsea",
+       "url": "https://ansible.uk/writing/sfxbc02.html"
+      },
+      {
+       "label": "The Book Bag, A Wizard of Earthsea",
+       "url": "https://www.thebookbag.co.uk/reviews/A_Wizard_of_Earthsea"
+      },
+      {
+       "label": "Open Library, A Wizard of Earthsea",
+       "url": "https://openlibrary.org/works/OL59798W"
+      }
+     ]
+    },
+    {
+     "id": "lire-ensuite-rubicon",
+     "title": "À lire ensuite : Rubicon de Tom Holland",
+     "kicker": "À lire ensuite · fond",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "L'histoire de la chute de la République romaine, de 89 à 27 avant notre ère, racontée comme un récit. Une critique lue, celle de Kirkus, et le lien avec ta bibliothèque.",
+     "script": "Pourquoi une République qui a duré cinq siècles s'effondre-t-elle en soixante ans ? C'est la question de Rubicon, de Tom Holland, publié en deux mille trois.\n\nLe récit commence en quatre-vingt-neuf avant notre ère, avec la perte temporaire de la domination romaine en Asie. Il atteint son sommet en quarante-neuf, quand Jules César franchit le Rubicon. Il s'achève en vingt-sept, quand son petit-neveu Octave devient Auguste. C'est le résumé de la critique de Kirkus, que j'ai lue.\n\nCe que Kirkus apprécie, c'est moins la narration que l'art de décoder les croyances qui poussent les acteurs. Le critique parle d'un portrait remarquable de la vision du monde de la Rome républicaine : une société férocement méritocratique, où il n'y a aucune différence entre but politique et ambition personnelle. Les candidats répandent argent, influence et menace de violence. Le système tient parce que tous acceptent le verdict des électeurs, et que les magistrats quittent leur poste après un an pour concourir de nouveau.\n\nL'équilibre se rompt en quatre-vingt-huit, quand Sylla marche sur Rome plutôt que d'accepter une défaite politique. Kirkus voit alors le glissement de l'honneur vers le pur pouvoir. Il salue que Holland ne cache ni la brutalité ni la corruption, tout en exprimant du respect pour des traditions vieilles de cinq cents ans et du regret pour leur destruction.\n\nLe critique ajoute que le récit résonne de façon inconfortable pour des lecteurs américains d'aujourd'hui, une République qui poursuit des fins impériales alors que ses citoyens disent encore respecter des valeurs qu'ils ne pratiquent plus. C'est son avis, pas le mien.\n\nPourquoi ce livre ? Parce que ta bibliothèque contient l'Histoire de la Rome antique, Les Mémoires d'Hadrien, Thucydide et L'Empire n'a jamais pris fin. Il y manque l'avant : Rubicon raconte la période où l'empire se prépare, quand il n'existe pas encore.\n\nSur la fiche, le livre est présenté comme un récit vivant, entre Cicéron, Spartacus, Brutus, Cléopâtre, Virgile et Auguste. Je n'ai pas lu d'avis de lecteurs en nombre suffisant pour citer une note.\n\nPour qui n'est-il pas fait ? Je ne peux pas le dire honnêtement : je n'ai lu qu'une seule critique, élogieuse, et un avis ne suffit pas pour dire à qui le livre ne convient pas. Mon verdict reste donc prudent : un récit de grande qualité d'après Kirkus, à confronter à ce que tu as déjà lu sur cette période.",
+     "flag": "Lu : Kirkus (compte rendu de 2004) et fiche de catalogue Open Library (huit lecteurs, note non citée). Claremont Review of Books bloqué, non cité. Le titre français est inconnu : titre anglais utilisé. Livre absent des lus : aucun détail de la fin, c'est de l'histoire connue.",
+     "sources": [
+      {
+       "label": "Kirkus Reviews, Rubicon",
+       "url": "https://kirkusreviews.com/book-reviews/tom-holland/rubicon-2/print"
+      },
+      {
+       "label": "Open Library, Rubicon",
+       "url": "https://openlibrary.org/works/OL5188679W"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
