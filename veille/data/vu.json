@@ -454,7 +454,45 @@
   "thebookbag.co.uk/reviews/A_Wizard_of_Earthsea": "2026-12-09",
   "openlibrary.org/works/OL59798W": "2026-12-09",
   "kirkusreviews.com/book-reviews/tom-holland/rubicon-2/print": "2026-12-09",
-  "openlibrary.org/works/OL5188679W": "2026-12-09"
+  "openlibrary.org/works/OL5188679W": "2026-12-09",
+  "equipmentworld.com/technology/article/16580512/samsara-launches-360degree-ai-camera-for-opencab-construction-equipment": "2026-12-10",
+  "theicct.org/publication/tco-analysis-battery-electric-construction-machinery-china-dec26": "2026-12-10",
+  "constructionequipment.com/equipment-maintenance-and-repair/article/55422927/electric-construction-equipment-maintenance-guide": "2026-12-10",
+  "im-mining.com/2026/12/09/vale-begins-testing-of-cat-dynamic-energy-transfer-det-solution-in-carajas": "2026-12-10",
+  "equipmentworld.com/construction-equipment/compact-equipment/compact-wheel-loaders/article/16580742/compact-wheel-loader-buyers-guide-20262027": "2026-12-10",
+  "hub-4.com/news/building-the-next-chapter-of-develon": "2026-12-10",
+  "turkishminute.com/2026/12/09/turkey-was-main-route-for-jcb-machinery-sent-to-russia-after-uk-sanctions-report": "2026-12-10",
+  "wisevoter.com/world/uk/2026/12/09/uk-largest-european-construction-equipment-producer": "2026-12-10",
+  "volvoce.com/europe/discover/customer-stories/2026/from-electric-excavation-to-renewable-energy-in-the-austrian-alps": "2026-12-10",
+  "automationworld.com/cybersecurity/article/55424210/how-the-eu-cyber-resilience-act-will-affect-industrial-automation-and-connected-products": "2026-12-10",
+  "numerama.com/cyberguerre/2396603-le-code-dattaque-est-deja-public-microsoft-alerte-sur-nemesiis-une-faille-critique-qui-menace-les-serveurs-windows.html": "2026-12-10",
+  "next.ink/brief-article/teamviewer-corrige-une-faille-tres-serieuse-et-appelle-a-une-mise-a-jour-immediate": "2026-12-10",
+  "next.ink/272989/la-contrebande-de-puces-nvidia-vers-la-chine-passe-de-plus-en-plus-par-leurope": "2026-12-10",
+  "arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china": "2026-12-10",
+  "technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track": "2026-12-10",
+  "next.ink/272787/copilot-code-microsoft-souhaite-que-les-utilisateurs-creent-leurs-propres-applications": "2026-12-10",
+  "pubmed.ncbi.nlm.nih.gov/43159536": "2026-12-10",
+  "pubmed.ncbi.nlm.nih.gov/43155981": "2026-12-10",
+  "health.yahoo.com/conditions/cardiovascular/articles/one-type-exercise-had-clearer-103600883.html": "2026-12-10",
+  "pubmed.ncbi.nlm.nih.gov/43155904": "2026-12-10",
+  "www2.u-trail.com/mathieu-blanchard-francois-dhaene-ludovic-pommeret-qui-est-le-plus-rapide-sur-marathon": "2026-12-10",
+  "www2.u-trail.com/montres-gps-suunto-deploie-race-planner-son-equivalent-du-pacepro-de-garmin": "2026-12-10",
+  "pubmed.ncbi.nlm.nih.gov/43157181": "2026-12-10",
+  "news.cuanschutz.edu/news-stories/can-strength-training-change-how-the-brain-responds-to-food": "2026-12-10",
+  "morningchalkup.com/2026/12/09/its-official-the-2027-crossfit-games-are-heading-to-pamplona-spain": "2026-12-10",
+  "therakyatpost.com/news/malaysia/2026/12/10/gym-fit-does-not-mean-hyrox-ready-doctor-warns": "2026-12-10",
+  "pubmed.ncbi.nlm.nih.gov/43158505": "2026-12-10",
+  "newsbreak.com/lifehacker-360522348/5054235401702-whoop-is-about-to-get-a-lot-more-useful-for-strength-training": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/the-analog-resistance-manifesto-a-digital-representation-is-not-the-thing-itself": "2026-12-10",
+  "mixdownmag.com.au/news/fractal-vp4-firmware-5-00-beta-adds-nam-capture-playback": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/bitwig-studio-6-2-enters-public-beta-event-modulators-stem-separation-ara-2": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/grm-guitar-is-a-free-open-source-physically-modeled-guitar": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/audial-synth-adds-ai-resynthesis-to-a-free-open-source-vital-fork": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/10-instrumental-electronic-music-albums-for-the-holidays-that-wont-chase-off-your-relatives-and-one-that-might": "2026-12-10",
+  "cdm.link/pooja-b-solo-debut": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/add-an-external-audio-input-to-the-m-vave-fm-1-for-20": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/geco-makes-building-vcv-rack-2-plugins-visual": "2026-12-10",
+  "synthtopia.com/content/2026/12/09/erica-synths-bullfrog-mix-completes-the-bullfrog-ecosystem": "2026-12-10"
  },
  "titres": [
   {
@@ -1711,6 +1749,121 @@
    "d": "2026-12-09",
    "s": "litterature",
    "t": "À lire ensuite : Rubicon de Tom Holland"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "travail",
+   "t": "Brevet : la caméra sait quoi, le radar sait où"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "travail",
+   "t": "Une caméra qui regarde le conducteur"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "travail",
+   "t": "Ce que coûte vraiment l'électrique, vu de deux côtés"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "travail",
+   "t": "Un rail pour camions de mine, brancher en pleine montée"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "travail",
+   "t": "La chargeuse compacte se renouvelle : cabines, joysticks, sécurité"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "travail",
+   "t": "Brèves : la route turque de JCB, la production britannique, une pelle électrique en altitude"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "travail",
+   "t": "Cyber Resilience Act : un an avant l'échéance"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "tech",
+   "t": "NemesIIS : une faille trouvée avec l'aide d'une IA"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "tech",
+   "t": "Les puces Nvidia passent par l'Europe"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "tech",
+   "t": "AI 2027, relue : ce qui s'est réalisé et ce qui ne l'a pas été"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "tech",
+   "t": "Copilot Code : créer ses applications, avec les limites du moment"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "fitness",
+   "t": "Le squat tient mieux avec des intervalles courts"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "fitness",
+   "t": "Un programme écrit par ChatGPT, à des enfants de onze ans"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "fitness",
+   "t": "Deux méta-analyses, deux façons de les lire"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "fitness",
+   "t": "Les ultra-traileurs sur marathon, et la montre qui planifie l'allure"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "fitness",
+   "t": "À tester ? Deux idées qui n'y sont pas encore"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "fitness",
+   "t": "Brèves : Pamplona, les genoux en HYROX, la chaleur, Whoop"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "synth",
+   "t": "Leon Dewan : la représentation n'est pas la chose"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "synth",
+   "t": "Une pédale à quatre switchs qui joue des captures d'amplis"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "synth",
+   "t": "Bitwig 6.2 : la modulation accrochée à la note"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "synth",
+   "t": "Une guitare virtuelle qui refuse les accords injouables"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "synth",
+   "t": "L'écoute : des disques d'hiver, et un premier album berlinois"
+  },
+  {
+   "d": "2026-12-10",
+   "s": "synth",
+   "t": "Brèves : une entrée audio à vingt dollars, un atelier de modules, un mixeur"
   }
  ]
 }
