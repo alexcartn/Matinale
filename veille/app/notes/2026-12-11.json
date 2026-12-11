@@ -1,0 +1,576 @@
+{
+ "version": 2,
+ "date": "2026-12-11",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Caterpillar rend la détection de collision standard, deux brevets sur le régime moteur, JCB face à Channel 4, et l'apprentissage par simulation d'une pelle",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le vendredi onze décembre.\n\nUne information ouvre l'émission. Chez Caterpillar, la détection de personnes et le freinage automatique en marche arrière ne seront plus des options sur la plupart des machines neuves de l'an prochain.\n\nEnsuite, deux façons de rendre une pelle précise, celle de Volvo et celle de Komatsu. Deux brevets publiés le même jour, qui touchent à la même variable. La suite de l'affaire JCB. Un chantier anglais où la batterie vient à la pelle. Un outil libre pour apprendre à une machine à creuser. Et quarante jours avant le règlement Machines.",
+   "outro": "Voilà pour aujourd'hui. Ce qui manque.\n\nPour les brevets, j'ai lu les résumés et les dépôts, mais pas les revendications : l'outil ne les a pas rendues. Les dépôts américains restent hors de portée, faute de clé pour cette base.\n\nPlusieurs pages sont restées fermées : Pit and Quarry, le site d'International Mining, le guide d'Equipment World sur la nouvelle Komatsu de quinze tonnes et Le Monde. Je n'ai que les titres. Les flux sur le logiciel, les outils, l'écoconception et la norme ISO de sécurité fonctionnelle sont restés vides ou illisibles.\n\nL'article de Volvo est un contenu de partenaire, payé par le constructeur. Je l'ai présenté comme tel.\n\nBon vendredi, et à lundi.",
+   "chapters": [
+    {
+     "id": "cat-collision-standard",
+     "title": "Détection de collision : chez Caterpillar, ce n'est plus une option",
+     "kicker": "Sécurité · rattrapage",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "summary": "Caterpillar annonce que l'alerte de collision et le freinage automatique seront montés de série sur la majorité de ses machines neuves de 2027. Le détail de ce que le système fait, et deux produits voisins.",
+     "script": "La majorité des machines neuves que Caterpillar fabriquera en deux mille vingt-sept sortira d'usine avec une détection de collision de série. Jusqu'ici, c'était une option selon les modèles. Caterpillar l'a annoncé le seize novembre. Le magazine Construction Equipment le commente cette semaine et demande aux autres constructeurs de suivre.\n\nVoyons ce que le système fait réellement. Il y a deux étages. Le premier prévient. Un radar et des caméras intelligentes surveillent l'arrière de la machine, et l'alerte monte avec la proximité. Les caméras reconnaissent les personnes et les entourent sur l'écran de l'opérateur.\n\nLe second étage agit. Quand la machine est à l'arrêt et qu'un danger se trouve derrière elle, le système empêche d'engager la marche arrière. Quand la machine recule et s'approche d'un obstacle sans que l'opérateur réagisse, il freine tout seul. Ces fonctions dépendent de la machine. Les articles décrivent la liste sur les chargeuses de taille moyenne, pas sur toute la gamme.\n\nUn détail compte pour un gestionnaire de parc. Les événements de sécurité et les vidéos remontent dans la plateforme de suivi de flotte du constructeur. On peut donc repérer les endroits où les presque accidents se répètent, et en parler aux équipes.\n\nPourquoi le mot standard change tout ? Parce qu'une option se discute à l'achat, et que le budget la rogne. Le directeur matériel de VINCI Construction dit que le montage de série va accélérer le déploiement dans ses flottes. Kiewit, autre grand entrepreneur américain, avait déjà rééquipé ses flottes de chantier et de mine en détection de collision et de piétons, d'après le magazine. Le magazine ajoute que la dépense de ne pas équiper sera plus lourde que celle de monter la détection.\n\nLe contexte est lourd. Le magazine rappelle qu'un peu plus de mille ouvriers du bâtiment sont morts au travail aux États-Unis en deux mille vingt-quatre, chiffre du bureau fédéral des statistiques du travail.\n\nChez les autres, la direction est la même. Brigade a reçu un prix de produit pour une caméra de chargeuse qui suit la position du godet, change d'image toute seule et reconnaît les piétons. Le calcul d'image se fait dans le boîtier de la caméra, sans calculateur séparé. Komatsu associe de son côté ses caméras et ses radars à un système de détection de personnes qui peut arrêter la machine.\n\nCe que les articles ne disent pas, c'est le taux de fausses alertes. Sur un chantier, un opérateur qui entend dix alarmes inutiles par heure finit par les couper. La détection de série ne vaut que si elle reste crédible. Mon avis : la vraie mesure de ces systèmes sera là, et personne ne la publie.",
+     "flag": "Communiqué Caterpillar du 16 novembre lu via Construction Equipment (blog), pas le communiqué lui-même. La liste des fonctions (arrêt de marche arrière, freinage automatique) est décrite sur les chargeuses de taille moyenne. Brigade : fiche du classement Top 100 de Construction Equipment. Komatsu : article de présentation d'avril. Le taux de fausses alertes est une question posée, aucune source ne le donne.",
+     "sources": [
+      {
+       "label": "Construction Equipment, Caterpillar rend sa détection standard",
+       "url": "https://www.constructionequipment.com/technology/blog/55419868/caterpillar-inc-caterpillar-makes-collision-warning-systems-standard"
+      },
+      {
+       "label": "Construction Equipment, Top 100 technologies 2026",
+       "url": "https://www.constructionequipment.com/top-100-by-year/technology/article/55417211/top-100-construction-equipment-technology-for-2026"
+      },
+      {
+       "label": "Construction Equipment, Komatsu PC158USLCi-12",
+       "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/video/55365440/komatsu-pc158uslci-12-tight-tail-excavator-with-imc-30-overview"
+      }
+     ]
+    },
+    {
+     "id": "pelle-precise-volvo-komatsu",
+     "title": "Une pelle précise : le châssis d'abord, ou le logiciel d'abord",
+     "kicker": "Productivité · contenu partenaire",
+     "forme": "débat",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "Un chef de produit Volvo CE défend l'idée que le guidage ne vaut que si la machine répond bien aux petits mouvements. Komatsu propose l'autre bout : un paquet logiciel d'usine, sur une commande électrique des distributeurs.",
+     "script": "Imagine la dernière passe au fond d'une tranchée. Le godet mord la terre, l'opérateur doit s'arrêter au centimètre. Otmar Kirsch, chef de produit chez Volvo CE, part de cette scène pour dire ce qui rend une pelle intelligente.\n\nAttention, l'article est un contenu de partenaire, produit par le studio du magazine pour le constructeur. C'est un point de vue de vendeur, bien argumenté.\n\nSon idée tient en une phrase. Un guidage en trois dimensions montre où est le godet par rapport au profil visé. Mais l'opérateur peut quand même creuser trop profond si le godet ne répond pas finement à un petit mouvement de manette. Les deux doivent fonctionner ensemble. Pour lui, la stabilité de la machine et des hydrauliques qui répondent proprement sont les fondations. Le guidage vient après.\n\nIl ajoute un test pour tout équipement numérique dans la cabine : combien d'attention demande-t-il, et qu'apporte-t-il en échange ? Il pense à la pesée embarquée, qui évite d'envoyer des camions sous-chargés, et aux chiffres de carburant et de ralenti pour le responsable de flotte.\n\nEn face, Komatsu a fait de l'autre bout un produit. Sa nouvelle pelle de quinze tonnes à faible rayon arrière, la PC158USLCi, est annoncée pour fin deux mille vingt-six avec une option de commande intégrée d'usine. Elle règle le guidage en direct. Elle retient des limites de chantier qu'on fixe une seule fois. Elle aide à suivre une ligne en balayage et en déplacement. Et elle sait faire un balayage automatique pour charger un camion.\n\nLe point intéressant est ailleurs. Cette génération passe aux manipulateurs électro-proportionnels, c'est-à-dire que la manette envoie un signal et que le logiciel commande les distributeurs. Le journaliste note que cela permet de reprogrammer les boutons pour les accessoires ou le déplacement. Cela permet aussi que le logiciel s'en mêle : limiter, corriger, enchaîner.\n\nLe guide de Heavy Equipment Guide, paru en octobre, met en regard trois pelles à rayon arrière réduit présentées au salon de l'année. Chez Caterpillar, la trois cent dix-neuf, de dix-neuf à vingt tonnes, a de série une clôture virtuelle en deux dimensions qui arrête physiquement la pelle devant une limite préréglée. Une option automatise flèche, bras et godet, et une autre propose un coaching pour les opérateurs moins expérimentés. Chez CASE, les deux nouvelles machines, de quinze et vingt-sept tonnes, proposent des alarmes sonores de hauteur et de profondeur que l'opérateur règle lui-même, utiles près des lignes électriques aériennes. Un paquet technique ajoute une aide de stabilité, qui réduit le balancement au déversement. Toutes ont au minimum des caméras arrière et latérale droite.\n\nAlors, qui a raison ? Mon avis est que les deux décrivent la même chose vue de deux côtés. Sans hydraulique prévisible, le logiciel corrige un défaut qu'il aurait mieux valu ne pas avoir. Sans commande électrique, le logiciel n'a presque rien à piloter.\n\nLa question à garder : quand le logiciel prend la main sur la manette, qui est responsable du dernier centimètre, la machine ou l'opérateur ?",
+     "flag": "Volvo : article de Construction Briefing marqué Partner Content, produit par KHL Content Studio pour Volvo CE. Komatsu : article de présentation d'avril de Construction Equipment et guide de Heavy Equipment Guide d'octobre, donc rattrapage ; les caractéristiques finales ne sont pas publiées. La phrase sur le logiciel qui limite ou corrige est une déduction, pas une affirmation de Komatsu. Le guide Equipment World du jour (Iron Insider) n'a pas pu être lu.",
+     "sources": [
+      {
+       "label": "Construction Briefing, What makes an excavator smart (partenaire)",
+       "url": "https://www.constructionbriefing.com/news/what-makes-an-excavator-smart/8138082.article"
+      },
+      {
+       "label": "Construction Equipment, Komatsu PC158USLCi-12",
+       "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/video/55365440/komatsu-pc158uslci-12-tight-tail-excavator-with-imc-30-overview"
+      },
+      {
+       "label": "Heavy Equipment Guide, pelles à rayon compact",
+       "url": "https://www.heavyequipmentguide.ca/article/44965/the-latest-tech-packed-compact-radius-excavators"
+      }
+     ]
+    },
+    {
+     "id": "brevets-regime-moteur",
+     "title": "Brevets : qui décide du régime moteur",
+     "kicker": "Brevet · électro-hydraulique",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "image",
+     "summary": "SANY et Komatsu publient le même jour un brevet où le logiciel fixe la vitesse du moteur d'entraînement des pompes. L'un à partir de la vitesse de flèche demandée, l'autre à partir de la détection du travail de creusage.",
+     "script": "Le trois décembre, deux demandes de brevet sont publiées, et les deux parlent de la même variable : la vitesse de rotation du moteur qui entraîne les pompes.\n\nLa première vient de SANY Automobile, filiale du groupe chinois. C'est un dépôt international déposé fin mai deux mille vingt-six, avec une priorité chinoise de mai deux mille vingt-cinq. Le résumé décrit une machine avec une flèche, un circuit hydraulique et un moteur d'entraînement. L'opérateur demande une vitesse de flèche. Le contrôleur ne règle pas directement les distributeurs. Il passe par deux tables. La première relie la vitesse de flèche voulue au débit nécessaire dans le circuit. La seconde relie ce débit à la vitesse du moteur. Il règle le moteur, et la flèche suit.\n\nLe résumé dit moteur d'entraînement, sans préciser s'il est thermique ou électrique. Cela change beaucoup de choses, et le texte que j'ai lu ne le dit pas.\n\nLa seconde demande vient de Komatsu, publiée en Allemagne comme traduction d'un dépôt international, avec deux priorités japonaises de juillet deux mille vingt-quatre et de juin deux mille vingt-cinq. Ici, le contrôleur détermine si la machine est en train de creuser. Si oui, il lance une commande de haut régime, qui augmente la vitesse de la source d'entraînement. Quand le creusage est fini, il lève cette commande. Et même pendant le creusage, une action précise de l'opérateur sur sa commande suffit à la lever.\n\nMettons les deux côte à côte. Dans un cas, le régime est déduit d'une demande de mouvement, par calcul. Dans l'autre, il est déduit d'une phase de travail, par détection. Dans les deux, le bouton de gaz de l'opérateur perd du poids.\n\nPourquoi c'est intéressant ? Parce que le régime moteur est le vieux compromis des pelles : trop haut, on brûle du carburant et on fait du bruit ; trop bas, la machine manque de réactivité. Le laisser au logiciel suppose de bien connaître le débit à chaque instant, donc des capteurs, des modèles de pompe et une commande électrique des distributeurs. Et pour une machine électrique, le régime de la pompe devient le seul levier de puissance.\n\nLimite de ma lecture : je n'ai pas pu lire les revendications de ces deux documents. Ce qu'ils protègent exactement reste à voir.\n\nSi on cherche une image, c'est celle du levier de vitesses qui disparaît d'une voiture à boîte automatique. Le geste existe encore, mais il est décidé ailleurs.",
+     "flag": "Résumés et notices bibliographiques lus via l'office européen des brevets. Revendications non récupérées pour les deux documents. SANY : WO2026248834 A1, publié le 3 décembre 2026, déposant SANY Automobile Mfg Co Ltd. Komatsu : DE112025000792 T5, publié le 3 décembre 2026, déposant Komatsu Mfg Co Ltd. Le résumé SANY dit drive motor sans préciser thermique ou électrique. Les conséquences sur le carburant et le bruit sont des commentaires généraux, non tirés des brevets.",
+     "sources": [
+      {
+       "label": "Office européen des brevets, WO2026248834 (SANY)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2026248834A1"
+      },
+      {
+       "label": "Office européen des brevets, DE112025000792 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000792T5"
+      }
+     ]
+    },
+    {
+     "id": "jcb-channel4-suite",
+     "title": "JCB et Channel 4 : la suite, et deux versions",
+     "kicker": "Concurrence · suite · allégations",
+     "forme": "récit",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "Après le reportage de Channel 4 sur des machines JCB arrivées en Russie malgré les sanctions, JCB nie en bloc, menace d'agir en justice, et son directeur général est convoqué devant une commission des Communes.",
+     "script": "On en parlait hier dans les brèves : les registres de douane révélés par Channel 4. L'affaire a avancé en vingt-quatre heures.\n\nRappel des faits tels que la chaîne les présente. Channel 4 News s'appuie sur des documents qui ont fuité. Elle affirme que plus de deux mille engins JCB et quinze mille envois de pièces détachées sont arrivés en Russie. C'était après l'entrée en vigueur des sanctions britanniques, en juillet deux mille vingt-deux. La chaîne parle de deux cent cinquante millions de livres de machines.\n\nLa réponse de JCB est venue mercredi soir, et elle est dure. Le constructeur parle d'accusations fausses et trompeuses. Il dit avoir arrêté toutes ses ventes vers la Russie en deux mille vingt-deux. Il reproche à la chaîne des erreurs graves, qu'il l'aurait prévenue de corriger avant la diffusion. Il étudie avec ses avocats une réponse juridique et prépare une plainte auprès du régulateur des médias, Ofcom.\n\nIl avance aussi un argument de fond. Les machines apparaissent souvent sur des images de Russie parce que ce pays était un marché important jusqu'en deux mille vingt-deux, et que ces engins durent très longtemps.\n\nCôté gouvernement, Downing Street dit que le reportage la consterne et que JCB a des questions sérieuses à régler. Le directeur général, Graeme Macdonald, est convoqué devant la commission des Communes chargée des entreprises. Le ministre du commerce et l'office chargé d'appliquer les sanctions commerciales sont aussi invités le même jour.\n\nQu'est-ce qui est établi ? Rien de définitif. Il y a des documents que la chaîne dit authentiques, un constructeur qui conteste leur lecture, et une audition à venir. La question dépasse JCB. Quand un engin dure trente ans, où s'arrête la responsabilité du constructeur sur ses ventes de pièces et sur les revendeurs d'un pays tiers ?\n\nLe sujet est suivi en détail par la presse britannique. Je reviendrai sur la date de l'audition quand elle sera fixée.",
+     "flag": "Allégations d'une enquête de presse, contestées par JCB. Lu : deux articles de The Independent. Non lus : le reportage de Channel 4 et les documents. La date de l'audition parlementaire n'est pas donnée dans les articles lus. Le propriétaire de JCB et ses dons politiques, cités par The Independent, ne sont pas repris.",
+     "sources": [
+      {
+       "label": "The Independent, JCB réagit",
+       "url": "https://www.independent.co.uk/news/uk/home-news/jcb-russia-war-channel-4-b3100167.html"
+      },
+      {
+       "label": "The Independent, JCB menace Channel 4",
+       "url": "https://www.independent.co.uk/bulletin/news/jcb-channel-4-russia-ukraine-claims-b3100218.html"
+      }
+     ]
+    },
+    {
+     "id": "skanska-batterie-mobile",
+     "title": "Le chantier où la batterie vient à la pelle",
+     "kicker": "Électrification · fait vérifié",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "summary": "Skanska met deux pelles électriques de vingt tonnes sur le Lower Thames Crossing, chargées sur place par des batteries mobiles que remorque un tracteur électrique.",
+     "script": "Soixante-trois millions de litres de diesel. C'est ce que le grand projet routier du Lower Thames Crossing, au Royaume-Uni, espère éviter, en utilisant l'électricité, l'hydrogène et des biocarburants à la place.\n\nSur la section du Kent, Skanska vient d'ajouter deux pelles électriques de la classe vingt tonnes. Le diesel est interdit sur ce chantier depuis deux mille vingt-cinq, donc elles ne sont pas un luxe. Ce qui retient l'attention, c'est la façon de les charger.\n\nLes pelles ne vont pas à une borne. Des batteries de stockage, alimentées sur site avec de l'hydrogène et de l'électricité, sont déplacées par un tracteur électrique jusqu'à la machine, là où elle travaille. Moins de trajets pour les chenilles, moins d'arrêts.\n\nPour la performance, un superviseur de Skanska dit que ces pelles font le même travail que les diesel, et parfois mieux. Il ajoute que le silence aide à parler avec le conducteur, ce qui rend le chantier plus sûr. C'est un témoignage, pas une mesure.\n\nLe maître d'ouvrage public, National Highways, pousse ses sous-traitants à tester du matériel nouveau et à partager les résultats entre équipes. C'est une manière de payer l'apprentissage une fois pour tous.\n\nLe projet prévoit dix machines zéro émission sur cette section d'ici l'été deux mille vingt-sept. Les responsables disent qu'ils veulent tester plusieurs types d'engins dans plusieurs environnements, et partager ce qu'ils apprennent entre les entreprises du contrat.\n\nCe que cela dit sur la conception : sur un chantier, l'électrique se joue autant sur la logistique de charge que sur la machine. Une pelle qui accepte une charge rapide, sur un connecteur robuste, devant une batterie qui arrive par un autre véhicule, est une machine pensée pour ce système.\n\nOn parlait mercredi du câble contre la batterie, avec Volvo et Sany. Voici une troisième voie : ni câble ni borne, une batterie qui se déplace.",
+     "flag": "Source unique : Construction Index. Les productivités citées sont celles d'un superviseur, pas des mesures. Le détail technique de la charge, puissance et durée, n'est pas donné.",
+     "sources": [
+      {
+       "label": "Construction Index, Skanska et les pelles électriques",
+       "url": "https://www.theconstructionindex.co.uk/news/view/skanska-deploys-electric-excavators-at-ltc"
+      }
+     ]
+    },
+    {
+     "id": "agx-cave-apprendre-a-creuser",
+     "title": "Apprendre à creuser dans un simulateur : AGX Cave",
+     "kicker": "Autonomie · préprint",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "ouverture",
+     "summary": "Un cadre libre, publié sur arXiv le neuf décembre, relie un simulateur physique de sol et de machines à des environnements d'apprentissage par renforcement.",
+     "script": "Comment apprend-on à une pelle à remplir son godet, sans abîmer une vraie pelle et sans attendre qu'un sol se présente ?\n\nDes chercheurs proposent AGX Cave, un cadre publié sur arXiv le neuf décembre. Il relie un moteur de simulation physique, capable de représenter des contacts et un sol qui se déforme, à des environnements où une machine apprend par renforcement ou par imitation. Le code est libre, sur GitHub. Les exemples du résumé vont de la manipulation d'objets à la marche, à la foresterie, à la robotique spatiale et à l'excavation. Il repose sur le moteur AGX Dynamics et sur OpenPLX, deux briques existantes, d'après le résumé.\n\nL'idée de conception : séparer ce qui se réutilise de ce qui change. D'un côté, les modèles physiques et les machines. De l'autre, la scène, la tâche et la façon d'apprendre. Un chercheur en robotique n'a pas besoin d'être spécialiste de physique du sol pour monter une expérience.\n\nLes résultats sont des simulations, et le résumé en donne trois. Un, les propriétés du sol changent la façon dont la machine apprend à remplir son godet et à capturer une roche. Deux, pour charger un camion plusieurs fois, un niveau supérieur choisit entre plusieurs comportements appris séparément, car chaque coup de godet modifie le tas pour le suivant. Trois, un robot marcheur entraîné sur un sol qui cède adopte une démarche différente.\n\nJe n'ai lu que le résumé, pas l'article. Les performances chiffrées et la fidélité au réel ne sont pas dans ce que j'ai sous les yeux.\n\nPourquoi le noter ? Parce que le point dur de l'apprentissage sur engin n'est pas l'algorithme, c'est le monde dans lequel il s'entraîne. Un sol mal modélisé donne une politique qui échoue sur le terrain. Un cadre ouvert qui sépare physique et tâche permet de comparer des méthodes sur la même base.\n\nReste la vraie question : que vaut cette physique quand on la confronte à un sol réel, humide, hétérogène ?",
+     "flag": "Résumé arXiv seul lu (2612.15111). Aucune donnée chiffrée ni comparaison avec des essais réels. Le nom du simulateur et du langage de modèles est celui du résumé.",
+     "sources": [
+      {
+       "label": "arXiv, AGX Cave",
+       "url": "https://arxiv.org/abs/2612.15111v1"
+      }
+     ]
+    },
+    {
+     "id": "breves-hitachi-zoomlion-bauma",
+     "title": "Brèves : le concours de Hitachi, Zoomlion à l'étranger, Bauma China",
+     "kicker": "Concurrence · brèves",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "summary": "Trois start-up retenues par Hitachi Construction Machinery en Europe, Zoomlion qui réalise presque soixante pour cent de ses ventes hors de Chine, et les chiffres de Bauma China.",
+     "script": "Trois brèves sèches.\n\nUn. Hitachi Construction Machinery a désigné les trois gagnants de son concours de start-up européen, après une présentation le trois décembre à Amsterdam, avec neuf finalistes. Hive Autonomy, en Norvège, équipe des chargeuses sur pneus pour qu'elles roulent sans conducteur, sous supervision à distance. Abaut, en Allemagne, propose un système qui combine machines, caméras et capteurs pour comprendre ce qui limite la productivité d'un chantier. Leasi, en Norvège, rassemble les données de flotte, de télématique, de location et de maintenance. Chacun peut obtenir un essai payé, et un stand à Intermat à Paris, du vingt et un au vingt-quatre avril. Rappel : Hitachi Construction Machinery prendra le nom de LANDCROS en avril deux mille vingt-sept.\n\nDeux. Zoomlion, onzième du classement mondial des constructeurs, dit que ses ventes à l'étranger approchent soixante pour cent de son chiffre d'affaires. Le marché chinois semble toucher le fond, selon sa direction, et les grands groupes chinois cherchent à dépasser cinquante pour cent à l'export. Zoomlion cite l'Europe, l'Amérique du Sud et l'Afrique comme marchés porteurs, et vise en Europe les loueurs et entrepreneurs intéressés par le bas carbone. Il a onze usines à l'étranger, dont en Italie, en Allemagne et en Hongrie, et d'autres projets au Brésil, en Turquie et au Canada.\n\nTrois. Bauma China, à Shanghai, annonce environ trois cent quarante mille visiteurs et quatre mille cent exposants, en hausse de vingt et un et seize pour cent sur deux mille vingt-quatre, selon les organisateurs. Les visiteurs étrangers seraient près de trente pour cent, et leur nombre aurait progressé de plus de soixante pour cent. Prochain rendez-vous fin novembre deux mille vingt-huit.\n\nLe fil entre les trois : l'autonomie et les données arrivent par des petites sociétés, et la concurrence chinoise s'installe en Europe avec des usines.",
+     "flag": "Chiffres de Bauma China donnés par les organisateurs, non vérifiés. Chiffres de Zoomlion donnés par son vice-président et sa directrice qualité en entretien. Communiqué Hitachi lu sur le site du constructeur.",
+     "sources": [
+      {
+       "label": "Hitachi Construction Machinery Europe, gagnants du concours",
+       "url": "https://www.hitachicm.com/eu/en/press-center/european-startup-challenge-three-winning-ai-driven-solution/"
+      },
+      {
+       "label": "Construction Briefing, Zoomlion",
+       "url": "https://www.constructionbriefing.com/news/interview-zoomlions-top-three-targets-for-overseas-sales/8138663.article"
+      },
+      {
+       "label": "Vertikal, Bauma China",
+       "url": "https://vertikal.net/en/news/story/49812/record-figures-at-bauma-china"
+      }
+     ]
+    },
+    {
+     "id": "echeance-reglement-machines",
+     "title": "L'échéance : quarante jours avant le règlement Machines",
+     "kicker": "Normes · échéance",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "summary": "Le règlement européen sur les machines s'applique le vingt janvier deux mille vingt-sept. Le premier certificat pour une machine dont la sécurité repose sur l'IA montre à quoi ressemble la procédure.",
+     "script": "Quarante jours. Le vingt janvier deux mille vingt-sept, le règlement européen sur les machines, numéroté deux mille vingt-trois, mille deux cent trente, remplace la directive de deux mille six.\n\nOn en parlait mercredi avec Oxa, dont le tracteur de port a reçu le premier certificat du genre. La directive de deux mille six qu'il remplace a plus de vingt ans. Les tracteurs certifiés partent déjà pour Dubaï, où ils doivent travailler dans un port, et Oxa annonce d'autres modèles en deux mille vingt-sept. Retenons ce que ce certificat montre sur la procédure. L'organisme notifié a examiné l'architecture de sécurité de la machine complète. Cela inclut les fonctions de sécurité qui reposent sur l'IA, comme la perception et l'évitement de collision. Cela inclut aussi la protection contre la corruption, donc la cybersécurité. Le responsable de TÜV SÜD parle d'exigences particulièrement élevées en développement, validation et documentation quand on combine IA et cybersécurité.\n\nTrois points de méthode, à vérifier dans le texte du règlement. Un : d'après mes notes, les fonctions de sécurité fondées sur l'apprentissage automatique entrent dans une catégorie qui impose l'évaluation par un tiers. Deux : le fabricant signe la déclaration de conformité de la machine intégrée, et porte donc la responsabilité de l'ensemble. Trois : la cybersécurité devient une exigence de sécurité, pas une option.\n\nPour un constructeur d'engins, cela se traduit par du travail de preuve : traçabilité des données d'entraînement, validation de chaque version logicielle, dossier à jour. L'outil de validation d'Oxa en est un exemple, puisqu'il contrôle chaque version avant déploiement.\n\nPour rester concret : relire l'annexe qui classe les machines à risque, et vérifier si une fonction de sécurité repose sur de l'apprentissage. C'est la première question à se poser.",
+     "flag": "Les détails du certificat viennent de l'article de Highways News sur le communiqué d'Oxa, et de celui déjà traité mercredi. Le point selon lequel l'apprentissage automatique en fonction de sécurité impose un tiers vient de ma mémoire du règlement : à vérifier dans le texte officiel avant usage.",
+     "sources": [
+      {
+       "label": "Highways News, Oxa NexSys",
+       "url": "https://highways-news.com/oxa-launches-worlds-first-machinery-with-physical-ai/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "L'histoire de la semaine : NemesIIS, de l'alerte au ransomware en trois jours. Et Meta devant la justice européenne, les chiffres d'OpenAI sur l'énergie, un moteur de recherche français",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. On est deux voix de synthèse, et tout ce qu'on raconte vient de textes qu'on a lus.\nA: Vendredi onze décembre, donc l'histoire de la semaine. Une faille dans les serveurs web de Windows, annoncée un mardi, exploitée le lendemain matin, et qui a fini en tentatives de ransomware.\nB: Ensuite, la justice européenne qui renvoie Meta à ses études sur la publicité ciblée. Les chiffres d'énergie qu'OpenAI vient de publier pour une requête. Et un moteur de recherche français qui s'ouvre à tout le monde.\nA: On commence.",
+   "outro": "A: C'est tout pour cette semaine. Ce qui manque.\nB: Pour les chiffres d'OpenAI, on n'a lu qu'un quart de l'article de Next, le reste est réservé aux abonnés. Même chose pour l'édito de Next sur la cryptographie et pour l'article sur PANAME, dont on n'a que le début.\nA: Les deux articles du Monde, sur Presight et sur le magazine Time, étaient fermés aux robots. Nous n'avons que les titres. Pour la décision de la justice européenne, on s'appuie sur le compte rendu de Next, pas sur l'arrêt.\nB: Et pour l'affaire Time et Anthropic, tout vient de l'article de 404 Media, qui cite des pièces de procédure. On n'a pas lu les pièces elles-mêmes.\nA: Bon week-end, et à lundi.",
+   "chapters": [
+    {
+     "id": "nemesiis-semaine",
+     "title": "L'histoire de la semaine : NemesIIS, du correctif au ransomware",
+     "kicker": "Cybersécurité · suite",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "summary": "Signalée le deux décembre, corrigée le huit, exploitée à grande échelle dès le neuf. Ce que l'on sait, ce que les éditeurs de sécurité se disputent, et pourquoi appliquer le correctif ne suffit pas.",
+     "script": "A: Mercredi deux décembre, une équipe de chercheurs prévient Microsoft qu'elle a trouvé une faille dans le serveur web de Windows. Six jours plus tard, le correctif sort. Moins de vingt-quatre heures après, des milliers de serveurs sont attaqués.\nB: Hier, on t'avait donné la version courte. Aujourd'hui, la chronologie complète. Le nom de la faille, NemesIIS. Elle touche IIS et l'ancien ASP.NET, celui qui n'est pas la version moderne.\nA: Les chercheurs sont de Searchlight Cyber. Adam Kues a passé un mois à étudier IIS avec l'aide des modèles d'OpenAI, dans un programme appelé Daybreak. Searchlight et OpenAI ont signalé la faille ensemble à Microsoft le deux décembre.\nB: Le mardi huit, c'est le Patch Tuesday de décembre. Le magazine CSO note que Microsoft corrige ce mois-là plus de treize cents failles, plus que son précédent record annuel, qui datait de deux mille vingt. Dans ce lot, NemesIIS.\nA: Searchlight publie un billet le même jour, sans détail technique. Ils disent que la faille tient en une seule requête web, sans compte, sur une installation par défaut, de Windows Server deux mille douze à deux mille vingt-cinq.\nB: Et c'est une erreur de logique, pas un bug de mémoire. BleepingComputer décrit une chaîne de trois défauts dans la compilation dynamique, qui mène à l'exécution de code avec une adresse trop longue et des caractères encodés. Dit autrement, c'est plus simple à exploiter, parce qu'il n'y a pas de protection mémoire à contourner.\nA: Le mercredi neuf, tout s'accélère. Le chercheur avait prévu de retenir les détails. Il les publie finalement après que la société GreyNoise a vu des attaques dans la nature. VulnCheck diffuse un code d'attaque. Vers huit heures du matin, heure de Paris, selon Arctic Wolf, la vague commence.\nB: Les chiffres, maintenant. Ils varient selon l'heure de la mesure. Huntress compte, selon l'heure de la mesure, entre quinze cents et plus de deux mille deux cents serveurs touchés, dans environ quatorze cents organisations. Arctic Wolf recense près de trente-cinq mille requêtes malveillantes.\nA: Et le jeudi, on passe du sondage au pire. Cynet observe du ransomware Mallox. Bitdefender voit des tentatives de déploiement. Huntress décrit un attaquant sur un contrôleur de domaine qui vérifie les paramètres de restauration d'un antivirus, ce qui précède souvent un chiffrement.\nB: Côté autorités, l'agence américaine CISA ajoute la faille à sa liste des failles exploitées dès le neuf et donne aux administrations fédérales jusqu'à samedi. Le centre britannique NCSC conseille d'isoler les machines touchées.\nA: Dernier point, et c'est le plus important pour ceux qui administrent. Appliquer le correctif ne suffit pas. D'abord il faut redémarrer, sinon les composants vulnérables restent en mémoire. Ensuite, des attaquants volent les clés machine d'ASP.NET, qui donnent un accès durable. Huntress recommande donc de les régénérer sur tout serveur compromis.\nB: Et Cynet conseille de traiter comme potentiellement compromis tout serveur exposé qui n'était pas corrigé le huit ou le neuf, même mis à jour depuis.\nA: Pour la France, Numerama a interrogé le moteur Shodan jeudi après-midi. Plus de deux millions et demi de serveurs IIS avec ASP.NET sont visibles sur Internet, dont environ quarante-quatre mille chez nous. Et d'après Censys, soixante-dix-sept pour cent des versions identifiables n'étaient pas corrigées jeudi.\nB: Windows Server deux mille douze n'a pas de correctif du tout, puisque Microsoft ne le prend plus en charge.\nA: Voilà les faits. Maintenant la question qui nous divise. Est-ce que l'IA est en train de raccourcir le temps entre un correctif et une attaque ?\nB: Moi, je pense que oui, et le chercheur lui-même le dit. Selon CSO, Adam Kues écrit que l'analyse inverse, longtemps pénible et lente, est devenue presque triviale. Le correctif est un indice. Si une IA lit la différence entre deux versions, elle remonte vite au défaut. Et chez les attaquants, Binary Defense affirme que l'outil ARTEX, un cadre de test d'intrusion piloté par IA, a servi à automatiser l'exploitation, avec plus de quatre mille nœuds.\nA: Je te rappelle la prudence des autres. Field Effect dit que ce scénario est plus probable, mais n'a trouvé aucune trace d'un cadre précis et n'attribue l'activité à aucun groupe. CrowdStrike déduit l'IA du rythme et de la forme des commandes. C'est une déduction. Et Binary Defense vend de la détection, comme les autres.\nB: Sauf que même sans preuve, l'argument de vitesse tient. Un exploit public le matin, des milliers de machines le soir. On a vu ça avant l'IA.\nA: Justement. En deux mille dix-sept, des attaques sur les serveurs de fichiers de Windows ont suivi la fuite d'outils en quelques semaines. Mon point, ce n'est pas que l'IA ne change rien. C'est qu'on prend l'explication à la mode pour la cause. Le code d'attaque était public, la faille était simple, les cibles étaient nombreuses. Cela suffit à expliquer la vitesse.\nB: D'accord sur la prudence. Mais regarde l'autre côté. C'est aussi grâce à ces modèles que Searchlight a trouvé la faille, et qu'il a pu proposer des parades à Cloudflare et Akamai avant la publication. Les défenseurs s'en servent aussi.\nA: Oui, et c'est le point où on reste en désaccord. Pour moi, le débat n'est pas tranché, parce que les chiffres sur l'usage de l'IA viennent de sociétés qui la vendent ou la combattent.\nB: Soit. Retenons la partie sur laquelle on est d'accord. Si tu as un serveur IIS exposé, tu corriges, tu redémarres, tu changes les clés, et tu relis les journaux.\nA: Un détail de plus, noté par Huntress : le code de réponse ne prouve rien. Une requête qui renvoie une erreur peut avoir réussi.\nB: Et on se retrouve lundi pour voir si les chiffres de cette semaine ont encore bougé.",
+     "flag": "Sources lues : Numerama, BleepingComputer, CSO Online, billet de Searchlight Cyber (teaser sans détail technique). Non lus : billets de Huntress et de CISA (bloqués), rapports de Binary Defense, Cynet, Field Effect, GreyNoise. Les chiffres de serveurs touchés varient selon l'heure de la mesure. L'usage d'IA dans les attaques est une hypothèse sourcée auprès d'éditeurs de sécurité. L'exemple de 2017 est tiré de ma mémoire, à vérifier avant de le répéter.",
+     "sources": [
+      {
+       "label": "Numerama, NemesIIS",
+       "url": "https://www.numerama.com/cyberguerre/2397819-lhemorragie-continue-la-faille-nemesiis-de-microsoft-a-deja-touche-plus-de-2-000-serveurs-et-lombre-des-agents-ia-plane.html"
+      },
+      {
+       "label": "BleepingComputer, NemesIIS exploitée",
+       "url": "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/"
+      },
+      {
+       "label": "CSO Online, exploitée quelques heures après le correctif",
+       "url": "https://www.csoonline.com/article/4258791/critical-microsoft-nemesiis-flaw-exploited-broadly-hours-after-patch.html"
+      },
+      {
+       "label": "Searchlight Cyber, NemesIIS",
+       "url": "https://www.slcyber.io/research/nemesiis"
+      }
+     ]
+    },
+    {
+     "id": "meta-tribunal-ue",
+     "title": "Meta perd devant le Tribunal de l'Union européenne",
+     "kicker": "Vie privée · fait vérifié",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Le Tribunal de l'UE rejette le recours de Meta contre l'interdiction de la publicité ciblée fondée sur l'intérêt légitime ou le contrat. Une décision sur le passé, mais qui fixe un principe.",
+     "script": "A: Question simple. Meta a-t-elle le droit de suivre ce que tu fais sur Facebook et Instagram pour te montrer des publicités ciblées, sans te demander ton accord ?\nB: La réponse du Tribunal de l'Union européenne, cette semaine, c'est non, et il rejette le recours de Meta. Le compte rendu vient de Next, qui s'appuie sur le communiqué du Tribunal.\nA: Un rappel de la chronologie. En décembre deux mille vingt-deux, l'autorité irlandaise donne trois mois à Meta pour se mettre en règle. En avril deux mille vingt-trois, Meta dit qu'elle fondera la publicité sur ses intérêts légitimes. Le régulateur norvégien interdit alors le procédé chez lui, puis demande une mesure pour tout l'Espace économique européen.\nB: Le comité européen de la protection des données ordonne alors en urgence à l'autorité irlandaise d'interdire ces traitements. L'interdiction entre en vigueur le dix novembre deux mille vingt-trois. Meta attaque en deux mille vingt-quatre. Le Tribunal tranche aujourd'hui.\nA: Trois points dans l'arrêt. Un, le comité pouvait imposer l'interdiction à tout l'Espace économique européen, pas seulement à la Norvège. Deux, l'exécution du contrat ne justifie pas ces traitements, parce que la personnalisation des publicités n'est pas objectivement indispensable pour fournir Facebook et Instagram.\nB: Trois, l'intérêt légitime. Le Tribunal dit que Meta n'a pas démontré qu'elle ne pouvait pas atteindre son but par des moyens moins intrusifs. Et les utilisateurs ne pouvaient pas raisonnablement s'attendre à un tel suivi massif sans consentement.\nA: Ce qu'il faut garder en tête : cette affaire porte sur la période d'avant novembre deux mille vingt-trois. Meta le dit elle-même. Depuis, elle a lancé un abonnement sans pub, puis une option avec des publicités moins ciblées, et un nouvel engagement en décembre deux mille vingt-cinq.\nB: Donc la décision ne change rien à l'offre actuelle. Mais elle ferme une porte. Elle dit que l'intérêt légitime ne suffit pas pour ce type de publicité.\nA: Meta se dit déçue et examine l'arrêt. Elle a deux mois et dix jours pour faire appel devant la Cour de justice.\nB: Je nuance. Plus de deux ans pour juger une décision d'urgence, ce n'est pas rapide. Pendant ce temps, Meta a changé de modèle.\nA: Oui, et c'est pour ça que je lis cette décision comme un principe, pas comme une sanction. Le consentement est la seule base solide pour ce suivi publicitaire, et la justice européenne vient de le confirmer.",
+     "flag": "Compte rendu de Next, qui cite le communiqué du Tribunal et la réaction de Meta rapportée par Gizmodo. Ni l'arrêt ni le communiqué n'ont été lus. Les dates viennent de l'article.",
+     "sources": [
+      {
+       "label": "Next, les intérêts légitimes de Meta",
+       "url": "https://next.ink/273294/les-interets-legitimes-de-meta-ne-justifient-pas-le-pistage-publicitaire/"
+      }
+     ]
+    },
+    {
+     "id": "time-amodei-piratage",
+     "title": "Time, Amodei et les livres piratés : ce que disent les pièces de procédure",
+     "kicker": "Régulation · allégations",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "question",
+     "summary": "Le magazine Time désigne Dario Amodei personnalité de l'année. Le même jour, 404 Media résume des pièces de procédure qui lui reprochent d'avoir autorisé le téléchargement de livres piratés.",
+     "script": "A: Voici la phrase de Time, reformulée. Le magazine salue celui qui a ouvert une nouvelle forme d'intelligence, qui en dit à la fois la promesse et les risques, et qui mène une course qui définit l'époque. La personnalité de l'année deux mille vingt-six, c'est Dario Amodei, le patron d'Anthropic.\nB: Le Monde confirme le choix, mais l'article était fermé aux robots, donc nous n'avons que le titre. Ce qui nous occupe, c'est la réponse de 404 Media, publiée le même jour, avec un titre très dur.\nA: Résumons. 404 Media s'appuie sur des pièces de procédure de plusieurs affaires. Dans le procès contre OpenAI, un document dit que l'entreprise a chiffré le prix d'achat légal des livres, entre dix et quinze dollars l'unité, et a choisi LibGen, une bibliothèque pirate. Dario Amodei y aurait ajouté un changement dans le dépôt de code intitulé registre LibGen.\nB: Plus récemment, des éditeurs de musique poursuivent Anthropic. Leur plainte affirme qu'Amodei a approuvé personnellement, chez Anthropic, le téléchargement par torrent de LibGen en deux mille vingt et un, avec Benjamin Mann. Selon l'article, Mann et Amodei ont reconnu, en réponse à des demandes d'aveux, avoir discuté du plan et que Amodei l'a approuvé.\nA: Insistons sur le statut. Ce sont des allégations de plaignants, des citations de pièces, dans des procès en cours. Et l'article de 404 Media est un texte d'opinion qui prend position. Il compare même le cas à celui d'Aaron Swartz.\nB: C'est là qu'on diverge. Moi, je trouve que la comparaison pèse trop. Swartz a été poursuivi pénalement. Ici, les affaires sont civiles. Et la question juridique de savoir si l'entraînement sur des livres est un usage acceptable est séparée de celle de savoir comment on se les procure.\nA: Moi, je crois que cette distinction est justement le sujet. On décerne à cet homme le titre de personnalité de l'année pour sa façon de mener l'entreprise. Et on lit, dans des pièces, qu'il a choisi le téléchargement pirate pour éviter une démarche d'achat jugée lourde. La question se pose.\nB: Oui, mais on ne juge pas sur une citation de plaignant. Il faudrait lire la réponse de l'entreprise, et nous ne l'avons pas.\nA: D'accord. Le texte cite aussi un échange, d'après 404 Media. Il s'y demandait si nommer un corpus Books un et Books deux, sans dire ce qu'il contenait, était risqué pour la réputation. Et que, d'après la plainte, le choix du téléchargement a écarté l'achat, jugé trop lourd à organiser.\nB: Gardons l'ordre : une phrase de la plainte, un résumé de journaliste, pas un jugement. Les juges trancheront.\nA: Reste ceci. Quand les mêmes pièces circulent dans plusieurs procès, les entreprises d'IA n'ont plus la possibilité de laisser ce chapitre dans l'ombre.",
+     "flag": "Source principale : 404 Media, article d'opinion citant des pièces de procédure (procès contre OpenAI, plainte d'éditeurs de musique contre Anthropic). Pièces non lues, réponse d'Anthropic et d'OpenAI absente de l'article. Le Monde fermé aux robots, titre seul. Allégations, non jugées. Les chiffres de valorisation et de bourse cités par 404 Media ne sont pas repris.",
+     "sources": [
+      {
+       "label": "404 Media, Time et le piratage",
+       "url": "https://www.404media.co/times-person-of-the-year-dario-amodei-is-a-piracy-kingpin/"
+      },
+      {
+       "label": "Le Monde (titre seul)",
+       "url": "https://www.lemonde.fr/international/article/2026/12/10/dario-amodei-patron-d-anthropic-nomme-personnalite-de-l-annee-par-le-magazine-time_6820343_3210.html"
+      }
+     ]
+    },
+    {
+     "id": "openai-energie-requete",
+     "title": "Combien d'énergie pour une requête ? OpenAI publie ses chiffres",
+     "kicker": "IA · énergie",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "summary": "Deux virgule neuf wattheures et un millilitre d'eau en moyenne par requête, mais une médiane dix fois plus basse. Next juge la méthode fragile, et ne voit que des estimations d'estimations.",
+     "script": "B: Deux virgule neuf wattheures et un millilitre d'eau. C'est la consommation moyenne d'une requête à ChatGPT ou à Codex, d'après OpenAI.\nA: Un millilitre, c'est une goutte, face aux cinquante centilitres qui ont circulé l'an dernier. Next rappelle que ce chiffre-là était impossible, et l'a démontré à l'époque.\nB: OpenAI a publié ces estimations en juillet. Les requêtes par interface de programmation sont exclues, tout comme l'entraînement des modèles. Et la moyenne cache un écart énorme.\nA: La médiane, c'est zéro virgule trois wattheures et deux millièmes de millilitre. La moitié des requêtes consomme donc moins que cela. La moyenne est neuf fois plus haute en électricité, parce qu'une minorité de requêtes est très gourmande.\nB: OpenAI le résume à sa façon : si tu refais du code, tu utilises beaucoup plus de ressources que si tu demandes une recette de cuisine. Et à ces chiffres s'ajoutent environ onze millilitres d'eau pour produire l'électricité aux États-Unis.\nA: Le problème, d'après Next, c'est la méthode. Tout part de l'électricité, même l'eau, via un indicateur appelé WUE, des litres d'eau par kilowattheure consommé par les équipements informatiques. Next le décrit comme imparfait, et parle d'estimations d'estimations sur des données partielles.\nB: Je défends quand même la publication. Avant, personne ne donnait rien. Une moyenne et une médiane publiées permettent au moins de poser des questions précises.\nA: Je ne dis pas le contraire. Mais un chiffre qu'on ne peut pas vérifier reste un argument de communication. Aucun audit indépendant, aucune mesure sur un site réel dans ce qu'on a lu.\nB: Alors disons-le comme ça. La publication est un progrès, la méthode reste à contrôler, et la forme de la distribution est plus instructive que la moyenne.\nA: Et pour nous, utilisateurs, ça veut dire quoi ? Qu'une conversation courte et un agent de programmation qui tourne toute une heure ne sont pas la même chose.\nB: Retiens l'image : la moyenne d'une ville où quelques camions pèsent cinquante tonnes. Elle ne dit pas ce que pèse une voiture.",
+     "flag": "Article de Next lu à environ un quart seulement, le reste est réservé aux abonnés. Rapport technique d'OpenAI non lu. Les valeurs viennent de l'article de Next. Le chiffre de cinquante centilitres est une rumeur citée par Next, qui la dit impossible. Comparaison finale : image rédactionnelle.",
+     "sources": [
+      {
+       "label": "Next, 2,9 Wh et 1 ml par requête",
+       "url": "https://next.ink/273514/29-wh-et-1-ml-par-requete-chatgpt-on-plonge-dans-les-eaux-troubles-dopenai/"
+      }
+     ]
+    },
+    {
+     "id": "ibou-moteur-francais",
+     "title": "ibou : un moteur de recherche français, avec son propre index",
+     "kicker": "Logiciel · fait",
+     "forme": "portrait",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "summary": "Le moteur de la société Babbar est ouvert à tous. Index maison, synthèse par IA avec sources numérotées, et les défauts de jeunesse que Korben a relevés en le testant.",
+     "script": "A: Imagine que tu tapes une question sur le cache DNS de macOS. En haut de la page, une synthèse d'une centaine de mots, trois sources numérotées en dessous. Ce n'est pas Google, ce n'est pas Bing. C'est ibou.\nB: Ibou, c'est le moteur de la société Babbar, fondée par Sylvain Peyronnet et Guillaume Pitel. Il est maintenant ouvert à tout le monde, sans compte. Son point fort : un index construit par ses propres robots, avec son propre algorithme de classement, hébergé en France.\nA: C'est Korben qui l'a testé, et c'est un test à lire comme un test de blogueur. Il trouve la synthèse meilleure que celle de Google, il le dit comme un avis. Elle peut se désactiver avec un mode sources seules. Et chaque résultat a un lien pour relancer la recherche sur ce seul site.\nB: Il y a aussi des filtres par date, sept jours, trente jours, l'année ou une période libre.\nA: Les défauts, ensuite. Sur la fraîcheur, des articles publiés la veille sur son site ne remontent pas tous. Pour une erreur Rust posée en anglais, le moteur renvoie surtout des pages en français. Et en cherchant son propre nom, il tombe plus loin sur des sites de référencement et de contenu généré.\nB: Korben dit que ces sites seront le vrai ennemi de l'index. Le modèle économique, lui, repose sur de la publicité affichée uniquement si tu acceptes les cookies publicitaires, fournie par une régie d'affiliation.\nA: Pour la recherche quotidienne en français, il pense que cela suffit pour se passer de Google. Pour du technique en anglais, c'est moins sûr.\nB: Je note que plusieurs milliards de pages par jour, c'est ce que Korben dit avoir lu. On n'a pas la source.\nA: Mon avis : tester un moteur sur un mois, comme il le conseille, est le seul vrai test. Un moteur qui montre ses sources et laisse couper l'IA a déjà un point de plus que beaucoup.\nB: Et la vraie épreuve, ce sera la pollution de l'index par le référencement automatique.",
+     "flag": "Source unique : article de Korben, avis personnel. Le chiffre de pages traitées par jour est rapporté par Korben sans source. Le moteur n'a pas été testé par nous.",
+     "sources": [
+      {
+       "label": "Korben, ibou",
+       "url": "https://korben.info/ibou-moteur-recherche-ouvert-test.html"
+      }
+     ]
+    },
+    {
+     "id": "breves-semaine-tech",
+     "title": "Brèves : Nvidia garde ses machines, PANAME, Gemini Transcribe, Claude Explore",
+     "kicker": "Brèves",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "summary": "Nvidia garderait la propriété de ses systèmes chez les fournisseurs cloud régionaux, un outil français pour auditer la mémorisation de données personnelles, des modèles de transcription chez Google, et une vitrine d'artefacts chez Anthropic.",
+     "script": "B: Quatre brèves. Un : Nvidia. Face aux soupçons de contrebande de puces, Jensen Huang a préparé des remarques pour une audition à huis clos de la commission du renseignement de la Chambre américaine. Il y dit que Nvidia gardera la propriété des systèmes fournis aux cloud régionaux. Le Verge, qui reprend Bloomberg, cite la phrase : un fournisseur de cloud ne peut pas revendre des systèmes qu'il ne possède pas.\nA: On n'a lu que l'extrait du Verge. Pour mémoire, on en parlait jeudi : les puces qui transitent par l'Europe.\nB: Deux. Gemini Transcribe. Google lance deux modèles de transcription dans l'application Gemini. L'un pour le temps réel, notamment des appels téléphoniques, l'autre pour les enregistrements jusqu'à huit heures, avec jusqu'à huit locuteurs sur moins de quinze minutes. Mille termes personnalisés peuvent être fournis. Les chiffres de précision viennent de Google : un taux d'erreur de deux virgule deux pour cent sur le modèle par lots.\nA: Donc des chiffres du constructeur, sans test indépendant.\nB: Exact. Trois, côté français. PANAME est une bibliothèque libre, fruit d'un travail de l'ANSSI, de l'Inria, de la CNIL et du PEReN. Elle standardise l'audit de la mémorisation de données personnelles par les modèles d'IA. Présentée lundi à une journée d'évaluation sur la sécurité de l'IA.\nA: Next explique le but : vérifier si un modèle régurgite des données personnelles, avec des attaques comme l'inférence d'appartenance, qui teste si un enregistrement figure dans les données d'entraînement. On n'a lu que le début de l'article.\nB: Quatre. Claude Explore, la vitrine d'artefacts d'Anthropic. D'après Korben, les profils publics, qui permettent d'exposer jusqu'à une centaine d'artefacts, demandent l'abonnement le plus cher, deux cents dollars par mois, et ne sont pas encore disponibles dans l'Union européenne ni au Royaume-Uni.\nA: Et un artefact ajouté à un profil devient public, même si le profil reste privé. N'y mets pas de secrets. On en reparle quand ça arrive chez nous.",
+     "flag": "Nvidia : extrait du Verge seul. Gemini : billet de blog de Google, chiffres du constructeur. PANAME : début de l'article de Next seulement. Claude Explore : article de Korben, informations rapportées par lui et à vérifier.",
+     "sources": [
+      {
+       "label": "The Verge, Nvidia garde la propriété",
+       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing"
+      },
+      {
+       "label": "Google, Gemini Transcribe",
+       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      {
+       "label": "Next, PANAME",
+       "url": "https://next.ink/273003/paname-loutil-pour-evaluer-la-memorisation-des-donnees-personnelles-dans-les-modeles/"
+      },
+      {
+       "label": "Korben, Claude Explore",
+       "url": "https://korben.info/claude-profils-publics-explore-artefacts.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Sept pèlerins vers une planète, un duel à la hache et à l'épée dans les Vosges, la légende de Sigurd revue par Tolkien, et un livre où la glace parle",
+   "intro": "Bonsoir, et bienvenue dans Parchemin et Plasma, la bibliothèque.\n\nCe soir, le fil rouge est le voyage raconté. Sept pèlerins qui se racontent leur vie sur la route d'un monstre, dans un roman de science-fiction qui est dans ta bibliothèque. Un poème latin du dixième siècle sur un trésor et une poursuite. Le dernier travail de Tolkien sur la légende de Sigurd, avec une critique qui ne lui fait pas de cadeau. Un livre sur les glaciers qui se lit comme une saga. Et, pour finir, deux recettes pour devenir invisible, tirées de livres de magie médiévaux.\n\nJe préviens : dans le chapitre sur Sigurd, je raconte la légende en entier, y compris la fin. C'est un récit ancien, mais je te le dirai avant.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nPour Hypérion, je n'ai lu qu'un seul essai, celui d'Adrian McKinty sur Literary Hub, plus la fiche d'Open Library. La critique de Grimdark Magazine n'a pas pu être lue, la page était en erreur. Je n'ai pas lu le roman dans cette émission, je ne parle que de sa structure.\n\nPour Waltharius, le chapitre d'un historien de l'université de Saint Andrews était bloqué. Je m'appuie sur l'Encyclopédie britannique de mille neuf cent onze et sur un essai de blog, celui de Douglas Galbi. Pour Tolkien, je n'ai lu que la critique d'Adam Roberts, datée de deux mille neuf.\n\nLes flux de Grimdark Magazine, de Fantasy Faction et de Philosophie Magazine étaient illisibles.\n\nAucun des livres évoqués n'a été lu pour cette émission : tout vient d'essais et de critiques, nommés au fil des chapitres.\n\nBonne lecture, et à lundi.",
+   "chapters": [
+    {
+     "id": "hyperion-canterbury",
+     "title": "Hypérion : sept pèlerins, sept façons de raconter",
+     "kicker": "L'œuvre · fil Chaucer",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Dan Simmons reprend le cadre des Contes de Canterbury pour un voyage vers un monstre. Ce que la structure permet, d'après l'essai d'Adrian McKinty, et pourquoi elle peut aussi agacer.",
+     "script": "Que devient le cadre des Contes de Canterbury, des pèlerins qui s'échangent des histoires sur la route, quand on le place dans un futur lointain ? C'est le pari d'Hypérion, de Dan Simmons, qui est dans ta bibliothèque, au même endroit que Chaucer.\n\nJe précise ma lecture. Je ne parle ici que de la structure, d'après un essai d'Adrian McKinty paru sur Literary Hub en mai. Je ne dévoile rien de ce qui se passe dans le livre.\n\nMcKinty raconte qu'il n'avait jamais lu Hypérion. À la mort de Simmons, en février de cette année, il décide de le lire en route vers Canterbury, un jour de congé à Londres. Il en tire une description claire du dispositif. Sept pèlerins voyagent vers une planète lointaine, dans un univers dominé par un pouvoir appelé l'Hégémonie. Ils vont rencontrer le Shrike, un être divin et inquiétant, près de lieux qu'on nomme les Tombeaux du temps. Sur la route, chacun raconte pourquoi il y va.\n\nL'intérêt, selon McKinty, tient à la forme. Chaque récit adopte un style différent, qui va du roman noir à la romance tragique et à la réflexion théologique. Cela permet à Simmons de montrer son univers de biais, par morceaux, plutôt que par un narrateur unique. Le voyage compte autant que l'arrivée. Et le livre s'appuie aussi sur la vie et la poésie de Keats, ce qui donne son titre et une partie de son ton.\n\nC'est la même mécanique que chez Chaucer, mais détournée. Chez Chaucer, le cadre est un concours de récits, d'après mes souvenirs du texte. Chez Simmons, le cadre est une menace. Les pèlerins sont un échantillon d'humanité, et McKinty y lit une idée centrale : raconter n'est pas un passe-temps, c'est une façon de garder du sens quand une guerre peut tout finir.\n\nMcKinty finit sur une lecture plus large. Pour lui, le livre ne parle ni du futur, ni de la crucifixion, ni même de Chaucer ou de Keats. C'est une lettre d'amour à la page imprimée, une histoire de gens qui racontent et de gens qui écoutent, un palimpsest de tout ce que Simmons avait aimé lire. Il évoque l'épitaphe de Keats à Rome, dont le nom serait écrit dans l'eau. Et il décrit le pari du roman : un univers où les vers de Keats et les personnages de Chaucer survivent à la mort de la Terre.\n\nIl y a des réserves, que cet essai ne développe pas. Des lecteurs trouvent le procédé artificiel, ou les récits inégaux. Je ne les ai pas lus à la source, donc je les mentionne seulement comme une piste pour ta propre lecture. Sur Open Library, le livre a une note de quatre virgule deux sur cinq, donnée par cent soixante lecteurs environ. C'est un petit échantillon.\n\nPourquoi ce roman dans ta bibliothèque ? Parce qu'elle contient déjà de la science-fiction d'idées, Asimov, Watts, Liu Cixin, et des textes médiévaux, Chaucer et Dante. Hypérion fait le pont entre les deux.\n\nUn point de méthode. McKinty place le roman dans la lignée d'Asimov, de Clarke et de Le Guin. C'est un avis de romancier, pas un classement.\n\nMon verdict : un livre dont la forme se décrit mieux qu'elle ne s'explique. Le cadre tiendra-t-il jusqu'au bout ? L'essai ne le dit pas, puisque son auteur y parle surtout de son propre voyage.",
+     "flag": "Un seul essai lu : Adrian McKinty sur Literary Hub, daté du 15 mai 2026. Critique de Grimdark Magazine illisible. Fiche Open Library : note 4,18 sur 163 lecteurs. Aucun spoiler : la structure seulement. Les réserves de lecteurs viennent d'une recherche web, pas lues à la source.",
+     "sources": [
+      {
+       "label": "Literary Hub, sur la route de Canterbury avec Hypérion",
+       "url": "https://lithub.com/on-the-road-to-canterbury-reading-dan-simmons-sci-fi-adaptation-of-chaucers-classic/"
+      },
+      {
+       "label": "Open Library, Hyperion",
+       "url": "https://openlibrary.org/works/OL1963268W"
+      }
+     ]
+    },
+    {
+     "id": "waltharius-poursuite",
+     "title": "Waltharius : un trésor, une poursuite, et un banquet après la bataille",
+     "kicker": "Les racines · domaine public",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "summary": "Un poème latin des dixième ou onzième siècles raconte l'évasion de Walther et Hildegonde avec le trésor d'Attila, et le combat contre les Francs. Sa fin surprend : les blessés rient ensemble.",
+     "script": "Un col dans les Vosges, un homme qui parle à sa fiancée, à l'entrée d'une grotte. Les Francs approchent. Walther annonce qu'aucun d'eux ne pourra dire à sa femme qu'il a pris un seul morceau de ce trésor sans payer. Il n'a pas fini sa phrase qu'il tombe à genoux et demande pardon pour son orgueil.\n\nCette scène vient de Waltharius, un poème latin. L'Encyclopédie britannique de mille neuf cent onze, qui est dans le domaine public, résume l'histoire. Waltharius est fondé sur des traditions germaniques, et son auteur serait un moine de Saint Gall, Ekkehard, qui l'aurait écrit dans sa jeunesse, au plus tard vers neuf cent vingt, selon cette encyclopédie.\n\nL'histoire. Au temps d'Attila, trois jeunes gens sont donnés en otages au roi des Huns : Walther, fils du roi d'Aquitaine, Hagen, un Franc, et Hildegonde, une princesse burgonde. Walther et Hagen deviennent frères d'armes. Hildegonde garde le trésor de la reine. Quand Gunther, roi des Francs, refuse de payer tribut, Hagen s'enfuit. Walther et Hildegonde s'échappent à leur tour, pendant un banquet où les Huns sont ivres, avec une grande partie du trésor.\n\nÀ Worms, Gunther apprend leur passage et veut le trésor. Il part avec douze chevaliers, dont Hagen, qui n'a aucune envie de combattre son ancien ami. Walther, dans les Vosges, affronte les chevaliers un par un, jusqu'à ce que tous soient tués, sauf Hagen, qui est resté à l'écart. Gunther ne le persuade de se joindre au combat que le lendemain. Hagen attire Walther hors de sa position forte, et le roi et lui attaquent ensemble.\n\nC'est le centre du poème : un homme pris entre sa loyauté envers son roi et son amitié pour son frère d'armes. L'encyclopédie note que l'essentiel de l'histoire est cette série de duels, et que les incohérences du récit font penser que la légende a été remaniée au fil du temps. Elle cite une autre version, dans la Saga de Thidrek, où les poursuivants sont des Huns.\n\nLa fin est étonnante. Les trois hommes sont blessés. Gunther perd un pied, Walther une main, Hagen un œil. Hildegonde bande leurs plaies, leur donne du vin, et Walther et Hagen plaisantent en buvant. Walther rentre chez lui, épouse Hildegonde et règne trente ans.\n\nQue faire de cette fin ? Douglas Galbi, dans un essai de blog qui s'appuie sur des travaux universitaires, y lit une comédie chrétienne. Il lit un vers de la préface comme une invitation à plaisanter avec le Seigneur plutôt qu'à le prier. Pour Galbi, le poème ne se moque pas seulement de l'épopée classique, il propose un autre ton, où la grandeur héroïque laisse la place à l'amitié et au rire. C'est une interprétation parmi d'autres, et il la présente comme telle.\n\nUn détail m'a frappée. Galbi remarque que le mot qui désigne les bracelets du trésor, avarenses, rappelle le mot avarice. Le trésor des Avars est aussi celui de la cupidité.\n\nLe poème a été édité pour la première fois en dix-sept cent quatre-vingt, puis par Jacob Grimm en mille huit cent trente-huit. Un fragment anglo-saxon, Waldere, montre une Hildegonde plus guerrière : elle pousse Walther au combat, là où le poème latin la fait conseiller la fuite. Un romancier, Scheffel, a même fait de l'auteur présumé le héros d'un roman, en mille huit cent quatre-vingt-sept. L'encyclopédie ajoute un lien qui parle à ta lecture de fantasy. Les combats répétés, où l'on se bat jusqu'au soir puis on reprend, viennent peut-être d'un mythe plus ancien, celui de Hild, qui ranimait chaque nuit les morts. Cela reste une hypothèse ancienne.\n\nPour l'image, garde cette scène finale : trois hommes assis, mutilés, en train de boire.",
+     "flag": "Sources : Encyclopédie britannique de 1911 (Wikisource), essai de blog de Douglas Galbi (Purple Motes, 2019). Le chapitre universitaire de Saint Andrews n'a pas pu être lu. L'interprétation chrétienne et comique est celle de Galbi. L'hypothèse du mythe de Hild est celle de l'encyclopédie de 1911, ancienne. Texte latin du domaine public, les vers sont cités traduits.",
+     "sources": [
+      {
+       "label": "Encyclopédie britannique 1911, Waltharius (Wikisource)",
+       "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Waltharius"
+      },
+      {
+       "label": "Purple Motes, Douglas Galbi, Waltharius",
+       "url": "https://www.purplemotes.net/2019/09/29/epic-jesting-waltharius/"
+      }
+     ]
+    },
+    {
+     "id": "sigurd-tolkien-roberts",
+     "title": "Tolkien, Sigurd et Gudrún : un poème qui exige son commentaire",
+     "kicker": "L'œuvre · attention, légende racontée en entier",
+     "forme": "débat",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "summary": "Tolkien réécrit en vers allitératifs la légende des Völsungs. Pour le critique Adam Roberts, c'est utile pour comprendre la légende, mais le poème lui-même peine à se tenir.",
+     "script": "Attention, dans ce chapitre je raconte la légende des Völsungs jusqu'à la fin. Elle date du Moyen Âge, mais si tu veux la découvrir par la lecture, passe au chapitre suivant.\n\nLe fait de départ : quatre mille trente vers. C'est la longueur du poème que Tolkien a écrit dans les années trente, d'après la légende nordique de Sigurd. Son fils Christopher l'a publié après sa mort, sous le titre La Légende de Sigurd et Gudrún. Avec plus de deux cents pages de commentaires.\n\nLe critique Adam Roberts, dans Strange Horizons, en a fait la recension en deux mille neuf. Il résume d'abord la légende, ce qui est utile.\n\nElle commence par un trésor. Odin, retenu par un homme nommé Hreidmar, se rachète avec l'or du nain Andvari. Le nain maudit l'anneau. Les fils de Hreidmar se disputent l'or, et l'un d'eux, Fafnir, devient un dragon. Vient ensuite la dynastie des Völsungs, et Sigurd, le fils de Sigmund. Sigurd tue le dragon, se brûle en cuisant le cœur du dragon, le goûte, et comprend le langage des oiseaux, qui l'avertissent de la trahison de son maître Regin. Il le tue. Il réveille Brynhild, entourée d'un mur de flammes, et tous deux se jurent fidélité.\n\nPuis tout se complique. La reine Grimhild donne à Sigurd un breuvage qui lui fait oublier Brynhild, et il épouse sa fille Gudrún. Un autre breuvage lui donne l'apparence de son beau-frère Gunnar, et il conquiert Brynhild au nom de ce dernier. Quand la vérité éclate, Sigurd est assassiné, Brynhild se jette sur son bûcher, et Gudrún est mariée à Attila. Attila fait tuer ses frères pour leur trésor. Gudrún venge ses frères d'une façon atroce, et finit par se noyer.\n\nVoilà pour la légende. Roberts note que Christopher Tolkien voyait dans le poème une tentative de réparer les incohérences de l'original : pourquoi Sigurd s'en va, pourquoi Brynhild accepte Gunnar, pourquoi Gunnar tue Sigurd.\n\nAutre reproche : la mise en page. Les vers sont imprimés en demi-lignes courtes, ce qui double la longueur apparente du poème. Roberts pense que ce choix tient à des raisons pratiques, puisqu'un poème de deux mille lignes aurait fait une plaquette. Et la syntaxe archaïque brouille le sens. L'anglais ne marque plus le sujet et l'objet par des terminaisons. Une phrase comme un mur vit Sigurd ne dit donc pas la même chose que Sigurd vit un mur.\n\nRoberts rappelle enfin que ces poèmes éclairent très peu Le Seigneur des anneaux. Tolkien lui-même, dans une lettre de mille neuf cent soixante et un, refusait d'y voir la source de l'anneau de Sauron.\n\nSon verdict est dur. Le poème est si dense que les événements sont comprimés, sautés, ou obscurs. Il faut le commentaire pour suivre. Les noms se ressemblent, une multitude de personnages commencent par Sig. Il reconnaît pourtant quelques passages forts, une scène de bataille où le rythme du vers rappelle le martèlement des forgerons.\n\nC'est un avis. Un lecteur qui connaît la légende, par Wagner ou par Morris, peut apprécier autrement. Je ne cite pas le poème, qui est sous droits.\n\nDans ta bibliothèque, il y a le Silmarillion et la mythologie viking, et c'est le bon point d'entrée. Roberts écrit qu'on ne peut guère parler du poème sans la légende, et le même constat vaut pour le lire. Mon avis : un livre d'étude plus qu'un roman.",
+     "flag": "Une seule critique lue : Adam Roberts, Strange Horizons, 2009. Résumé de la légende repris de cette critique, non vérifié sur la Saga des Völsungs elle-même. Aucune citation du poème sous droits. Les noms propres suivent la graphie de la critique.",
+     "sources": [
+      {
+       "label": "Strange Horizons, Adam Roberts sur La Légende de Sigurd et Gudrún",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/the-legend-of-sigurd-and-gudrun-by-j-r-r-tolkien/"
+      }
+     ]
+    },
+    {
+     "id": "magnason-temps-eau",
+     "title": "L'idée : les glaciers comme saga",
+     "kicker": "L'idée · non-fiction",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "question",
+     "summary": "Andri Snær Magnason écrit sur le climat avec les formes de l'Edda. Une critique de Reactor explique pourquoi ce livre fait plus que informer.",
+     "script": "Quand un système s'effondre, le langage se détache de ses amarres. Cette phrase d'Andri Snær Magnason, dans On Time and Water, vaut selon la critique Leah Bobet le prix du livre à elle seule.\n\nLe livre est signalé cette semaine par Reactor, dans sa chronique Applied Speculative Fiction. Précision : ce n'est pas un roman, c'est de la non-fiction créative. Je parle de l'édition anglaise, traduite par Lytton Smith, dont parle la critique.\n\nD'où vient le projet ? Après un livre sur une vallée islandaise inondée pour des raisons industrielles, un climatologue, Wolfgang Lucht, lui dit que les gens ne comprennent pas les chiffres et les graphiques, mais qu'ils comprennent les histoires. Il doit en raconter une.\n\nLe résultat, selon Bobet, a deux niveaux. Le premier est un livre sur les glaciers, assez classique : leur histoire, leur mécanique, les profils de scientifiques, des entretiens avec le dalaï-lama sur les glaciers de l'Himalaya. Elle y retrouve les passages habituels des livres sur le climat, et reconnaît qu'on les saute.\n\nLe second niveau est celui qui l'a retenue. Magnason cherche ce que serait une saga pour le climat. Il construit son livre comme les manuscrits dont il parle dès le premier chapitre : des fragments qui se transforment en strophes et en refrains. Son moment fondateur, c'est la rencontre avec le manuscrit de l'Edda poétique, petit et sombre, presque comme un grimoire, et l'idée du Ragnarök comme lien avec un temps profond.\n\nBobet y voit un sacré sans leçon. Elle cite un titre de chapitre du genre une révélation du mauvais dieu. Elle cite de petites images frappantes : des avions des années cinquante qui hibernent dans la glace. Des chercheurs qui comptent des œufs de crocodile dans une forêt inondée, sans savoir en quelle année l'eau montera.\n\nElle réserve son jugement sur un point. Comme un livre de climat, il suppose parfois que le lecteur doit tout apprendre depuis le début.\n\nPourquoi ce livre ici ? Parce qu'il prolonge ce que tu lis. La fantasy puise dans les sagas, et Magnason prend ce mouvement à l'envers : il utilise la saga pour parler du monde réel.\n\nLa critique en retient une idée sur le temps. Nos vies s'étendent sur des siècles, de la plus âgée des personnes que nous aimons à la plus jeune dont nous nous soucierons. Magnason dit que le mythe est le seul langage qui lui permette de penser une crise aussi englobante. Il veut passer à côté, dessous, dans le passé et dans l'avenir, de façon personnelle et scientifique à la fois. Le mythe n'enseigne pas : ses dieux sont arbitraires, ses paysages mystérieux. Il relie plus qu'il ne démontre.\n\nUne question reste, que la critique pose en creux : que faut-il pour qu'un récit sur la fonte des glaces ne soit pas qu'un graphique de plus ?",
+     "flag": "Une seule critique lue : Leah Bobet pour Reactor, 10 décembre 2026. Le livre n'a pas été lu. Aucune information sur une édition française. Les citations sont reformulées.",
+     "sources": [
+      {
+       "label": "Reactor, Leah Bobet sur On Time and Water",
+       "url": "https://reactormag.com/glaciers-memory-myth-and-saga-andri-snaer-magnasons-on-time-and-water/"
+      }
+     ]
+    },
+    {
+     "id": "invisibilite-medievale",
+     "title": "Deux recettes médiévales pour devenir invisible",
+     "kicker": "Les racines · magie médiévale",
+     "forme": "mode d'emploi",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "summary": "Danièle Cybulskie, de Medievalists.net, présente deux méthodes tirées de livres de magie : une figurine de cire, et un manteau fourni par des démons.",
+     "script": "Pour finir, deux recettes, tirées d'un recueil de textes sur la magie et la sorcellerie en Europe, présentées par Danièle Cybulskie sur Medievalists.net. Par curiosité d'historien, pas pour les faire.\n\nLa première vient de la Clé de Salomon, un texte qui prétend contenir les mystères du roi biblique. Il s'agit de fabriquer en janvier, au jour et à l'heure de Saturne, une petite figure d'homme en cire jaune. On écrit sur son crâne avec une aiguille, puis sur un morceau de peau de grenouille ou de crapaud que l'on a tué soi-même. À minuit, on suspend la figurine par un de ses cheveux à la voûte d'une caverne, on l'enfume d'encens et on appelle des esprits, en demandant au nom du Dieu vivant qu'ils rendent invisible. On enterre ensuite la figurine dans une boîte de bois. Le jour où l'on veut disparaître, on la déterre, on dit : viens à moi et ne me quitte jamais. Puis on la remet en terre.\n\nL'organisation est stricte. Si l'on manque janvier, il faut attendre un an.\n\nLa seconde vient du Manuel de Munich, qu'on appelle aussi le manuel du nécromant. Il faut se préparer. Une lune croissante, un mercredi, à la première heure. Trois jours de chasteté avant, cheveux et barbe coupés, vêtement blanc. Un lieu secret hors de la ville, sous un ciel clair. On trace un cercle à l'épée en écrivant les noms des démons, on l'enfume d'encens, de myrrhe, puis on appelle quatre démons. L'un d'eux revient une heure plus tard avec un manteau.\n\nIl y a une clause, et la critique la souligne avec humour. Le troisième jour, il faut revenir chercher son vêtement blanc. Sinon, au quatrième jour, il n'y a plus rien, et au bout de sept jours, on meurt.\n\nQu'est-ce que cela nous apprend ? Que ces textes circulaient discrètement, même à une époque méfiante envers la magie. Et que leur ton est celui du mode d'emploi, avec ses dates, ses ingrédients et ses pénalités de retard.\n\nPour ta lecture, c'est une bonne porte vers ce que la fantasy reprend : le cercle, les noms, les heures, le prix de l'erreur. Les systèmes de magie de Sanderson ont des règles. Ceux-ci aussi, mais leur coût est un rendez-vous manqué.\n\nPour lire ces textes dans leur contexte, le recueil de Martha Rampton, cité par l'article, est l'endroit où chercher.",
+     "flag": "Lu : l'article de Danièle Cybulskie sur Medievalists.net. Les passages cités viennent du recueil de Martha Rampton, non lu. Les recettes sont données à titre historique. Le lien avec les systèmes de magie de la fantasy est un commentaire de ma part.",
+     "sources": [
+      {
+       "label": "Medievalists.net, devenir invisible au Moyen Âge",
+       "url": "https://www.medievalists.net/2026/12/invisible-middle-ages/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Ce que la force change dans le muscle, musculation et rapport à la nourriture, quelques minutes d'effort par jour, la règle des ischios d'une équipe de football, et l'ex-pro qui veut mettre le peloton à la salle",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nCe soir, des études lues de près, et chaque fois la même question : qu'est-ce que ça change à une séance ?\n\nD'abord ce que l'entraînement fait à l'architecture du muscle. Ensuite une petite étude sur la musculation et le rapport à la nourriture, puis une cohorte sur quelques minutes d'effort vigoureux par jour. Après quoi, une règle de terrain d'une équipe de football sur les ischio-jambiers. Puis un ancien professionnel du Tour de France qui prédit que les années deux mille trente seront celles de la salle, et ce que cela donne en protocole simple. Pour finir, une étude modeste sur la stimulation électrique.\n\nPrécision de méthode : pour presque toutes ces études, je n'ai lu que des comptes rendus de presse, et pour la dernière, seulement le résumé. Je le dis chaque fois.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nLes études du soir sont lues par le compte rendu d'un site de presse, pas dans la revue. Les valeurs, les intervalles et les effectifs viennent donc de ces articles. La dernière est lue d'après son résumé sur PubMed.\n\nLes pages de Mirage News, de Florida Today, de Street Insider, de Malay Mail, d'Inc, du South China Morning Post et de Floelite étaient fermées. Je n'ai que des titres.\n\nRien de ce que j'ai dit ne remplace l'avis d'un médecin.\n\nBonne séance, et à demain.",
+   "chapters": [
+    {
+     "id": "etude-fascicules",
+     "title": "L'étude : ce que la musculation change dans l'architecture du muscle",
+     "kicker": "L'étude · revue systématique · adultes en bonne santé",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "summary": "Soixante-six essais, deux mille personnes : l'entraînement allonge un peu les fascicules et change leur angle. La force fait plus que l'étirement, mais le dosage reste mal connu.",
+     "script": "Soixante-six essais randomisés, plus de deux mille personnes. Voilà la matière d'une revue qui s'intéresse à une chose rarement évoquée en salle : la géométrie des fascicules du muscle.\n\nUn fascicule, c'est un faisceau de fibres musculaires. On en mesure deux choses à l'échographie : sa longueur, et l'angle avec lequel il s'accroche dans le muscle. Les auteurs veulent savoir si l'entraînement les modifie, et si ces changements vont avec de meilleurs résultats.\n\nLe type d'étude : une revue avec méta-analyse, préenregistrée, qui ne garde que des essais randomisés avec un groupe témoin, des programmes d'au moins trois semaines et deux séances par semaine. Les participants sont surtout des jeunes en bonne santé : quarante-six essais sur soixante-six. L'âge moyen est de trente-six ans, et trente pour cent des participants sont des femmes. Les programmes durent huit semaines en médiane, à trois séances par semaine.\n\nLes effets. Sur la longueur des fascicules, l'effet moyen est de zéro virgule quarante-cinq, ce qui est modeste. Sur l'angle, il est du même ordre. Les deux sont statistiquement solides en moyenne.\n\nMais l'important est dans la comparaison. Pour les programmes de force et de puissance, l'effet sur la longueur monte autour de zéro virgule soixante. Pour l'étirement, il est plus faible, et il n'est pas significatif. Pour l'angle, la force fait augmenter la valeur, et ni les contractions excentriques seules ni l'isométrique ne montrent un effet net. Attention : ces comparaisons sont mélangées avec l'âge des participants, donc la conclusion sur le type de contraction n'est pas propre.\n\nEnsuite, ce que ces changements annoncent. D'un essai à l'autre, les études où l'architecture change plus sont aussi celles où la taille du muscle et la force augmentent plus. Ce n'est pas le cas pour la mobilité. Ce sont des comparaisons entre études, pas entre personnes. On ne peut pas dire qu'un athlète dont les fascicules changent plus progresse plus.\n\nLes limites sont sérieuses. Le risque de biais est jugé modéré : neuf études à risque élevé et cinquante-trois avec des réserves. Les courbes laissent penser à un biais de publication. La façon de mesurer compte aussi, puisque les fascicules longs dépassent la fenêtre de l'échographie et qu'il faut les extrapoler. Et les intervalles de prédiction sont très larges : pour une personne donnée, l'effet pourrait aller dans les deux sens.\n\nVerdict : solide sur le sens, mince sur le dosage. Les auteurs ne trouvent pas d'effet clair de la durée, de la charge ou du nombre de séances, peut-être faute de variété dans les programmes.\n\nPour la séance, il reste une idée utile : si tu veux changer l'architecture du muscle, des séries de force pèsent plus que de l'étirement seul.\n\nPour l'image, pense au câble d'un pont. Le même acier, mais ce n'est pas la même chose de le tendre en long ou de changer l'angle auquel il s'ancre.",
+     "flag": "Étude lue d'après le compte rendu de Bioengineer.org, pas l'article lui-même. Effectifs et valeurs rapportés par ce compte rendu. Le journal n'est pas indiqué dans ce que j'ai lu. L'image finale est de ma main, pas de la source.",
+     "sources": [
+      {
+       "label": "Bioengineer.org, fascicules et entraînement",
+       "url": "https://bioengineer.org/exercise-training-modestly-changes-muscle-fascicle-geometry-review-finds/"
+      }
+     ]
+    },
+    {
+     "id": "etude-muscu-restriction-alimentaire",
+     "title": "L'étude : la musculation change-t-elle le rapport à la nourriture ?",
+     "kicker": "L'étude · petit essai · d'après un compte rendu",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Douze semaines de musculation chez dix-neuf adultes en surpoids : plus de contrôle sur l'alimentation, moins de désinhibition, mais pas de baisse de poids ni de calories mangées.",
+     "script": "Est-ce qu'une personne qui se met à la musculation mange différemment, sans qu'on le lui demande ? C'est la question d'une équipe de l'école de médecine de l'Université du Colorado, menée par Kelly Cosgrove, dont le travail est paru dans l'International Journal of Obesity. Je l'ai lu à travers un compte rendu de presse, qui s'appuie sur Medscape.\n\nLe type d'étude : un petit essai, sans tirage au sort pour le groupe principal. Dix-neuf adultes en surpoids ou en obésité, d'âge moyen quarante ans, dont quatre-vingt-quatre pour cent de femmes. Ils font douze semaines de musculation, quatre séances d'environ quarante-cinq minutes par semaine. Ils ont choisi eux-mêmes ce programme.\n\nPour comparer, les chercheurs ont repris un autre groupe, de dix-sept adultes issus d'une autre étude, mis au hasard sur un régime visant à retirer environ cinq cents calories par jour. Ce n'est donc pas une comparaison directe dans le même essai.\n\nLes résultats. La masse maigre augmente de six cents grammes en moyenne. Le poids et le pourcentage de graisse ne changent pas de façon significative. Sur les questionnaires, la retenue alimentaire, c'est-à-dire la capacité à contrôler ce qu'on mange, augmente, et la désinhibition, le fait de manger au-delà de ce qu'on voulait, diminue. La faim ne change pas.\n\nDeux nuances. D'abord, la retenue augmente plus dans le groupe au régime que dans le groupe musculation. Ensuite, la musculation ne change pas les calories mangées à un buffet de test, ni la réponse du cerveau à des images d'aliments très caloriques dans les régions étudiées au départ. Une analyse plus large du cerveau montre quelques différences, avec des réponses qui baissent après la musculation et montent après le régime.\n\nLes limites sont celles que les auteurs notent eux-mêmes. L'échantillon est petit. Il est surtout féminin, donc on ne sait pas si cela vaut pour les hommes. Et comme les participants ont choisi leur groupe, un biais de sélection est possible.\n\nLe verdict : anecdotique à prometteur. Un signal intéressant sur la tête, pas une preuve d'effet sur la balance. Les auteurs parlent eux-mêmes de preuve préliminaire.\n\nCe que cela change à une séance de force : rien sur la technique. Mais pour la programmation, c'est un argument de plus pour tenir la régularité, parce que l'effet que décrit l'étude passe par les questionnaires, pas par une perte de poids. Et surtout, il ne faut pas en conclure que la salle remplace une démarche alimentaire encadrée.",
+     "flag": "Étude lue d'après Wisevoter, qui cite Medscape. Article de l'International Journal of Obesity non lu. Groupe de comparaison issu d'une autre étude, non randomisé avec le groupe musculation. Pas de conseil médical ni alimentaire.",
+     "sources": [
+      {
+       "label": "Wisevoter, musculation et retenue alimentaire",
+       "url": "https://wisevoter.com/world/us/2026/12/10/resistance-training-dietary-restraint-obesity-study"
+      }
+     ]
+    },
+    {
+     "id": "etude-vilpa-demence",
+     "title": "L'étude : une à cinq minutes d'effort vigoureux par jour, et la démence",
+     "kicker": "L'étude · cohorte · observationnelle",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Chez trente et un mille Britanniques suivis sept ans, quelques minutes d'effort intense réparties dans la journée vont avec moins de démence. Une association, pas une preuve.",
+     "script": "Cinq minutes par jour. D'après un compte rendu de Women's Health, c'est l'effort vigoureux associé à un risque de démence divisé par deux, dans une étude parue dans le BMJ. Regardons ce que cela veut dire, et ce que cela ne dit pas.\n\nLe type d'étude : une cohorte. Des chercheurs ont suivi plus de trente et un mille adultes britanniques. Chacun a porté un capteur au poignet pendant une semaine, puis ses diagnostics ont été suivis pendant sept ans. Personne n'a été assigné à un programme. On compare des gens qui bougent différemment, c'est tout.\n\nLes résultats rapportés. Deux minutes d'effort vigoureux par jour, en rafales d'une minute au plus, vont avec un risque de démence réduit d'environ vingt-huit pour cent. Cinq minutes par jour, en séquences d'une minute, vont avec un risque réduit de moitié.\n\nLe point qui rend l'étude intéressante : les participants ne faisaient pas de séances structurées. Ces efforts viennent de la vie courante, comme monter des escaliers vite ou marcher à un rythme où l'on ne peut plus parler. Les auteurs l'appellent activité vigoureuse intermittente de la vie quotidienne. Ils notent que cela demande peu de temps, pas de matériel, et reste accessible aux personnes qui ne peuvent pas s'entraîner.\n\nCe que le compte rendu ne dit pas, et qui compte. Une cohorte ne prouve pas la cause. Les gens qui font ces efforts brefs sont peut-être aussi plus en forme au départ, et le sont déjà avant. Le mécanisme n'est pas établi. L'article rappelle seulement que de courts efforts intenses améliorent la capacité cardiorespiratoire, qui joue sur la santé du cerveau et des vaisseaux. Et je ne sais pas de quand date cette étude : le compte rendu de Women's Health ne le précise pas.\n\nLes recommandations officielles ont d'ailleurs supprimé l'exigence de dix minutes minimum par séquence, au vu de ce type de données. L'objectif reste soixante-quinze minutes d'activité vigoureuse par semaine, d'après l'article.\n\nMon verdict : prometteur, pas démontré. Pour un pratiquant de CrossFit, le message est ailleurs. Ses séances dépassent déjà largement ces minutes. L'intérêt, c'est pour les jours sans séance, où l'on peut garder quelques rafales d'effort dans la journée.\n\nUne question reste entière : si l'effet était réel, faudrait-il remplacer les séances longues par ces rafales, ou seulement les ajouter ?",
+     "flag": "Étude lue d'après un article de Women's Health, qui cite le BMJ. Date de l'étude et nom des auteurs non donnés dans l'article. Observationnel : aucune causalité. Valeurs rapportées par l'article, non vérifiées. Pas de conseil médical.",
+     "sources": [
+      {
+       "label": "Women's Health, cinq minutes d'effort et démence",
+       "url": "https://www.womenshealthmag.com/uk/health/mental-health/a74649112/5-minutes-exercise-dementia/"
+      }
+     ]
+    },
+    {
+     "id": "perf-sprint-ischios-utah",
+     "title": "La perf : un sprint par semaine, la règle d'une équipe de football universitaire",
+     "kicker": "La perf · témoignage de terrain",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "transition",
+     "summary": "Pour garder ses joueurs en bonne santé, l'entraîneur de l'Université d'Utah suit au quotidien leur vitesse maximale. Un joueur qui n'a pas atteint sa pointe en cinq jours doit faire un sprint complet.",
+     "script": "Morgan Scalley a pris la tête de l'équipe de football américain de l'Université d'Utah en décembre dernier. Il a identifié deux chantiers : la préparation physique et la science du sport. Il ne se présente pas comme un spécialiste, et le dit.\n\nIl recrute Steve Saunders, ancien directeur de la performance des Ravens de Baltimore, sur la recommandation d'un ancien joueur qui parle de lui comme d'un cerveau de la préparation physique. Le principe de Saunders, d'après le journal Deseret News : tout ce qui se fait en salle sert à faire de meilleurs joueurs de football, pas forcément de meilleurs soulevés de fonte. Les séances sont adaptées par poste. Le quarterback raconte que des joueurs de ligne ont perdu cinq à dix livres de graisse et pris dix à quinze livres de muscle pendant l'été. C'est un témoignage, pas une mesure.\n\nLe plus intéressant pour un pratiquant est la règle sur les ischio-jambiers. Scalley explique que si on ne s'entraîne pas à pleine vitesse, on ne protège pas les ischios. Chaque jour, l'équipe suit avec des capteurs de type GPS la vitesse atteinte par chaque joueur. Si un joueur n'a pas atteint sa vitesse maximale dans les cinq derniers jours, on lui demande un sprint complet. L'objectif est que chacun touche sa pointe chaque semaine.\n\nL'équipe surveille aussi la charge. Parfois, on lève le pied sur un joueur à l'entraînement. D'autres fois, on augmente la charge de celui qui a peu joué.\n\nLe résultat : l'équipe est, selon l'article, relativement épargnée par les blessures cette saison, avec un seul joueur gêné depuis cinq matchs. L'article reconnaît aussi une part de chance dans un sport de collision, et ne prouve rien sur la cause.\n\nCe que j'en retiens, comme règle de programmation. L'exposition à la vitesse maximale est une dose, au même titre que la charge sur la barre. Si elle disparaît pendant des semaines, le muscle n'y est plus préparé quand elle revient. Cette lecture est la mienne, tirée de la logique de Scalley, pas d'une étude.\n\nIl reste une limite évidente. On parle de footballeurs d'un programme de haut niveau, avec des capteurs et des préparateurs. Cela ne se transpose pas tel quel à un athlète de CrossFit.\n\nMais l'idée de fond se transpose : noter à quand remonte le dernier effort maximal, et ne pas laisser la semaine passer sans lui.",
+     "flag": "Source unique : Deseret News (newsletter Ute Insiders), récit de terrain, aucune étude. Les chiffres de gain musculaire sont des propos de joueur. La règle des cinq jours est une citation de l'entraîneur. Le lien avec les ischio-jambiers et la dose est une interprétation de ma part.",
+     "sources": [
+      {
+       "label": "Deseret News, la préparation physique d'Utah",
+       "url": "https://www.deseret.com/sports/2026/12/10/morgan-scalley-utah-strength-and-conditioning-sports-science/"
+      }
+     ]
+    },
+    {
+     "id": "perf-force-endurance-van-garderen",
+     "title": "La perf : un ancien du Tour veut mettre le peloton à la salle",
+     "kicker": "La perf · avis d'expert",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "summary": "Tejay van Garderen prédit que la musculation sera aux années deux mille trente ce que le capteur de puissance a été aux années deux mille. Les données des montres de sport montrent déjà la tendance.",
+     "script": "La prochaine frontière du cyclisme, c'est un programme de musculation toute l'année. La phrase est de Tejay van Garderen, dans le magazine Velo. Il a passé onze ans dans le peloton professionnel, jusqu'en deux mille vingt et un. Il a terminé cinquième du Tour de France en deux mille douze et en deux mille quatorze. Aujourd'hui, il a trente-huit ans et passe sa certification de préparateur physique.\n\nSon raisonnement. Le capteur de puissance a changé l'entraînement dans les années deux mille. La grande vague des glucides a changé les courses dans les années vingt. Pour lui, les années trente seront celles de la force. Il décrit un peloton où la plupart des coureurs font un mois de salle en hiver et ne touchent plus une barre de toute la saison.\n\nIl parle aussi de son vécu. Il a eu des douleurs dans le dos et la hanche à la fin de sa carrière, qui ont disparu depuis qu'il va à la salle. Sur ses vidéos, il montre une photo du Tour où il se juge faible, menton sur le cintre, genoux qui rentrent. À côté de lui, Geraint Thomas, qu'il décrit comme solide comme un roc, et qui a fait une longue carrière.\n\nLe magazine tempère. Il appelle cela une opinion tranchée. Il rappelle qu'un programme de douze mois est difficile à tenir pour un professionnel en pleine saison, et que la plupart des équipes appliquent des séances d'entretien en saison, un travail plus lourd l'hiver. Il note aussi qu'un coureur qui ne fait aucune force se prive de marge, et qu'un amateur n'a pas d'excuse pour ne pas faire deux séances par semaine.\n\nLes données des montres vont dans le même sens. D'après le rapport annuel de Garmin, publié le neuf décembre, les séances de musculation ont augmenté de vingt-six pour cent chez ses utilisateurs, cinq années de suite à plus de vingt pour cent. Strava classe pour la première fois la force à la troisième place de ses sports, avec cinquante pour cent d'activités de plus.\n\nUn autre résultat, curieux : chez les utilisateurs de Garmin, le score de sommeil baisse de deux points le week-end et le samedi est le jour de plus fort stress. Le rapport n'en donne pas la cause.\n\nVerdict : anecdotique pour la prédiction, solide pour la tendance. Une opinion d'ancien pro n'est pas un essai. Les chiffres des montres décrivent un public qui s'équipe, pas des gains de performance.\n\nOn parlait mardi de la musculation lourde ou légère après cinquante-cinq ans, avec un constat voisin : une charge plus haute n'apportait qu'un petit avantage de plus, dans un petit essai.",
+     "flag": "Sources : article de Velo, rapport Garmin relayé par Triatlón Noticias, ZDNET pour Strava. Les chiffres viennent des éditeurs de montres et de leurs relais. Aucune étude citée par Velo pour l'effet de la force sur la performance cycliste, c'est une opinion d'expert.",
+     "sources": [
+      {
+       "label": "Velo, la révolution de la force dans le cyclisme",
+       "url": "https://velo.outsideonline.com/road/road-training/a-strength-training-revolution-could-transform-pro-cycling/"
+      },
+      {
+       "label": "Triatlón Noticias, rapport Garmin 2026",
+       "url": "https://en.triatlonnoticias.com/entrenamientos-triatlon/informe-garmin-2026-entrenamiento-descanso/"
+      },
+      {
+       "label": "ZDNET, la force chez Strava",
+       "url": "https://www.zdnet.com/tech/strava-strength-training-apple-google-garmin-whoop/"
+      }
+     ]
+    },
+    {
+     "id": "a-tester-force-toute-lannee",
+     "title": "À tester : deux séances de force toute l'année",
+     "kicker": "À tester · avis d'expert",
+     "forme": "mode d'emploi",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "summary": "Un protocole simple tiré de l'article de Velo : deux séances par semaine douze mois sur douze, une séance d'endurance en moins, quelques exercices de base. Testé par personne dans une étude, à prendre comme une piste.",
+     "script": "Imagine la semaine d'un coureur à pied ou d'un cycliste du dimanche. Quatre sorties, aucune barre. L'article de Velo propose un autre découpage, et je le retiens comme une piste à essayer, pas comme un protocole validé.\n\nD'abord, le public. Le texte parle de cyclistes, professionnels et amateurs. Aucune étude n'est citée pour ce protocole. C'est l'avis d'un ancien professionnel et de préparateurs. Pour un pratiquant de CrossFit, qui lève déjà, l'intérêt est ailleurs : la leçon vaut pour les semaines où l'endurance prend toute la place.\n\nÉtape un. Deux séances de force par semaine, toute l'année, y compris en période chargée. Le magazine dit qu'il n'est pas difficile de trouver ce temps pour deux séances, cinquante semaines par an, vacances exclues.\n\nÉtape deux. Si le temps manque, retirer une sortie d'endurance par semaine plutôt que sauter la salle. Beaucoup de préparateurs le conseillent, selon l'article.\n\nÉtape trois. Des exercices de base. L'auteur cite le squat avant et l'isométrique contre un mur, assis sans chaise, qu'il a ajouté à son échauffement avant de rouler.\n\nÉtape quatre. En saison chargée, passer à une séance d'entretien plutôt que de tout arrêter. C'est le modèle des équipes professionnelles : séance complète en hiver, maintien en course.\n\nPour donner un peu de fond, revenons à la revue sur les fascicules. Elle classe comme programmes de force ceux où la charge moyenne dépasse environ soixante-dix pour cent du maximum sur une répétition. Ce seuil est un repère de classement dans cette revue, pas une prescription.\n\nL'auteur de l'article ajoute un point honnête. Sa propre progression en salle coïncide avec une sortie de troubles alimentaires et de déficit énergétique. Il ne peut pas séparer ce qui vient de la force.\n\nCe que je ne dis pas : que cela fait gagner des watts ou des minutes, ou que cela évite les blessures. Aucune étude lue ce soir ne le montre.\n\nUn conseil de méthode : note pendant six semaines tes séances, ta fatigue et tes chronos. Sans trace, tu ne sauras pas ce qui a marché.",
+     "flag": "Protocole tiré de l'article de Velo, opinion et expérience personnelle, aucune étude citée. Public testé : aucun. Le seuil de soixante-dix pour cent vient de la revue sur les fascicules, lue par compte rendu, et sert de classement dans cette revue. Pas de conseil médical.",
+     "sources": [
+      {
+       "label": "Velo, force et cyclisme",
+       "url": "https://velo.outsideonline.com/road/road-training/a-strength-training-revolution-could-transform-pro-cycling/"
+      },
+      {
+       "label": "Bioengineer.org, fascicules",
+       "url": "https://bioengineer.org/exercise-training-modestly-changes-muscle-fascicle-geometry-review-finds/"
+      }
+     ]
+    },
+    {
+     "id": "etude-ems-muscu-resume",
+     "title": "L'étude en bref : électrostimulation ou musculation, quarante-cinq hommes",
+     "kicker": "L'étude · essai randomisé · d'après le résumé",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "summary": "Huit semaines, quarante-cinq hommes en surpoids : la stimulation électrique du corps entier et la musculation améliorent la composition corporelle, la musculation gagne en force.",
+     "script": "Pour finir, une étude courte, lue d'après son résumé sur PubMed. Elle compare, sur huit semaines, la stimulation électrique du corps entier à la musculation.\n\nQui : quarante-cinq hommes en surpoids ou obèses, répartis au hasard en trois groupes de quinze. Un groupe fait de l'électrostimulation à quatre-vingt-cinq hertz, deux fois par semaine. Un autre fait de la musculation à soixante-cinq à quatre-vingts pour cent du maximum. Le troisième est témoin. Chaque groupe actif fait vingt-quatre séances.\n\nLes résultats. Les deux groupes actifs perdent de la masse corporelle par rapport au témoin. L'électrostimulation fait baisser le pourcentage de graisse. La musculation augmente la masse maigre et donne plus de gains de force. Les enzymes du foie et un marqueur d'inflammation baissent dans les deux groupes. Un petit ARN circulant, le miR neuf cent trente-cinq, diminue seulement après la musculation.\n\nLes limites : un petit effectif, des hommes seulement, huit semaines, et un résumé qui ne dit pas tout. Au total : anecdotique, utile pour une idée. L'électrostimulation peut être une solution pour ceux qui ne peuvent pas faire de musculation classique. Pour qui peut s'entraîner, la barre garde l'avantage sur la force.",
+     "flag": "Résumé PubMed seul. Petit effectif, hommes en surpoids, huit semaines. L'interprétation sur les personnes qui ne peuvent pas s'entraîner est celle des auteurs.",
+     "sources": [
+      {
+       "label": "PubMed, électrostimulation et musculation",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43163598/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
