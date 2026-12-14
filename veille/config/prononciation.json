@@ -698,5 +698,121 @@
  [
   "\\bKosmOS\\b",
   "Kosmos"
+ ],
+ [
+  "\\bIIS\\b",
+  "I I S"
+ ],
+ [
+  "\\bNemesIIS\\b",
+  "Némésis"
+ ],
+ [
+  "\\bIIS2bleed\\b",
+  "I I S tou blide"
+ ],
+ [
+  "\\bINTUSI\\b",
+  "Intouzi"
+ ],
+ [
+  "\\bFPGA\\b",
+  "F P G A"
+ ],
+ [
+  "\\bCISA\\b",
+  "Cisa"
+ ],
+ [
+  "\\bCERT-EU\\b",
+  "Cert E U"
+ ],
+ [
+  "\\bGLF OS\\b",
+  "G L F O S"
+ ],
+ [
+  "\\bNixOS\\b",
+  "Nix O S"
+ ],
+ [
+  "\\bKDE\\b",
+  "K D E"
+ ],
+ [
+  "\\bGIA\\b",
+  "G I A"
+ ],
+ [
+  "\\bNASM\\b",
+  "N A S M"
+ ],
+ [
+  "\\bIMME\\b",
+  "I M M E"
+ ],
+ [
+  "\\bAILISHENG\\b",
+  "Aïlicheng"
+ ],
+ [
+  "\\bDGFiP\\b",
+  "D G Fip"
+ ],
+ [
+  "\\bASP\\.NET\\b",
+  "A S P dotnet"
+ ],
+ [
+  "\\.NET Framework\\b",
+  "dotnet Framework"
+ ],
+ [
+  "\\bIRCAM\\b",
+  "Ircam"
+ ],
+ [
+  "\\bITV4\\b",
+  "I T V quatre"
+ ],
+ [
+  "\\bITV\\b",
+  "I T V"
+ ],
+ [
+  "\\bBBC\\b",
+  "B B C"
+ ],
+ [
+  "\\bOCDE\\b",
+  "O C D E"
+ ],
+ [
+  "\\bFIV\\b",
+  "F I V"
+ ],
+ [
+  "\\bARP\\b",
+  "Arpe"
+ ],
+ [
+  "\\bCERN\\b",
+  "Cerne"
+ ],
+ [
+  "\\bVAELIS\\b",
+  "Vaélis"
+ ],
+ [
+  "\\bJAMA\\b",
+  "Jama"
+ ],
+ [
+  "\\bGLP-1\\b",
+  "G L P un"
+ ],
+ [
+  "\\bCNIL\\b",
+  "Cnil"
  ]
 ]

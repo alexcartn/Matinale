@@ -1,0 +1,606 @@
+{
+ "version": 2,
+ "date": "2026-12-14",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Le ralenti d'une pelle électrique selon son huile, l'interface qui suit l'état de la machine, un capteur qui s'étalonne sur le terrain, et JCB privé d'un contrat autonome",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le lundi quatorze décembre.\n\nLe week-end a été calme côté annonces. Alors on prend le temps de lire ce qui a été publié la semaine dernière dans les bases de brevets.\n\nD'abord une demande de Kubota, où le ralenti d'une machine électrique dépend du type d'huile dans le circuit. Ensuite deux dépôts qui parlent de l'opérateur : l'écran de Komatsu qui montre le schéma des leviers avant de libérer la machine, et la tractopelle de JCB qui roule siège retourné. Un troisième dépôt de Komatsu, sur un capteur trois D qui s'étalonne grâce au terrain.\n\nPuis la suite de l'affaire JCB, qui touche maintenant un contrat de véhicules autonomes. Une chargeuse compacte électrique chinoise à cinq moteurs. Deux pelles compactes sur pneus de Liebherr qui collectionnent les prix de design. La stratégie de la deuxième marque, vue par Epiroc en Chine. Et des brèves.\n\nOn commence par Kubota.",
+   "outro": "Voilà pour ce lundi. Ce qui manque.\n\nPour les brevets, la base européenne m'a donné les résumés et les fiches. J'ai lu les revendications de JCB, pas celles des trois demandes américaines : l'outil ne les rend pas sans clé pour la base américaine.\n\nUn dépôt de Doosan Bobcat, publié le neuf décembre, porte sur la commande par l'effort de machines à actionneurs électriques. Je n'en ai que le titre, sans résumé ni revendications. On y reviendra quand le texte sera disponible.\n\nLes flux sur l'électro-hydraulique, le logiciel embarqué, les normes, les outils de simulation et l'écoconception n'ont rien donné ce week-end, et plusieurs recherches sont revenues illisibles.\n\nPages fermées : For Construction Pros, dont une annonce de JCB sur sa production de pelles compactes et une vidéo de Komatsu, le Business Journal de Milwaukee sur des embauches chez Wacker Neuson, et The Sentinel sur une commande britannique de JCB. Je n'ai que les titres.\n\nBonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "kubota-ralenti-huile",
+     "title": "Brevet du jour : Kubota règle le ralenti sur l'huile",
+     "kicker": "Électrification · brevet · demande publiée",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "question",
+     "summary": "Une demande de Kubota décrit une machine électrique qui baisse le régime de son moteur quand aucun levier n'est actionné, à un ralenti calculé selon le type et la température de l'huile hydraulique.",
+     "script": "Une machine électrique n'a pas de ralenti au sens du diesel. Son moteur peut tourner lentement, s'arrêter, repartir en une fraction de seconde. Alors pourquoi Kubota dépose-t-il une demande de brevet sur le ralenti d'une machine électrique ? Parce que la pompe hydraulique, elle, garde ses exigences.\n\nLa demande est publiée aux États-Unis le dix décembre. Déposant : Kubota Corporation. Un seul inventeur, Junki Ito. La priorité japonaise date de juin deux mille vingt-cinq. J'ai lu le résumé et la fiche bibliographique, pas les revendications.\n\nVoici ce que décrit le résumé. Le contrôleur fait tourner le moteur électrique à son régime nominal. Un capteur surveille la pression de pilotage qui agit sur les distributeurs. Tant que cette pression reste sous un seuil, c'est qu'aucun levier n'est actionné. Si cela dure un certain temps, le contrôleur baisse le régime vers un ralenti.\n\nC'est là que l'idée devient intéressante. Ce ralenti n'est pas fixe. Il est calculé à partir de deux informations : le type d'huile hydraulique, saisi par une interface, et la température de l'huile, mesurée par une sonde. Dès que la pression de pilotage repasse le seuil, le moteur remonte à son régime nominal.\n\nPourquoi l'huile ? Le résumé ne le dit pas. Mon hypothèse, et ce n'est qu'une hypothèse, c'est la viscosité. Une huile froide ou épaisse ne se comporte pas comme une huile chaude et fluide. Un ralenti trop bas avec une huile froide peut rendre la reprise molle, ou mal servir la pompe. Un ralenti trop haut avec une huile chaude consomme de la batterie pour rien. Adapter le ralenti à l'huile, c'est chercher le régime le plus bas qui reste sûr pour le circuit.\n\nDeux détails méritent qu'on s'y arrête.\n\nLe premier : l'inactivité se détecte encore par la pression de pilotage. La machine décrite garde donc une commande hydraulique pilotée, avec un capteur de pression pour savoir si quelqu'un touche un levier. Le contrôleur ne lit pas directement une consigne électrique. C'est une électrification par remplacement du moteur thermique, avec un logiciel qui apprend à tirer parti de la souplesse du moteur électrique.\n\nLe second : le type d'huile est une donnée saisie. Quelqu'un, en atelier ou à la livraison, doit dire à la machine ce qu'elle contient. D'où une question de terrain. Que se passe-t-il si la saisie est fausse, ou oubliée après une vidange avec une huile biodégradable ? Le résumé n'en dit rien.\n\nLe classement de la demande ajoute une piste. Elle porte aussi un code qui couvre l'enregistrement des données de fonctionnement d'un véhicule. Sans les revendications, impossible de dire ce qui est enregistré.\n\nRetenons l'idée principale : sur une pelle électrique, le ralenti devient un réglage calculé, et plus une valeur figée en usine.\n\nLa question que laisse ce dépôt est simple. Sur une pelle électrique, l'autonomie se gagne-t-elle désormais dans ces réglages fins de régime, autant que dans la taille de la batterie ?",
+     "flag": "Demande US 2026/0395607 A1, Kubota, publiée le 10/12/2026 : résumé et bibliographie lus via EPO OPS, revendications non accessibles (base USPTO non configurée). L'explication par la viscosité est une hypothèse de la rédaction, pas un énoncé du brevet. Classement G07C 5/02 relevé dans la fiche.",
+     "sources": [
+      {
+       "label": "Espacenet, US20260395607A1 (Kubota)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260395607A1"
+      }
+     ]
+    },
+    {
+     "id": "komatsu-jcb-interface-etat",
+     "title": "Avant de bouger : l'écran des leviers, et le siège qui se retourne",
+     "kicker": "Sécurité · HMI · brevets",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "summary": "Komatsu décrit un écran qui affiche la correspondance entre les leviers et les mouvements avant que l'équipement ne devienne actif. JCB revendique une tractopelle qui roule en mode arrière, siège tourné vers la pelle, avec commandes dédiées et caméra sur le chargeur.",
+     "script": "On parlait la semaine dernière d'un pilote unique pour plusieurs machines, y compris celles d'autres marques. Ce matin, deux dépôts qui traitent le même risque par deux bouts : l'opérateur qui ne sait pas exactement ce que fera son levier.\n\nLa scène est banale sur un chantier de location. Un opérateur monte dans une pelle qu'il ne connaît pas. Selon les marchés et les réglages, le levier gauche peut commander la flèche ou le balancier. Il pousse, et le bras ne fait pas ce qu'il attendait.\n\nKomatsu propose une réponse, dans une demande publiée aux États-Unis le dix décembre. Neuf inventeurs, et une famille qui remonte à une priorité japonaise de septembre deux mille vingt et un. Le résumé décrit un processeur qui affiche un écran de confirmation avant que l'équipement de travail ne devienne actif. On y voit une image du levier, et la correspondance entre chaque direction du levier et le mouvement de l'équipement. Le titre parle de système d'activation. Sans les revendications, je ne sais pas si l'opérateur doit valider l'écran pour libérer la machine, ou s'il le voit seulement passer.\n\nC'est une idée simple, et c'est ce qui la rend utile. Le schéma de commande existe depuis toujours, sur un autocollant dans la cabine. Ici, il devient une étape du démarrage, liée au réglage réellement actif.\n\nLe second dépôt vient de JCB, sous son nom juridique, Bamford Excavators. C'est une demande européenne publiée le neuf décembre, et là, j'ai les revendications.\n\nElles décrivent une tractopelle dont le siège pivote entre deux positions : face au chargeur, ou face à la pelle arrière. Siège tourné vers l'arrière, la machine peut rouler dans un mode dédié. Une molette sur un levier fixé au siège dirige les roues avant. Un sélecteur sur l'autre levier choisit marche avant, neutre ou marche arrière. Une pédale d'accélérateur et une pédale de frein, à l'arrière du poste, deviennent actives. Le levier de transmission habituel est désactivé. Et la vitesse est limitée dans ce mode.\n\nIl y a aussi une caméra, à l'avant de la cabine. Elle filme le chargeur, son outil, et les roues avant. Sur l'écran, des lignes de trajectoire suivent l'angle de braquage. L'opérateur roule en regardant la pelle, et voit sur l'écran ce qui se passe dans son dos.\n\nL'abrégé ajoute une logique d'affichage. Les informations de conduite s'affichent sur l'écran que l'opérateur a devant lui, selon la position du siège : mode de direction, deux ou quatre roues motrices, alignement des roues.\n\nLe point commun entre les deux dépôts, c'est que l'interface suit l'état réel de la machine. Chez Komatsu, l'écran montre le schéma de commande en vigueur. Chez JCB, les commandes actives et l'écran utile changent avec la position du siège, et ce qui ne doit pas servir est désactivé. C'est de la sécurité par l'interface, pas par une alarme.\n\nReste l'usage. La revendication de JCB sur la vitesse limitée ne donne aucun chiffre. Et l'écran de Komatsu n'aide que s'il est lu. Un opérateur pressé apprend vite à passer un écran de confirmation.\n\nLe verdict : deux dépôts sans algorithme savant, qui disent la même chose. Le réglage de commande devient une donnée que la machine affiche et contrôle, et plus seulement une affaire d'habitude.",
+     "flag": "Komatsu : US 2026/0395606 A1, publiée le 10/12/2026, résumé et bibliographie lus, revendications non accessibles. JCB : EP 4851383 A2 (Bamford Excavators), publiée le 9/12/2026, résumé et revendications lus via EPO OPS. Le lien avec le chapitre du 9 décembre sur le pilote multi-machines de Komatsu est un rappel de la rédaction.",
+     "sources": [
+      {
+       "label": "Espacenet, US20260395606A1 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260395606A1"
+      },
+      {
+       "label": "Espacenet, EP4851383A2 (JCB)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4851383A2"
+      }
+     ]
+    },
+    {
+     "id": "komatsu-etalonnage-terrain",
+     "title": "Un capteur trois D qui s'étalonne sur le terrain parcouru",
+     "kicker": "Perception · brevet · demande publiée",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "ouverture",
+     "summary": "Komatsu compare la forme du sol déduite des positions de la machine à celle mesurée par un capteur trois D après son passage, et corrige le capteur avec l'écart.",
+     "script": "Après l'interface, la perception. Comment vérifier qu'un capteur trois D monté sur une machine voit juste, sans cible d'étalonnage et sans technicien ? Komatsu propose que la machine se serve du sol qu'elle vient de parcourir.\n\nLa demande est publiée aux États-Unis le dix décembre, déposant Komatsu, avec des priorités japonaises de novembre deux mille vingt-deux et novembre deux mille vingt-trois. Son classement inclut le code des lidars.\n\nLe principe tient en deux mesures du même terrain.\n\nPremière mesure : un capteur de position suit le déplacement de la machine. Quand elle roule, ses chenilles ou ses roues épousent le sol. Une unité de calcul en déduit une forme du terrain, à partir des positions successives.\n\nSeconde mesure : le capteur trois D regarde le sol après le passage de la machine, et calcule lui aussi une forme du terrain.\n\nUne unité d'étalonnage compare les deux formes, et corrige le capteur trois D avec l'écart.\n\nL'idée est astucieuse parce qu'elle prend pour référence ce que la machine mesure bien : sa propre position. Le résumé dit seulement capteur de position, sans préciser s'il s'agit de GNSS. Le classement européen ajoute le code des lames de bouteurs et de niveleuses. La machine visée est donc probablement un engin qui roule sur le terrain qu'il façonne.\n\nLes limites se devinent. Un sol meuble se tasse sous les chenilles. La forme vue par le capteur après le passage n'est donc pas tout à fait celle que décrit la trajectoire. Et la précision de l'étalonnage dépend de celle du positionnement. Le résumé n'en dit rien, et je n'ai pas les revendications.\n\nCe dépôt rejoint un fil qu'on suit depuis des semaines. La perception embarquée doit rester juste dans la durée, pas seulement le jour de la livraison. Un capteur qui se recale pendant le travail, c'est moins d'arrêts pour la maintenance, et une confiance mieux fondée dans ce que la machine croit voir.\n\nReste à savoir à quelle fréquence, et avec quelle tolérance. Ce sera dans les revendications, quand on pourra les lire.",
+     "flag": "US 2026/0396540 A1 (Komatsu), publiée le 10/12/2026 : résumé et bibliographie lus, revendications non accessibles. Classements relevés : G01S 17/89, G01S 7/497, E02F 3/76 (CPC EP). La nature du capteur de position (GNSS ou autre) n'est pas précisée dans le résumé. Les limites (tassement du sol) sont une analyse de la rédaction.",
+     "sources": [
+      {
+       "label": "Espacenet, US20260396540A1 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260396540A1"
+      }
+     ]
+    },
+    {
+     "id": "jcb-contrat-autonome-suite",
+     "title": "JCB, la suite : un contrat de véhicules autonomes en attente",
+     "kicker": "Concurrence · suite",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "summary": "Le gouvernement britannique retire JCB d'une annonce de défense et met en attente un contrat d'environ quatre millions de livres pour des véhicules autonomes, le temps d'examiner les accusations de Channel 4. Audition du directeur général prévue le 12 janvier.",
+     "script": "Changement de registre. On en parlait jeudi et vendredi : l'affaire JCB et les machines arrivées en Russie. Elle a franchi un cran, et elle touche cette fois l'autonomie.\n\nLe fait nouveau : le gouvernement britannique a retiré JCB d'une annonce prévue pour la défense. Il a aussi mis en attente un contrat d'environ quatre millions de livres, qui devait financer le développement de véhicules autonomes par JCB. Le ministère de la Défense indique que JCB ne jouera aucun rôle dans les déplacements du ministre tant que les enquêtes sont en cours. Pour la BBC, le contrat serait suspendu plutôt qu'annulé.\n\nJe le tiens de NewsCord, un site qui agrège la couverture d'une quinzaine de médias. Je n'ai pas lu de communiqué du ministère.\n\nRappel du dossier. Le reportage de Channel 4 s'appuie sur des données de douane qui ont fuité. Il affirme que plus de deux mille engins et environ quinze mille envois de pièces sont arrivés en Russie, après les sanctions britanniques de juillet deux mille vingt-deux. Le Guardian précise que la chaîne évoque des distributeurs tiers en Turquie.\n\nUn point compte, et l'agrégateur le souligne : ces documents n'établissent pas que JCB a vendu directement à des acheteurs russes, ni qu'il a enfreint les sanctions. JCB rejette les accusations, dit respecter les sanctions et ses propres interdictions, et étudie une réponse juridique. Channel 4 maintient son enquête, passée selon elle par une vérification éditoriale et juridique poussée.\n\nUne date est fixée. Liam Byrne, qui préside la commission des Communes chargée des entreprises, demande au directeur général, Graeme Macdonald, de venir s'expliquer le douze janvier.\n\nPourquoi en reparler dans une revue d'ingénieur ? Parce que l'affaire montre une chose concrète. Un constructeur ne maîtrise pas où finissent ses machines une fois vendues par un distributeur, puis revendues. Les clients publics, eux, regardent désormais la chaîne jusqu'au bout, et ils ont un levier : leurs contrats.\n\nEt il y a un paradoxe. Le contrat gelé portait sur l'autonomie, c'est-à-dire sur des machines bourrées de capteurs et de logiciel. Ce sont aussi des machines qui savent dire où elles sont. La donnée de position, qui sert à la maintenance et à la gestion de flotte, peut devenir une pièce du dossier, dans un sens ou dans l'autre.\n\nProchaine étape le douze janvier, devant les députés. On y reviendra ce jour-là.",
+     "flag": "Source : NewsCord, agrégateur automatique qui cite BBC, Guardian, Independent et d'autres ; aucun communiqué officiel lu. Montant du contrat (environ 4 millions de livres) et date d'audition (12 janvier 2027) tels que rapportés. Les accusations de Channel 4 sont contestées par JCB. La remarque sur la donnée de position est une analyse de la rédaction.",
+     "sources": [
+      {
+       "label": "NewsCord, JCB retiré d'une annonce de défense",
+       "url": "https://newscord.org/article/uk-government-removes-jcb-from-defence-announcement-and-pauses-4-million-contrac--Story_20261210_UKgovernmentdropsJCB7b008b46_7898a435c723"
+      }
+     ]
+    },
+    {
+     "id": "ailisheng-chargeuse-cinq-moteurs",
+     "title": "Une chargeuse compacte électrique à cinq moteurs",
+     "kicker": "Électrification · communiqué",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "summary": "Le constructeur chinois AILISHENG annonce une nouvelle génération de chargeuses compactes électriques : batterie LFP, commande électro-hydraulique, cinq moteurs, gestion thermique globale. Un communiqué sans chiffres de performance.",
+     "script": "Après la politique, retour à la machine. Cinq moteurs électriques dans une chargeuse compacte. C'est le chiffre que met en avant AILISHENG, un constructeur chinois fondé en deux mille vingt-trois à Xiamen, dans le Fujian. Le jeudi onze décembre, il annonce la sortie de chaîne d'une nouvelle génération de chargeuses compactes électriques.\n\nPrudence d'abord. C'est un communiqué de presse diffusé par une agence, repris tel quel par un journal local américain. Aucun essai indépendant. Aucune fiche chiffrée dans le texte : ni capacité de batterie, ni charge utile, ni autonomie.\n\nCe qui m'intéresse, c'est le vocabulaire. Le constructeur parle d'une architecture à trois électriques : la batterie, la propulsion et la commande électriques, et la puissance hydraulique. Il insiste : la machine n'est pas un diesel dont on aurait remplacé le moteur par une batterie, mais un ensemble conçu d'un bloc.\n\nIl cite cinq briques. Une batterie lithium fer phosphate de plus grande capacité. Une nouvelle commande électro-hydraulique, qui coordonne la puissance électrique, la commande électronique et le débit hydraulique. Un système à cinq moteurs qui se partagent la traction et la puissance hydraulique. Une gestion thermique de toute la machine. Et une implantation revue pour l'entretien.\n\nCinq moteurs sur une chargeuse compacte, cela suggère une répartition fine, avec de la traction de chaque côté et de l'hydraulique séparée. Le communiqué ne détaille pas, c'est une lecture de ma part. Mais l'intention est claire : dimensionner chaque moteur pour sa tâche, plutôt que faire tourner une grosse pompe en permanence.\n\nLa gestion thermique est présentée comme une fonction de toute la machine, qui coordonne batterie, moteurs et hydraulique. C'est précisément là que beaucoup de machines électriques compactes ont souffert : une batterie qui chauffe pendant que l'huile chauffe aussi, sous un capot serré.\n\nLa liste des usages visés dit le reste. Chantiers urbains, intérieurs, pépinières, élevages, location. Des endroits où le bruit et les gaz d'échappement posent problème.\n\nCe que ce texte ne permet pas de juger : la fiabilité, le service, le prix. Et un doute raisonnable. Ce constructeur a été créé il y a trois ans. Il annonce aussi des pelles, des chargeuses sur pneus, des chariots, des rouleaux, des camions, des bus et des drones. Cela fait beaucoup de gammes pour une seule maison.\n\nMais la question pour les constructeurs installés est ailleurs. Un nouveau venu présente l'électro-hydraulique, la thermique et la répartition des moteurs comme une seule architecture. La comparaison ne se fait plus moteur contre moteur, mais sur la qualité de l'intégration. Qui, en Europe, sait aujourd'hui raconter sa machine électrique de cette façon, avec des chiffres à l'appui ?",
+     "flag": "Communiqué AILISHENG diffusé par ABNewswire, republié par Sweetwater Reporter : aucune donnée de performance, aucun essai indépendant. La répartition des cinq moteurs est une interprétation de la rédaction. L'affirmation sur les difficultés thermiques des premières machines électriques compactes vient de la mémoire de la rédaction, non sourcée ici.",
+     "sources": [
+      {
+       "label": "Sweetwater Reporter (communiqué ABNewswire), AILISHENG",
+       "url": "https://www.sweetwaterreporter.com/online_features/press_releases/ailisheng-advances-zero-emission-construction-equipment-as-next-generation-electric-skid-steer-loaders-roll-off/article_f79e83d1-ec74-5be7-9bf2-81410d2dd4d0.html"
+      }
+     ]
+    },
+    {
+     "id": "liebherr-design-cabine",
+     "title": "Liebherr : trois prix de design pour une cabine qu'on règle soi-même",
+     "kicker": "Confort · HMI",
+     "forme": "explication",
+     "ouverture": "annonce",
+     "chute": "image",
+     "summary": "Les pelles compactes sur pneus A 909 et A 911 Compact de Liebherr reçoivent le German Design Award Gold 2027, après l'iF et le Red Dot. Le jury retient l'interface personnalisable et un réservoir qui sert de marche.",
+     "script": "Autre façon de travailler l'interface, côté européen. Le German Design Award Gold deux mille vingt-sept, catégorie véhicules utilitaires, revient à deux pelles compactes sur pneus de Liebherr : l'A neuf cent neuf Compact et l'A neuf cent onze Compact Litronic. Le jury a examiné un peu plus de trois mille dossiers, venus de cinquante et un pays.\n\nLiebherr parle d'un triplé. Les deux machines avaient déjà reçu l'iF Design Award et le Red Dot, dans sa catégorie Best of the Best, en deux mille vingt-six.\n\nUn prix de design ne dit rien de la productivité. Mais ce que le jury a retenu est instructif pour qui travaille sur le confort de l'opérateur.\n\nLes deux machines, de neuf et onze tonnes, ont été conçues à partir de zéro pour les centres-villes et les espaces étroits. Liebherr met en avant trois choses : l'ergonomie, la visibilité tout autour, et l'encombrement réduit. La cabine est nouvelle. Elle reçoit l'interface INTUSI, pour Intuitive User Interface. L'opérateur peut y personnaliser la disposition de l'écran et l'affectation des commandes du joystick.\n\nLe détail relevé par le jury est d'une autre nature. Le réservoir de carburant est dessiné pour servir aussi de marche d'accès et de rangement. Une pièce, trois fonctions.\n\nC'est ce genre de détail qui compte au quotidien, plus que la ligne du capot. Et la personnalisation du joystick rejoint ce qu'on disait des brevets de Komatsu et de JCB. Plus l'opérateur peut changer ses commandes, plus la machine doit montrer clairement quel réglage est actif.\n\nL'image à garder est celle du réservoir qui sert de marchepied. Sur une machine compacte, quand la place manque, chaque volume doit travailler deux fois.",
+     "flag": "Source : The Construction Index, d'après Liebherr. Le lien avec les brevets Komatsu et JCB est une remarque de la rédaction.",
+     "sources": [
+      {
+       "label": "The Construction Index, Liebherr design hat-trick",
+       "url": "https://www.theconstructionindex.co.uk/news/view/liebherr-wheeled-excavators-claim-design-hat-trick"
+      }
+     ]
+    },
+    {
+     "id": "epiroc-gia-deuxieme-marque",
+     "title": "La deuxième marque : Epiroc et GIA en Chine",
+     "kicker": "Concurrence · analyse",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "summary": "International Mining raconte GIA, la marque chinoise d'Epiroc, née en 2022 à Zhangjiakou : des machines plus simples, souvent avec les mêmes composants clés, pour concurrencer les constructeurs chinois sur le prix.",
+     "script": "Un sujet plus lent, mais qui touche la stratégie. International Mining publie le douze décembre un long article sur GIA, la marque chinoise d'Epiroc, le spécialiste suédois de la mine et du forage.\n\nLe constat de départ. En Chine, il existe un grand marché de machines de milieu de gamme. Les grands occidentaux, Sandvik, Caterpillar, Epiroc, y vendent leurs machines sous leur nom aux grands groupes miniers. Mais ils ont aussi des marques de second rang, entièrement distinctes.\n\nCes machines gardent souvent les mêmes composants essentiels. Elles sont plus simples, pour rivaliser sur le prix avec les constructeurs chinois, de plus en plus puissants. Et elles commencent à viser d'autres régions : l'Asie du Sud-Est, l'Asie centrale, l'Amérique latine.\n\nL'histoire de GIA est concrète. Epiroc, alors Atlas Copco, ouvre son usine de Nankin en mille neuf cent quatre-vingt-treize. En deux mille vingt-deux, toute la production de la région y est regroupée, y compris celle de Yokohama, au Japon.\n\nLa même année, Epiroc crée GIA, avec une usine à Zhangjiakou, au nord-ouest de Pékin. La ville est surnommée la capitale chinoise des foreuses. L'usine descend d'une fabrique fondée en mille neuf cent cinquante-huit, puis d'une coentreprise avec Ingersoll Rand en mille neuf cent quatre-vingt-sept. Le nom se traduit parfois par Gaia, ou se lit comme l'acronyme de Great in Asia.\n\nLors de sa journée investisseurs de juin, Epiroc a résumé la stratégie : rester une marque premium, mais pénétrer plus largement le marché par d'autres propositions de valeur et d'autres canaux.\n\nEn face, les constructeurs chinois montent en gamme. Au salon Bauma China, XCMG montrait un camion de mine souterrain électrique, et une chargeuse souterraine à batterie.\n\nLa leçon dépasse la mine. Les engins compacts connaissent la même pression, avec des constructeurs chinois qui arrivent en Europe avec des machines simples et bien équipées.\n\nLa réponse par une deuxième marque a un coût : deux gammes, deux réseaux, et le risque que la marque bon marché mange la marque premium. Elle a aussi un mérite. Elle oblige à séparer clairement ce qui est indispensable de ce qui relève du confort ou de la technologie.\n\nLe verdict : la deuxième marque n'est pas un aveu de faiblesse, c'est un découpage de la gamme. Tout se joue sur une liste : les composants qui restent communs, et ceux qui font une différence assez nette pour justifier l'écart de prix.",
+     "flag": "Source : International Mining (12/12/2026). L'application aux engins compacts est une analyse de la rédaction.",
+     "sources": [
+      {
+       "label": "International Mining, Epiroc et GIA",
+       "url": "https://im-mining.com/2026/12/12/epiroc-continues-to-grow-in-china-for-china-gia-underground-business/"
+      }
+     ]
+    },
+    {
+     "id": "breves-mine-inde-caterpillar",
+     "title": "Brèves : l'électrique de mine en Inde, un prolongateur d'autonomie, Caterpillar en Géorgie",
+     "kicker": "Brèves",
+     "forme": "brèves",
+     "ouverture": "chiffre",
+     "chute": "transition",
+     "summary": "Volvo CE lance l'EC1500 Electric en Inde, SANY présente quatre machines dont trois électriques à IMME, Yuchai sort un prolongateur d'autonomie à volant d'inertie, Caterpillar finance la formation en Géorgie.",
+     "script": "Pour finir, quatre brèves.\n\nCent cinquante-cinq tonnes, branchées au réseau. Volvo CE Inde lance l'EC mille cinq cents Electric à Calcutta, lors d'un événement client en marge du salon minier IMME. On en parlait mercredi dernier pour sa sortie mondiale. La pelle reste reliée en permanence au réseau électrique, sans recharge ni plein, avec un godet de neuf à douze mètres cubes, pour charger des tombereaux de soixante à cent tonnes. Le directeur général de Volvo CE Inde parle de productivité et de coûts d'exploitation plus bas.\n\nAu même salon, le dix décembre, SANY Inde présente quatre modèles. Un tombereau électrique, un camion électrique à caisse large, une chargeuse sur pneus électrique, et une niveleuse pensée pour la mine. Une pelle électrique à recharge par câble est aussi exposée. L'Inde devient un terrain d'essai de l'électrique minier, avec des constructeurs suédois et chinois côte à côte.\n\nLe moteur ne disparaît pas pour autant. Le motoriste chinois Yuchai présente à Bauma China deux produits pour la mine. Le premier est un prolongateur d'autonomie à volant d'inertie, d'environ six cents kilowatts, pour tombereaux et pelles minières. Le second est un diesel d'environ mille cinq cents chevaux, pour des pelles de cent cinquante à quatre cents tonnes. Le président de la société parle de défier la domination des marques importées.\n\nEnfin, Caterpillar engage jusqu'à trois millions de dollars pour former des ouvriers et des techniciens en Géorgie, aux États-Unis. Le lancement a eu lieu à l'usine d'Athens, qui fabrique de petits bouteurs et des mini-pelles. C'est la septième tranche d'un programme de cent millions de dollars sur cinq ans. Caterpillar emploie un peu moins de trois mille personnes dans l'État. Le partenaire principal, un collège technique, ouvrira à l'automne deux mille vingt-sept un centre de robotique, d'automatisation et de maintenance industrielle.\n\nLe point commun de ces brèves : l'électrification se fait aussi dans les usines et les écoles, pas seulement sur les machines.",
+     "flag": "Volvo : PropNewsTime (reprise d'un communiqué). SANY : FlipItMoney. Yuchai : Kalkine Media, d'après un communiqué déposé auprès de la SEC (8-K). Caterpillar : Griffin Daily News. Montants et puissances arrondis. Le rappel du 9 décembre concerne le chapitre « Le câble ou la batterie » sur l'EC1500.",
+     "sources": [
+      {
+       "label": "PropNewsTime, Volvo EC1500 Electric en Inde",
+       "url": "https://propnewstime.com/latestnewsstories/NDI1Njg=/volvo-ce-launches-155-tonne-ec1500-electric-excavator-for-mining-in-india"
+      },
+      {
+       "label": "FlipItMoney, SANY à IMME 2026",
+       "url": "https://flipit.money/flips/sany-introduces-four-new-electric-mining-machines-at-imme-2026"
+      },
+      {
+       "label": "Kalkine Media, Yuchai Mengqing",
+       "url": "https://kalkinemedia.com/us/news/announcements/china-yuchai-launches-mengqing-2-and-mengqing-3-heavy-duty-engines-at-bauma-china-2026"
+      },
+      {
+       "label": "Griffin Daily News, Caterpillar en Géorgie",
+       "url": "https://www.griffindailynews.com/news/caterpillar-invests-in-georgias-manufacturing-workforce/article_e5e4b745-a7ee-558c-b3be-c3533ddc192f.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "tagline": "Du code modifié dans les réseaux du Cyber Command, une troisième faille IIS, l'IA au travail selon l'OCDE, et le biocreep dans les cliniques de FIV",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. On est deux voix de synthèse, et on ne raconte que ce qu'on a lu.\nA: Lundi quatorze décembre. L'histoire du jour : du code modifié dans les réseaux du Cyber Command américain, et une plateforme logicielle de l'armée de l'air fermée en urgence.\nB: Ensuite, une troisième faille dans le serveur web de Microsoft en une semaine, et Bercy qui coupe des services. Une enquête de l'OCDE sur l'IA au travail, où on ne sera pas d'accord.\nA: L'IA dans la fécondation in vitro, avec un mot à retenir : biocreep. Un drone intercepteur ukrainien guidé par IA. OpenAI qui s'installe à Shanghai, pendant que Mattel renonce à sa Barbie connectée.\nB: Et des brèves. On y va.",
+   "outro": "A: C'est tout pour ce lundi. Ce qui manque.\nB: Pour le Cyber Command et Platform One, on s'appuie sur Next et sur la lettre quotidienne de MIT Technology Review, qui citent NBC News et Reuters. On n'a pas lu les articles d'origine.\nA: Pour l'enquête de l'OCDE, on s'appuie sur le compte rendu de Next, pas sur le rapport. L'édito de Next sur la cryptographie est réservé aux abonnés, on ne l'a pas repris.\nB: Les deux articles du Monde sur Nvidia et sur l'affaire Megaspeed étaient fermés aux robots. On n'a que les titres.\nA: Bonne journée.\nB: À demain.",
+   "chapters": [
+    {
+     "id": "cyber-command-platform-one",
+     "title": "L'histoire du jour : du code modifié chez ceux qui défendent",
+     "kicker": "Cybersécurité · sources anonymes",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "Selon NBC News, deux réseaux du Cyber Command américain ont été piratés, avec une modification de code source découverte lors d'un audit. L'armée de l'air restreint Platform One après la détection de code suspect. Le Pentagone ne confirme pas.",
+     "script": "A: Tout commence par un audit. Le département de la Défense américain fait une revue de sécurité, et trouve des traces. Dont une modification dans le code source d'un logiciel.\nB: C'est NBC News qui le révèle, et Next le reprend jeudi. Deux réseaux du Cyber Command, l'unité de cyberdéfense de l'armée américaine, auraient été piratés par un adversaire étranger.\nA: Le conditionnel compte. Les sources de NBC ne savent pas dire quelles ont été les conséquences. Et le ministère ne confirme pas.\nB: Il dit quoi, alors ?\nA: Une phrase très soignée. Il procède à des mises à niveau planifiées et hautement coordonnées, pour moderniser des réseaux d'information non classifiés. Ces interruptions temporaires n'auraient aucune incidence sur les capacités essentielles, ni sur les réseaux classifiés.\nB: Donc on coupe des systèmes, mais c'était prévu.\nA: C'est sa version. Deuxième épisode, rapporté par Reuters le jeudi dix décembre. L'armée de l'air restreint l'accès à Platform One, sa principale plateforme de déploiement de logiciels.\nB: Platform One, c'est l'usine logicielle du Pentagone. Elle doit livrer vite des logiciels sécurisés aux armées, y compris ceux intégrés à des systèmes d'armes sur le terrain.\nA: Et là aussi, des modifications de code source ont été détectées dans certains logiciels. La lettre de MIT Technology Review résume l'article de Reuters ainsi : une entreprise d'IA a signalé à l'armée, le mois dernier, du code chinois.\nB: Reuters n'a pas pu confirmer le lien entre les restrictions et cette détection.\nA: Exact. Les soupçons vont vers la Chine, sans preuve publique. Le New York Times avait déjà rapporté d'autres intrusions, au département de l'Agriculture et au FBI. Il citait un spécialiste, Dakota Cary : les services chinois ont une longue liste de cibles, et quand un outil rend le piratage plus efficace, ils sont parmi les premiers à s'en servir.\nB: Et l'outil, Next le nomme. Artex, une plateforme de test d'intrusion autonome, celle qui aurait servi contre la Commission européenne en novembre.\nA: Next écrit sans doute. Je garde la prudence.\nB: Ce qui me frappe, c'est la cible. Pas une messagerie, pas une base de données. Le code source, et l'usine qui fabrique les logiciels.\nA: C'est le point. Un vol de données se constate après coup. Une modification dans une chaîne de déploiement se propage. Chaque logiciel qui sort de la chaîne l'emporte avec lui.\nB: Et une chaîne de déploiement automatisée, c'est ce que tout le monde présente comme la bonne pratique. Intégration continue, livraison continue, mises à jour fréquentes.\nA: D'où l'importance de l'audit. Ici, c'est une revue qui a trouvé la modification, pas une alarme en temps réel.\nB: Pour quiconque livre du logiciel embarqué avec des mises à jour à distance, la leçon est directe. Signer le code, garder la trace de qui a changé quoi, et pouvoir reconstruire un binaire à l'identique.\nA: Et le faire relire, régulièrement, par quelqu'un qui ne l'a pas écrit.\nB: Ce qu'on ignore reste énorme. Quel code, quels logiciels, depuis quand. Et surtout, est-ce qu'un logiciel modifié a été déployé ?\nA: Si l'armée la mieux dotée du monde découvre ça lors d'un audit, combien de chaînes logicielles civiles n'ont jamais été auditées ?",
+     "flag": "Sources anonymes (NBC News, Reuters), lues à travers Next et la lettre The Download de MIT Technology Review ; articles d'origine non lus. Le Pentagone ne confirme pas. Attribution à la Chine non prouvée publiquement. Le lien avec Artex est présenté par Next comme probable (« sans doute »). Les bonnes pratiques citées (signature, builds reproductibles) sont un avis des animateurs.",
+     "sources": [
+      {
+       "label": "Next, deux systèmes du Cyber Command infiltrés",
+       "url": "https://next.ink/273751/deux-systemes-du-cyber-command-americain-ont-ete-infiltres-par-des-pirates-etrangers/"
+      },
+      {
+       "label": "MIT Technology Review, The Download du 11 décembre",
+       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+      }
+     ]
+    },
+    {
+     "id": "iis-troisieme-faille-tresor",
+     "title": "IIS, la suite : une troisième faille, et Bercy coupe des services",
+     "kicker": "Cybersécurité · suite",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "summary": "Microsoft corrige en urgence le 10 décembre une troisième faille critique dans IIS, déjà exploitée selon l'éditeur. La direction générale du Trésor annonce une cyberattaque via une faille d'un logiciel Microsoft, sans lien établi.",
+     "script": "B: On en parlait jeudi et vendredi avec NemesIIS. La suite tient en un chiffre : trois.\nA: Trois failles critiques dans IIS, le serveur web de Microsoft, en une semaine. Deux corrigées par le Patch Tuesday du huit décembre, NemesIIS et une autre baptisée IIS2bleed. Et une troisième, corrigée en urgence le dix décembre.\nB: Celle-là, elle fait quoi ?\nA: C'est une mauvaise résolution des chemins. Un attaquant non authentifié envoie une requête fabriquée et contourne des restrictions d'accès. Score de sévérité : huit virgule un sur dix.\nB: Mais pas sur tous les serveurs.\nA: Non. Il faut une application qui utilise l'authentification par formulaire d'ASP.NET, avec des restrictions d'accès définies dans la configuration. Selon les cas, l'attaquant lit des informations sensibles, provoque un déni de service, ou exécute du code à distance.\nB: Et Microsoft la classe comme exploitée.\nA: Exploitée et divulguée publiquement. L'agence américaine CISA l'a ajoutée à son catalogue le dix décembre, avec trois jours pour corriger dans les administrations fédérales. Mais les sources divergent. Tenable signale un dépôt GitHub qui prétend fournir un code d'attaque, sans l'avoir vérifié. Censys n'en avait pas trouvé.\nB: Censys donne au moins une mesure de l'exposition. Environ deux millions de serveurs IIS visibles sur Internet. Parmi eux, environ soixante-dix mille affichent une page de connexion compatible avec ce type d'authentification.\nA: Ce qui ne fait pas soixante-dix mille serveurs vulnérables. C'est un ordre de grandeur, pas un décompte.\nB: Et pendant ce temps, à Paris.\nA: La direction générale du Trésor annonce une cyberattaque. Un acteur malveillant a exploité une faille critique dans la nuit du neuf au dix décembre. Next précise qu'elle est liée à un logiciel Microsoft qui sert à accéder au système d'information. Le Trésor a suspendu des services par précaution, le temps de l'enquête.\nB: On sait si c'est IIS ?\nA: Non. Rien dans l'article ne dit de quelle faille il s'agit. La même semaine, la CNIL a rendu publique une mise en demeure du ministère, après la fuite de cet été à la DGFiP, qui a touché environ six cent quatre-vingt mille usagers. Next souligne que rien ne relie les deux affaires.\nB: Les recommandations du CERT-EU, elles, sont très concrètes.\nA: Installer ensemble les mises à jour de Windows et du .NET Framework sur tout serveur IIS exposé à Internet. Sur un serveur exposé avant correction, chercher des portes dérobées web, des fichiers nouveaux, et des processus inattendus lancés par le processus du serveur.\nB: Puis renouveler les clés machine d'ASP.NET et les secrets de configuration, avec la même nouvelle clé sur tous les serveurs d'un groupe.\nA: Si tu as un vieux serveur IIS oublié dans un coin du réseau, c'est la semaine pour le retrouver.",
+     "flag": "Faille IIS : Next (11/12/2026), qui cite le bulletin de Microsoft, CISA, CERT-EU, Tenable et Censys. Le numéro de CVE n'est pas dit à l'oral. Trésor : brève de Next ; la faille exploitée n'est pas identifiée et aucun lien n'est établi avec IIS ni avec la fuite de la DGFiP.",
+     "sources": [
+      {
+       "label": "Next, nouvelle faille critique dans IIS",
+       "url": "https://next.ink/273741/microsoft-corrige-en-urgence-une-nouvelle-faille-critique-dans-iis-deja-exploitee/"
+      },
+      {
+       "label": "Next, cyberattaque à la direction générale du Trésor",
+       "url": "https://next.ink/brief-article/cyberattaque-a-la-direction-generale-du-tresor/"
+      }
+     ]
+    },
+    {
+     "id": "ocde-ia-travail-debat",
+     "title": "Six pour cent : l'IA au travail, début de courbe ou plafond ?",
+     "kicker": "IA · enquête · débat",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Une enquête de l'OCDE, avec Google et Ipsos, auprès de 70 000 personnes dans 62 pays : l'IA générative est très répandue, mais seuls 6 % l'utilisent chaque jour dans leurs tâches de travail. Lia et Hugo n'en tirent pas la même conclusion.",
+     "script": "A: Question pour toi, Hugo. Combien de gens utilisent l'IA générative tous les jours pour leur travail ?\nB: Je dirais beaucoup. Mais je sens le piège.\nA: Six pour cent. C'est le chiffre d'une enquête de l'OCDE, menée avec Google et Ipsos auprès de soixante-dix mille personnes dans soixante-deux pays, entre février et juillet.\nB: Attends, lis la suite. Entre soixante et soixante-quinze pour cent de la population l'utilisent, selon les pays. Et entre un cinquième et deux cinquièmes environ s'en servent au travail.\nA: Oui. Mais au quotidien, dans les tâches de travail, six pour cent. Et surtout ceci : vingt pour cent des salariés l'utilisent pour la partie la plus importante de leur travail. La moitié s'en servent pour le reste.\nB: Moi, je lis ça autrement. Une technologie grand public depuis quatre ans à peine, déjà utilisée au travail par un tiers des gens dans les pays riches. C'est une adoption très rapide.\nA: Sauf que les chercheurs notent que la part de ceux qui l'utilisent pour l'essentiel monte peu, même chez les plus gros utilisateurs. Ça ressemble à un plafond, pas à une rampe.\nB: Next titre sur des tâches superficielles. Le rapport parle de la partie la plus importante du travail. Ce n'est pas pareil. Un mail, un résumé, une traduction, ça fait gagner du temps sans toucher au cœur du métier.\nA: D'accord pour la nuance. Mais regarde les freins. Dans les pays de l'OCDE, le premier, c'est la confidentialité des données. Puis les biais et les risques de manipulation. Puis le sentiment d'avoir peu de tâches où l'IA serait utile.\nB: Les deux premiers freins sont des problèmes d'outillage. Une entreprise qui fournit un outil interne, avec des données qui ne sortent pas, lève le premier.\nA: Ou alors les gens ont compris quelque chose. On ne confie pas le cœur de son travail à un outil dont on ne sait pas où vont les données, ni s'il invente.\nB: Un autre chiffre me plaît. Le pic d'usage au travail est chez les trente-cinq, quarante-quatre ans. Pas chez les plus jeunes. Des gens qui ont du métier, et qui savent quoi déléguer.\nA: Ou qui occupent des postes de bureau. L'étude montre aussi que plus on monte dans la hiérarchie et dans les métiers de bureau, plus on l'utilise.\nB: Et un contraste. Aux États-Unis, la défiance envers l'IA générative est très forte, près de soixante pour cent. En France et au Japon, environ deux tiers des gens se disent enthousiastes.\nA: Le pays qui la fabrique est celui qui s'en méfie le plus.\nB: Bon. Mon avis : c'est le début d'une courbe. L'usage profond viendra avec des outils mieux intégrés aux logiciels de métier.\nA: Le mien : six pour cent après plusieurs années de promesses sur la productivité, c'est un verdict. L'outil reste en périphérie tant qu'on ne peut pas lui confier des données sensibles, ni vérifier ce qu'il produit.\nB: On ne sera pas d'accord. Rendez-vous à la prochaine enquête.",
+     "flag": "Enquête OCDE, Google et Ipsos (février à juillet 2026), lue à travers le compte rendu de Next ; rapport PDF non lu. Fourchette d'usage au travail : 19 à 41 % selon les pays. « Grand public depuis quatre ans » renvoie au lancement de ChatGPT fin 2022, de mémoire. Les positions de Lia et Hugo sont des avis.",
+     "sources": [
+      {
+       "label": "Next, l'IA générative en entreprise selon l'OCDE",
+       "url": "https://next.ink/273767/lia-generative-en-entreprise-une-utilisation-pour-des-taches-superficielles/"
+      }
+     ]
+    },
+    {
+     "id": "fiv-ia-biocreep",
+     "title": "FIV et IA : l'outil presque parfait, et le biocreep",
+     "kicker": "IA · santé · fait vérifié",
+     "forme": "analyse",
+     "ouverture": "personnage",
+     "chute": "image",
+     "summary": "À la conférence du Progress Educational Trust à Londres, le gynécologue Christos Venetis raconte comment son outil d'évaluation d'embryons, excellent en développement, n'a pas fait mieux que l'humain en essai randomisé, et met en garde contre le biocreep.",
+     "script": "B: Changement de décor, avec un médecin grec. Christos Venetis est gynécologue et professeur à l'université Aristote de Thessalonique. Mercredi, à Londres, il parlait à la conférence annuelle du Progress Educational Trust, une association britannique. Thème : l'IA dans la fécondation in vitro.\nA: Jessica Hamzelou y était pour MIT Technology Review. Elle note au passage que presque chaque présentation portait des traces d'images générées par IA.\nB: Le fond est plus sérieux. Pour Venetis, il n'y a presque plus de clinique de FIV qui ne revendique pas, à un moment, une forme d'IA.\nA: Et il sait de quoi il parle. Dans les années deux mille dix, son équipe a construit un outil pour évaluer les embryons. Il s'appelle Ivy.\nB: Le principe : on l'entraîne sur des vidéos d'embryons qui se développent, en sachant lesquels ont donné une grossesse. Puis l'outil aide à choisir l'embryon à transférer.\nA: En développement, il était, selon Venetis, étrangement bon. Presque parfait.\nB: C'est le moment où il faut se méfier.\nA: Ils ont fait un essai randomisé, avec un peu plus de mille patientes. Taux de grossesse avec l'outil : environ quarante-six pour cent et demi. Sans l'outil : environ quarante-huit.\nB: Donc plus rapide que l'humain, pas meilleur.\nA: Et même pas démontré équivalent. Ils voulaient prouver qu'il n'était pas inférieur. Ils n'y sont pas arrivés.\nB: Et c'est là qu'arrive le mot du jour. Biocreep.\nA: Explique.\nB: On valide un outil parce qu'il n'est pas inférieur à l'humain, avec une petite marge. Il peut donc être un peu moins bon que la plupart des embryologistes. Puis on valide un deuxième outil, non inférieur au premier, encore un peu moins bon. Puis un troisième.\nA: Et après quelques cycles ?\nB: Venetis dit qu'on se retrouve avec un modèle nettement inférieur au point de départ. Une dérive par petites marches, où chaque marche a l'air acceptable.\nA: Tu es d'habitude le plus enthousiaste de nous deux.\nB: Et je trouve ce raisonnement imparable. Il ne dit pas que l'IA est mauvaise. Il dit que la façon de la valider peut dégrader le soin sans que personne ne le voie.\nA: Il y a plus inquiétant dans l'article. L'équipe de Venetis s'est fait passer pour des patientes. Elle a demandé à quinze assistants conversationnels leurs chances de grossesse, selon l'âge et le nombre d'ovocytes congelés. Étude pas encore publiée. Résultat annoncé : environ quatre-vingt-cinq pour cent de réponses inventées.\nB: Et Helen O'Neill, généticienne à l'University College de Londres, cite une comparaison sur des symptômes de santé féminine. Deux modèles grand public, dont Claude, y inventaient des preuves dans la majorité des cas.\nA: Elle dit que ça lui fait peur, parce que les patientes utilisent ces modèles.\nB: Pour être juste, elle construit son propre modèle, entraîné sur les données de près d'un million de femmes, et elle affirme qu'il n'invente pas. C'est son affirmation, pas une mesure publiée.\nA: L'image que je garde : un outil presque parfait sur le papier, et un essai où il fait un peu moins bien que l'humain. Toute la distance entre une démonstration et un soin tient dans ces deux chiffres.",
+     "flag": "Article de Jessica Hamzelou (MIT Technology Review, 11/12/2026), compte rendu de conférence. Chiffres de l'essai Ivy : 46,5 % contre 48,2 %, 1 066 personnes. Étude sur les chatbots : non publiée. Comparaison citée par Helen O'Neill : 59 % et 83 % de preuves inventées pour deux modèles, dont Claude, selon elle ; l'article attribue l'autre modèle à Google sous le nom Mistral, ce qui semble être une erreur de l'article (non repris à l'oral).",
+     "sources": [
+      {
+       "label": "MIT Technology Review, AI is infiltrating IVF",
+       "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/"
+      }
+     ]
+    },
+    {
+     "id": "intercepteur-ia-geran5",
+     "title": "Un intercepteur guidé par IA, de face",
+     "kicker": "IA · défense · annonce officielle",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Le ministère ukrainien de la Défense annonce le premier abattage de face d'un drone russe à réaction Geran-5 par un intercepteur guidé par IA, conçu par Perennial Autonomy. Ni date, ni lieu, ni modèle publiés.",
+     "script": "B: Autre usage de l'IA, beaucoup moins confortable. Le ministère ukrainien de la Défense annonce le huit décembre une première : un drone intercepteur guidé par IA a abattu de face un Geran-5.\nA: Le Geran-5, c'est la version à réaction du Shahed, le drone d'attaque utilisé par la Russie.\nB: Et la nouveauté, c'est le de face. D'habitude, un intercepteur poursuit sa cible et la frappe par l'arrière. Pour ça, il doit aller nettement plus vite qu'elle. Contre un drone à réaction, c'est difficile.\nA: Arriver de face supprime ce besoin de vitesse.\nB: Mais la vitesse de rapprochement devient énorme. Le ministère dit qu'en pilotage manuel, c'est pratiquement impossible, à cause du temps de réaction de l'opérateur.\nA: Donc l'IA fait quoi, exactement ?\nB: Trois choses, selon le ministère. Détecter et suivre la cible. Prédire le point de rencontre et tracer la trajectoire d'approche. Et le guidage final, dans les dernières secondes.\nA: Qui fabrique ?\nB: Perennial Autonomy, une société américano-ukrainienne. Le développement passe par Brave1, le pôle d'innovation de défense ukrainien. Deux équipes y travaillent sur l'interception de face, et sept fabricants sur des modules de guidage final contre des cibles à plus de quatre cents kilomètres heure.\nA: Et ce qu'on ne sait pas, le Kyiv Independent le liste. L'annonce ne donne ni la date, ni le lieu, ni l'unité, ni le modèle de l'intercepteur. On a une vidéo fournie par le fabricant.\nB: Un détail dit l'économie de cette guerre. Les unités reçoivent cinq fois plus de points pour un drone à réaction abattu avec des moyens légers que pour un Shahed à hélice.\nA: Ce qui me gêne, c'est la phrase du ministère sur l'automatisation qui réduit la charge des équipages. Dans les dernières secondes, plus personne ne décide.\nB: Contre un drone d'attaque qui vise des villes, je comprends la logique. Le geste humain n'a plus le temps.\nA: Je la comprends aussi. Mais ce qui marche contre un drone de face marchera demain contre autre chose. Où met-on l'humain quand la machine est plus rapide que lui ?",
+     "flag": "Annonce du ministère ukrainien de la Défense (8/12/2026) et article du Kyiv Independent ; vidéo fournie par le fabricant, non vérifiée indépendamment. La phrase sur les villes visées est une généralité des animateurs.",
+     "sources": [
+      {
+       "label": "Ministère ukrainien de la Défense, interception de face",
+       "url": "https://mod.gov.ua/en/news/shahed-jet-drone-shot-down-head-on-ai-interceptor"
+      },
+      {
+       "label": "Kyiv Independent, AI-guided drone takes down Geran-5",
+       "url": "https://kyivindependent.com/ai-guided-drone-takes-down-geran-5-head-on-ukraine-says/"
+      }
+     ]
+    },
+    {
+     "id": "openai-shanghai-mattel",
+     "title": "OpenAI s'installe à Shanghai, Mattel renonce à la Barbie IA",
+     "kicker": "IA · objets · régulation",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "summary": "OpenAI ouvre une filiale d'approvisionnement à Shanghai pour ses futurs appareils, alors que ChatGPT reste indisponible en Chine. Mattel annonce ne développer aucun jouet à IA, malgré son accord de 2025 avec OpenAI.",
+     "script": "A: Deux nouvelles d'objets, qui vont dans des sens opposés.\nB: La première : OpenAI ouvre sa première filiale en Chine, à Shanghai. Elle s'appelle Aolian Supply Chain Management, immatriculée le douze octobre. Son rôle : coordonner la chaîne d'approvisionnement matériel.\nA: Alors que ChatGPT n'est pas disponible en Chine.\nB: Ni ChatGPT, ni l'API. Même chose pour Anthropic, d'ailleurs. Mais pour fabriquer des appareils, il faut être près des fournisseurs. Next rappelle qu'en septembre deux mille vingt-cinq, The Information rapportait un contrat avec Luxshare et une approche de Goertek, deux sous-traitants qui travaillent aussi pour Apple.\nA: Le contexte, c'est le rachat de io, la société de Jony Ive, l'ancien designer en chef d'Apple, en mai deux mille vingt-cinq, pour environ six milliards et demi de dollars.\nB: Et le premier appareil serait une enceinte connectée sans écran.\nA: Avec un procès en toile de fond. Apple accuse OpenAI de vol de secrets industriels, et OpenAI reproche la même chose à Apple.\nB: Ce qui m'intéresse, c'est le mouvement. Une entreprise de logiciel qui devient fabricant d'objets, et qui va là où se trouve l'industrie électronique.\nA: La seconde nouvelle va dans l'autre sens. Mattel annonce qu'il n'y aura pas de jouet Mattel à IA sous le sapin.\nB: Alors qu'il y avait un accord avec OpenAI, en juin deux mille vingt-cinq.\nA: Oui, pour apporter, je cite, la magie de l'IA à des expériences de jeu adaptées à chaque âge. Un premier produit était espéré fin deux mille vingt-cinq. Aujourd'hui, un porte-parole dit à NBC News que Mattel ne commercialise ni ne développe aucun jouet pour enfants intégrant de l'IA.\nB: L'IA reste chez Mattel, mais en interne, pour concevoir les produits.\nA: Le contexte a changé. L'État de New York a instauré un moratoire de cinq ans sur les jouets à agent conversationnel. En France, le trois décembre, la haute-commissaire à l'Enfance, Sarah El Haïry, a demandé la suspension de leur vente tant que leur innocuité n'est pas démontrée.\nB: Et en Europe ?\nA: L'association e-Enfance résume le problème. Les normes actuelles traquent les petites pièces et les substances toxiques, mais aucune ne vérifie ce que le jouet raconte à un enfant de quatre ans.\nB: Et les textes arrivent tard. Les règles de l'AI Act pour les systèmes à haut risque dans les produits s'appliqueront à partir d'août deux mille vingt-huit. Le nouveau règlement sur la sécurité des jouets, pour l'essentiel, en août deux mille trente.\nA: Plusieurs Noëls d'ici là, comme le dit l'association.\nB: Le même mois, OpenAI s'organise pour fabriquer des objets, et son partenaire du jouet renonce aux siens.\nA: Il faudra voir quel objet OpenAI osera mettre dans une chambre d'enfant, et sous quelles règles.",
+     "flag": "Deux articles de Next (11/12/2026). Le premier appareil d'OpenAI (enceinte sans écran) est une information de presse non confirmée. Montant du rachat de io tel que rapporté par Next.",
+     "sources": [
+      {
+       "label": "Next, OpenAI s'installe à Shanghai",
+       "url": "https://next.ink/273797/openai-sinstalle-a-shanghai-pour-preparer-ses-appareils-ia/"
+      },
+      {
+       "label": "Next, pas de Barbie IA sous le sapin",
+       "url": "https://next.ink/273537/mattel-il-ny-aura-pas-de-barbie-ia-sous-le-sapin/"
+      }
+     ]
+    },
+    {
+     "id": "breves-glf-arctique-climat",
+     "title": "Brèves : GLF OS, des centres de données sous l'Arctique, la chaleur et l'ozone",
+     "kicker": "Brèves",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "summary": "GLF OS publie sa version Rising ; Poutine veut des centres de données dans des mines arctiques ; 2027 pourrait battre les records de chaleur ; le grand trou d'ozone s'est refermé.",
+     "script": "B: Les brèves. Linux d'abord. GLF OS, la distribution française dédiée au jeu vidéo, a publié jeudi sa version Rising, l'une de ses plus grosses mises à jour depuis sa sortie il y a un an.\nA: Celle qui est basée sur NixOS ?\nB: Oui. Elle passe au noyau Linux sept point trois. Le nouvel installeur affiche les prérequis : un processeur à quatre cœurs, huit gigaoctets de mémoire, soixante gigaoctets de disque. Quatre éditions, Standard, Mini, Streamers et Studio, avec GNOME ou KDE. Et Gamescope, pour un mode console qu'on pilote à la manette.\nA: Ce qui me plaît, c'est l'installeur qui annonce ses exigences avant de commencer. Ça devrait être la règle partout.\nB: Et le pilote graphique Nvidia est inclus d'office, ce qui reste le point douloureux du jeu sous Linux.\nA: Les centres de données, maintenant. D'après Reuters, résumé par MIT Technology Review, Vladimir Poutine veut transformer des mines de charbon de l'Arctique en centres de données. Il invite des entreprises américaines à les construire avec la Russie.\nB: Avec un argument assumé : sous terre, ils seraient hors de portée des drones ukrainiens.\nA: Le climat. Selon la BBC, toujours via la même lettre, deux mille vingt-sept devrait battre les records mondiaux de chaleur, peut-être avec un écart dix fois plus grand que d'habitude. El Niño est en cause.\nB: Et une nouvelle dans l'autre sens. Le plus grand trou dans la couche d'ozone depuis dix ans s'est refermé d'un coup. Un vortex polaire affaibli l'a laissé se combler, d'après Gizmodo.\nA: Pas grâce à nous, donc. Grâce à la météo de la stratosphère.\nB: Ce qui ne change rien au record de chaleur annoncé.\nA: Deux nouvelles du ciel, qui ne s'annulent pas.",
+     "flag": "GLF OS : brève de Next. Arctique, records de chaleur et ozone : une ligne chacun dans The Download de MIT Technology Review (11/12/2026), qui cite Reuters, la BBC et Gizmodo ; articles d'origine non lus.",
+     "sources": [
+      {
+       "label": "Next, GLF OS Rising",
+       "url": "https://next.ink/brief-article/la-distribution-linux-specialisee-dans-les-jeux-video-glf-os-deploie-sa-version-rising/"
+      },
+      {
+       "label": "MIT Technology Review, The Download du 11 décembre",
+       "url": "https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Un HYROX à quatre-vingt-dix ans, la créatine avec ou sans la barre, l'échauffement de course, l'eau qui reste après la séance, et Mathieu Blanchard qui veut courir moins",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nOn est lundi, alors on part de ce que le week-end apprend. Une femme de quatre-vingt-dix ans au départ d'un HYROX à Dallas, et un plan d'entraînement d'une simplicité désarmante.\n\nEnsuite, la créatine, avec deux études qui se complètent. Un échauffement de course où les étirements dynamiques font tenir plus longtemps. Ce qu'il faut boire pour garder l'eau après une grosse suée. Les courbatures, et pourquoi les soulager ne veut pas dire récupérer.\n\nPuis Mathieu Blanchard, qui veut courir moins de courses pour en réussir une. Et trois brèves, dont une question qu'on se pose tous devant le rack : avec quelles chaussures tirer.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nLes études sur l'échauffement, la réhydratation, les courbatures et la créatine en périménopause sont lues d'après leur résumé sur PubMed. Celle de Texas A&M, par le communiqué de l'université repris par Science Daily.\n\nPlusieurs pages sur HYROX étaient fermées, dont celles de News.com.au et du Herald Sun sur des urgences médicales lors d'une course australienne, et celles de Malay Mail. Je n'ai que les titres. Le flux sur Joseph Mestrallet était illisible cette semaine.\n\nRien de ce que j'ai dit ne remplace l'avis d'un médecin.\n\nBonne séance, et bonne soirée.",
+   "chapters": [
+    {
+     "id": "hyrox-quatre-vingt-dix-ans",
+     "title": "Le week-end : un HYROX à quatre-vingt-dix ans, et un plan très ordinaire",
+     "kicker": "Le week-end · HYROX",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "conseil",
+     "summary": "Margie Hennesy, 90 ans, finit HYROX Dallas en doubles avec sa belle-fille. Sa poussée de traîneau aurait été multipliée par plus de trois en quatre mois, avec trois séances par semaine. Résultats de HYROX Melbourne en une phrase.",
+     "script": "Margie Hennesy a quatre-vingt-dix ans, et elle vient de franchir la ligne d'arrivée de HYROX Dallas.\n\nAvant elle, le week-end en une phrase. À HYROX Melbourne, les Néo-Zélandais Dexter Buchanan et Gabrielle Nikora-Baker gagnent chez les pros, elle seule sous l'heure, et le podium masculin tient en moins de vingt secondes, avec le Français Tanguy Cruz troisième.\n\nRevenons à Dallas. Le récit vient de BoxLife Magazine, qui s'appuie sur des médias locaux, et il a l'honnêteté de mettre des astérisques.\n\nMargie courait en doubles féminin, avec sa belle-fille Becky, soixante-huit ans, habituée de la course. Temps annoncé : un peu moins de trois heures. En doubles, on se partage les ateliers. Margie a fait ce qu'elle pouvait, Becky le reste. Certains médias la disent la plus âgée à avoir fini un HYROX, mais aucun record officiel ne le confirme.\n\nL'histoire commence dans un jardin. Son mari meurt quand elle a quatre-vingt-trois ans, après soixante-deux ans de mariage. Elle reprend la tonte, le jardin, les sacs de paillage. Peu après ses quatre-vingt-dix ans, Becky la voit soulever un sac d'environ dix-huit kilos. Elles s'inscrivent ensemble.\n\nLe chiffre qui circule : sa poussée de traîneau passe d'environ vingt-sept kilos à environ quatre-vingt-dix, en quatre mois à peu près. C'est son propre récit. Les délais varient selon les médias, de quatre à six mois. Personne ne sait si le poids du traîneau est compté. Pour une vraie débutante, un tel gain reste plausible.\n\nLe plan, lui, n'a rien d'extraordinaire. C'est ce qui le rend intéressant.\n\nTrois séances en salle par semaine, d'une heure à une heure et demie. Quinze minutes de marche sur tapis pour s'échauffer, puis le travail des ateliers de la course. Les autres jours, quinze à vingt minutes de haut du corps, avec des haltères d'environ quatre kilos et demi. Trois fois par semaine, de six à treize kilomètres de marche, avec de courtes relances en trottinant. Becky écrivait chaque séance, et s'entraînait à côté d'elle. Les wall balls sont passés de zéro à dix répétitions, avec un ballon léger.\n\nCe que dit la science de la force à cet âge, l'article le résume avec prudence. Un essai célèbre, publié dans le JAMA en mille neuf cent quatre-vingt-dix par l'équipe de Fiatarone, a fait faire huit semaines de musculation intense à dix résidents de maison de retraite, quatre-vingt-dix ans de moyenne. Les neuf qui ont fini ont gagné en moyenne environ cent soixante-quinze pour cent de force. Mais l'étude était minuscule, et sans groupe témoin. Des revues plus récentes confirment un effet net sur la force des personnes âgées, à partir d'essais souvent de qualité médiocre.\n\nDeux leçons, pas plus.\n\nUne : ajouter un peu de charge chaque semaine. Aucune étude ne prouve une règle d'augmentation hebdomadaire précise. C'est une pratique courante, pas un protocole testé.\n\nDeux : s'entraîner avec quelqu'un qui vous attend. Une revue de vingt-sept articles trouve un lien entre soutien social et niveau d'activité chez les personnes âgées. La plupart de ces études sont transversales : elles montrent une association, pas une cause.\n\nSi tu programmes pour un parent, ou pour toi dans trente ans, garde la structure : peu de séances, régulières, une charge qui monte doucement, et quelqu'un qui écrit le plan.",
+     "flag": "Récit de BoxLife Magazine, qui cite WFAA, Audacy, Women's Health et une publication Facebook ; progression du traîneau selon l'intéressée, non vérifiée (60 à 200 livres). Les études citées (Fiatarone 1990, revues Latham et Smith) le sont via l'article, non lues directement. Résultats de Melbourne : Rox Lyfe.",
+     "sources": [
+      {
+       "label": "BoxLife Magazine, Margie Hennesy à HYROX Dallas",
+       "url": "https://boxlifemagazine.com/margie-hennesy-hyrox-dallas-finish/"
+      },
+      {
+       "label": "Rox Lyfe, résultats HYROX Melbourne",
+       "url": "https://roxlyfe.com/hyrox-melbourne-december-2026/"
+      }
+     ]
+    },
+    {
+     "id": "creatine-avec-ou-sans-barre",
+     "title": "L'étude : la créatine, avec ou sans la barre",
+     "kicker": "L'étude · deux essais · prometteur",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "À Texas A&M, dix grammes de créatine par jour pendant douze semaines améliorent masse maigre et force chez des adultes de 45 à 65 ans, même sans programme d'exercice. Chez des femmes en périménopause, six semaines de musculation font l'essentiel, la créatine n'ajoute que de la taille musculaire.",
+     "script": "De la volonté au supplément. La créatine fait-elle quelque chose si on ne s'entraîne pas ? Deux études parues cette semaine donnent des réponses qui, mises côte à côte, se complètent.\n\nLa première vient de Texas A&M, du laboratoire de Richard Kreider, qui étudie la créatine depuis plus de trente ans. Elle paraît dans le Journal of the International Society of Sports Nutrition. Je l'ai lue par le communiqué de l'université, repris par Science Daily.\n\nLe type d'étude. Soixante-quatre adultes en bonne santé, de quarante-cinq à soixante-cinq ans, pendant douze semaines. Point important : les participants choisissaient eux-mêmes de suivre ou non un programme d'exercice et de régime. Ce choix-là n'est pas tiré au sort. À l'intérieur de chaque groupe, en revanche, un tirage au sort attribuait dix grammes de créatine monohydrate par jour, ou un placebo.\n\nLes résultats. Sans programme d'exercice, ceux qui prenaient la créatine gagnent environ un kilo de masse maigre, et progressent à la presse à cuisses et au développé couché. Avec le programme, trois séances par semaine de musculation et de cardio, la créatine ajoute de la force et du temps avant l'épuisement, mais rien sur la capacité aérobie. Avec le régime en plus, le groupe créatine gagne un peu plus d'un kilo de masse maigre tout en perdant du gras. Le groupe placebo, lui, ne bouge presque pas en masse maigre.\n\nDeux limites. La masse maigre inclut l'eau, et la créatine fait retenir de l'eau dans le muscle. Un kilo de masse maigre n'est donc pas un kilo de muscle. Le communiqué le dit lui-même, et s'appuie sur les gains de force pour aller plus loin. Ensuite, il ne donne ni les tailles d'effet ni les effectifs par groupe. Soixante-quatre personnes réparties en quatre groupes, c'est peu.\n\nLa seconde étude, je ne l'ai lue que d'après le résumé. Elle paraît dans Nutrients. Cinquante et une femmes en périménopause, quarante-six ans en moyenne, tirées au sort en trois groupes : créatine, placebo, ou témoin sans entraînement. Les deux premiers groupes font six semaines de musculation intense, en double aveugle. Cinq jours de charge à vingt grammes, puis environ quatre grammes et demi par jour.\n\nRésultat : l'entraînement fait le gros du travail. Créatine et placebo gagnent de la force, en bas comme en haut du corps, par rapport aux témoins. Le volume d'entraînement est le même. La masse maigre mesurée par absorptiométrie n'augmente pas de façon significative. La créatine n'ajoute qu'une chose : la taille du muscle de la cuisse, mesurée par scanner et par échographie. Rien sur la qualité du muscle, rien sur le sommeil.\n\nMises ensemble, les deux études racontent la même histoire. La créatine peut aider un peu, sur la masse et la force, même sans entraînement chez des gens d'une cinquantaine d'années. Mais quand on s'entraîne sérieusement, c'est la barre qui fait l'essentiel.\n\nLe verdict, gradué. Texas A&M : prometteur, avec des groupes d'exercice choisis et non tirés au sort. La périménopause : un plan solide, mais petit et court. Six semaines, c'est peu pour isoler l'effet d'un supplément sur le muscle.\n\nPour une séance de CrossFit ou de force, rien ne change. Kreider rappelle une analyse de six cent quatre-vingt-cinq essais, sans différence d'effets secondaires entre créatine et placebo. La créatine reste l'un des suppléments les plus étudiés, et elle ne remplace ni la charge, ni la régularité.",
+     "flag": "Texas A&M : lu via le communiqué (Science Daily, 13/12/2026), article du JISSN non lu ; gains de masse maigre convertis depuis des livres (2,4 et près de 3 livres). Étude financée par la WoodNext Foundation. Périménopause : Nutrients, d'après le résumé PubMed. Pas de conseil de supplémentation individuel.",
+     "sources": [
+      {
+       "label": "Science Daily, créatine sans exercice (Texas A&M)",
+       "url": "http://www.sciencedaily.com/releases/2026/12/261212222006.htm"
+      },
+      {
+       "label": "PubMed, créatine et musculation en périménopause",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43174889/"
+      }
+     ]
+    },
+    {
+     "id": "a-tester-etirements-dynamiques",
+     "title": "À tester : une minute d'étirements dynamiques avant de courir",
+     "kicker": "À tester · petit essai · d'après le résumé",
+     "forme": "mode d'emploi",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "summary": "Chez dix-sept coureurs de loisir, un échauffement avec dix minutes d'étirements dynamiques prolonge le temps tenu à la vitesse de VO2max, comparé aux étirements statiques ou à la course seule.",
+     "script": "De l'assiette à l'échauffement. Soixante secondes par groupe musculaire : c'est la dose d'étirements dynamiques que recommandent les auteurs d'une étude parue dans l'International Journal of Sports Physiology and Performance. Lue d'après le résumé.\n\nLa question : faut-il étirer dans l'échauffement d'une course, et comment ?\n\nDix-sept coureurs de loisir font trois tests jusqu'à l'épuisement, à la vitesse de leur VO2 max. Avant chaque test, un échauffement différent. Soit cinq minutes de course, puis dix minutes d'étirements statiques. Soit cinq minutes de course, puis dix minutes d'étirements dynamiques. Soit quinze minutes de course sans étirement.\n\nLes auteurs mesurent l'activité électrique des muscles, les signes de fatigue dans ce signal, le temps tenu, la consommation d'oxygène, le lactate et l'effort perçu.\n\nLe résultat. Après les étirements dynamiques, les coureurs tiennent plus longtemps qu'après les deux autres échauffements. Leurs muscles s'activent moins pour le même travail. La fatigue du signal arrive plus tard. Et la consommation d'oxygène est plus basse au début de l'effort, entre le premier quart et la moitié du test. Rien ne change pour la VO2 max, la fréquence cardiaque maximale, le lactate ou l'effort perçu. Le résumé ne dit pas combien de secondes on gagne.\n\nLes limites. Dix-sept personnes, des coureurs de loisir, et un test de temps jusqu'à l'épuisement, qui n'est pas une course. L'électromyographie de surface est une mesure délicate. Verdict : prometteur, pas encore solide.\n\nComment l'essayer, pour un départ de course à pied ou un WOD qui commence par du run. Quatre étapes.\n\nUn : cinq minutes de course facile.\n\nDeux : des étirements en mouvement, environ une minute par groupe musculaire. Mollets, cuisses, ischios, hanches. Par exemple des montées de genoux, des talons-fesses, des balancés de jambe.\n\nTrois : pas d'étirements statiques tenus juste avant l'effort, puisque ce groupe n'a rien gagné dans l'étude.\n\nQuatre : noter son temps ou ses sensations sur deux ou trois séances comparables.\n\nRetenons l'image du test : trois échauffements de même durée, et seul celui qui bouge fait durer l'effort.",
+     "flag": "IJSPP, d'après le résumé PubMed ; ampleur du gain non chiffrée dans le résumé. Les exemples d'exercices dynamiques sont donnés par la rédaction à titre d'illustration, l'étude ne les détaille pas dans le résumé.",
+     "sources": [
+      {
+       "label": "PubMed, étirements dans l'échauffement et course",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43179917/"
+      }
+     ]
+    },
+    {
+     "id": "rehydratation-sodium",
+     "title": "L'étude : ce qui reste de ce qu'on boit après la séance",
+     "kicker": "L'étude · méta-analyse · d'après le résumé",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "summary": "Une méta-analyse de 32 essais randomisés montre que l'eau seule n'est retenue qu'en partie après une déshydratation par l'effort, et que le sodium de la boisson est le facteur le plus lié à la rétention.",
+     "script": "Après l'effort, la boisson. Après une séance où on a beaucoup transpiré, l'eau qu'on boit ne reste pas toute dans le corps. Une méta-analyse parue dans Sports Medicine mesure combien, et ce qui aide à la garder. D'après le résumé.\n\nLe cadre. Trente-deux essais randomisés, environ trois cent soixante participants, dont seulement une cinquantaine de femmes. Dans chaque essai, les participants se déshydratent par l'exercice, d'au moins un virgule huit pour cent de leur poids. Puis ils boivent un volume fixe, en une heure à une heure et demie. On mesure ce qui reste une, deux ou trois heures plus tard.\n\nLe point de départ, c'est l'eau. Elle est retenue à environ deux tiers au bout d'une heure, un peu plus de la moitié au bout de deux heures, et moins de la moitié au bout de trois heures. Le reste repart par les urines.\n\nCe qui aide le plus, c'est le sodium. C'est le composant le plus constamment lié à la rétention, avec une relation de dose : environ deux points et demi de liquide retenu en plus pour chaque dix millimoles de sodium par litre. Les boissons riches en sodium, au-delà d'une trentaine de millimoles par litre, retiennent nettement plus que l'eau. Les boissons modérément salées aussi, un peu moins. Les glucides comptent, mais en second. Et les protéines de la boisson sont elles aussi associées à une meilleure rétention.\n\nLe résumé ne traduit pas ces concentrations en produits du commerce. Je ne le ferai pas de mémoire.\n\nLes limites. Des essais en laboratoire, avec un volume imposé, alors que dans la vraie vie on boit à sa soif. Des participants surtout masculins. Et une revue dite rapide, donc moins exhaustive qu'une revue systématique complète.\n\nLe verdict : solide sur le principe, le sodium aide à garder l'eau. Moins utile pour choisir une boisson précise.\n\nPour une heure de CrossFit dans une salle chauffée, la question se pose peu. Pour deux séances dans la même journée, ou une compétition en plusieurs épreuves, elle devient réelle.\n\nOn l'a dit au début, et c'est la phrase à garder : ce n'est pas ce qu'on boit qui compte, c'est ce qui reste.",
+     "flag": "Sports Medicine, d'après le résumé PubMed (revue rapide, méta-analyse et méta-régression, 32 essais, 358 participants dont 53 femmes). Valeurs arrondies : rétention de l'eau 68 %, 56 % et 48 % à 60, 120 et 180 minutes ; 2,5 % par 10 mmol/L de sodium. Pas de recommandation de produit.",
+     "sources": [
+      {
+       "label": "PubMed, composition de la boisson et rétention après l'effort",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43179389/"
+      }
+     ]
+    },
+    {
+     "id": "courbatures-recuperation",
+     "title": "L'étude : soulager les courbatures n'est pas récupérer",
+     "kicker": "L'étude · méta-analyse en réseau · anecdotique",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Une méta-analyse en réseau de douze essais chez des sportifs d'endurance : aucune méthode ne réduit les courbatures dans les 24 heures ; froid, rouleau ou microcourant font mieux à 48 ou 72 heures, avec une confiance très faible.",
+     "script": "Reste ce qu'on ressent le lendemain. Rouleau de massage, froid, infrarouges, ventouses, microcourant : qu'est-ce qui calme vraiment les courbatures des jambes après un effort d'endurance ? Une méta-analyse en réseau, parue dans le Journal of Clinical Medicine, compare ces méthodes entre elles. D'après le résumé.\n\nLe matériel. Douze essais randomisés, environ trois cent cinquante participants, des sportifs d'endurance et des pratiquants de loisir. La douleur est notée sur cent, juste après l'effort, puis à vingt-quatre, quarante-huit et soixante-douze heures.\n\nLes résultats. Juste après et le lendemain, aucune méthode ne fait mieux que l'absence de traitement. Les infrarouges sont même associés à plus de douleur juste après l'effort. À quarante-huit heures, le microcourant, le rouleau, le froid et les infrarouges sont associés à moins de douleur. À soixante-douze heures, le microcourant, le froid, le rouleau et les ventouses.\n\nEt maintenant les réserves, qui sont lourdes. Les auteurs jugent leur confiance dans ces estimations très faible. Ils trouvent une incohérence dans le réseau à vingt-quatre heures. Six à dix essais par comparaison, c'est mince.\n\nLeur conclusion mérite d'être retenue : moins de douleur ne prouve ni la récupération fonctionnelle, ni la capacité à refaire un effort maximal.\n\nC'est le point important pour un pratiquant. La courbature est une sensation. La récupération, c'est la capacité à reproduire une performance. Les deux sont liées, pas identiques. Un rouleau qui soulage à quarante-huit heures peut rendre la séance suivante plus agréable, sans la rendre meilleure.\n\nLe verdict : anecdotique pour choisir une méthode. Utile pour une idée simple. On juge sa récupération sur la barre ou sur le chrono, pas sur la douleur.",
+     "flag": "Journal of Clinical Medicine, d'après le résumé PubMed (12 essais, 351 participants, confiance CINeMA très faible). Pas de conseil médical.",
+     "sources": [
+      {
+       "label": "PubMed, courbatures et récupération chez les sportifs d'endurance",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43175470/"
+      }
+     ]
+    },
+    {
+     "id": "blanchard-un-objectif",
+     "title": "La perf : Mathieu Blanchard veut moins de courses, et une seule vraie",
+     "kicker": "La perf · entretien rapporté",
+     "forme": "entretien",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "summary": "Double podium à l'UTMB, Mathieu Blanchard estime n'être jamais arrivé frais à ses grands objectifs. Il veut une saison 2027 construite autour d'un seul objectif majeur, après une opération du talon.",
+     "script": "De la récupération d'une séance à celle d'une saison. Troisième de l'UTMB en deux mille vingt et un, deuxième en deux mille vingt-deux derrière Kilian Jornet. Et pourtant, Mathieu Blanchard estime n'avoir jamais exploité tout son potentiel sur les grandes courses. Il l'explique dans un entretien rapporté par le site U-Trail, le treize décembre.\n\nSon diagnostic est un diagnostic de programmation. Son goût pour les aventures, les défis extrêmes et l'enchaînement des ultras l'a souvent amené au départ de ses grands objectifs sans être frais. Il veut changer de méthode. Un objectif majeur, et une préparation qui lui est entièrement consacrée, quitte à renoncer à plusieurs courses pour privilégier l'entraînement et la récupération. Il dit vouloir connaître ses vraies limites chronométriques.\n\nIl ne confirme pas encore sa participation à l'UTMB deux mille vingt-sept. Il évoque aussi la Diagonale des Fous, à La Réunion, en octobre. Il l'a gagnée en deux mille vingt-quatre, quelques semaines après un abandon à l'UTMB. Et il deviendra père début mars, ce qui pèse sur son calendrier.\n\nLe contexte physique compte. Il a été opéré le premier septembre pour un syndrome de Haglund, une atteinte du talon, après quatre ans de douleurs. Il a repris la course deux mois plus tard, constate une nette amélioration, et refuse de précipiter son retour.\n\nUn détail le montre bien. Dimanche, à l'ÉcoTrail de Noël de Cavaillon, sur douze kilomètres, il finit à près de quarante minutes du vainqueur. U-Trail note que sur sa montre, il avait rangé la sortie dans la catégorie entraînement. Un professionnel sur une ligne de départ, qui court en footing.\n\nIl observe aussi que le niveau international a beaucoup progressé en deux mille vingt-six. Pour lui, l'ultra garde une grande marge de progrès, avec la professionnalisation des athlètes et la nutrition.\n\nCe qui s'applique à un pratiquant, c'est la périodisation par objectif. Accumuler les compétitions donne de l'expérience et du plaisir. Mais chaque course coûte une récupération, et casse un bloc d'entraînement. Un athlète qui a fait deux podiums sans jamais arriver frais, c'est un argument fort pour choisir, chaque saison, l'épreuve qui compte.\n\nPour un CrossFitter, la question se pose avec l'Open, les compétitions locales, un HYROX. Combien d'objectifs par an, avant que la compétition ne remplace l'entraînement ?",
+     "flag": "Deux articles de U-Trail (13/12/2026), qui rapportent un entretien et les résultats de l'ÉcoTrail de Noël de Cavaillon. La participation à l'UTMB 2027 n'est pas confirmée. La définition du syndrome de Haglund est simplifiée.",
+     "sources": [
+      {
+       "label": "U-Trail, les ambitions de Mathieu Blanchard pour 2027",
+       "url": "https://www2.u-trail.com/utmb-mathieu-blanchard-annonce-ses-ambitions-pour-sa-saison-de-trail-2027/"
+      },
+      {
+       "label": "U-Trail, Mathieu Blanchard à l'ÉcoTrail de Noël de Cavaillon",
+       "url": "https://www2.u-trail.com/deuxieme-de-lutmb-en-2022-le-traileur-professionnel-mathieu-blanchard-finit-297e-a-lecotrail-de-noel-de-cavaillon/"
+      }
+     ]
+    },
+    {
+     "id": "breves-chaussures-itv-nasm",
+     "title": "Brèves : chaussures de soulevé de terre, HYROX à la télé, les tendances des coachs",
+     "kicker": "Brèves",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "summary": "Barbell Medicine sur les chaussures de soulevé de terre : plat, fin, ferme. HYROX diffusé sur ITV4. L'enquête NASM 2027 : musculation pour la santé, GLP-1, et un écart entre ce que les coachs voient venir et ce qu'ils ont adapté.",
+     "script": "Pour finir, trois brèves.\n\nLes chaussures de soulevé de terre, d'abord, avec un article de Barbell Medicine. Pour la plupart des gens, les chaussures polyvalentes qu'on a déjà suffisent. La chaussure ne compte vraiment que pour la charge maximale du jour, donc surtout pour ceux qui font de la compétition.\n\nLes deux pires choix, selon l'auteur : les chaussures d'haltérophilie et les chaussures de course. Le talon surélevé transforme chaque tirage en petit soulevé en déficit, et beaucoup de gens se sentent basculer vers l'avant. La semelle épaisse et molle d'une chaussure de course ajoute de la hauteur, et s'écrase sous la barre.\n\nCe qu'il faut : plat, fin, ferme, avec de l'adhérence, surtout pour les tirages en sumo sur un plateau en bois. Un détail technique utile : un drop nul ne dit pas qu'on est près du sol. Il faut aussi regarder l'épaisseur totale de la semelle. Pour qui enchaîne soulevé, squat et conditionnement dans la même séance, l'auteur conseille une chaussure d'entraînement polyvalente, ferme et basse, plutôt que d'en changer en cours de WOD.\n\nDeuxième brève, HYROX à la télévision britannique. ITV a diffusé dimanche matin, sur ITV4, quarante-six minutes de temps forts des courses élite de Londres. HYROX annonce plus de huit cent mille spectateurs en direct dans le monde pour cet événement, son record. La saison élite porte une dotation record d'environ deux millions et demi de dollars, avec un championnat du monde à Hong Kong en juin. Hunter McIntyre, triple champion du monde, y visera un quatrième titre, pour sa dernière saison professionnelle.\n\nTroisième brève, les tendances deux mille vingt-sept de la NASM, un organisme américain de certification de coachs. L'enquête porte sur environ cinq cents professionnels. Plus de huit sur dix s'attendent à une demande accrue de musculation pour la santé à long terme. Les médicaments amaigrissants de type GLP-1 restent le sujet numéro un, pour la deuxième année. Chez les coachs qui ont des clients sous ces traitements, environ sept sur dix voient une demande accrue pour garder du muscle. Mais moins de la moitié ont adapté leur offre. Et la perte de poids n'est plus le premier objectif des nouveaux clients : elle passe troisième, derrière le fait de se sentir mieux.\n\nC'est une enquête d'opinion auprès de professionnels, pas une mesure de ce que font les gens. L'écart entre ce que les coachs voient venir et ce qu'ils ont adapté est peut-être la tendance la plus parlante de la liste.",
+     "flag": "Chaussures : Barbell Medicine (13/12/2026), article de blog qui cite aussi des marques, non reprises. HYROX : Sustain Health Magazine, chiffres d'audience annoncés par HYROX. NASM : Athletech News, enquête auprès de 484 professionnels.",
+     "sources": [
+      {
+       "label": "Barbell Medicine, chaussures de soulevé de terre",
+       "url": "https://www.barbellmedicine.com/blog/best-deadlift-shoes/"
+      },
+      {
+       "label": "Sustain Health Magazine, HYROX sur ITV4",
+       "url": "https://sustainhealth.fit/lifestyle/hyrox-itv4-london-elite-15/"
+      },
+      {
+       "label": "Athletech News, tendances NASM 2027",
+       "url": "https://athletechnews.com/strength-training-glp-1s-headline-nasms-top-fitness-trends-for-2027/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Brandon Seabrook empile les accords avec Bill Frisell, un mélangeur de micros pour Strat, le dub comme texture, la guitare née couchée, et une pédale qui joue des cordes",
+   "intro": "Bonsoir, et bienvenue dans Patch Bay, l'atelier.\n\nCe soir, le fil rouge, c'est la matière qu'on empile. Des accords simples superposés jusqu'à sonner comme un autre instrument. Des micros de guitare qu'on mélange au lieu de les choisir. Des réverbérations qui deviennent la musique elle-même.\n\nOn commence avec un guitariste new-yorkais et l'album qu'il vient de faire avec Bill Frisell. Ensuite, une modification de Stratocaster qui se fait avec les pièces déjà dans la guitare. Puis un essai de The Wire sur le dub comme texture, et un instrument gratuit pour Ableton tiré d'un micro à plaque.\n\nUn retour aux origines de la guitare électrique, qui est née couchée sur les genoux. Deux instruments : une pédale qui joue des cordes, et un synthé entièrement ouvert. Et pour finir, un anniversaire, un outil, un projet fait main, et un départ.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nPour Brandon Seabrook, je n'ai lu que l'entretien de Premier Guitar, je n'ai pas écouté l'album. De l'essai de The Wire, je n'ai que la partie publique. Je n'ai entendu aucun des instruments présentés : tout vient des textes des fabricants ou des sites qui les relaient.\n\nLa page de Juno était fermée. Deux recherches, sur les nouveaux modules Eurorack et sur les captures d'amplis, n'ont rien rendu cette semaine.\n\nBonne soirée, et bon atelier.",
+   "chapters": [
+    {
+     "id": "seabrook-empiler",
+     "title": "Le geste : Brandon Seabrook empile des accords simples",
+     "kicker": "Le geste · entretien lu",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "image",
+     "summary": "Dans Premier Guitar, Brandon Seabrook raconte Utility Modern, son album à deux guitares avec Bill Frisell : des triades simples superposées jusqu'à sonner comme un autre instrument, des parties entièrement écrites, et peu de pédales.",
+     "script": "Je ne voulais pas réinventer la guitare, ni faire des trucs fous. C'est Brandon Seabrook qui le dit, à propos de son nouvel album, Utility Modern. La phrase surprend, venant d'un guitariste et banjoïste new-yorkais connu pour un free jazz nourri de punk, un métal moderniste et un rock progressif rugueux. L'entretien est paru dans Premier Guitar le douze décembre.\n\nLe point de départ est presque sage. Seabrook aime les groupes à deux guitares : les Allman Brothers, les Rolling Stones. Il avait depuis longtemps une collection de riffs pour ça.\n\nLe partenaire, il le trouve par hasard. Il joue avec le saxophoniste Tim Berne. Bill Frisell vient au concert sans prévenir, et à la fin, Berne lui dit que Frisell veut le rencontrer. Ils échangent leurs numéros, jouent un peu ensemble, et Seabrook se dit : c'est avec lui que je dois faire le groupe à deux guitares.\n\nSa méthode tient en un geste : empiler. Prendre des triades simples, et les superposer pour qu'elles sonnent comme un autre instrument. Il dit qu'il imaginait une guitare immense dans sa tête. Une guitare capable d'empiler des harmonies, des accords sur des accords, pour créer des intervalles plus larges et explorer la densité dans différents registres.\n\nIl donne un exemple qu'on peut entendre dans sa tête tout de suite. Dans un groupe, un guitariste joue un power chord de sol, l'autre un barré de la bémol. Ça sonne très étrange. Pourtant, chacun joue une technique de débutant. Toute la surprise vient de la superposition.\n\nIl parle aussi des harmonies des Allman Brothers, à la tierce et à la sixte. Il les reprend, mais dans une série de douze sons, avec des harmonies légèrement décalées. Le morceau The Serial Fabulist commence ainsi : deux lignes jumelles à la manière sudiste, qui se compliquent jusqu'à se faire trébucher l'une l'autre.\n\nL'autre leçon est dans l'écriture. Seabrook ne voulait pas d'une grille avec deux guitaristes qui inventent leurs parties. Il fixait tout : le registre, la façon de poser l'accord, la partie imbriquée de chacun. Même face à Frisell, dont il dit être en quelque sorte le produit. Il raconte avoir parfois regardé à côté de lui sans y croire, mais que ça s'est dissipé très vite. Frisell est si calme, dit-il, qu'il l'a libéré pour être dans l'instant.\n\nLe matériel est léger. Distorsion, délai, réverbération. Frisell ajoute un multi-effets Line 6 pour des modulations en anneau et des sons étranges. Le reste se fait au mixage. Des guitares branchées directement dans la console, de la compression et du chorus analogiques. Et des couches de Telecaster et de guitare acoustique en accordage Nashville, où les cordes graves sont remplacées par des cordes fines accordées à l'octave supérieure.\n\nCe qu'on peut lui prendre, même seul avec une pédale de boucle. Enregistrer une partie simple, une triade dans un registre. Puis en poser une seconde, tout aussi simple, mais dans une autre tonalité ou un autre registre, et écouter ce que la friction produit. Pas besoin de technique nouvelle : la surprise naît de la rencontre de deux choses banales.\n\nL'image que je garde est la sienne : une guitare immense, faite de plusieurs petites guitares qui jouent chacune quelque chose de facile.",
+     "flag": "Entretien de Premier Guitar (12/12/2026), album non écouté. L'explication de l'accordage Nashville vient de la mémoire de la rédaction. L'exercice à la pédale de boucle est une suggestion de la rédaction, inspirée de l'exemple de Seabrook.",
+     "sources": [
+      {
+       "label": "Premier Guitar, Brandon Seabrook's Controlled Chaos",
+       "url": "https://www.premierguitar.com/features/artist-features/brandon-seabrooks-controlled-chaos"
+      }
+     ]
+    },
+    {
+     "id": "strat-melangeur-micros",
+     "title": "À essayer : un mélangeur de micros pour Strat, sans pièce neuve",
+     "kicker": "À essayer · guitare · bricolage",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "summary": "La rubrique Mod Garage de Premier Guitar transforme le second potentiomètre de tonalité d'une Stratocaster en mélangeur sans charge, pour doser le troisième micro dans quatre des cinq positions.",
+     "script": "De l'empilement des guitares à celui des micros. Quand Leo Fender dessine la Stratocaster, le sélecteur à cinq positions n'existe pas. Il monte celui à trois positions de la Telecaster. C'est le point de départ de la rubrique Mod Garage de Premier Guitar ce mois-ci.\n\nUn peu d'histoire. Avec trois positions, on ne pouvait pas combiner deux micros. Les guitaristes ont vite découvert qu'en calant le levier entre deux crans, on obtenait deux sons de plus : deux micros en parallèle, ce son creux et nasillard qu'on appelle les positions intermédiaires. Jusqu'à l'arrivée du sélecteur à cinq positions, en mille neuf cent soixante-dix-sept, on bloquait le levier avec du ruban adhésif, des allumettes ou des cure-dents.\n\nMême aujourd'hui, il manque deux combinaisons : chevalet et manche ensemble, et les trois micros ensemble. La solution classique ajoute un petit interrupteur pour le micro manche. Le chroniqueur va plus loin : remplacer cet interrupteur par un potentiomètre de mélange, pour doser le troisième micro au lieu de l'allumer ou de l'éteindre. Tout ce qu'il faut est déjà dans la guitare.\n\nLe principe : on transforme le volume et les deux tonalités d'origine en un câblage à la Telecaster, avec un volume et une tonalité générale. Le second potentiomètre de tonalité devient le mélangeur.\n\nLes étapes, en trois temps.\n\nUn : dessouder le potentiomètre de tonalité du bas, et le sortir du pickguard.\n\nDeux : le transformer en potentiomètre sans charge. On ouvre le boîtier en dépliant ses pattes. On sort le curseur et sa piste de carbone. On coupe la piste à un endroit précis, en grattant environ trois millimètres de carbone. Résultat : tourné à fond, sur dix, le potentiomètre se retire complètement du circuit. L'auteur déconseille le vernis à ongles, qui n'adhère pas toujours au carbone.\n\nTrois : refermer, remonter, et recâbler en n'utilisant qu'une moitié du sélecteur à cinq positions.\n\nLe comportement est inversé, et c'est ce qui déroute au début. Sur dix, le mélangeur est coupé, et la guitare se comporte comme une Strat normale. En le baissant vers zéro, on ajoute progressivement le micro manquant. Au maximum, en position une, on a le chevalet avec le manche ajouté. En position deux, chevalet et milieu, plus le manche. En position trois, le micro du milieu seul : le mélangeur n'y fait rien. En positions quatre et cinq, c'est le micro chevalet qui vient s'ajouter.\n\nLa seule perte, selon l'auteur : le cran qui marque la position dix sur certains potentiomètres sans charge du commerce. Il dit ne jamais y avoir tenu.\n\nC'est une modification réversible, avec un fer à souder et un cutter, sur une guitare que tu connais déjà. Si tu oses ouvrir le pickguard de ta Strat ou d'une copie, commence par photographier le câblage d'origine avant de toucher quoi que ce soit.",
+     "flag": "Rubrique Mod Garage de Premier Guitar (11/12/2026). Schéma de câblage non reproduit : se référer aux photos de l'article. Le conseil de photographier le câblage est de la rédaction.",
+     "sources": [
+      {
+       "label": "Premier Guitar, Mod Garage : Unlocking a Strat's Hidden Tones",
+       "url": "https://www.premierguitar.com/columns/diy/mod-garage-unlocking-a-strats-hidden-tones"
+      }
+     ]
+    },
+    {
+     "id": "dub-texture-reverbophone",
+     "title": "L'écoute : le dub comme texture, et une plaque qui écoute la pièce",
+     "kicker": "L'écoute · essai lu · ressource gratuite",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "ouverture",
+     "summary": "Dans The Wire, Louis Pattison décrit une vague de disques de 2026 qui reprennent les techniques du dub pour la texture : Civilistjävel!, Topdown Dialectic, Carmen Villain. En écho, deux instruments gratuits pour Ableton tirés d'un Reverbophone.",
+     "script": "On quitte le fer à souder pour l'écoute. Un studio suédois, EMS, rempli de systèmes analogiques et modulaires anciens. Tomas Bodén y enregistre ses sources, puis les passe dans des réverbérations à ressort et des résonateurs, pour leur donner un éclat de givre. C'est par lui que Louis Pattison ouvre son essai dans le numéro double de fin d'année de The Wire. Le titre : Physical Resonance.\n\nSa thèse : une vague de disques électroniques de deux mille vingt-six reprend les techniques du dub, et les pousse à la limite. Le dub, rappelle-t-il, c'est un mixage joué en direct, où la console et les effets deviennent l'instrument. Né des sound systems jamaïcains des années soixante et soixante-dix, il a été repris dans les années quatre-vingt-dix par la dub techno du label Basic Channel, de Mark Ernestus et Moritz von Oswald.\n\nMais ce qui l'intéresse, ce sont les disques qui lâchent la techno, et ne gardent que la texture.\n\nBodén, sous le nom de Civilistjävel!, publie Älvgång. Les titres des morceaux sont des villages de la Haute Côte, au nord de la Suède, où son grand-père a grandi. Il dit penser la musique comme une sculpture : trouver une bonne texture, et une émotion cachée dans des sons électroniques. Et même si les sons sont froids, il veut qu'on sente une main humaine.\n\nTopdown Dialectic, le producteur de San Francisco Izaak Schlossman, fait une musique pleine de rythmes, mais sans temps fort dominant. Des ondulations liquides. Il dit qu'il ne pensait pas qu'on la passerait en club, qu'elle venait plus du monde des cassettes bruitistes que de celui des DJ.\n\nCarmen Villain, artiste norvégienne, a fait Memoria après une résidence à l'IRCAM, à Paris, dans un espace d'écoute en son spatialisé. Ses sources : flûte, clarinette, trompette, et ses propres archives sonores, passées au traitement dub. Elle donne la phrase la plus utile de l'essai. Le délai est une métaphore du temps qui passe : le son s'érode d'autant plus que le retour est long. Le dub, pour elle, réinvente une chanson comme la mémoire réinvente un souvenir, à chaque récit.\n\nDans le même esprit, une ressource gratuite pour Ableton est sortie cette semaine. Mike Longo, d'Expanding Sound, a enregistré un Reverbophone au studio Oak Street, à Long Island. C'est un gros micro mobile à réverbération à plaque. Le son de la pièce fait vibrer une plaque tendue à l'intérieur, et deux micros fixés sur la plaque captent sa résonance. La réverbération n'est donc pas ajoutée après coup : elle fait partie de la prise. Longo l'a enregistré avec le piano maison du studio, et en a tiré deux instruments jouables pour Live.\n\nUne piste pour l'atelier, dans l'esprit de Carmen Villain. Prendre un de ces instruments, ou n'importe quel son court. Le passer dans un délai au retour élevé, avec un filtre dans la boucle, pour que chaque répétition perde un peu de matière. Puis manier le retour à la main, comme on joue d'un instrument. Le son ne se répète plus, il s'use.\n\nLes disques cités par Pattison forment une bonne liste d'écoute pour l'hiver. Älvgång au casque, en cherchant la main humaine dont parle Bodén, est peut-être le meilleur point de départ.",
+     "flag": "Essai de Louis Pattison, The Wire 515/516, partie publique lue ; disques non écoutés. Reverbophone : Synthtopia, d'après Expanding Sound. La technique de délai avec filtre dans la boucle est une suggestion de la rédaction.",
+     "sources": [
+      {
+       "label": "The Wire, Physical Resonance",
+       "url": "https://www.thewire.co.uk/in-writing/essays/physical-resonance"
+      },
+      {
+       "label": "Synthtopia, instruments Ableton gratuits du Reverbophone",
+       "url": "https://www.synthtopia.com/content/2026/12/11/free-ableton-instruments-capture-the-sound-of-the-rare-reverbophone/"
+      }
+     ]
+    },
+    {
+     "id": "racines-lap-steel",
+     "title": "Les racines : la guitare électrique est née couchée",
+     "kicker": "Les racines · fond",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "summary": "Guitar.com retrace comment la lap steel a fixé les règles de la guitare électrique solide : la Frying Pan de Beauchamp, l'Electro Spanish de Rickenbacker, le rail de Les Paul, Bigsby, et les micros Champion de Leo Fender.",
+     "script": "Retour aux sources de l'instrument. La guitare électrique a été inventée couchée sur les genoux. C'est la thèse d'un article de Guitar.com, dont l'auteur construit en ce moment des lap steels pour des amis, et y retrouve les règles des guitares d'aujourd'hui.\n\nL'histoire commence au début des années trente. George Beauchamp, qui avait déjà participé à la fondation de National et à la guitare à résonateur, bobine des micros sur la table de sa salle à manger. Pour ça, il utilise le moteur de la machine à laver familiale. Fin mille neuf cent trente et un, il tient quelque chose qui marche. Deux aimants en fer à cheval, les cordes qui passent entre eux, et une bobine dessous avec six pièces polaires, une sous chaque corde.\n\nLe chef d'atelier de National, Harry Watson, taille un manche et un corps en bois en quelques heures, à la râpe et à la lime. Tout le monde l'appelle la poêle à frire : la Frying Pan.\n\nBeauchamp, Adolph Rickenbacker et Paul Barth vendent des versions en aluminium moulé dès mille neuf cent trente-deux. Le brevet est déposé en juin mille neuf cent trente-quatre, et accordé en août mille neuf cent trente-sept. Il a traîné en partie parce que les examinateurs le prenaient pour un téléphone.\n\nPourquoi à plat ? Parce que la musique hawaïenne est énorme à la fin des années vingt, et que les joueurs de steel veulent jouer plus fort. Un joueur de steel ne touche jamais la touche : la barre arrête la note. Le corps n'a qu'une fonction, tenir les extrémités des cordes et ne pas bouger.\n\nEnsuite, les pièces migrent. En mille neuf cent trente-cinq, Rickenbacker prend le corps en bakélite de sa steel, remplace le manche carré par un manche rond, et vend l'Electro Spanish. Gibson commence lui aussi par une lap steel en aluminium, avant sa première guitare électrique à caisse. Les Paul part d'un rail de chemin de fer, d'une corde tendue entre deux crampons et d'un micro de téléphone. La note tenait presque sans fin, et ne larsenait pas. Paul Bigsby, machiniste, construit des steels avant de faire pour Merle Travis une guitare qui tienne la note comme une steel, avec les cordes qui traversent le corps.\n\nEt Leo Fender. Avec Doc Kauffman, il vendait des lap steels et des amplis en lot. Sur le prototype rouge à deux micros de mille neuf cent quarante-neuf, le micro manche vient directement d'une lap steel Champion, jusqu'aux deux vis de fixation. Le micro chevalet de la Broadcaster est la même bobine, avec une base plus large pour trois vis. C'est pour ça, écrit l'auteur, qu'un micro de Champion entre dans une Telecaster.\n\nCe qui reste aujourd'hui, une fois la décoration enlevée. Un corps qui est une masse immobile pendant que la corde vibre. Un micro fixé à hauteur constante, avec un aimant sous chaque corde. Un chevalet couplé à la même masse. Un manche traité comme une pièce, et des commandes sur une plaque. Le chambrage et les tables creuses sont vendus comme des nouveautés, ce qui dit bien où est la référence.\n\nLe verdict de l'auteur : une Telecaster est une lap steel avec un manche à frettes. Et quand on ouvre une Strat comme au chapitre précédent, on retrouve sous le pickguard des idées nées sur une guitare posée à plat.",
+     "flag": "Article de fond de Guitar.com (10/12/2026). Dates et anecdotes (moteur de machine à laver, examinateurs du brevet US 2,089,171) telles que rapportées par l'article.",
+     "sources": [
+      {
+       "label": "Guitar.com, l'héritage de la lap steel",
+       "url": "https://guitar.com/features/why-your-electric-guitars-design-is-still-influenced-by-lap-steel-guitars-nearly-100-years-later/"
+      }
+     ]
+    },
+    {
+     "id": "outil-posthaze-noaidi",
+     "title": "L'outil : une pédale qui joue des cordes, un synthé qu'on peut réécrire",
+     "kicker": "L'outil · deux nouveautés",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "summary": "Klowra sort la Posthaze Infinite Ensemble, réverbération et délai avec synthèse de cordes polyphonique pour guitare. Noaidi, synthé FPGA de 32 voix conçu en Norvège, publie son matériel et son logiciel en licence ouverte.",
+     "script": "Après l'histoire, deux outils d'aujourd'hui. Cent soixante-dix-neuf dollars : c'est le prix de la Posthaze Infinite Ensemble de Klowra, une pédale que MusicRadar présente comme l'option la plus abordable pour la guitare ambient. L'article affiche d'ailleurs deux prix différents. Je retiens celui de la fin de l'article.\n\nCe qu'elle fait est singulier. C'est une réverbération stéréo, avec un délai, et surtout une synthèse de cordes polyphonique. Un moteur suit les notes et les accords joués à la guitare, et les transforme en couches de cordes synthétiques légèrement désaccordées. L'inspiration vient des ensembles de cordes des années soixante-dix, comme l'ARP String Ensemble. C'est ce son qu'on entend sur Shine On You Crazy Diamond, de Pink Floyd. On peut pousser ces cordes vers une texture de chœur, ou régler leur réponse à l'attaque du médiator. On peut aussi l'utiliser en simple réverbération et délai, sans les cordes.\n\nLa personne derrière est intéressante. Klowra, c'est Lawrence Han, qui vient des mathématiques et de l'automatique. Le principe de sa marque : appliquer le traitement du signal à des effets nouveaux, pas faire des copies. La réverbération reprend un algorithme de sa pédale Limbo, le délai celui de sa pédale Everlast. Il y a des entrées pour pédale d'expression et commande externe, et un port USB-C pour les mises à jour.\n\nPourquoi en parler dans l'atelier : elle fait jouer la guitare comme un clavier d'ensemble de cordes, sans quitter le manche. Un accord tenu devient une nappe. C'est le genre d'outil qui change la façon d'écrire une partie. On joue moins de notes, on les laisse durer.\n\nLe second outil est un projet ouvert. Noaidi, conçu en Norvège par un designer indépendant qui signe Thorwegian, est un synthétiseur virtuel analogique de trente-deux voix. Il est construit autour d'un FPGA, une puce dont on peut reprogrammer les circuits. Chaque voix empile huit oscillateurs désaccordés, chacun avec deux filtres. Le moteur tourne à quatre-vingt-seize kilohertz. Un petit microcontrôleur gère le MIDI et la répartition des voix.\n\nLe micrologiciel, le moteur sonore et les circuits sont publiés sous licence libre, celle du CERN pour le matériel. Les sons sont stockés dans des fichiers texte modifiables. Prix estimé : environ quatre-vingts euros hors taxes, avec un acompte de vingt euros. Livraison prévue fin février, et l'offre n'est pas ouverte aux acheteurs américains.\n\nHuit oscillateurs désaccordés par voix, c'est une machine à sons épais, du genre des nappes de la trance. Mais des sons enregistrés en fichiers texte ouvrent une autre piste : les générer par un petit programme. Un son peut devenir une règle, écrite une fois, qui produit cent variations.\n\nLes deux objets posent la même question. Faut-il un instrument nouveau pour jouer autrement, ou un instrument qu'on peut ouvrir et réécrire ?",
+     "flag": "Posthaze : MusicRadar (11/12/2026), qui donne 169 puis 179 dollars ; pédale non écoutée. Noaidi : Synthtopia, d'après le concepteur ; prototype, image de rendu. La comparaison avec la trance et l'idée de générer des patchs par script sont de la rédaction.",
+     "sources": [
+      {
+       "label": "MusicRadar, Klowra Posthaze Infinite Ensemble",
+       "url": "https://www.musicradar.com/guitars/klowra-posthaze-infinite-ensemble"
+      },
+      {
+       "label": "Synthtopia, Noaidi",
+       "url": "https://www.synthtopia.com/content/2026/12/13/noaidi-is-an-open-hardware-32-voice-fpga-synthesizer-first-look/"
+      }
+     ]
+    },
+    {
+     "id": "breves-oxygene-vaelis-mclean",
+     "title": "Brèves : Oxygène a cinquante ans, un rééchantillonneur neuronal, Carousel, et Don McLean",
+     "kicker": "Brèves",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "summary": "Echoes consacre un documentaire aux cinquante ans d'Oxygène ; Tensorpunk sort VAELIS ; Carousel, synthé à six voix sur Daisy Seed ; Don McLean est mort à 81 ans.",
+     "script": "Pour finir, un anniversaire, un outil, un projet fait main, et un départ.\n\nOxygène a cinquante ans. L'album de Jean-Michel Jarre est sorti le cinq décembre mille neuf cent soixante-seize. L'émission de radio américaine Echoes publie un court documentaire, construit sur environ six entretiens avec Jarre, menés sur trente-cinq ans. On y entend aussi Suzanne Ciani, Steve Roach, Ian Boddy ou Moby. Le passage à chercher : Jarre raconte ses études avec Pierre Schaeffer, le pionnier de la musique concrète. Pour Schaeffer, le son lui-même est un matériau musical, pas seulement les notes et les harmonies. Cette idée a façonné Oxygène. Elle rejoint ce qu'on disait du dub tout à l'heure : la texture d'abord.\n\nL'outil va dans le même sens, avec une réserve. Tensorpunk sort VAELIS, un rééchantillonneur neuronal. Il encode un son dans l'espace interne de modèles Stable Audio, permet de le remodeler par des effets, des mots ou des directions apprises sur sa propre collection d'échantillons, puis le recalcule en audio. On peut charger quatre échantillons, et passer de l'un à l'autre au crossfader. Le calcul se fait en local, sur la carte graphique, et l'audio reste sur l'ordinateur. Je ne l'ai pas entendu, et une démonstration ne dit pas comment l'outil se comporte avec ses propres sons. Il y a un essai gratuit de deux semaines.\n\nLe projet fait main s'appelle Carousel, de Laboratory Zéro. C'est un synthé à six voix construit sur une carte Daisy Seed, où les notes passent d'une voix à l'autre à tour de rôle. Chaque voix peut se régler à part, ou recevoir son propre canal MIDI. Un bouton central génère un nouveau son et une séquence. Le concepteur dit avoir utilisé l'IA pour le circuit et le code. Ce n'est pas un produit annoncé, c'est un projet personnel.\n\nEt le départ. Don McLean est mort le jeudi dix décembre, à quatre-vingt-un ans, d'un arrêt cardiaque, selon le communiqué publié sur son site. American Pie, en mille neuf cent soixante et onze : plus de huit minutes, numéro un aux États-Unis l'année suivante. Il disait au Guardian en deux mille vingt que toutes ses chansons parlaient de perte. À quinze ans, il avait vu son père mourir devant lui.\n\nUne anecdote, rapportée par Guitar.com. À un événement des Nations unies, Barbara Bush lui avait demandé de ne pas chanter Orphans of Wealth, une chanson de mille neuf cent soixante et onze sur la pauvreté. Il l'a chantée.\n\nL'image pour finir la soirée : un homme seul avec une guitare acoustique, huit minutes de couplets, et une chanson qui tient encore.",
+     "flag": "Oxygène : Synthtopia, documentaire d'Echoes non visionné. VAELIS : Synthtopia, d'après l'éditeur, logiciel non testé. Carousel : Synthtopia, d'après Laboratory 0 ; la description du round-robin est une explication de la rédaction. Don McLean : Guitar.com, d'après le communiqué publié sur son site officiel.",
+     "sources": [
+      {
+       "label": "Synthtopia, Oxygène a cinquante ans (Echoes)",
+       "url": "https://www.synthtopia.com/content/2026/12/11/echoes-jean-michel-jarre-oxygene-50th-documentary/"
+      },
+      {
+       "label": "Synthtopia, VAELIS",
+       "url": "https://www.synthtopia.com/content/2026/12/13/tensorpunk-releases-vaelis-neural-resampler-for-sound-design-dj-performance/"
+      },
+      {
+       "label": "Synthtopia, Carousel",
+       "url": "https://www.synthtopia.com/content/2026/12/12/carousel-is-a-six-voice-round-robin-synthesizer-built-around-daisy-seed/"
+      },
+      {
+       "label": "Guitar.com, Don McLean est mort",
+       "url": "https://guitar.com/news/music-news/don-mclean-dies-age-of-81/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
