@@ -1,0 +1,705 @@
+{
+ "version": 2,
+ "date": "2026-12-15",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Un jumeau numérique coréen pour l'autonomie, Caterpillar qui vend de la technologie, un écran qui rejoue le geste, et des tombereaux électriques qui chargent entre deux tirs",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le mardi quinze décembre.\n\nLe fil de ce matin, c'est la validation. Où et comment on prouve qu'une machine fait ce qu'on attend d'elle.\n\nD'abord en Corée, où HD Hyundai prend la tête d'un projet public de jumeau numérique pour les pelles autonomes. Ensuite, le patron de la construction chez Caterpillar, qui dit que ses clients n'achètent plus une fiche technique.\n\nPuis les brevets de la semaine : Kobelco veut rejouer le geste de l'opérateur à l'écran, Komatsu et Caterpillar se disputent le débit entre deux pompes. On ira dans un tunnel norvégien, où cinq tombereaux électriques chargent pendant les tirs de mine. Un téléphone qui sert de clé, un câble suivi par caméra, un petit moteur sans post-traitement, une jauge de carburant qui tient compte de la pente, et quelques brèves pour finir.",
+   "outro": "Voilà pour ce mardi. Ce qui manque.\n\nPour les brevets, la base européenne m'a donné résumés et fiches. Les revendications des deux demandes chinoises ne sont pas accessibles par l'outil, et celles des demandes américaines demandent une clé pour la base américaine, qui n'est pas configurée.\n\nPlusieurs pages étaient fermées aux robots : la levée de fonds de Gravis Robotics pour équiper des pelles existantes d'autonomie, une nouvelle pelle de vingt-trois tonnes de JCB en Inde, la vidéo d'un finisseur électrique de Volvo Penta. Je n'en ai que les titres. Deux recherches sur l'électrique ont renvoyé des flux illisibles.\n\nRien de neuf cette fois sur les normes, l'outillage de simulation, l'écoconception ou les interfaces opérateur.\n\nBonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "hd-hyundai-jumeau-autonomie",
+     "title": "La Une : un jumeau numérique pour apprendre à la pelle à creuser seule",
+     "kicker": "Autonomie · simulation · projet public",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "HD Hyundai XiteSolution pilote un projet coréen de 4,2 millions d'euros, jusqu'en décembre 2029, pour une plateforme de jumeau numérique : hydraulique, multicorps, groupe motopropulseur et physique du sol, afin d'entraîner et de pré-valider en virtuel des pelles, chargeuses et tombereaux autonomes.",
+     "script": "Un projet de quatre ans, un budget modeste, et une ambition claire : faire en simulation ce qu'on n'ose pas faire sur un vrai chantier.\n\nHD Hyundai XiteSolution, la branche engins du groupe coréen, prend la tête d'un projet national de recherche. Le but est une plateforme de jumeau numérique pour des pelles autonomes pilotées par l'intelligence artificielle. Le budget annoncé est d'environ quatre millions d'euros. Le projet court jusqu'en décembre deux mille vingt-neuf. Selon la presse coréenne citée par le magazine IVT, c'est le ministère du Commerce, de l'Industrie et de l'Énergie qui finance.\n\nCe qui est intéressant, c'est la liste de ce qu'il faut reproduire. L'hydraulique. La dynamique multicorps, c'est-à-dire les bras, les articulations, les masses qui bougent ensemble. Le groupe motopropulseur. Et la physique du sol, l'interaction entre le godet et la terre. Ce dernier point est le plus dur. Un vérin se modélise bien. Un tas de gravier humide, beaucoup moins.\n\nLe consortium veut une chaîne de développement entièrement virtuelle. Elle irait de la conception initiale à l'entraînement des modèles d'intelligence artificielle, puis aux essais sur un chantier simulé. Elle couvrirait les pelles, les chargeuses sur pneus et les tombereaux articulés. Les résultats virtuels seraient comparés à des données mesurées sur de vraies machines.\n\nLe constat de départ est connu. L'autonomie avance lentement à cause du matériel, des chantiers imprévisibles et du risque. Tester un algorithme de creusement au milieu des gens, ça ne se fait pas. On le teste d'abord ailleurs.\n\nUn détail dit beaucoup. HD Hyundai XiteSolution sera chargée d'établir des spécifications standard pour les bases de données de composants de simulation. Autrement dit, une façon commune de décrire un vérin, une pompe ou un moteur dans le monde virtuel. Celui qui écrit ce format pèse sur tout l'écosystème qui l'utilisera ensuite.\n\nKwak Sung-kyu, vice-président chargé des technologies virtuelles, parle d'un projet qui doit tirer l'automatisation par l'intelligence artificielle dans tout le secteur. Il évoque la pénurie de conducteurs qualifiés et les exigences de sécurité. C'est le discours attendu.\n\nOn en parlait jeudi avec AGX Cave, un simulateur libre pour apprendre à creuser. Ici, c'est un industriel et un État qui financent la même idée à plus grande échelle. Reste une question que l'annonce ne règle pas. Quel écart entre le sol simulé et le sol réel sera jugé acceptable, et qui le mesurera ?",
+     "flag": "IVT International (14/12/2026). Le financement par le ministère coréen est attribué par IVT à la presse coréenne, non vérifié à la source. Montant converti en euros par IVT. Le rappel d'AGX Cave renvoie à la note du 11/12.",
+     "sources": [
+      {
+       "label": "IVT International",
+       "url": "https://www.ivtinternational.com/news/technology/hd-hyundai-leads-autonomous-excavator-digital-twin-project.html"
+      }
+     ]
+    },
+    {
+     "id": "caterpillar-shurman-achat-techno",
+     "title": "Caterpillar : on n'achète plus une fiche technique",
+     "kicker": "Concurrence · entretien",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "summary": "Rod Shurman, patron de la division Construction de Caterpillar, explique à International Construction que les clients choisissent désormais sur la connectivité, la sécurité et les données. Il cite un client brésilien qui finit en 35 jours des travaux que d'autres mettent 100 à 120 jours à faire, et prévoit une autonomie différente de celle de la mine.",
+     "script": "Du virtuel au commercial. « Une bonne machine comptera toujours. Mais les clients veulent une solution de bout en bout. »\n\nLa phrase est de Rod Shurman. Il dirige la division Construction de Caterpillar et y travaille depuis près de trente ans. Il s'est confié au magazine International Construction, et Construction Briefing en publie les grandes lignes.\n\nSon constat tient en deux dates. Il y a dix ans, dit-il, on choisissait une machine sur ses performances. Aujourd'hui, on la choisit sur sa connectivité, sur ce qu'elle apporte en sécurité, en productivité, en données et en gestion de flotte.\n\nPourquoi ce glissement ? Il cite d'abord la main-d'œuvre. C'est pour lui la plus grande différence avec le marché d'il y a vingt-cinq ans. Viennent ensuite la productivité et la sécurité.\n\nPour illustrer, il prend un client au Brésil. Ce client utilise la pesée de charge, le guidage trois D et la prévention des collisions. Selon Shurman, il termine en trente-cinq jours des chantiers que ses concurrents mettent cent à cent vingt jours à boucler. « La grande différence, c'était la technologie », dit-il.\n\nIl faut prendre ce chiffre pour ce qu'il est. Un exemple choisi par un vendeur, sans détail sur le chantier ni sur les concurrents. Mais l'ordre de grandeur dit où Caterpillar veut placer la discussion : sur le délai du client, pas sur la force d'arrachement.\n\nLe second point de l'entretien est plus subtil. Shurman pense que la construction n'ira pas vers l'autonomie par le même chemin que la mine. Les chantiers sont trop changeants. Il voit plutôt des machines intelligentes et de l'assistance à l'opérateur jouer le premier rôle.\n\nOn en parlait jeudi : chez Caterpillar, la détection de collision n'est plus une option sur certaines machines. Le discours de Shurman donne la logique d'ensemble. L'opérateur reste dans la cabine, et la machine l'entoure d'aides.\n\nLe verdict est simple. Pour un constructeur, la fiche technique devient le ticket d'entrée, et la différence se fait sur ce qui s'ajoute par-dessus.",
+     "flag": "Construction Briefing (14/12/2026), résumé d'un entretien publié dans International Construction, que je n'ai pas lu en entier. Le chiffre de 35 jours contre 100 à 120 est une affirmation de Caterpillar, sans détail sur le chantier.",
+     "sources": [
+      {
+       "label": "Construction Briefing",
+       "url": "https://www.constructionbriefing.com/news/komatsu-expands-remanufacturing-around-skilled-labour-hub/8139122.article"
+      }
+     ]
+    },
+    {
+     "id": "kobelco-rejouer-le-geste",
+     "title": "Brevet du jour : Kobelco rejoue le geste à l'écran",
+     "kicker": "HMI · formation · brevet",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "ouverture",
+     "summary": "Une demande chinoise de Kobelco Construction Machinery, publiée le 11 décembre, décrit un système qui enregistre le mouvement de la machine produit par une première manœuvre, le rejoue, et l'affiche à côté du mouvement produit par une manœuvre suivante, pour apprendre plus vite à conduire. En Angleterre, un centre de formation choisit deux pelles Hitachi pour former les futurs conducteurs.",
+     "script": "La formation des conducteurs, dont parlait Rod Shurman, a aussi ses brevets.\n\nImagine un apprenti en cabine. Il fait un mouvement de chargement. Puis il recommence. À l'écran, deux pelles se superposent : celle de son premier essai, rejouée, et celle qu'il est en train de conduire. Il voit où il a été plus lent, où le godet est parti trop tôt.\n\nC'est, en substance, ce que décrit une demande de brevet de Kobelco Construction Machinery, publiée en Chine le onze décembre. Elle remonte à une priorité japonaise de mai deux mille vingt-quatre. Deux inventeurs.\n\nLe résumé décrit trois briques. Une partie enregistre le mouvement de la machine qui correspond à une première manœuvre. Une partie rejoue ce mouvement enregistré. Et une commande d'affichage montre, ensemble, le mouvement rejoué et celui qui correspond à une manœuvre faite ensuite. L'objectif affiché est de permettre à l'utilisateur d'apprendre efficacement la conduite d'un engin.\n\nLe classement du dépôt le confirme. On y trouve, à côté des engins de terrassement, la classe des simulateurs et des appareils d'enseignement. Le texte ne dit pas, dans ce que j'ai pu lire, si cela tourne sur une vraie machine, sur un simulateur, ou les deux. Les revendications chinoises ne sont pas accessibles par l'outil.\n\nL'idée rappelle le fantôme des jeux de course, cette voiture transparente qui refait ton meilleur tour. Elle rejoint deux dépôts dont on parlait mardi dernier : l'élément de Danfoss qui guide la main d'un débutant, et la machine de Caterpillar qui note son opérateur. Trois approches du même problème. Faute de conducteurs expérimentés, la machine devient l'instructeur.\n\nLe besoin est concret. En Angleterre, North West Services, un centre de formation aux engins du nord-ouest, vient d'acheter deux pelles Hitachi de treize tonnes et demie pour ses stages. Simon Dack, son codirecteur, explique qu'il veut former les futurs conducteurs sur des machines de premier rang. Ses pelles enchaînent les stages, avec plusieurs élèves par jour, par tous les temps.\n\nLe jour où ces machines sauront rejouer la meilleure passe du formateur, le stage changera de nature. Reste à savoir qui fournira la passe de référence.",
+     "flag": "CN123284397A, demandeur 神钢建机株式会社 (Kobelco Construction Machinery), publiée le 11/12/2026, priorité JP 17/05/2024 : résumé (en chinois) et bibliographie lus via EPO OPS ; revendications non disponibles. Hitachi : communiqué de Hitachi Construction Machinery UK. Rappels Danfoss et Caterpillar : notes du 09/12.",
+     "sources": [
+      {
+       "label": "Espacenet, CN123284397A (Kobelco)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DCN123284397A"
+      },
+      {
+       "label": "Hitachi Construction Machinery UK",
+       "url": "https://www.hitachicm.com/gb/en/about-us/news/2026/A-Leading-Plant-Training-Provider-Collaborates-with-Hitachi-Construction-Machinery-UK-for-the-first-time/"
+      }
+     ]
+    },
+    {
+     "id": "brevets-deux-pompes",
+     "title": "Brevets : deux pompes, un seul vérin pressé",
+     "kicker": "Électro-hydraulique · brevets",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "rappel",
+     "summary": "Komatsu (CN123284138A) fait fournir par la seconde pompe un débit d'appoint quand la demande du premier groupe d'actionneurs dépasse un seuil. Caterpillar SARL (US20260395609A1) égalise d'abord les pressions des deux pompes avant de réunir leurs débits par la valve de translation droite. Komatsu (US20260395610A1) règle la dérivation d'une direction hydraulique selon qu'on tourne ou qu'on démarre à froid.",
+     "script": "Quittons la cabine pour le circuit. Que faire quand un vérin demande plus d'huile que sa pompe ne peut en donner ?\n\nC'est une question vieille comme les pelles à deux pompes. Cette semaine, deux dépôts y répondent avec des commandes électroniques, chacun à sa manière.\n\nLe premier vient de Komatsu, publié en Chine le onze décembre. Le calculateur fixe le débit cible de la première pompe d'après le débit demandé par un premier groupe d'actionneurs. Si cette demande dépasse un seuil, inférieur ou égal au débit maximal de la pompe, la seconde pompe prend le relais. Son débit cible devient alors la demande de son propre groupe, plus un débit d'appoint destiné au premier. Une vanne d'isolement s'ouvre pour laisser passer cet appoint.\n\nCe qui compte ici, c'est le mot seuil. On ne mélange pas les débits en permanence. On décide, par logiciel, du moment où une pompe vient aider l'autre.\n\nLe second dépôt est de Caterpillar SARL, la filiale suisse, avec des inventeurs japonais. Il est publié aux États-Unis le dix décembre. Le problème posé est précis : accélérer un équipement quand il travaille seul, de façon fiable et sans à-coup. La solution tient en deux temps. Le calculateur lit la pression de l'autre pompe. Il règle l'ouverture de la valve de dérivation de la première pour rapprocher les deux pressions. Ensuite seulement, il réunit les débits par la valve de translation droite.\n\nL'à-coup, on le connaît. Deux circuits à des pressions différentes qu'on met en communication, et l'équipement saute. Caterpillar égalise avant d'ouvrir.\n\nUn troisième dépôt, de Komatsu encore, touche à la direction hydraulique d'un engin classé du côté des lames de bouteur. Une pompe à cylindrée fixe alimente la direction. Une dérivation, avec une vanne commandée, permet à l'huile de contourner l'organe de direction. Le calculateur détecte si la machine tourne, ou si elle démarre à froid, et change la pression de dérivation en conséquence. L'idée probable est de ne pas faire travailler la pompe pour rien en ligne droite, et de réchauffer l'huile au démarrage. Le résumé est mal rédigé sur ce point, donc prudence.\n\nCe sont trois dépôts de série, pas des ruptures. Mais ils disent la même chose que la semaine dernière, quand on parlait de qui décide du régime moteur. La partie hydraulique reste classique. Ce qui change, c'est la logique qui décide quand ouvrir et combien.",
+     "flag": "CN123284138A (株式会社小松制作所, Komatsu, publiée le 11/12/2026, priorité JP 27/09/2024) : résumé en chinois lu, revendications non disponibles. US20260395609A1 (Caterpillar SARL, publiée le 10/12/2026) et US20260395610A1 (Komatsu, publiée le 10/12/2026) : résumés et bibliographies lus via EPO OPS, revendications non accessibles. Le sens exact du réglage de pression dans US20260395610 est ambigu dans le résumé ; l'interprétation (économie d'énergie, réchauffage) est une hypothèse de la rédaction.",
+     "sources": [
+      {
+       "label": "Espacenet, CN123284138A (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DCN123284138A"
+      },
+      {
+       "label": "Espacenet, US20260395609A1 (Caterpillar SARL)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260395609A1"
+      },
+      {
+       "label": "Espacenet, US20260395610A1 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260395610A1"
+      }
+     ]
+    },
+    {
+     "id": "volvo-a30-hemsil-tunnel",
+     "title": "Hemsil 3 : charger pendant que la roche saute",
+     "kicker": "Électrification · retour de chantier",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "summary": "Sur le chantier hydroélectrique de Hemsil 3, en Norvège, cinq tombereaux articulés Volvo A30 Electric évacuent la roche d'un tunnel d'environ 20 km, 24 heures sur 24, six jours sur sept. La recharge se cale sur les pauses de forage et de tir. L'entreprise dit ne pas avoir eu besoin de machines ni d'équipes en plus.",
+     "script": "Du circuit au chantier. Soixante-dix à quatre-vingts mètres. C'est la côte que montent, chargés de roche, les tombereaux du chantier de Hemsil 3, en Norvège, pour atteindre le dépôt de déblais.\n\nHemsil 3 est un projet hydroélectrique. Un tunnel d'environ vingt kilomètres, une grande caverne souterraine, un nouveau barrage. Le maître d'ouvrage, Hafslund Kraft, deuxième producteur d'électricité du pays, a posé une condition au contrat : le transport des déblais hors du tunnel doit se faire sans émissions.\n\nL'entreprise principale, Leonhard Nilsen et Sønner, a répondu avec cinq tombereaux articulés Volvo A30 Electric. Quatre sont arrivés le quinze juin, dans la première livraison commerciale de ce modèle. Le cinquième a suivi le premier octobre. Ils roulent vingt-quatre heures sur vingt-quatre, six jours sur sept.\n\nL'histoire vient de Volvo, c'est donc un témoignage client choisi. Il contient pourtant des détails qu'on ne lit pas souvent.\n\nLe premier est le doute des conducteurs. Przemyzlaw conduit des tombereaux Volvo depuis cinq ans. « Je ne pensais pas que la machine aurait de la puissance », raconte-t-il. Quelques mois plus tard, il dit ne voir aucune différence. Un autre conducteur, Magnus, insiste sur la montée, chargé.\n\nLe second détail est le plus utile : la recharge. Un tunnel se creuse par cycles. Pendant le forage et le tir, les tombereaux ne peuvent pas travailler de toute façon. Ce sont ces pauses qui servent à charger. Chaque équipe démarre batteries pleines. Quand la charge baisse, les machines passent à tour de rôle à la borne pendant que les autres continuent. Une application prévient le conducteur quand la charge est terminée, pour éviter les files d'attente.\n\nLe chef de projet, Steffen Solstrand Ludvigsen, résume la leçon. Les pauses existaient déjà. Ce qu'il faut, c'est l'infrastructure de recharge, et ce qu'il appelle une bonne culture de la charge.\n\nCôté coût, l'entreprise dit que le tombereau électrique coûte plus cher à l'achat. Mais en comptant l'énergie, la recharge, l'entretien et la production, elle ne voit pas de différence au total. Elle n'a ajouté ni machine ni équipe.\n\nIl faut noter une chose. Cette entreprise roule à environ quatre-vingt-quinze pour cent en Volvo, et l'électrique lui était imposé par le contrat. Ce n'est pas un client neutre.\n\nReste l'image du dernier conducteur à qui l'on demande ce qui a changé : dans un tunnel étroit, plus de fumée à respirer.",
+     "flag": "Témoignage client publié par Volvo CE (14/12/2026). L'équivalence de coût est une affirmation de l'entreprise LNS, sans chiffres publiés. Le prénom du conducteur est orthographié « Przemyzlaw » dans la source.",
+     "sources": [
+      {
+       "label": "Volvo CE",
+       "url": "https://www.volvoce.com/europe/discover/customer-stories/2026/volvo-a30-electric-haulers-keep-production-on-target-at-norways-hemsil-3/"
+      }
+     ]
+    },
+    {
+     "id": "brevets-cle-cable-reglage",
+     "title": "Brevets : le téléphone comme clé, le câble suivi, le réglage mesuré",
+     "kicker": "Sécurité · électrification · réglage · brevets",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "summary": "Komatsu (DE112025000816T5) authentifie l'opérateur au démarrage grâce à l'identifiant du terminal qu'il porte sur lui. Epiroc (US20260395612A1) repère et suit dans le repère de la machine le câble ou le flexible qui l'alimente. Orange Mining Research (US20260385051A1) règle l'hydraulique d'une pelle de production à partir de capteurs d'accélération posés sur le corps, la flèche, le balancier et le godet.",
+     "script": "Revenons aux bases de brevets, avec trois dépôts qui touchent chacun un geste du quotidien.\n\nLe premier, c'est le démarrage. Un conducteur monte, tourne la clé, et personne ne sait vraiment qui est aux commandes. Komatsu propose une réponse dans une demande publiée en Allemagne le trois décembre. Chaque opérateur autorisé porte un terminal sans fil, un téléphone par exemple. La machine reçoit le signal radio, qui contient l'identifiant du terminal. Au démarrage, elle compare cet identifiant à une table qui associe chaque opérateur à son terminal. L'authentification se fait ainsi sans que l'opérateur ait à saisir son identifiant. Le classement du dépôt range l'invention parmi les antivols de véhicules.\n\nL'intérêt dépasse le vol. Savoir qui conduit, c'est pouvoir charger ses réglages, vérifier ses habilitations, et attribuer les heures. La question qui vient tout de suite, c'est la robustesse : un téléphone se prête, s'oublie dans une cabine. Le résumé ne dit rien de cela.\n\nLe deuxième dépôt vient d'Epiroc, publié aux États-Unis le dix décembre. Il concerne les machines reliées à un câble ou à un flexible, dont l'autre extrémité est fixe. Des capteurs embarqués observent l'espace autour de la machine. Le traitement détecte le câble dans ces données, puis lui attribue une série de coordonnées dans le repère de la machine, pour le suivre pendant qu'elle bouge. On en parlait mardi dernier avec la pelle électrique sur câble de Volvo. Rouler sur son propre câble est le risque premier de ces machines, et la vision par ordinateur entre ici pour l'éviter.\n\nLe troisième vient d'Australie, de la société Orange Mining Research. Il s'agit de régler l'hydraulique d'une pelle de production. Des capteurs sont posés sur la tourelle, la flèche, le balancier et le godet. Un processeur calcule la vitesse et l'accélération de rotation autour de chaque articulation, et affiche des informations de réglage à l'utilisateur. La famille remonte à deux mille vingt et un.\n\nC'est une idée simple. Plutôt que régler une pelle à l'oreille et au ressenti, on mesure comment chaque articulation accélère. Le dépôt ne dit pas, dans son résumé, si le réglage est automatique ou s'il reste entre les mains du technicien.\n\nUn rappel pour finir. Hier, un dépôt de Doosan Bobcat sur la commande par l'effort de machines électriques n'avait qu'un titre. Ce matin, la base européenne n'en donne toujours pas le résumé.",
+     "flag": "DE112025000816T5 (Komatsu, publiée le 03/12/2026, priorité JP 19/08/2024), US20260395612A1 (Epiroc Rock Drills AB, publiée le 10/12/2026, priorité SE 15/06/2023), US20260385051A1 (Orange Mining Research Pty Ltd, publiée le 03/12/2026, priorité AU 13/05/2021) : résumés et bibliographies lus via EPO OPS, revendications non lues. EP4849792A1 (Doosan Bobcat) : résumé indisponible. Rappel Volvo : note du 09/12.",
+     "sources": [
+      {
+       "label": "Espacenet, DE112025000816T5 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000816T5"
+      },
+      {
+       "label": "Espacenet, US20260395612A1 (Epiroc)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260395612A1"
+      },
+      {
+       "label": "Espacenet, US20260385051A1 (Orange Mining Research)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260385051A1"
+      }
+     ]
+    },
+    {
+     "id": "moteurs-enlever-des-pieces",
+     "title": "Enlever des pièces : un petit moteur sans post-traitement, une boîte sans hydraulique",
+     "kicker": "Groupe motopropulseur · palmarès",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "summary": "Dans le palmarès Top 100 de Construction Equipment : la série F de Hatz (0,95 à 1,75 litre, jusqu'à 25 ch) annonce Tier 4 Final et Stage V sans post-traitement des gaz ; la boîte électrique Terramax de Sigma Powertrain remplace les embrayages hydrauliques par des embrayages à commande électrique bistables.",
+     "script": "Des capteurs, on revient à la mécanique, et au moteur thermique, qui n'a pas dit son dernier mot dans les petites classes.\n\nLe magazine Construction Equipment publie la suite de son palmarès des cent produits de l'année, cette fois pour les moteurs et les équipements de soutien. Deux produits m'ont arrêté, parce qu'ils ont la même logique : enlever des pièces.\n\nLe premier est la série F de Hatz. Des moteurs industriels de moins d'un litre à un litre trois quarts, jusqu'à vingt-cinq chevaux. Le constructeur annonce qu'ils respectent la norme américaine Tier quatre finale et la norme européenne Stage cinq sans aucun post-traitement des gaz d'échappement. Pas de filtre, pas de catalyseur à loger. Hatz les propose aussi en groupe prêt à monter.\n\nPourquoi c'est intéressant ? Parce que dans un engin compact, la place sous le capot est la ressource la plus rare. Un filtre à particules, c'est du volume, de la chaleur, et de la maintenance. Vingt-cinq chevaux, cela fait un peu moins de dix-neuf kilowatts. Dans cette classe, la norme européenne est moins sévère sur les particules, ce qui explique en partie que ce soit possible. Ce point vient de ma mémoire, pas de l'article.\n\nLe second produit vient de l'autre bout de la gamme. La Terramax de Sigma Powertrain est une boîte électrique à cinq rapports pour les très gros camions de mine. L'idée est d'utiliser des moteurs électriques plus petits, et de multiplier le couple par les rapports pour démarrer chargé et monter en fosse.\n\nLe détail qui compte est dans les embrayages. Sigma remplace les paquets d'embrayages hydrauliques par des embrayages en acier à commande électrique, dits bistables. Ils tiennent leur position sans puissance hydraulique permanente. Le fabricant avance environ quinze pour cent d'économie de carburant grâce à la suppression de ces pertes, avant même les gains de l'électrification. C'est son chiffre, pas une mesure indépendante.\n\nOn trouve aussi dans ce palmarès un moteur Cummins conçu pour accepter plusieurs carburants, et un Perkins de treize litres qui sort la puissance d'un quinze litres.\n\nLe verdict tient en une idée. La meilleure pièce reste celle qu'on n'a pas besoin de monter, et cette année, deux fournisseurs en font leur argument principal.",
+     "flag": "Construction Equipment, Top 100 Products of 2026, volet moteurs et équipements (14/12/2026). Les performances sont celles annoncées par les fabricants. La remarque sur les exigences Stage V en dessous de 19 kW vient de la mémoire de la rédaction, à vérifier dans le règlement (UE) 2016/1628.",
+     "sources": [
+      {
+       "label": "Construction Equipment",
+       "url": "https://www.constructionequipment.com/top-100-by-year/light-equipment/article/55417197/top-100-new-construction-equipment-power-and-support-tech"
+      }
+     ]
+    },
+    {
+     "id": "mesurer-et-transmettre",
+     "title": "Une jauge qui tient compte de la pente, une antenne qui se règle par logiciel",
+     "kicker": "Données · brevet · connectivité",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "conseil",
+     "summary": "Caterpillar (US20260396230A1) corrige la mesure de consommation de carburant avec un capteur d'inclinaison et une table volumique adaptée à la forme irrégulière du réservoir. LG et T-Mobile valident en conditions réelles une télématique à antenne pilotée par logiciel, avec un débit amélioré de 20 % selon LG.",
+     "script": "On vient de parler de pièces qu'on enlève. Parlons de la donnée qu'on ajoute, à condition qu'elle soit juste.\n\nCombien de carburant ta machine a-t-elle vraiment brûlé aujourd'hui ? Sur un terrain plat, la jauge le dit à peu près. Sur un talus, le carburant penche dans le réservoir, et la jauge ment.\n\nC'est le problème que traite une demande de Caterpillar publiée aux États-Unis le dix décembre. Les inventeurs sont en Inde, et la priorité indienne date de juin deux mille vingt-trois. Le système associe un capteur de niveau dans le réservoir, une jauge, une résistance, un capteur d'inclinaison et une borne qui mesure la tension. Le calculateur dispose d'une table qui fait correspondre un niveau à un volume, avec des données de compensation pour un réservoir de forme irrégulière.\n\nIl combine tout cela pour corriger les erreurs dues à l'inclinaison et à la géométrie du réservoir en trois dimensions. Puis il affiche la consommation.\n\nOn pourrait trouver le sujet modeste. Il ne l'est pas. La consommation sert à facturer, à comparer des conducteurs, à calculer des émissions et à décider d'un passage à l'électrique. Un compact passe sa vie en pente, et son réservoir est rarement un parallélépipède. Une erreur de quelques pour cent, répétée sur une flotte, fausse toutes ces décisions.\n\nL'autre bout de la chaîne, c'est la transmission. LG annonce avoir validé avec l'opérateur américain T-Mobile une télématique à antenne pilotée par logiciel. L'antenne adapte dynamiquement ses bandes de fréquences et prend moins de place. LG conçoit en interne le modem, l'antenne et le boîtier, pour optimiser l'ensemble plutôt que chaque pièce. Sur le réseau cinq G réel, en roulant, LG annonce un débit amélioré de vingt pour cent.\n\nC'est un communiqué de constructeur, pensé pour l'automobile. Mais l'idée intéresse les engins, qui travaillent souvent là où le réseau est faible, et dont le capot n'a pas été dessiné pour une antenne.\n\nSi tu dois un jour exploiter des données de consommation de machines, demande d'abord comment elles corrigent la pente. Beaucoup ne le font pas.",
+     "flag": "US20260396230A1 (Caterpillar Inc., publiée le 10/12/2026, priorité IN 29/06/2023) : résumé et bibliographie lus via EPO OPS, revendications non accessibles. LG : communiqué relayé par Motown India ; le gain de 20 % est annoncé par LG sans protocole publié.",
+     "sources": [
+      {
+       "label": "Espacenet, US20260396230A1 (Caterpillar)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260396230A1"
+      },
+      {
+       "label": "Motown India",
+       "url": "https://www.motownindia.com/Bureau/Auto-Stuff/365/LG-Electronics-T-Mobile-validate-software-defined-smart-telematics-Motown-India-Bureau"
+      }
+     ]
+    },
+    {
+     "id": "breves-liugong-repower",
+     "title": "Brèves : LiuGong hors de Chine, un moteur neuf dans un vieux camion",
+     "kicker": "Concurrence en bref",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "LiuGong réalise plus de la moitié de son chiffre d'affaires hors de Chine et revendique plus de 100 000 machines électriques vendues depuis 2019. Rolls-Royce remotorise sept camions Komatsu 730E d'une mine d'or américaine avec des moteurs mtu.",
+     "script": "Deux brèves pour finir, qui parlent toutes les deux de durée.\n\nLiuGong d'abord. Le constructeur chinois réalise désormais plus de la moitié de son chiffre d'affaires hors de Chine. Son président et vice-président du conseil, Luo Guobing, a présenté sa stratégie au salon Bauma China au journaliste Neil Gerrard, de Construction Briefing. Machines électriques et autonomes, et plus d'investissement dans le service local, malgré la montée des barrières commerciales. Le chiffre qu'il met en avant : plus de cent mille machines électriques vendues depuis deux mille dix-neuf. L'article complet est réservé aux abonnés, je n'en ai lu que le début. On ne sait donc pas ce que recouvre ce chiffre, ni quelle part revient aux petites machines.\n\nEnsuite, un camion qu'on ne remplace pas. Dans une mine d'or du sud-est des États-Unis, Rolls-Royce a fourni sept moteurs mtu pour remotoriser des camions de mine Komatsu de la série 730E. La flotte compte dix-neuf camions, qui tournent environ cinq à six mille heures par an. Les anciens moteurs, d'un autre fabricant, ont été remplacés. Le premier camion remotorisé a dépassé cinq mille heures dans sa première année. Rolls-Royce met en avant l'absence d'additif AdBlue et le service local.\n\nL'argument du distributeur est clair : remotoriser coûte moins cher que racheter. Pour un constructeur, c'est un rappel utile. Le moteur n'est plus forcément la pièce qui vit aussi longtemps que la machine. Si l'interface entre les deux est propre, quelqu'un d'autre peut venir la changer.\n\nC'est tout pour les brèves.",
+     "flag": "LiuGong : Construction Briefing (14/12/2026), article réservé aux abonnés, seul le chapeau a été lu. Rolls-Royce : International Mining (14/12/2026), d'après le communiqué de Rolls-Royce et de son distributeur W.W. Williams.",
+     "sources": [
+      {
+       "label": "Construction Briefing",
+       "url": "https://www.constructionbriefing.com/news/liugongs-overseas-push-gathers-pace-as-trade-barriers-rise/8138404.article"
+      },
+      {
+       "label": "International Mining",
+       "url": "https://im-mining.com/2026/12/14/rolls-royce-upgrades-seven-komatsu-haul-trucks-at-us-gold-mine-with-mtu-engines/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "tagline": "Meta et ses millions de livres découpés, les données des entreprises en faillite, Apple qui recule sur sa montre qui écoute, et Amodei qui veut une IA à rythme humain",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui ne racontent que ce qu'elles ont lu.\nA: Mardi quinze décembre. Le fil du jour, c'est la faim de données. L'histoire du jour : des documents de procédure montrent comment Meta a prévu d'acheter, de découper et de détruire des millions de livres pour entraîner ses modèles.\nB: Ensuite, les entreprises en faillite, dont les courriels et les messages des salariés se revendent aux laboratoires d'IA.\nA: Apple repousse les fonctions d'écoute de sa montre. Dario Amodei veut une IA qui avance à un rythme humain, et là, on ne sera pas d'accord.\nB: La suite de NemesIIS, une fuite chez iLovePDF, les nouveaux agents de Google et d'Apple, et des brèves.",
+   "outro": "A: C'est tout pour ce mardi. Ce qui manque.\nB: Pour Meta, on s'appuie sur 404 Media et sur Next, qui citent Politico et les pièces du procès. On n'a pas lu l'article de Politico ni les documents eux-mêmes, et la fin de l'article de 404 Media est réservée aux abonnés.\nA: L'entretien de Dario Amodei, on l'a lu à travers le compte rendu de Next, pas en vidéo. Le rapport d'Anthropic sur son nouveau modèle, on ne l'a pas lu.\nB: L'article du Monde sur la fuite chez Cerballiance, les laboratoires d'analyses, était fermé aux robots. On n'en a que le titre. Pareil pour l'article de The Hill sur un projet de loi américain contre les exportations de puces vers la Chine.\nA: Bonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "meta-vellum-livres-detruits",
+     "title": "L'histoire du jour : acheter un livre, couper le dos, scanner",
+     "kicker": "IA · droit d'auteur · histoire du jour",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "question",
+     "summary": "Des documents rendus publics dans le procès de l'éditeur Entrepreneur contre Meta décrivent le Project Vellum : après une décision jugeant que l'entraînement sur des livres piratés pouvait être illégal, Meta a envisagé d'acheter, scanner et détruire des millions de livres, avec un « supersite » au Texas.",
+     "script": "A: « Entraîner sur des livres de sites pirates : pas d'accord. Acheter un livre, couper le dos, scanner les pages : d'accord. »\nB: C'est une diapositive interne de Meta ?\nA: Oui. Titre de la diapositive : « Pourquoi scanner des livres ? ». Elle sort de documents rendus publics dans un procès, et 404 Media les publie.\nB: Reprenons au début.\nA: Jeudi, on parlait déjà des livres piratés dans le procès contre Anthropic. C'est justement là que tout commence. Dans cette affaire, un juge a estimé que pirater des livres pour entraîner une IA pouvait être illégal. Mais la même décision suggérait qu'acheter et scanner des livres était légal.\nB: Donc le message reçu par toute l'industrie, c'est : achetez.\nA: Exactement. Et chez Meta, ça déclenche un virage en urgence. Une présentation aux dirigeants, dont Mark Zuckerberg, dit qu'il faut cesser d'utiliser les jeux de données de livres considérés comme risqués. Ça inclut des livres tirés d'Anna's Archive et de LibGen, deux grandes bibliothèques pirates.\nB: Et Meta mesure ce que ça coûte.\nA: Elle le mesure. Le document dit que l'entreprise perdrait la grande majorité de ses données de livres, et presque toutes ses données scientifiques et techniques de qualité. Trois essais différents montrent des reculs sur les tests de raisonnement et de sciences.\nB: C'est la phrase qui m'intéresse, moi. Ça confirme ce que les labos répètent en privé : les livres, c'est la meilleure donnée qui existe. Du texte long, relu, structuré.\nA: Et la présentation ajoute : « Nous avons beaucoup moins de données que tous nos concurrents. »\nB: D'où le projet. Il s'appelle Vellum.\nA: Le vélin, la peau préparée pour écrire. Le nom ne manque pas d'ironie. Selon Politico, repris par Next, Meta envisageait d'acquérir plus de vingt millions de livres en quelques mois. Et d'y consacrer jusqu'à quatre-vingts millions de dollars pour un million de livres en deux semaines.\nB: Concrètement, ça se passe où ?\nA: 404 Media décrit un « supersite » au Texas, pour scanner et détruire au moins trois millions de livres. En interne, la phase s'appelait « October Max Surge ». Meta avait, selon ses propres mots, épuisé ce que l'industrie commerciale du scan pouvait faire.\nB: Et elle a envisagé de faire le travail elle-même.\nA: Racheter de petites chaînes de librairies ou des bibliothèques privées. Recruter une « armée de sous-traitants ». Cet été, des libraires d'occasion avaient remarqué des achats sans logique commerciale. On comprend mieux.\nB: Et Meta, elle répond quoi ?\nA: Elle ne répond pas aux questions précises. Elle dit que l'usage d'œuvres protégées relève de l'usage loyal, le fair use américain, et que les modèles ouverts produisent des innovations. Le procès est porté par l'éditeur Entrepreneur, qui conteste tout, le piratage comme le scan.\nB: Ce que je retiens, moi, c'est la mécanique. Une décision de justice dessine une ligne. Et en quelques semaines, des entreprises parmi les plus riches du monde construisent une usine pour passer du bon côté de cette ligne.\nA: En détruisant les livres. Ce qui pose une question que personne ne tranche encore : si l'achat rend l'entraînement légal, que reste-t-il au livre une fois qu'il a été lu par la machine ?",
+     "flag": "404 Media (14/12/2026), dont la fin est réservée aux abonnés ; Next (14/12/2026), qui cite Politico. Montants (80 M$, 20 millions de livres) : chiffres rapportés par Politico d'après les documents, non lus directement. Le procès est intenté par l'éditeur Entrepreneur.",
+     "sources": [
+      {
+       "label": "404 Media",
+       "url": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/meta-accusee-davoir-scanne-de-nombreux-livres-pour-entrainer-ses-ia/"
+      }
+     ]
+    },
+    {
+     "id": "faillites-donnees-salaries",
+     "title": "Les courriels des salariés, vendus avec les meubles",
+     "kicker": "Vie privée · données d'entraînement",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "summary": "Google a offert 10 millions de dollars pour les données de Spirit Airlines en faillite : courriels, messages, documents. Le tribunal a validé la vente après anonymisation par un tiers, mais personne n'est chargé de vérifier le risque de réidentification. Des courtiers démarchent des cabinets d'avocats pour racheter les données d'entreprises liquidées.",
+     "script": "B: Après les livres, il y a encore plus intime. Dix millions de dollars.\nA: C'est ce que Google a offert pour les données de Spirit Airlines, la compagnie aérienne américaine en faillite. Pas les avions. Les données.\nB: Lesquelles ?\nA: Selon l'Electronic Frontier Foundation, citée par Ars Technica : quatre-vingt mille comptes de messagerie, environ cent millions de courriels, vingt millions de documents partagés, et un demi-milliard de messages sur Teams.\nB: Pour entraîner des modèles.\nA: Oui. Et les salariés ont découvert la vente juste avant que le tribunal ne l'approuve. Hôtesses, pilotes, mécaniciens. Ils ont dit : là-dedans, il y a nos fiches de paie, des informations de santé, des dossiers disciplinaires, des rapports d'incident.\nB: Les rapports d'incident, c'est un vrai sujet de sécurité aérienne.\nA: C'est l'argument des pilotes. Si un rapport d'incident grave peut finir dans un jeu de données vendu, qui en écrira encore un honnêtement ?\nB: Et ça s'est terminé comment ?\nA: Par un compromis. Une société tierce, Tonic point ai, anonymise les données. Google ne reçoit jamais les données brutes. Un médiateur chargé de la vie privée a aidé à fixer les garde-fous. Les salariés ont retiré leurs objections, et le tribunal a validé en novembre.\nB: Donc tout va bien.\nA: Non, et c'est le cœur de l'enquête d'Ars. Ils ont demandé qui vérifierait qu'on ne peut pas réidentifier les salariés une fois les données dans les modèles. Ni le tribunal, ni Tonic, ni Google, ni les salariés ne savent qui en est responsable.\nB: Je vais jouer mon rôle. Anonymiser du texte, ça se fait, et les outils sont bons. Un modèle n'a pas besoin de savoir que c'est Jean du service maintenance.\nA: Sauf qu'un courriel interne, c'est plein de détails qui identifient sans nom. Un poste, un horaire, un incident daté. Et le risque ne se mesure qu'après coup.\nB: C'est juste. Et la suite de l'article est plus inquiétante que Spirit.\nA: Ars a obtenu des courriels de démarchage envoyés à des cabinets d'avocats spécialisés dans les faillites. Deux sociétés, Artemis Data Co. et Handshake AI. Des textes presque identiques. « Nous achetons des disques d'entreprise pour des laboratoires d'IA. »\nB: Et ils précisent quoi ?\nA: Tout l'environnement de travail. La messagerie, les disques partagés, la discussion interne, le wiki, les fichiers de conception, le code. Licence non exclusive, de cent mille à un demi-million de dollars quand le volume y est.\nB: Non exclusive, ça veut dire qu'on peut revendre plusieurs fois.\nA: Et ils écrivent une phrase qui dit tout : les données des salariés ne figurent presque jamais dans l'inventaire des actifs, donc elles sont effacées à la clôture au lieu d'être vendues. Le démarchage vise précisément ce qui allait être détruit.\nB: Une association, le Center for AI and Digital Policy, a saisi la FTC, l'autorité américaine de la concurrence et des consommateurs.\nA: Sa directrice adjointe, Christabel Randolph, le dit simplement : la faillite n'éteint pas le droit à la vie privée.\nB: Mon verdict : en Europe, avec le RGPD, une telle vente serait bien plus difficile. Mais les modèles entraînés là-bas, on les utilise ici.",
+     "flag": "Ars Technica (14/12/2026), article lu en entier. Volumes de données Spirit : chiffres de l'EFF cités par Ars. Montants proposés par Artemis et Handshake : extraits de courriels obtenus par Ars. La remarque sur le RGPD est un avis des animateurs, pas une analyse juridique.",
+     "sources": [
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+      }
+     ]
+    },
+    {
+     "id": "apple-watch-ecoute-suite",
+     "title": "La montre qui écoute, la suite : Apple recule",
+     "kicker": "Vie privée · suite",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "summary": "Apple repousse la sortie publique de Live Rewind et Siri Recap, deux fonctions de l'Apple Watch qui écoutent l'entourage pour transcrire ou résumer, après les tests de 404 Media et l'examen du New Hampshire. Les fonctions restent en bêta.",
+     "script": "A: On reste sur ce que les machines entendent. On en parlait le trois décembre, puis le huit : la montre d'Apple qui écoute. La suite est tombée lundi. Apple repousse.\nB: Rappelle les deux fonctions.\nA: Live Rewind écoute en permanence. Si tu tapes deux fois sur la montre, elle te donne la transcription des quinze dernières secondes. Siri Recap, elle, peut écouter toute la journée, ou à certaines heures, ou dans certains lieux. Et elle te fait des résumés.\nB: Et le problème venait des tests de 404 Media.\nA: Leur journaliste s'est assis dans un coin de café. La montre a capté des conversations auxquelles il ne participait pas. Des projets de vacances, une soirée arrosée entre amis, la ville où vit la famille de la copine de quelqu'un. Tout ça s'est retrouvé dans son résumé.\nB: Et les gens autour n'en savaient rien.\nA: Rien. Siri Recap n'émet aucun signal, ni lumineux ni sonore. Live Rewind fait un petit carillon, souvent inaudible dans un café.\nB: Je veux être juste avec Apple. Le son est traité sur l'appareil, dans des zones isolées de la puce. L'audio est effacé après traitement. Ni Apple ni l'utilisateur n'y ont accès. Rien ne sert à entraîner les modèles. Et c'est désactivé par défaut.\nA: Tout ça protège le porteur de la montre. Pas les gens à côté de lui. Personne ne leur demande leur accord.\nB: Et c'est là que le droit entre en jeu.\nA: Aux États-Unis, les lois varient d'un État à l'autre sur le consentement de toutes les parties pour enregistrer. Le service de protection des données du ministère de la Justice du New Hampshire examinait les fonctions. L'Illinois invitait les personnes concernées à porter plainte.\nB: Et la réponse d'Apple ?\nA: Un communiqué, publié d'abord par 9to5Mac. Apple repousse la sortie publique de Siri Recap et de Live Rewind, le temps de les affiner et de tenir compte des retours. Les deux restent dans les versions bêta. Selon Bloomberg, elles devaient arriver dans la mise à jour de lundi.\nB: C'est un recul rapide, quand même. Deux semaines.\nA: Rapide, oui. Mais ce n'est pas un abandon. La question de fond reste entière : comment on demande son avis à la table d'à côté ?\nB: En France, la question se poserait aussi avec la CNIL.\nA: En attendant, si quelqu'un autour de toi porte une montre récente, garde en tête qu'elle peut écouter sans rien montrer.",
+     "flag": "404 Media (14/12/2026), qui cite le communiqué d'Apple publié par 9to5Mac et Bloomberg. La mention de la CNIL est une remarque des animateurs, sans prise de position connue de l'autorité.",
+     "sources": [
+      {
+       "label": "404 Media",
+       "url": "https://www.404media.co/apple-watch-siri-recap-live-rewind-delayed-privacy/"
+      }
+     ]
+    },
+    {
+     "id": "amodei-rythme-humain",
+     "title": "Le débat : une IA à rythme humain, c'est possible ?",
+     "kicker": "IA · régulation · débat",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "ouverture",
+     "summary": "Sur CBS, Dario Amodei estime le risque de catastrophe « bien inférieur » à dix pour cent, décrit des modèles qui accélèrent la conception des suivants (5 %, puis 10 %, puis 20 à 30 %) et plaide pour une IA qui avance « à un rythme humain ». Le lendemain, Anthropic publie un rapport sur un modèle dont les garde-fous ne détecteraient pas un déploiement interne non autorisé.",
+     "script": "B: On change de registre, mais pas de sujet. Une IA qui avance à un rythme humain, est-ce que ça a un sens ?\nA: C'est la formule de Dario Amodei, le patron d'Anthropic, interrogé par l'émission soixante Minutes de CBS. Next en fait le compte rendu.\nB: On avait parlé de ses cinq règles pour une loi, le premier décembre. Là, il donne des chiffres.\nA: Sur l'auto-accélération. Il y a deux ans, dit-il, les modèles accéléraient peut-être de cinq pour cent la mise au point du modèle suivant. Il y a un an, dix pour cent. Il y a six mois, peut-être vingt ou trente.\nB: Et pour moi, c'est la partie la plus intéressante de l'entretien. Parce que c'est mesurable. Quand un modèle écrit une partie du code d'entraînement, ou trie les données du suivant, on voit le gain.\nA: Mesurable par qui ? Ce sont ses estimations, sans méthode publiée.\nB: D'accord. Mais l'ordre de grandeur colle avec ce qu'on voit chez tous les développeurs. L'outil aide à construire l'outil.\nA: Et c'est exactement ce qui l'inquiète lui-même. Il le dit : on pourrait avoir dix générations de systèmes qu'on ne comprend pas, qui en conçoivent un qu'on comprend encore moins.\nB: D'où sa proposition. Conditionner chaque étape à une évaluation des risques. Et il dit : si on ne peut pas construire la génération suivante d'une manière qui élève l'humanité et préserve son libre arbitre, on ne devrait pas la construire.\nA: Voilà mon désaccord. C'est le patron d'une entreprise qui vient d'entrer en Bourse et qui construit justement ces systèmes. Il demande un rythme humain, et chaque trimestre, il sort un modèle plus puissant.\nB: Mais qui d'autre peut le dire de façon crédible ? Un concurrent qui ne s'impose aucune règle ? Lui, au moins, publie ses évaluations.\nA: Justement, parlons-en. Vingt-quatre heures après l'entretien, Anthropic publie un rapport sur un modèle inédit. Et selon Next, ses garde-fous ne permettraient pas de détecter ou d'empêcher un déploiement interne non autorisé.\nB: C'est honnête de le publier.\nA: C'est honnête. Ça montre aussi que le frein dont il parle n'existe pas encore.\nB: Sur le risque, il est plus prudent que son propre responsable de l'alignement, qui parlait de plus de dix pour cent d'ici dix ans. Amodei dit « bien inférieur ». Et il refuse de donner un chiffre.\nA: Il dit que les probabilités ne sont pas la bonne façon de poser la question. Je trouve ça commode.\nB: Moi je trouve ça sage. Un chiffre comme un pour cent ou zéro virgule un ne veut rien dire sans modèle derrière.\nA: On ne sera pas d'accord. Ce qui est sûr, c'est sa phrase sur la cryptographie : tout secret peut être percé. Les codes seront cassés, dit-il, mais la prochaine génération de modèles en concevra de meilleurs.\nB: Et il promet la recherche médicale, les maladies génétiques rares.\nA: La promesse habituelle. La vraie question, c'est qui décide du rythme, si ce n'est pas lui.",
+     "flag": "Next (14/12/2026), compte rendu de l'entretien de Dario Amodei à 60 Minutes (CBS) ; vidéo non visionnée. Les pourcentages d'accélération sont des estimations orales d'Amodei. Le rapport d'Anthropic sur le nouveau modèle n'a pas été lu : sa description vient de Next. Les positions de Lia et Hugo sont des avis.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/274007/dario-amodei-veut-ralentir-lia-avant-quelle-ne-nous-echappe/"
+      }
+     ]
+    },
+    {
+     "id": "nemesiis-suite-compromis",
+     "title": "NemesIIS, la suite : corrigé ne veut pas dire propre",
+     "kicker": "Cybersécurité · suite",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "summary": "Microsoft publie le 11 décembre son analyse des attaques sur NemesIIS et sur la troisième faille IIS : tout serveur exposé et non corrigé avant le 9 décembre doit être considéré comme potentiellement compromis. Huntress comptait plus de 3 000 serveurs touchés le 10 décembre ; Microsoft observe l'outil ARTEX, pilotable par un modèle de langage.",
+     "script": "A: De la cryptographie aux serveurs. On a suivi NemesIIS toute la semaine dernière. Il y a du neuf, et un chiffre pour commencer : plus de trois mille.\nB: Trois mille quoi ?\nA: Serveurs touchés, dans près de trois mille organisations, selon la société Huntress, au dix décembre. Censys, de son côté, voyait environ un million et demi de serveurs IIS exposés avec l'ancien ASP.NET.\nB: Et ce que Microsoft a publié le onze ?\nA: Une analyse des attaques sur les deux failles, NemesIIS et celle corrigée en urgence le dix. Et une consigne lourde : tout serveur exposé et non corrigé avant le neuf décembre doit être considéré comme pouvant avoir été compromis.\nB: Donc installer le correctif ne suffit pas.\nA: Non. Les attaques ont commencé quelques heures après la publication des correctifs. Huntress voit plusieurs campagnes, sans doute plusieurs groupes. Portes dérobées web, mineurs de cryptomonnaie, outils d'élévation de privilèges, vols d'identifiants.\nB: Qu'est-ce qu'ils cherchent en priorité ?\nA: Des secrets. Microsoft décrit des attaquants qui fouillent la configuration pour trouver les clés machine et les identifiants de base de données. Puis ils sondent le point d'accès d'identité d'Azure Arc, cherchent des références à HashiCorp Vault, tentent les partages du contrôleur de domaine.\nB: Et sur Exchange ?\nA: Une requête vers un chemin d'Exchange injecte du code pour exporter le certificat d'authentification, avec sa clé privée. Pour la seconde faille, aucun fichier n'est écrit sur le disque. Les journaux web sont la seule trace.\nB: Et le détail qui fait le lien avec le reste de l'actualité.\nA: ARTEX. Microsoft l'a vu dans de nombreuses attaques sur NemesIIS. C'est une plateforme de tests d'intrusion qu'on héberge soi-même, et qu'on peut piloter avec un modèle de langage.\nB: On en avait un titre seul fin novembre, puis l'affaire des comptes d'élèves du SAT le premier décembre.\nA: Et selon Next, ARTEX apparaît aussi dans l'attaque contre la Commission européenne et dans la compromission de deux systèmes du Cyber Command dont on parlait hier.\nB: Un outil de pentest, pilotable par IA, qui sert partout dans la même semaine. C'est la démonstration de ce que disait Amodei, en pratique.\nA: Retiens une chose : sur ce dossier, la date du correctif compte plus que le correctif.",
+     "flag": "Next (14/12/2026), qui cite l'analyse de Microsoft du 11/12, Huntress, Censys, CISA et CERT-EU. Le lien d'ARTEX avec l'attaque contre la Commission européenne et le Cyber Command est rapporté par Next.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/273973/la-faille-nemesiis-dans-iis-est-largement-exploitee/"
+      }
+     ]
+    },
+    {
+     "id": "ilovepdf-fuite",
+     "title": "iLovePDF : tes fichiers n'ont rien, ton prénom si",
+     "kicker": "Cybersécurité · fuite",
+     "forme": "mode d'emploi",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "summary": "iLovePDF confirme un accès non autorisé le 3 décembre à une partie de ses systèmes : noms, prénoms et adresses électroniques d'un nombre limité d'utilisateurs. Aucun document, mot de passe ou moyen de paiement selon l'entreprise. Le risque principal est l'hameçonnage personnalisé.",
+     "script": "B: Une fuite plus ordinaire, mais qui touche beaucoup de monde.\nA: Tu as un contrat à signer, une fiche de paie à compresser. Tu vas sur iLovePDF, comme des millions de gens. Lundi, un courriel attribué au service a commencé à circuler. Christophe Boutry, fondateur du site FuitesInfos, en a publié une capture.\nB: Qu'est-ce qu'il dit ?\nA: Qu'il y a eu un accès non autorisé à une partie des systèmes, le trois décembre. Que les outils de surveillance l'ont détecté et bloqué tout de suite. Mais que l'intrus a pu obtenir une copie des prénoms, noms et adresses électroniques des utilisateurs.\nB: Et l'entreprise confirme ?\nA: Numerama l'a contactée. iLovePDF, installée à Barcelone, confirme, parle d'un nombre limité d'utilisateurs, sans chiffre. Pas de document, pas de mot de passe, pas de moyen de paiement, pas de compte touché.\nB: Pour les documents, c'est crédible ?\nA: Cohérent, en tout cas, avec ce qu'affiche le service. Il dit supprimer les fichiers de ses serveurs deux heures après leur traitement. Et il existe une application de bureau qui traite les fichiers sur ton ordinateur, sans les envoyer.\nB: Alors où est le risque ?\nA: Dans le courriel piégé. Un nom et une adresse, ça suffit à écrire un faux message d'iLovePDF qui t'appelle par ton prénom et t'invite à récupérer un document ou à signer un contrat.\nB: C'est exactement l'usage du service, donc le piège est très crédible.\nA: Trois réflexes, alors. Un : iLovePDF dit ne jamais demander de mot de passe ni de coordonnées bancaires par courriel. Deux : en cas de doute, tape toi-même l'adresse du site au lieu de cliquer. Trois : pour les documents sensibles, préfère l'outil qui travaille en local.\nB: Et ce qu'on ne sait pas ?\nA: Quel système a été visé, comment l'attaquant est entré, et combien de personnes sont concernées. Le service revendique plus de vingt millions d'utilisateurs par jour.\nB: Et une autre fuite, la même journée, en France.\nA: Cerballiance, un réseau de laboratoires d'analyses, signale une fuite de données personnelles après une faille de sécurité. On n'a que le titre du Monde, l'article était fermé aux robots.\nB: Pour iLovePDF, le plus simple reste de te méfier, ces prochaines semaines, de tout courriel qui t'appelle par ton prénom pour un PDF.",
+     "flag": "Numerama (14/12/2026, mis à jour à 16 h 30 avec la confirmation d'iLovePDF). Cerballiance : titre du Monde seulement, article non lu.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2401345-ilovepdf-victime-dun-piratage-voici-les-donnees-concernees-et-ce-quil-faut-surveiller.html"
+      },
+      {
+       "label": "Le Monde (titre seul)",
+       "url": "https://www.lemonde.fr/pixels/article/2026/12/14/cerballiance-signale-une-fuite-de-donnees-personnelles-apres-une-faille-de-securite_6821579_4408996.html"
+      }
+     ]
+    },
+    {
+     "id": "agents-gemini-siri",
+     "title": "Les agents arrivent dans le téléphone : Gemini et Siri",
+     "kicker": "IA · produits",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "summary": "Google lance un onglet Agent dans Gemini, avec une conversation continue et des tâches exécutées dans des machines virtuelles isolées, aux États-Unis, au Canada, en Australie et en Corée du Sud. Apple publie iOS 27.3, où Siri agit dans ses propres applications. John Ternus défend une stratégie d'IA ouverte aux outils des autres.",
+     "script": "B: On termine les sujets avec ce qui arrive dans ta poche. Deux annonces lundi, Google et Apple.\nA: Je te laisse Google.\nB: Google refait Gemini pour qu'il ressemble à Muse, l'agent gratuit de Meta, celui qu'on évoquait début décembre. Il y a un nouvel onglet, Agent. Une seule conversation continue. Et Gemini promet les tâches classiques : surveiller tes courriels, faire des achats, passer des appels pour toi.\nA: Passer des appels pour moi. Et techniquement, ça tourne où ?\nB: C'est le point que je trouve sérieux. Toute tâche qui se déroule en arrière-plan sur le web s'exécute, selon Google, dans des machines virtuelles dédiées, isolées au niveau matériel. Si un site piège l'agent, il piège une boîte jetable.\nA: Mais l'avantage que Google met en avant, c'est ce que Gemini sait déjà de toi.\nB: Oui, la fonction Personal Intelligence, sur option, qui lui donne accès à Gmail et à l'agenda.\nA: Donc la sécurité de l'exécution est bonne, et la surface de données est maximale.\nB: C'est le compromis de tous les agents. Ils servent à quelque chose seulement s'ils te connaissent.\nA: Disponible où ?\nB: États-Unis, Canada, Australie, Corée du Sud. Pas l'Europe pour l'instant.\nA: Et Apple ?\nB: iOS vingt-sept point trois. Siri peut désormais agir dans les applications d'Apple : Messages, Mail, Musique, Photos, Calendrier. Plus seulement répondre à des questions.\nA: Et le nouveau patron d'Apple s'explique.\nB: John Ternus, qui a succédé à Tim Cook cette année, dans un podcast allemand, OMR. Il dit utiliser l'IA plusieurs fois par jour, et pas seulement Siri. Apple ne serait pas passive, elle refuserait seulement de livrer de la technologie pour la technologie. Et il veut que ses appareils soient les meilleurs pour tous les outils d'IA, y compris ceux des autres.\nA: Je n'ai lu que les débuts de ces articles de The Verge, le reste est réservé.\nB: Mon verdict : Google parie sur ce qu'il sait de toi, Apple sur l'appareil où tout passe. Les deux veulent être le chef d'orchestre des autres applications.",
+     "flag": "The Verge (14/12/2026), trois articles : Gemini lu sur sa partie publique, iOS 27.3 et entretien de John Ternus lus seulement en chapeau. Le rappel de Muse renvoie à la note du 08/12.",
+     "sources": [
+      {
+       "label": "The Verge, Gemini",
+       "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent"
+      },
+      {
+       "label": "The Verge, iOS 27.3",
+       "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability"
+      },
+      {
+       "label": "The Verge, John Ternus",
+       "url": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview"
+      }
+     ]
+    },
+    {
+     "id": "breves-pcc-m365",
+     "title": "Brèves : les serveurs d'Apple changent de puce, Microsoft 365 tousse",
+     "kicker": "Brèves · puces · pannes",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "summary": "Selon Mark Gurman (Bloomberg), Apple renouvellerait en 2027 les puces des serveurs Private Cloud Compute, de la M2 Ultra vers une base M5 Ultra. Microsoft 365 a connu lundi une panne réseau en Europe de l'Ouest, liée à Azure Front Door, après un incident de stockage dans la nuit.",
+     "script": "A: Deux brèves pour finir.\nB: Les puces, d'abord. Apple renouvellerait en deux mille vingt-sept les serveurs de Private Cloud Compute, ceux qui traitent les demandes d'Apple Intelligence trop lourdes pour ton téléphone. C'est Mark Gurman qui l'écrit dans sa lettre pour Bloomberg, relayé par Korben. Selon MacGeneration, des puces dérivées de la M5 Ultra remplaceraient les M2 Ultra actuelles.\nA: Ça change quelque chose pour l'utilisateur ?\nB: Pas forcément en vitesse. Le temps d'attente inclut le trajet sur Internet. Et si Apple profite de la puissance pour faire tourner un modèle plus gros, le gain va au modèle, pas à ton chronomètre. Gurman ne donne ni gain chiffré ni fonction précise.\nA: Et il y a un détail pratique dans l'article.\nB: Oui. Sur iPhone, dans Réglages, Confidentialité et sécurité, tu as un Rapport Apple Intelligence. Il exporte la liste des demandes envoyées aux serveurs, sur quinze minutes ou sept jours.\nA: Ensuite, Microsoft. Lundi après-midi, un problème réseau en Europe de l'Ouest a dégradé l'accès à SharePoint, OneDrive, Teams et au centre d'administration. Microsoft a ensuite désigné la couche de routage d'Azure Front Door, son réseau de diffusion de contenu.\nB: Et la nuit d'avant, il y avait déjà eu un incident de stockage sur Azure.\nA: Sans lien établi entre les deux. Next rappelle que Microsoft avait connu une grosse panne les douze et treize novembre, et promis un code rouge en interne.\nB: Une ironie de la journée : on a passé l'émission à parler de données qu'on ne contrôle plus, et la panne du jour, c'était les données qu'on ne pouvait plus atteindre.\nA: Sur ce, on passe à la conclusion.",
+     "flag": "Korben (14/12/2026), qui cite Bloomberg (Mark Gurman) et MacGeneration : calendrier rapporté, non confirmé par Apple. Next (14/12/2026) pour la panne Microsoft 365.",
+     "sources": [
+      {
+       "label": "Korben",
+       "url": "https://korben.info/apple-changerait-les-puces-de-ses-serveurs-dia-en-2027.html"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/microsoft-365-un-probleme-reseau-entraine-des-difficultes-dacces-a-teams-ou-sharepoint/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Quarante femmes dans une cave chez Jacqueline Harpman, Gilgamesh retrouvé par un graveur autodidacte, l'intelligence sans conscience de Peter Watts, et la forêt de Cairn",
+   "intro": "Bonsoir, et bienvenue dans Parchemin et Plasma, la bibliothèque.\n\nCe soir, le fil rouge, ce sont les livres qui ont failli disparaître, ou qui parlent de ce qui reste quand presque tout a disparu.\n\nOn commence par un roman belge de mille neuf cent quatre-vingt-quinze, qui a vendu une trentaine d'exemplaires en anglais en trente ans avant de devenir un phénomène. Il est dans ta bibliothèque depuis octobre. Puis on remonte quatre mille ans, avec l'épopée de Gilgamesh et l'homme qui l'a lue le premier après deux millénaires de silence.\n\nEnsuite, une idée de science-fiction : et si l'intelligence n'avait pas besoin de conscience ? C'est la thèse de Vision aveugle, de Peter Watts. On passera à table avec Cairn, un jeu de rôle que tu as aussi sur tes étagères.\n\nEt deux livres pour après : une maison hantée de mille neuf cent cinquante-neuf, et un jeune homme sans âme dans un monde de cultivation.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nPour Harpman, je m'appuie sur la critique de la New York Review of Books, sur un épisode du podcast Lost Women of Science dont la transcription était incomplète, et sur la présentation de l'éditeur. Les articles du Guardian et du New Yorker sur la redécouverte du livre, je ne les ai pas lus.\n\nLe site de Peter Watts était fermé aux robots : ce que j'ai dit de lui vient d'un entretien publié par Locus. L'article de Sophus Helle sur un fragment de Gilgamesh, chez World History, était fermé lui aussi. Pour Cairn, je n'ai pas pu lire les règles de la deuxième édition sur le site officiel, seulement celles de la première et la version minimale.\n\nBonne soirée, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "harpman-moi-qui-nai-pas-connu",
+     "title": "L'œuvre : Moi qui n'ai pas connu les hommes, ou la vie sans explication",
+     "kicker": "L'œuvre · roman · bibliothèque",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "question",
+     "summary": "Jacqueline Harpman (1995) : quarante femmes enfermées dans une cave, la plus jeune n'a jamais connu d'autre monde. Ce que fait le livre (un récit qui refuse toute explication), ce qu'en dit la New York Review of Books, et l'histoire de sa redécouverte, grâce à une nouvelle traduction anglaise de Ros Schwartz en 2022.",
+     "script": "« Ma mémoire commence avec ma colère. »\n\nC'est une phrase de la narratrice de Moi qui n'ai pas connu les hommes, le roman de Jacqueline Harpman, paru en mille neuf cent quatre-vingt-quinze. Tu l'as acheté fin octobre. Je ne dirai rien au-delà du point de départ.\n\nLe point de départ, le voici. Quarante femmes sont enfermées dans une cave, sous la surveillance de gardiens impassibles. La plus jeune, la narratrice, n'a jamais vécu ailleurs. Elle ne connaît pas son nom. Les autres l'appellent « la petite ». Les femmes viennent de régions différentes et ne se connaissaient pas avant.\n\nLa New York Review of Books en a donné une lecture précise en deux mille vingt-deux. Les règles de la cage tiennent en peu de mots. Des équipes de trois gardiens armés de fouets, qui ne frappent jamais. Interdiction de pleurer, de se toucher. Pas de lumière naturelle, mais des périodes de lumière artificielle qui tiennent lieu de jours. Une nourriture seulement bouillie, sans assaisonnement. La critique résume : ces prisonnières ont été condamnées à vivre.\n\nCe qui fait la force du livre, c'est ce qu'il refuse. On ne saura pas qui les a enfermées, ni pourquoi. Ni même si l'on est sur Terre. La critique dit que le livre reste opaque, pour les personnages comme pour le lecteur.\n\nUne universitaire de Leeds, Susan Watkins, l'explique dans le podcast Lost Women of Science. La dystopie classique fournit un monde construit et beaucoup d'explications. Ici, on a plutôt une crise permanente, au sens existentiel, et l'ennui qui va avec. Le livre montre, selon elle, les briques élémentaires de l'humain : mesurer le temps, désirer, raconter.\n\nEt la colère de la narratrice ne vient pas d'abord du manque. Elle vient de l'ignorance. Elle veut savoir. Une femme plus âgée, Anthea, ancienne infirmière, est la plus douce avec elle.\n\nJacqueline Harpman, elle, est née en Belgique en mille neuf cent vingt-neuf, dans une famille juive qui a fui à Casablanca pendant l'invasion allemande. Ses études de médecine sont interrompues par la tuberculose. Elle devient psychanalyste. Elle publie son premier roman en mille neuf cent cinquante-neuf, et meurt en deux mille douze.\n\nElle n'a pas vu ce qui suit. La première traduction anglaise, en mille neuf cent quatre-vingt-dix-sept, a été un échec. Environ trente exemplaires en trente ans, selon le podcast. La traductrice, Ros Schwartz, a tout retraduit en deux mille vingt-deux. En quatre-vingt-dix-sept, dit-elle, elle avait traduit les mots, pas la voix. Un vocabulaire trop savant, aucune contraction, pour une narratrice qui n'a jamais été à l'école.\n\nLa nouvelle version a circulé sur TikTok, et touché des centaines de milliers de lecteurs. L'éditeur français parle de traductions en cours dans vingt-sept langues.\n\nLa critique de la New York Review admet des défauts : de petites incohérences, des répétitions, des personnages flous. Mais tout tient, écrit-elle, avec la logique d'un rêve.\n\nReste une question à garder en ouvrant le livre : qu'est-ce qui fait encore de nous des humains, quand on nous a retiré tout ce qui donne un sens ?",
+     "flag": "New York Review of Books (numéro du 21/07/2022, signature non relevée dans l'extrait lu). Lost Women of Science (16/07/2026), transcription tronquée. Fabula (30/04/2025), présentation de l'éditeur. Le chiffre d'environ trente exemplaires vient de Ros Schwartz dans le podcast. Aucun élément au-delà de la prémisse n'est donné à l'oral. Prix littéraires non mentionnés faute de vérification.",
+     "sources": [
+      {
+       "label": "New York Review of Books",
+       "url": "https://www.nybooks.com/articles/2022/07/21/i-who-have-never-known-men-harpman/"
+      },
+      {
+       "label": "Lost Women of Science",
+       "url": "https://www.lostwomenofscience.org/podcast-episodes/conversations-the-rediscovery-of-i-who-have-never-known-men"
+      },
+      {
+       "label": "Fabula",
+       "url": "https://www.fabula.org/actualites/127300/jacqueline-harpman-moi-qui-n-ai-pas-connu-les-hommes.html"
+      }
+     ]
+    },
+    {
+     "id": "gilgamesh-smith-fragmentarium",
+     "title": "Les racines : Gilgamesh, du graveur autodidacte à l'algorithme",
+     "kicker": "Les racines · épopée · fond",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "ouverture",
+     "summary": "En 1872, George Smith, autodidacte employé au British Museum, reconnaît sur une tablette de Ninive le récit d'un déluge : c'est l'épopée de Gilgamesh. En 2022, l'outil Fragmentarium de la LMU de Munich identifie un fragment de la plus récente copie connue, datée de 130 avant notre ère. Ce que Sophus Helle dit du titre original et du déluge.",
+     "script": "D'un livre qui a failli disparaître à un texte qui a disparu deux mille ans.\n\nLondres, mille huit cent soixante-douze. Un jeune homme trie des tablettes d'argile au British Museum. Il s'appelle George Smith. Il a à peine été à l'école. Il a été apprenti chez un graveur d'imprimerie, et il a appris seul à lire le cunéiforme, l'écriture en forme de coins de la Mésopotamie.\n\nLe portrait est celui qu'en fait William Ashworth, pour la bibliothèque Linda Hall, à Kansas City. Un savant, Henry Rawlinson, a repéré le talent de Smith. Il l'a chargé de classer des milliers de tablettes venues de la bibliothèque d'Assurbanipal, à Ninive, rapportées en Angleterre des années plus tôt.\n\nSur l'une d'elles, Smith lit l'histoire d'un navire qui s'échoue sur une montagne, et d'une colombe qu'on lâche. Il cherche d'autres fragments. Le trois décembre mille huit cent soixante-douze, il présente sa découverte à la Société d'archéologie biblique, à Londres. Il stupéfie la salle. Ce récit d'un déluge appartient à une épopée bien plus vaste, en douze tablettes : celle de Gilgamesh, roi d'Uruk.\n\nUn journal londonien finance ensuite une expédition. Smith part à Mossoul, retrouve d'autres fragments. Il meurt de dysenterie en mille huit cent soixante-seize, à trente-six ans, au cours d'une seconde expédition. La tablette du Déluge est toujours exposée au British Museum.\n\nCent cinquante ans plus tard, le travail de Smith se fait par ordinateur. À l'université de Munich, Enrique Jiménez numérise les tablettes de la littérature babylonienne. Son outil s'appelle le Fragmentarium. Un algorithme rapproche des morceaux d'argile photographiés à Londres et à Bagdad. En novembre deux mille vingt-deux, il reconnaît un fragment de la copie de Gilgamesh la plus récente qu'on connaisse, datée de cent trente avant notre ère. Jiménez souligne qu'on recopiait encore l'épopée si tard. Il estime que les deux tiers du texte sont aujourd'hui lisibles.\n\nQue dit ce texte ? Le traducteur danois Sophus Helle, interrogé par le journal de l'université de Copenhague, rappelle le titre d'origine : « Celui qui surpasse tous les autres rois ». Il parle d'une philosophie passionnée, et d'un cœur sans repos, celui du héros, qui fait avancer le récit, comme pour Ulysse ou Achille.\n\nSur le déluge, il est net. Ni la Bible ni Gilgamesh ne copient l'autre. C'est un mythe de toute la région, que les deux reprennent. Et chez Gilgamesh, ce n'est pas d'abord une punition.\n\nPour l'entendre, il existe des traductions anciennes dans le domaine public. Celle de l'assyriologue Stephen Langdon, qui porte sur une tablette achetée en mille neuf cent quatorze, est sur le projet Gutenberg. Le titre antique qu'il cite est déjà un programme : « Celui qui a tout vu ». Dans un passage, on pousse le sauvage Enkidu à manger et à boire, et le texte dit, dans la langue de Langdon : c'est la règle de la vie, le sort et la condition du pays.\n\nToute la fantasy de ta bibliothèque, du Silmarillion à La Roue du temps, descend un peu de ce cœur sans repos et de ce déluge. Le prochain fragment, c'est peut-être un algorithme qui le trouvera.",
+     "flag": "Linda Hall Library, « Scientist of the Day », William B. Ashworth Jr. (date affichée 14/12/2026, probable republication). Communiqué de la LMU Munich (30/01/2023). University Post, Université de Copenhague (07/06/2019), entretien avec Sophus Helle ; les dates et dimensions données par cet article ne sont pas reprises. Traduction de Stephen Langdon sur Gutenberg (domaine public aux États-Unis) ; la citation est une traduction libre de l'anglais de Langdon.",
+     "sources": [
+      {
+       "label": "Linda Hall Library",
+       "url": "https://www.lindahall.org/about/news/scientist-of-the-day/george-smith/"
+      },
+      {
+       "label": "LMU Munich",
+       "url": "https://www.lmu.de/en/newsroom/news-overview/news/electronic-babylonian-literature-playing-with-the-source-of-world-literature-4d9706d5.html"
+      },
+      {
+       "label": "University Post (Copenhague)",
+       "url": "https://uniavisen.dk/en/?p=87229"
+      },
+      {
+       "label": "Projet Gutenberg, Langdon",
+       "url": "https://www.gutenberg.org/ebooks/18897"
+      }
+     ]
+    },
+    {
+     "id": "vision-aveugle-intelligence-sans-conscience",
+     "title": "L'idée : Vision aveugle, et l'intelligence qui n'a besoin de personne",
+     "kicker": "L'idée · science-fiction · bibliothèque",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Dans Vision aveugle (2006), Peter Watts pose qu'une intelligence n'a pas besoin de conscience, et que la conscience pourrait même être un handicap. Elizabeth Bear y voit le meilleur roman de hard SF de la décennie sans être convaincue par la thèse ; Watts le décrit comme un livre conceptuel ; un essai de Big Think lui oppose que l'idée repose sur des métaphores mécaniques de l'esprit.",
+     "script": "Des textes très anciens à une idée qui dérange encore. Et si la conscience n'était pas nécessaire à l'intelligence ?\n\nC'est la question de Vision aveugle, de Peter Watts, paru en deux mille six. Tu l'as acheté en octobre. Là encore, je m'en tiens au départ.\n\nLe départ, le voici. Des sondes extraterrestres, plus de deux cents, plongent dans l'atmosphère terrestre et transmettent leurs relevés avant de brûler. Un équipage part vers les confins du système solaire. Des humains modifiés, dont un vampire. Le narrateur, Siri Keeton, est un homme à qui il manque la moitié du cerveau. Ils trouvent un objet de la taille d'une grande ville, qu'ils baptisent Rorschach.\n\nLe titre vient d'un vrai phénomène neurologique. Certaines personnes aveugles par lésion du cerveau évitent pourtant les obstacles. Elles voient, sans le savoir. Watts pousse l'idée jusqu'au bout : on peut traiter l'information, agir intelligemment, sans que personne ne soit là pour en faire l'expérience.\n\nWatts sait de quoi il parle. Locus le présente comme un biologiste formé à l'université de Colombie-Britannique, spécialiste des mammifères marins. Dans un entretien de deux mille huit, il dit lui-même que c'est un livre conceptuel. Il reconnaît que le sens évolutif de la conscience se prête mal à une histoire dramatique. Il voulait provoquer la discussion, dit-il, sans simplifier le message jusqu'au sermon.\n\nLa discussion, elle a eu lieu. Elizabeth Bear, sur le site de Tor, devenu Reactor, le tient pour le meilleur roman de science-fiction dure de la décennie. Mais elle ajoute qu'elle n'est pas convaincue par toutes les conséquences de son argument central. Elle parle d'un nihilisme glacial et logique, et lui reproche de servir d'excuse pour ne pas essayer.\n\nJon Evans, ami déclaré de Watts, y lit autre chose : un livre très drôle, d'un humour noir comme l'encre, sur l'échec de l'humanité et la futilité de la conscience.\n\nEt un essai de philosophie, publié par Big Think et repris par Freethink, attaque le fond. Le roman, dit l'auteur, retourne l'argument du philosophe David Chalmers sur les zombies, ces êtres qui agiraient comme nous sans rien ressentir. Mais l'idée d'une intelligence sans conscience repose, selon lui, sur des métaphores de machine appliquées au vivant. Des métaphores qu'il juge profondément fausses. Il ajoute avec honnêteté : je peux me tromper.\n\nPourquoi cette idée vaut d'être relue aujourd'hui ? Parce que nous vivons entourés de systèmes qui produisent des réponses intelligentes, et dont personne ne prétend qu'ils ressentent quoi que ce soit. Le roman de Watts posait la question avant eux.\n\nUne précision pratique : le roman est sous licence Creative Commons, selon les deux critiques de Reactor. Il se lit librement en anglais.\n\nMon verdict : un livre plus important pour sa question que pour sa réponse. On peut refuser la thèse de Watts, comme Bear, et garder le livre comme une arme pour penser.",
+     "flag": "Reactor : Elizabeth Bear (03/03/2011) et Jon Evans (13/12/2010). Locus, extraits d'entretien (mars 2008). Freethink (29/08/2022), reprise d'un article de Big Think dont l'auteur n'est pas nommé dans l'extrait. L'explication du phénomène neurologique de la vision aveugle vient de la mémoire de la rédaction. Licence Creative Commons : selon Reactor, la page de l'auteur n'a pas été lue. Aucun élément au-delà de la prémisse.",
+     "sources": [
+      {
+       "label": "Reactor, Elizabeth Bear",
+       "url": "https://reactormag.com/best-sff-novels-of-the-decade-an-appreciation-of-blindsight/"
+      },
+      {
+       "label": "Reactor, Jon Evans",
+       "url": "https://reactormag.com/the-consciousness-glitch-peter-wattss-blindsight/"
+      },
+      {
+       "label": "Locus",
+       "url": "https://locusmag.com/2008/Issue03_Watts.html"
+      },
+      {
+       "label": "Freethink",
+       "url": "https://www.freethink.com/science/consciousness"
+      }
+     ]
+    },
+    {
+     "id": "cairn-la-foret",
+     "title": "La table : Cairn, la forêt où l'on grandit sans niveaux",
+     "kicker": "La table · jeu de rôle · OSR",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "summary": "Cairn, de Yochai Gal, sous licence CC-BY-SA : un jeu sans classes ni niveaux, assemblé à partir d'Into the Odd, Knave et Mausritter. Sa trouvaille : la Fatigue et chaque sort occupent un emplacement d'inventaire. La deuxième édition, financée à 250 000 dollars, ajoute vingt historiques et des outils pour le meneur.",
+     "script": "D'une idée qui dérange à un jeu qui la met en pratique à sa façon : ici aussi, on grandit sans compteur.\n\nCairn est sous licence libre Creative Commons. Tu en as deux exemplaires dans ta bibliothèque, achetés en juillet et en octobre. Il vaut la peine de regarder comment il est fait.\n\nSon auteur, Yochai Gal, l'a raconté en deux mille vingt sur le blog New School Revolution. Il venait de jeux narratifs qu'il trouvait trop contraignants. Il préférait la résolution de problèmes, l'exploration, et un récit qui naît du jeu plutôt que d'un scénario. Un ami voulait jouer le décor de Dolmenwood avec un système léger. Le blocage venait de la magie à la manière de Donjons et Dragons.\n\nGal a donc assemblé. Le châssis d'Into the Odd, de Chris McDowall : trois caractéristiques et pas de jet pour toucher. La création de personnage de Knave. L'inventaire de Mausritter. Il a pu le faire parce que beaucoup de ces jeux étaient eux-mêmes sous licence libre.\n\nTrois règles en font la personnalité.\n\nLa première : pas de classes. Ton personnage est défini par ce qu'il porte et par ce qu'il a vécu. Pas d'expérience ni de niveaux non plus : la progression passe par l'histoire. Gal cite une formule de McDowall : pense le changement du personnage comme une croissance, pas comme un avancement.\n\nLa deuxième : la mort rôde, mais jamais au hasard ni sans prévenir. Le meneur doit annoncer clairement les dangers graves. Les règles le disent crûment : une dague sur ta gorge te tuera, quelle que soit ton armure.\n\nLa troisième, celle dont Gal se dit le plus fier, c'est la Fatigue. Ton inventaire a dix emplacements. Une nuit sans dormir, un repas sauté, ajoutent une Fatigue, qui occupe un emplacement. Lancer un sort aussi. Et un grimoire ne contient qu'un sort, qu'il faut lire à voix haute en tenant le livre à deux mains. Résultat : le magicien a une raison dans la fiction de ne pas porter d'armure. Il a besoin de place.\n\nLe décor est une forêt de fantasy étrange. La deuxième édition, financée à environ deux cent cinquante mille dollars, en propose une, le Vald, où la critique d'EN World a relevé des huttes sur pattes de poulet en guise de donjons. Elle ajoute vingt historiques, ce qui ressemble le plus à des classes, et des outils pour le meneur, à commencer par la création de factions. Gal dit que les règles sont identiques à quatre-vingt-dix-neuf pour cent à celles de la première édition.\n\nJe n'ai trouvé aucune source qui relie Cairn à un roman précis. La filiation est d'abord ludique. Mais la forêt où l'on avance au bord de l'épuisement, avec un seul sort et peu de vivres, c'est un vieux motif des contes.\n\nSi tu veux l'essayer seul, commence par une règle simple : chaque nuit en forêt sans abri coûte une Fatigue. Tu verras vite ce que tu acceptes de laisser derrière toi.",
+     "flag": "Site officiel de Cairn : SRD première édition et règles « Barebones » lus ; règles de la deuxième édition non accessibles. Yochai Gal, New School Revolution (01/12/2020). Entretien de Cairn Press sur le Substack Warrenda (17/07/2026). EN World (10/08/2025). Le rapprochement avec les contes est une interprétation de la rédaction.",
+     "sources": [
+      {
+       "label": "Cairn, SRD",
+       "url": "https://cairnrpg.com/first-edition/cairn-srd/"
+      },
+      {
+       "label": "Cairn, règles Barebones",
+       "url": "https://cairnrpg.com/barebones/rules/barebones-core-rules/"
+      },
+      {
+       "label": "New School Revolution",
+       "url": "https://newschoolrevolution.com/the-why-of-cairn/"
+      },
+      {
+       "label": "Warrenda (entretien)",
+       "url": "https://warrenda.substack.com/p/cairn-press-interview"
+      },
+      {
+       "label": "EN World",
+       "url": "https://www.enworld.org/threads/cairn-second-edition-offers-a-character-driven-dungeon-crawl.714641"
+      }
+     ]
+    },
+    {
+     "id": "a-lire-maison-hantee",
+     "title": "À lire ensuite : La Maison hantée, de Shirley Jackson",
+     "kicker": "À lire ensuite · l'étrange",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "image",
+     "summary": "The Haunting of Hill House (1959) : un chercheur en occultisme réunit trois invités dans une maison qu'il croit hantée, dont Eleanor, qui a passé sa vie d'adulte à soigner sa mère. Stephen King le place parmi les deux grands romans du surnaturel du siècle ; Lee Mandelo (Reactor) y lit aussi l'expérience des femmes. Note Open Library : 3,95 sur 87 lecteurs.",
+     "script": "Deux livres pour après. Le premier commence par une femme qui n'a jamais rien eu à elle.\n\nEleanor a passé sa vie d'adulte à soigner sa mère malade. La mère vient de mourir. Eleanor dort sur un lit de camp chez sa sœur et son beau-frère. Quand un chercheur l'invite à passer l'été dans une grande maison isolée, elle part. C'est La Maison hantée, de Shirley Jackson, publié en mille neuf cent cinquante-neuf.\n\nLe chercheur s'appelle le docteur Montague. Il s'intéresse à l'occultisme et veut prouver qu'une maison peut être hantée. Il réunit quelques invités : Eleanor, Theodora, une jeune femme vive, et Luke, l'héritier de la maison. Je m'arrête là.\n\nPourquoi ce livre ? D'abord pour la place qu'il occupe. Stephen King, cité par Lee Mandelo dans une relecture publiée par Reactor, le met avec Le Tour d'écrou de Henry James parmi les deux seuls grands romans du surnaturel des cent dernières années. Selon sa notice sur Goodreads, Jackson a influencé King lui-même, Richard Matheson et Nigel Kneale.\n\nEnsuite pour sa manière. Le roman s'ouvre sur un paragraphe resté célèbre, sur une maison qui n'est pas saine, et sur ce qui marche à l'intérieur, seul. Mandelo s'arrête sur un mot de ce paragraphe : « whatever », ce qui, plutôt que « qui ». La peur ne vient pas d'un fantôme identifié. Elle vient d'un lieu mauvais, d'une géométrie qui ne tombe pas juste, et de l'isolement d'Eleanor.\n\nMandelo y voit une grande histoire de maison hantée, et aussi une représentation attentive de l'expérience des femmes. Mandelo pousse plus loin que King la lecture de la relation entre Eleanor et Theodora.\n\nLe livre est court, moins de deux cents pages. Sur Open Library, il obtient une note moyenne d'environ quatre sur cinq, sur près de quatre-vingt-dix lecteurs.\n\nLe lien avec ta bibliothèque est direct. Tu as Lovecraft en plusieurs volumes, Annihilation de VanderMeer, Piranèse de Susanna Clarke. Tous parlent d'un lieu qui n'obéit pas aux règles. Jackson fait la même chose avec une maison, et sans aucun monstre.\n\nPour qui il n'est pas fait : le lecteur qui cherche une horreur qui montre, du sang, des créatures, sera frustré. Tout se joue dans une tête et dans des couloirs.\n\nL'image à garder, c'est celle de la couverture qu'on imagine : une maison sur une colline, et une seule fenêtre allumée.",
+     "flag": "Reactor, Lee Mandelo (12/10/2018), lu sans tenir compte de la partie marquée « spoilers ». Open Library (fiche.py) : note 3,95 sur 87 lecteurs. Goodreads : fiche lue, note moyenne absente de l'extrait. Le titre français et l'image finale sont de la rédaction. Aucun élément au-delà de la prémisse.",
+     "sources": [
+      {
+       "label": "Reactor, Lee Mandelo",
+       "url": "https://reactormag.com/whatever-walked-there-walked-alone-revisiting-shirley-jacksons-the-haunting-of-hill-house/"
+      },
+      {
+       "label": "Open Library",
+       "url": "https://openlibrary.org/works/OL3171069W"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/89717"
+      }
+     ]
+    },
+    {
+     "id": "a-lire-unsouled-cradle",
+     "title": "À lire ensuite : Unsouled, le premier tome de Cradle",
+     "kicker": "À lire ensuite · aventure et progression",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "summary": "Unsouled (Will Wight, 2016), premier tome de la série Cradle : Lindon est « sans âme », interdit d'apprendre les arts sacrés de son clan dans un monde où l'on cultive son pouvoir. Une critique de The Book Physician (3,75 sur 5) salue le héros débrouillard et la magie à règles nettes, mais juge le rythme désordonné et les seconds rôles minces.",
+     "script": "Le second livre va dans l'autre sens : vite, et vers le haut. « Quand un voyageur ne trouve pas de chemin, il doit parfois tracer le sien. »\n\nCette phrase est tirée d'Unsouled, le premier tome de la série Cradle, de l'Américain Will Wight, publié en deux mille seize. La prémisse tient en deux phrases. Dans ce monde, les artistes sacrés suivent mille voies vers le pouvoir, en se servant de leur âme pour maîtriser les forces de la nature. Lindon est déclaré sans âme, et il lui est interdit d'apprendre les arts sacrés de son clan.\n\nLe genre a un nom : la fantasy de progression, venue en partie des romans chinois de cultivation, le xianxia. Le héros part de rien et gagne en puissance par étapes, selon des règles claires. La critique de The Book Physician parle d'un système de magie « dur », aux règles nettes.\n\nCe que la critique aime : Lindon lui-même, débrouillard face à sa faiblesse, qui cherche des contournements plutôt que des miracles. Et l'ampleur, suggérée par des rapports insérés entre les chapitres, venus d'une instance bien au-dessus de son monde.\n\nCe qu'elle aime moins, et elle le dit nettement. Un rythme désordonné, même si c'est un désordre plaisant. Une première moitié lente. Des personnages secondaires réduits à un trait : le père ambitieux, la mère érudite, la sœur forte. Et un héros qui frôle parfois le personnage trop parfait. Sa note est de trois virgule soixante-quinze sur cinq.\n\nUn lecteur sur Goodreads le résume autrement : le début d'un anime de combat, en prose. On lui avait recommandé la série plus de trente fois avant qu'il s'y mette.\n\nPourquoi pour toi ? Tu as les cinq premiers tomes de Dungeon Crawler Carl, et Red Rising jusqu'à Morning Star. Deux séries où l'on monte en puissance, où les règles du monde comptent, et où le héros paie chaque progrès. Cradle est de la même famille, avec un ton plus sérieux que Carl et moins de guerre que Red Rising.\n\nPour qui il n'est pas fait : un lecteur qui cherche une prose travaillée ou des seconds rôles riches sera déçu par ce premier tome. C'est un livre qui se lit vite et qui promet plus qu'il ne donne d'emblée.\n\nMon verdict : un premier tome imparfait, à lire comme une porte d'entrée dans un genre, et à juger sur les tomes suivants.",
+     "flag": "The Book Physician, Substack (27/04/2023), critique lue en entier. Goodreads : fiche et avis d'un lecteur (02/01/2020) lus ; note moyenne absente de l'extrait. Open Library : moins de 50 notes, non citée. Année : 2016 selon Goodreads, 2017 selon Open Library. Pas de traduction française vérifiée. Aucun élément au-delà de la prémisse.",
+     "sources": [
+      {
+       "label": "The Book Physician",
+       "url": "https://thebookphysician.substack.com/p/unsouled-cradle-1-by-will-wight-book"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/30558257"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Le coureur qui cale aux wall balls, la charge d'entraînement qui ronge le sommeil, un curcuma trop beau pour être vrai, et les muscles qui servent à respirer",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nCe soir, le fil rouge, c'est l'écart entre ce qu'on mesure et ce qu'on croit avoir gagné. Un coureur de haut niveau qui court plus vite que tout le monde en HYROX, et qui perd tout sur la dernière station. Une revue sur le sommeil des sportifs, où la séance dure compte moins que l'accumulation.\n\nEnsuite, une étude sur le curcuma qui promet beaucoup avec dix-huit personnes. Un protocole d'entraînement des muscles inspiratoires, qui fait tenir plus longtemps sans augmenter la VO2 max. Puis une grande analyse sur ce que l'exercice apporte vraiment, en kilos et en millilitres, à des personnes soignées pour un cancer.\n\nUne revue sur le retour au sport après une opération de la hanche. On finira avec une idée sur l'adaptation des WOD, et quelques brèves, dont une règle nouvelle en HYROX.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nLes études sur le curcuma, l'altitude, l'adaptation du CrossFit et les personnes âgées sont lues d'après leur résumé sur PubMed. La revue sur le sommeil, je l'ai lue à travers le compte rendu de u-Trail, pas l'article lui-même. Le protocole respiratoire vient d'un article de Men's Fitness, qui résume deux publications que je n'ai pas lues.\n\nPlusieurs pages étaient fermées aux robots, dont celles de Health et de Inc sur la créatine, dont on a déjà parlé hier. La page de Malay Mail sur la HYROX de Kuala Lumpur aussi.\n\nBonne soirée, et bonne séance.",
+   "chapters": [
+    {
+     "id": "hansen-wall-balls",
+     "title": "La perf : le coureur qui cale aux wall balls",
+     "kicker": "La perf · HYROX · programmation",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "conseil",
+     "summary": "À HYROX Melbourne, James Hansen, ancien athlète de demi-fond (28 min 20 au 10 km), mène la course en Pro dès ses débuts grâce à des tours de course à environ 3 min 20 au kilomètre, puis perd la tête aux wall balls, avec 6 min 47 sur la dernière station. Gabrielle Nikora-Baker, gagnante chez les femmes, raconte avoir réduit sa musculation pour construire du volume.",
+     "script": "James Hansen a trente-trois ans, et un passé de coureur que peu de spécialistes de HYROX peuvent afficher. Treize minutes trente au cinq mille. Vingt-huit minutes vingt au dix kilomètres. Une heure deux au semi-marathon.\n\nLe week-end dernier, à Melbourne, il faisait ses débuts en catégorie Pro. BOXROX raconte la course. Hansen court encore plus vite qu'en catégorie Open quelques semaines plus tôt : environ trois minutes vingt au kilomètre, en comptant les passages dans la zone de transition. Il arrive en tête avant la dernière station.\n\nLa dernière station, ce sont les wall balls. Cent lancers de médecine-ball contre une cible. Hansen y passe six minutes quarante-sept. Selon le magazine, c'est environ trois minutes de plus qu'un bon temps d'élite. Il perd la course là.\n\nDexter Buchanan, le vainqueur néo-zélandais, le dit à sa façon : Hansen a un énorme potentiel, et il s'est décomposé sur les wall balls.\n\nC'est une leçon de physiologie très concrète. Le moteur aérobie d'un coureur de ce niveau est hors de portée de la plupart des concurrents. Mais les wall balls arrivent en fin de course, après huit kilomètres et sept stations. Elles demandent de la force-endurance des cuisses et des épaules, dans un état de fatigue où le coureur pur n'a jamais travaillé. Et elles ne se rattrapent pas. On ne peut pas courir plus vite pour compenser une station.\n\nL'autre portrait de la course va dans le sens inverse. Gabrielle Nikora-Baker, gagnante chez les femmes, raconte son parcours. Elle n'avait aucun passé d'endurance. Avant d'aller à fond en HYROX, en août deux mille vingt-cinq, elle faisait cinq heures de musculation sur huit heures d'entraînement par semaine. Elle a arrêté de faire de la force cinq jours sur sept pour construire du volume.\n\nElle ajoute une chose qu'on lit rarement chez une athlète qui gagne. Elle dit ne pas avoir fait de vraie pause depuis le mois d'août, se sent un peu au bord de l'épuisement, et va faire deux semaines de volume réduit à Noël avant de reprendre.\n\nDeux profils, une même règle. HYROX punit le maillon faible, pas la moyenne. Le coureur doit aller chercher la force en fin de fatigue, l'athlète de force doit aller chercher les kilomètres.\n\nSi tu prépares une HYROX, programme au moins une séance où les wall balls arrivent après une vraie fatigue de course, pas en début de séance. C'est là que se joue la station.",
+     "flag": "BOXROX, compte rendu des courses HYROX de la semaine (14/12/2026). Les temps et références de James Hansen sont ceux donnés par BOXROX. La comparaison avec « un bon temps d'élite » est celle du journaliste. Le nombre de cent wall balls et le format de huit kilomètres viennent de la mémoire de la rédaction (format standard HYROX), le format de huit fois un kilomètre est confirmé par Fstoppers.",
+     "sources": [
+      {
+       "label": "BOXROX",
+       "url": "https://www.boxrox.com/hyrox-weekly-results-roundup-melbourne-kuala-lumpur-frankfurt-paris-and-nashville/"
+      }
+     ]
+    },
+    {
+     "id": "charge-sommeil-revue",
+     "title": "L'étude : la charge qui s'accumule, et le sommeil qui suit",
+     "kicker": "L'étude · revue systématique · prometteur",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Une revue systématique publiée le 2 décembre dans BMC Sports Science, Medicine and Rehabilitation (15 études, 393 sportifs, mesures objectives) associe les phases d'entraînement très chargées à une dégradation de certains paramètres du sommeil, sans lien systématique avec une séance isolée. Certitude très faible, aucun seuil.",
+     "script": "L'histoire de Nikora-Baker parle d'usure. La question suivante est simple : est-ce que trop d'entraînement abîme le sommeil ?\n\nBeaucoup de pratiquants le constatent. Plus la préparation se charge, plus les nuits deviennent hachées. Une revue systématique publiée le deux décembre dans BMC Sports Science, Medicine and Rehabilitation a regardé la question de près. Je l'ai lue à travers le compte rendu de u-Trail.\n\nLe type d'étude, d'abord. C'est une revue d'études prospectives et longitudinales, c'est-à-dire qui suivent des sportifs dans le temps. Quinze études, trois cent quatre-vingt-treize sportifs. Le sommeil est mesuré de façon objective, avec des capteurs de mouvement et des bagues connectées, pas seulement par questionnaire.\n\nLe résultat principal tient en une tendance. Les phases d'entraînement très exigeantes s'accompagnent souvent d'une dégradation de certains paramètres du sommeil.\n\nLe second résultat est plus intéressant. Les chercheurs ne trouvent pas de lien systématique entre la dureté d'une séance et la nuit qui suit. Autrement dit, une grosse séance le samedi ne garantit pas une mauvaise nuit. C'est l'accumulation sur plusieurs jours qui pèse.\n\nEt la limite. Les auteurs jugent le niveau de certitude très faible. Ils n'ont trouvé aucun seuil. Impossible de dire qu'on dort mal au-delà de tant de kilomètres ou de tant d'heures par semaine. La relation peut aussi aller dans l'autre sens : une mauvaise nuit réduit la capacité à encaisser la séance du lendemain.\n\nu-Trail ajoute un point pratique qui ne vient pas de la revue, mais du bon sens. Une séance à cinq heures et demie du matin sans se coucher plus tôt, c'est du sommeil en moins, pas de l'entraînement en plus.\n\nPour quelqu'un qui fait du CrossFit en plus d'un travail, la conséquence est claire. Une nuit ratée ne veut rien dire. Plusieurs nuits dégradées, avec des jambes lourdes et une motivation en baisse, c'est un signal à prendre au sérieux. Les montres donnent des scores de sommeil et de variabilité cardiaque. Ce sont des estimations, utiles pour voir une tendance sur une semaine, pas pour juger une nuit.\n\nVerdict : prometteur, mais faible. La revue confirme une intuition de terrain sans donner de règle chiffrée. La seule règle qui tienne, c'est de regarder la semaine plutôt que la séance.",
+     "flag": "Revue dans BMC Sports Science, Medicine and Rehabilitation (02/12/2026), lue via u-Trail (14/12/2026), pas dans l'article original. Les conseils sur l'heure d'entraînement et les montres viennent de u-Trail, pas de la revue.",
+     "sources": [
+      {
+       "label": "u-Trail",
+       "url": "https://www2.u-trail.com/trop-courir-ruine-votre-sommeil-ce-que-dit-la-science-aux-traileurs/"
+      }
+     ]
+    },
+    {
+     "id": "curcuma-dix-huit",
+     "title": "L'étude : le curcuma, dix-huit personnes et tous les feux au vert",
+     "kicker": "L'étude · essai randomisé · anecdotique",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "summary": "Un essai randomisé en double aveugle (Food & Function) chez 18 personnes entraînées en musculation : 500 mg d'extrait de curcuma avec pipérine pendant 12 semaines améliorent masse musculaire, épaisseur des muscles, force au développé couché et au curl, avec moins de cortisol et d'IL-6. D'après le résumé, tout est significatif : c'est précisément ce qui invite à la prudence.",
+     "script": "Du sommeil au supplément. Dix-huit. C'est le nombre total de participants de l'étude dont on va parler, neuf par groupe.\n\nL'essai paraît dans la revue Food and Function. Je l'ai lu d'après le résumé. La question : un extrait de curcuma, pris pendant un programme de musculation, améliore-t-il les gains ?\n\nLe dispositif est bon sur le papier. Essai randomisé, en double aveugle, contre placebo, enregistré à l'avance dans un registre d'essais. Des personnes en bonne santé et déjà entraînées en musculation. Douze semaines de programme supervisé. Un groupe prend chaque jour cinq cents milligrammes d'extrait de curcuma avec cinq milligrammes de pipérine, le composé du poivre qui aide à l'absorption. L'autre groupe prend un placebo.\n\nLes résultats sont tous favorables au curcuma. Plus de masse musculaire. Plus d'épaisseur au biceps et au vaste latéral de la cuisse. Plus de force au développé couché et au curl à la barre. Et dans le sang, moins de cortisol, moins d'interleukine six, une molécule de l'inflammation, et plus d'interleukine dix, qui la freine.\n\nAlors, faut-il en acheter ? Regardons la limite principale. Neuf personnes par groupe, c'est très peu. Avec si peu de monde, une ou deux personnes qui répondent très bien suffisent à créer une différence. Et quand une petite étude trouve un effet net sur absolument tout ce qu'elle mesure, le muscle, la force et la biologie, c'est plutôt un signal de prudence qu'un signal de solidité. Les effets réels en nutrition sportive sont souvent petits et irréguliers.\n\nIl y a une autre question que le résumé ne règle pas. Le curcuma est censé réduire l'inflammation. Or une partie de la réponse inflammatoire à l'entraînement sert l'adaptation. On aurait pu s'attendre à un effet neutre, voire négatif. Ici, c'est l'inverse. C'est possible, mais il faudra le revoir sur un plus grand groupe.\n\nLe verdict : anecdotique. Rien de dangereux à signaler dans le résumé, mais rien qui justifie de changer une routine de suppléments.\n\nPour mémoire, on parlait hier de la créatine, testée sur soixante-quatre personnes pendant douze semaines. C'est cette taille d'étude, et plus, qui commence à compter.",
+     "flag": "Food & Function, essai randomisé (PubMed 43183101), d'après le résumé seul. Le résumé ne donne pas la taille des effets, seulement les valeurs de p. L'argument sur l'inflammation utile à l'adaptation est une remarque de la rédaction, non tirée de l'étude.",
+     "sources": [
+      {
+       "label": "PubMed, Food & Function",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43183101/"
+      }
+     ]
+    },
+    {
+     "id": "muscles-inspiratoires",
+     "title": "À tester : trente inspirations contre résistance",
+     "kicker": "À tester · respiration · adultes de 50 à 79 ans",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Un essai contrôlé contre simulation (adultes de 50 à 79 ans) : 30 inspirations contre résistance, six jours sur sept pendant six semaines, de 55 à 75 % de la pression inspiratoire maximale. La pression systolique baisse chez les personnes au départ un peu élevées, la durée sur tapis passe d'environ neuf à dix minutes, mais la VO2 pic ne bouge pas.",
+     "script": "Après un supplément qui promet tout, une méthode qui promet peu, et le tient.\n\nLes muscles qui font entrer l'air dans la poitrine se fatiguent et s'entraînent comme les autres. Men's Fitness, repris par AOL, résume deux publications issues du même essai, sur l'entraînement des muscles inspiratoires.\n\nLe public, d'abord. Des adultes de cinquante à soixante-dix-neuf ans, avec une tension un peu au-dessus de la normale. Pas des athlètes. C'est important pour la suite.\n\nLe protocole, maintenant. Il tient en quatre éléments, faciles à retenir.\n\nUn : un petit appareil tenu en bouche, qui oppose une résistance quand on inspire.\n\nDeux : trente inspirations par séance, six jours sur sept, pendant six semaines.\n\nTrois : une charge mesurée. On mesure d'abord la pression maximale qu'on peut produire en inspirant. On commence à cinquante-cinq pour cent de ce maximum, on monte progressivement jusqu'à soixante-quinze. Le maximum est remesuré chaque semaine pour ajuster.\n\nQuatre : une séance par semaine supervisée. Le groupe témoin faisait la même chose avec une résistance très faible.\n\nLes résultats. Dans le groupe à forte résistance, la pression systolique au cabinet passe en moyenne d'environ cent trente-cinq à cent vingt-six. Le groupe témoin ne montre pas de baisse significative. La durée sur un test progressif sur tapis passe d'environ neuf minutes à environ dix.\n\nEt voilà la nuance qui m'intéresse. La VO2 pic, la consommation maximale d'oxygène, ne bouge pas. La force des jambes et la mobilité non plus. On tient plus longtemps, sans que le moteur aérobie ait grandi. Ce sont des résultats exploratoires, sur trente-cinq personnes, dans un essai conçu pour la tension.\n\nDeux participants ont signalé de petits effets : une douleur au cou, une sensation de tête qui tourne.\n\nPour toi, la question à se poser est celle de l'objectif. Si c'est tenir un peu plus longtemps dans une longue course, la piste est intéressante. Si c'est augmenter ta VO2 max, rien ici ne le montre. Et si tu as un souci cardiaque ou respiratoire, ou un traitement pour la tension, cela se fait avec un professionnel, pas seul.\n\nReste à savoir si ce gain de tolérance se retrouve chez un sportif entraîné de quarante ans. Personne ne l'a mesuré dans ces publications.",
+     "flag": "Men's Fitness (12/12/2026), republié par AOL : résumé d'un essai de 2021 et d'une analyse de 2024 sur la même cohorte, que je n'ai pas lus. Valeurs de pression et de durée telles que rapportées par l'article.",
+     "sources": [
+      {
+       "label": "AOL (Men's Fitness)",
+       "url": "https://www.aol.com/articles/resisted-breathing-improved-treadmill-tolerance-130000000.html"
+      }
+     ]
+    },
+    {
+     "id": "polaris-combien-on-gagne",
+     "title": "L'étude : combien on gagne vraiment, en kilos et en millilitres",
+     "kicker": "L'étude · méta-analyse sur données individuelles · solide",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "L'analyse POLARIS (39 essais randomisés, environ 4 800 personnes traitées pour un cancer) estime, avec une probabilité de 90 %, les gains minimaux de condition physique selon le type d'exercice : la musculation et le combiné font gagner de la force des jambes (de 10 à 23 kg selon les cas), l'endurance environ 1 à 2 ml/kg/min de capacité aérobie. Une autre revue chez des personnes âgées fragiles montre des gains réels mais incertains.",
+     "script": "On vient de voir un gain qu'on ne mesure pas là où on l'attend. Une étude publiée dans une revue du groupe Nature pose la question inverse : quel gain minimal peut-on promettre honnêtement ?\n\nC'est l'analyse POLARIS. Elle rassemble les données individuelles de trente-neuf essais randomisés, environ quatre mille huit cents participants, des personnes en traitement ou après un traitement pour un cancer. L'âge moyen est de cinquante-cinq ans, les trois quarts sont des femmes. J'ai lu le résumé et le début de l'article.\n\nLa méthode change tout. Au lieu de dire « l'effet est significatif », les auteurs utilisent une approche bayésienne. Ils répondent à la question : quel gain a quatre-vingt-dix chances sur cent d'être atteint ou dépassé ?\n\nAprès les traitements, la réponse est nette. La musculation seule fait gagner au moins une dizaine de kilos de force aux jambes. Le combiné, endurance et musculation, au moins treize. L'endurance seule améliore la capacité aérobie d'au moins un virgule sept millilitre par kilo et par minute.\n\nPendant les traitements, l'écart se creuse. Le combiné fait gagner au moins vingt-trois kilos de force aux jambes. La musculation seule, une quinzaine.\n\nCe qui frappe, c'est la spécificité. Chaque type d'exercice améliore surtout ce qu'il travaille. L'endurance ne fait presque rien pour la force des jambes, la musculation peu pour le souffle. C'est le principe de spécificité, vérifié sur près de cinq mille personnes.\n\nUne autre revue, parue la même semaine et résumée par Bioengineer, apporte le contrepoint. Quatre-vingt-dix-sept essais chez des personnes âgées fragiles ou atteintes de sarcopénie. La musculation améliore la force de préhension d'environ trois kilos et demi. C'est sous le seuil de cinq kilos que les auteurs jugent cliniquement important pour une personne, et la confiance est faible. Les auteurs relèvent aussi que la moitié seulement des programmes rapportent l'intensité, et un quart la progression.\n\nPour un pratiquant en bonne santé, la leçon n'est pas médicale. Elle est méthodologique. Une moyenne qui dit « ça marche » ne vaut pas une estimation qui dit « au moins tant ». Et un programme qui ne note ni son intensité ni sa progression ne peut rien prouver.\n\nVerdict : solide pour POLARIS, par sa taille et sa méthode. Incertain pour la revue sur la fragilité, par la qualité des essais qu'elle rassemble.",
+     "flag": "POLARIS, revue du groupe Nature (s44437-026-00021-2), résumé et introduction lus. Valeurs arrondies à l'oral (10,2 ; 13,0 ; 23,0 ; 15,5 kg ; 1,7 ml/kg/min). Revue sur la fragilité et la sarcopénie : compte rendu de Bioengineer.org (14/12/2026), l'article original n'a pas été lu. Ce n'est pas un conseil médical.",
+     "sources": [
+      {
+       "label": "Nature, POLARIS",
+       "url": "https://www.nature.com/articles/s44437-026-00021-2"
+      },
+      {
+       "label": "Bioengineer.org",
+       "url": "https://bioengineer.org/exercise-may-improve-strength-for-older-adults-with-frailty-or-sarcopenia/"
+      }
+     ]
+    },
+    {
+     "id": "hanche-retour-sport",
+     "title": "L'étude : après une arthroscopie de hanche, qui revient, et quand",
+     "kicker": "L'étude · revue systématique · prometteur",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "summary": "Une revue systématique (Arthroscopy) de dix études et 543 athlètes de haut niveau opérés par arthroscopie pour un conflit fémoro-acétabulaire : retour au sport médian d'environ 84 %, le plus souvent en trois à six mois, avec des performances maintenues dans les ligues professionnelles. Les études sont de faible niveau de preuve.",
+     "script": "Des grandes cohortes à une blessure que beaucoup de pratiquants de force connaissent, au moins de nom. Quatre-vingt-quatre pour cent.\n\nC'est le taux médian de retour au sport après une arthroscopie de hanche, dans une revue systématique publiée par la revue Arthroscopy. Je l'ai lue d'après le résumé.\n\nLa question posée est précise. Des athlètes de haut niveau sont opérés par arthroscopie pour un conflit fémoro-acétabulaire, ce frottement anormal entre la tête du fémur et le bord du bassin. Est-ce qu'ils reviennent, au même niveau, et en combien de temps ?\n\nLe type d'étude, maintenant. Une revue systématique de dix études, publiées entre deux mille dix et deux mille vingt-cinq. Cinq cent quarante-trois athlètes professionnels, olympiques ou universitaires de première division américaine. Les études étaient trop différentes pour être combinées en méta-analyse. Les auteurs ont donc décrit des fourchettes.\n\nLes résultats. Le retour au sport, à n'importe quel niveau, va d'un peu plus de la moitié des athlètes à tous, selon les études, avec une médiane autour de quatre sur cinq. Le retour au même niveau varie encore plus, de trente à cent pour cent, et il est mal rapporté. La plupart reviennent en trois à six mois. Les joueurs de baseball professionnel mettent plus longtemps, environ huit mois. Dans les grandes ligues américaines, les indicateurs de performance sont maintenus ou améliorés. Les réinterventions restent rares, quelques pour cent au plus.\n\nLa limite principale est écrite par les auteurs eux-mêmes. Ce sont des études de faible niveau de preuve, sans groupe de comparaison. Et revenir au sport ne veut pas dire avoir retrouvé toute sa performance d'avant. La durée de ces résultats sur le long terme reste mal connue.\n\nIl faut ajouter une limite de public. Ce sont des athlètes d'élite, avec des kinés à plein temps et des moyens de rééducation qu'un pratiquant amateur n'a pas. Leur délai de trois à six mois est sans doute un minimum.\n\nVerdict : prometteur pour l'opération, flou sur le retour complet.\n\nCe que ça change à une salle de CrossFit, c'est surtout le dialogue. Une hanche opérée n'est pas une fin de pratique. Mais le squat profond et les mouvements en grande flexion reviennent en dernier, au rythme de la rééducation, et le chirurgien reste celui qui décide. L'image qui reste, c'est celle d'un sportif sur quatre ou cinq qui ne revient pas, même avec les meilleurs soins du monde.",
+     "flag": "Arthroscopy, revue systématique (PubMed 43183157), d'après le résumé seul. La remarque sur le squat profond et la reprise chez l'amateur est un commentaire de la rédaction, pas un résultat de l'étude. Pas de conseil médical.",
+     "sources": [
+      {
+       "label": "PubMed, Arthroscopy",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43183157/"
+      }
+     ]
+    },
+    {
+     "id": "adapter-le-wod",
+     "title": "L'idée : adapter le WOD est une décision, pas une faveur",
+     "kicker": "L'idée · CrossFit · encadrement",
+     "forme": "explication",
+     "ouverture": "citation",
+     "chute": "ouverture",
+     "summary": "Un article de perspective dans Healthcare propose un cadre de décision pour adapter le CrossFit à des adultes hétérogènes : caractéristiques du pratiquant, exigences du WOD et réponses suivies pour décider de progresser, maintenir, adapter, substituer ou récupérer. Le cadre n'est pas validé. Une étude qualitative montre l'effet de la supervision chez des personnes âgées.",
+     "script": "Du chirurgien au coach. « De \"Est-ce que je peux le faire ?\" à \"Je peux le faire\". »\n\nC'est le titre d'une étude qualitative parue dans le Journal of the American Geriatrics Society. Vingt-six personnes âgées avec un trouble cognitif léger, après douze semaines de musculation progressive supervisée, en groupes de discussion. D'après le résumé, elles décrivent la redécouverte de leurs capacités, la supervision personnalisée comme source de sécurité et de motivation, et le lien social né pendant le programme. Et un obstacle après : le coût et le manque d'accès à un encadrement adapté.\n\nCe mot, adapté, est le cœur d'un autre article, une perspective publiée dans la revue Healthcare, sur le CrossFit. Les auteurs partent d'un constat. Le CrossFit associe effort intense, mouvements complexes, charges et fatigue. Pour des adultes très différents, dont des personnes en surpoids, cela peut créer un décalage entre ce que demande le WOD et ce que la personne est prête à encaisser.\n\nIls proposent un cadre de décision. Il croise trois choses : les caractéristiques du pratiquant, les exigences de la séance, et ce que montre le suivi. Et il oriente vers cinq décisions : progresser, maintenir, adapter, remplacer un exercice, ou récupérer.\n\nLes auteurs sont prudents. Le cadre n'invente aucun principe d'entraînement. Il n'est pas validé. Il ne dit pas que le CrossFit vaut mieux qu'autre chose pour la santé ou la perte de poids. Et ils écrivent que le plaisir et l'appartenance au groupe facilitent peut-être la pratique, mais ne prouvent pas qu'on tiendra sur la durée.\n\nCe qui me paraît utile, c'est le changement de regard. Dans beaucoup de box, adapter, c'est presque s'excuser. Ici, c'est une décision technique, au même titre qu'augmenter la charge. Elle s'appuie sur des informations : comment la personne a récupéré, ce qu'elle a fait la veille, ce qu'elle ressent.\n\nC'est exactement ce que décrivaient les personnes âgées de l'autre étude. La supervision ne les retenait pas. Elle leur permettait d'oser.\n\nLa question qui reste, et que les auteurs posent eux-mêmes : est-ce que les montres et les questionnaires de forme du matin aident vraiment le coach à décider, ou est-ce qu'ils ajoutent seulement des chiffres ?",
+     "flag": "Healthcare (Bâle), article de perspective (PubMed 43173747), et Journal of the American Geriatrics Society, étude qualitative (PubMed 43182680) : d'après les résumés seuls.",
+     "sources": [
+      {
+       "label": "PubMed, Healthcare",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43173747/"
+      },
+      {
+       "label": "PubMed, J Am Geriatr Soc",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43182680/"
+      }
+     ]
+    },
+    {
+     "id": "breves-photographes-altitude",
+     "title": "Brèves : les photographes bannis, huit kilomètres de frottement, l'altitude en chambre",
+     "kicker": "Brèves · HYROX · physiologie",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "HYROX interdit photographes et vidéastes engagés par les athlètes, au profit d'un prestataire exclusif. À Kuala Lumpur, des débutants découvrent le frottement sur huit kilomètres de course. En chambre hypobare, onze hommes perdent de la capacité aérobie dès 1 500 m simulés et montrent plus de marqueurs inflammatoires au repos.",
+     "script": "Trois brèves pour finir.\n\nLa première est une règle. HYROX interdit aux athlètes d'engager leur propre photographe ou vidéaste. Sportograf est le prestataire photo exclusif. Les proches peuvent filmer pour un usage personnel, mais sans trépied, sans flash, sans drone, ni objectif de plus de trente centimètres environ. La page américaine prévient que les contrevenants seront expulsés. Fstoppers relève aussi que, pour retrouver ses photos par reconnaissance faciale, il faut consentir à un traitement biométrique. Des athlètes protestent. Le coach Jack Woodard explique que les vidéastes indépendants suivent un athlète sur toute la course, ce que ne peut pas faire un prestataire qui photographie des milliers de gens. Et certains concurrents utilisent leurs propres images pour contester une disqualification. Pour ta préparation, c'est une perte réelle : une vidéo complète de sa course, c'est un outil d'analyse.\n\nLa deuxième est un détail pratique. À la première HYROX de Malaisie, à Kuala Lumpur, Benjamin Poh, trente-six ans, raconte à AsiaOne qu'il a fini avec les tétons en sang, comme son partenaire. Il met toujours de la vaseline pour un marathon, mais n'y avait pas pensé pour une course avec environ huit kilomètres de course à pied. Huit kilomètres en tee-shirt mouillé, entre des stations où le buste frotte contre une barre ou un traîneau, ça suffit.\n\nLa troisième est une étude, d'après le résumé, dans Experimental Physiology. Onze hommes actifs, quatre conditions en ordre aléatoire : le niveau de la mer, puis trois altitudes simulées en chambre hypobare, jusqu'à quatre mille cinq cents mètres environ. Trente minutes d'exposition, puis un test à vélo jusqu'à l'épuisement. La performance baisse à chaque palier. Au repos, l'interleukine six est plus élevée dès trois mille mètres, et une autre molécule de l'inflammation, le TNF alpha, dès le premier palier. Pour un séjour au ski ou une course en altitude, l'idée à garder est simple : la première séance là-haut se fait avec une marge.\n\nC'est tout pour les brèves.",
+     "flag": "Fstoppers (14/12/2026), qui cite le centre d'aide HYROX, news.com.au et NOW Toronto. AsiaOne (15/12/2026). Experimental Physiology (PubMed 43181866), d'après le résumé. Le lien entre stations et frottement est une remarque de la rédaction.",
+     "sources": [
+      {
+       "label": "Fstoppers",
+       "url": "https://fstoppers.com/business/hyrox-bans-hired-photographers-its-races-along-lenses-longer-12-inches-905963"
+      },
+      {
+       "label": "AsiaOne",
+       "url": "https://www.asiaone.com/singapore/hyrox-malaysia-bleeding-nipples-chafing-vaseline"
+      },
+      {
+       "label": "PubMed, Experimental Physiology",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43181866/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
