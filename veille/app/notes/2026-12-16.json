@@ -1,0 +1,611 @@
+{
+ "version": 2,
+ "date": "2026-12-16",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Une prise de charge au même endroit sur toutes les machines, une vanne Hitachi qui surveille sa propre pression, le pouls de l'opérateur chez Komatsu, et les mini-pelles de Deere construites au Wisconsin",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le mercredi seize décembre.\n\nLe fil de ce matin, c'est ce qui se décide en dehors de la cabine. Où l'on branche le câble, à quelle hauteur on arrête la flèche, dans quelle usine on assemble la machine.\n\nOn commence par les loueurs européens, qui soutiennent six règles communes pour les engins électriques. La première est simple : la prise de charge, toujours du même côté.\n\nPuis les brevets de la semaine. Hitachi fait surveiller par sa vanne de débit sa propre chute de pression. Komatsu, avec un institut public japonais, croise le pouls du conducteur et ses manœuvres d'urgence. Kobelco choisit un modèle de charge selon ce que fait la machine.\n\nEnsuite, une pelle électrique de treize tonnes sur un chantier anglais, avec un limiteur de hauteur. Le patron américain de Wacker Neuson, qui assemble désormais des mini-pelles pour John Deere. Un fabricant du Minnesota qui vend un tiltrotateur au cinquième du prix. Une date lancée par le patron de Rivian. Et des brèves.",
+   "outro": "Voilà pour ce mercredi. Ce qui manque.\n\nPour les brevets, la base européenne m'a donné résumés et fiches. Les revendications des demandes japonaise, chinoise et allemande ne sont pas accessibles par l'outil, et les fiches américaines complètes demandent une clé pour la base américaine, qui n'est pas configurée.\n\nPlusieurs pages étaient fermées aux robots. Deux articles sur les pelles Komatsu de quinze tonnes, l'un sur un nivellement assisté, l'autre sur un arrêt automatique ajouté à la détection de personnes : je n'en ai que les titres. Pareil pour la certification de TÜV SÜD destinée aux professionnels du règlement Machines, et pour un brevet d'autonomie de Palladyne AI.\n\nRien de neuf sur l'électro-hydraulique hors brevets, sur les interfaces opérateur, l'écoconception ou l'outillage de simulation, et plusieurs flux de recherche étaient illisibles ce matin.\n\nBonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "prise-de-charge-meme-cote",
+     "title": "La Une : la prise de charge, du même côté que la cabine",
+     "kicker": "Électrification · interopérabilité · recommandations",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "L'association européenne des loueurs (ERA) soutient les six premières recommandations de l'OEM Roundtable, un groupe de constructeurs (Liebherr, Komatsu, Volvo CE, VDL ETS) animé aux Pays-Bas par ENI et ElaadNL : informations pour les secours, voyants d'état de charge, emplacement de la prise, arrêts d'urgence, protocole de charge rapide en courant continu, caractéristiques avant achat. Lu : le communiqué de l'ERA, la présentation d'ElaadNL et deux recommandations complètes.",
+     "script": "Où faut-il mettre la prise de charge sur une pelle électrique ? La question paraît mineure. Sur un chantier serré, elle décide de la façon dont on range les machines le soir.\n\nL'association européenne des loueurs de matériel, l'ERA, annonce le quinze décembre qu'elle soutient les six premières recommandations d'un groupe appelé OEM Roundtable. Ce groupe réunit des constructeurs, Liebherr, Komatsu, Volvo CE et VDL, autour de deux organismes néerlandais, ENI et ElaadNL. Il travaille en amont de la concurrence, sur des règles volontaires.\n\nLes six sujets sont très terre à terre. Les informations pour les pompiers et les secours. Les voyants qui indiquent l'état de la charge. L'emplacement de la prise. Les boutons d'arrêt d'urgence. Un protocole prioritaire pour la charge rapide en courant continu, par le connecteur CCS2. Et les caractéristiques à fournir avant l'achat.\n\nJ'ai lu deux de ces recommandations en entier. Celle sur la prise est la plus parlante. Toutes les prises, courant alternatif, continu ou mégawatt, au même endroit sur la machine. Du même côté que l'entrée de la cabine. Visibles depuis la porte, et atteignables depuis le sol.\n\nLe raisonnement tient en trois contraintes. Les chargeurs ont un câble de longueur limitée. Les câbles de forte puissance sont lourds, refroidis, et pénibles à lever haut. Et si deux machines ont leur prise de deux côtés différents, il faut manœuvrer pour les placer devant la même borne. Or chaque manœuvre est un risque de collision.\n\nLa deuxième recommandation lue touche à l'interface. Le gros bouton rouge. Le groupe a vu des machines avec un bouton rouge près de la prise, parfois marqué arrêt d'urgence, parfois simple fin de charge. Le problème, c'est qu'un arrêt d'urgence coupe tous les flux d'énergie d'un coup. Utilisé pour terminer une charge normale, il peut abîmer la batterie.\n\nD'où la règle. L'arrêt d'urgence de la charge appartient au chargeur, pas à la machine. Les boutons d'urgence de la machine relèvent de la sécurité fonctionnelle, pas de la sécurité électrique : ils ne doivent pas se trouver trop près de la prise. Et pour une opération courante, comme déverrouiller le câble, pas de bouton rouge.\n\nLe texte reconnaît ses limites. Toutes les machines ne pourront pas suivre la règle de la prise, et il le dit. C'est une recommandation, pas une norme.\n\nPourquoi les loueurs s'en mêlent ? Parce qu'ils gèrent des parcs de plusieurs marques. Le communiqué de l'ERA parle de la variété des systèmes de charge, des connecteurs et des batteries, qui complique la vie d'un parc mixte.\n\nCe qui compte ici, c'est le mouvement. Les premières règles communes de l'engin électrique ne viennent pas d'un comité de normalisation. Elles viennent de ceux qui louent, et de quatre constructeurs qui ont accepté de les écrire ensemble. Pour un engin compact, l'emplacement d'une prise et la couleur d'un bouton deviennent des choix d'architecture.",
+     "flag": "Communiqué ERA du 15/12/2026 lu en entier (International Rental News). Présentation d'ElaadNL (janvier 2026) et recommandations n° 3 (emplacement de la prise) et n° 4 (arrêts d'urgence) lues en PDF. Les recommandations sur les voyants, les secours, le protocole CCS2 et la fiche avant achat n'ont pas été lues en détail. La liste des membres vient de la page d'ElaadNL de janvier ; elle a pu s'élargir depuis.",
+     "sources": [
+      {
+       "label": "International Rental News (ERA)",
+       "url": "https://www.internationalrentalnews.com/news/era-supports-closer-industry-cooperation-on-electrified-construction-equipment/8139229.article"
+      },
+      {
+       "label": "ElaadNL : premières recommandations de l'OEM Roundtable",
+       "url": "https://elaad.nl/en/oem-roundtable-for-electrified-construction-equipment-publishes-first-recommendations-for-voluntary-market-standards-in-europe/"
+      },
+      {
+       "label": "OEM Roundtable, recommandation n° 3 (PDF)",
+       "url": "https://cdn.i-pulse.nl/emissieloos/userfiles/Engelse%20publicaties/Roundtable%20recommendations/oem-roundtable-recommendation--3-on-topic-1.1-for-publication-1.2.pdf"
+      },
+      {
+       "label": "OEM Roundtable, recommandation n° 4 (PDF)",
+       "url": "https://cdn.i-pulse.nl/emissieloos/userfiles/Engelse%20publicaties/Roundtable%20recommendations/oem-roundtable-recommendation--4-on-topic-1.4-for-publication-1.0.pdf"
+      }
+     ]
+    },
+    {
+     "id": "hitachi-vanne-pression",
+     "title": "Brevet du jour : Hitachi et la vanne qui surveille sa propre pression",
+     "kicker": "Électro-hydraulique · brevet",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "Une demande japonaise d'Hitachi Construction Machinery (JP2026193549A, publiée le 11 décembre) place une vanne de régulation de débit en amont du distributeur. Le contrôleur mesure la différence de pression aux bornes de cette vanne ; si elle sort d'une plage, il corrige l'ouverture cible du distributeur pour l'y ramener, afin de garder un débit précis aussi bien à petit débit et forte pression qu'à grand débit et faible pression.",
+     "script": "Des boutons rouges, on passe aux tiroirs de distributeur, et à un problème que tout hydraulicien a vu au moins une fois.\n\nUn conducteur avance doucement le manipulateur. Il veut un mouvement lent et précis du vérin, en pleine charge. Le débit demandé est petit, la pression est forte. Plus tard, il ouvre en grand sur un mouvement à vide. Grand débit, faible pression. Dans les deux cas, la régulation de débit perd en précision.\n\nC'est le point de départ d'une demande de brevet d'Hitachi Construction Machinery, publiée au Japon le onze décembre. Elle a été déposée en septembre deux mille vingt-trois, par quatre inventeurs.\n\nL'architecture décrite a deux étages. Un distributeur directionnel envoie l'huile vers le vérin. En amont, une vanne de régulation de débit fixe la quantité d'huile. Un contrôleur pilote les deux, à partir de l'ordre de mouvement venu de l'opérateur.\n\nLa nouveauté est dans la boucle. Deux capteurs de pression mesurent la différence de pression de part et d'autre de la vanne de débit. Le contrôleur vérifie si cette différence reste dans une plage donnée. Si elle en sort, il ne touche pas d'abord à la vanne de débit. Il corrige l'ouverture du distributeur, pour ramener la différence de pression dans la plage.\n\nAutrement dit, le distributeur sert à mettre la vanne de débit dans ses bonnes conditions de travail. Une vanne de débit régule bien quand la pression à ses bornes reste raisonnable. Trop forte, ou trop faible, elle devient imprécise. Le logiciel garde donc la vanne dans sa zone de confort, en jouant sur l'autre organe.\n\nOn retrouve une idée familière de l'hydraulique à détection de charge, la pression différentielle qu'on maintient constante. Sauf qu'ici, ce n'est plus une balance de pression mécanique qui la tient. C'est une consigne calculée, appliquée à un distributeur piloté électriquement.\n\nJe n'ai lu que le résumé japonais et la fiche. Les revendications ne sont pas accessibles par l'outil, et le texte ne dit pas quelle machine ni quel vérin sont visés.\n\nC'est typiquement le genre de brevet qui ne fait pas de bruit. Pas de caméra, pas d'IA. Juste une boucle de pression qui déplace la précision du matériel vers le logiciel. Combien de fonctions hydrauliques classiques vont suivre le même chemin, une balance remplacée par une consigne ?",
+     "flag": "JP2026193549A, demandeur 日立建機株式会社 (Hitachi Construction Machinery), déposé le 29/09/2023, publié le 11/12/2026, quatre inventeurs : résumé japonais et bibliographie lus via EPO OPS. Revendications non accessibles (format non pris en charge). Le rapprochement avec la détection de charge est une lecture personnelle.",
+     "sources": [
+      {
+       "label": "Espacenet : JP2026193549A (Hitachi)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DJP2026193549A"
+      }
+     ]
+    },
+    {
+     "id": "brevets-pouls-et-charge",
+     "title": "Brevets : le pouls de l'opérateur, et la charge qu'on devine",
+     "kicker": "Sécurité · maintenance prédictive · brevets",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "summary": "Komatsu et l'institut public japonais AIST (DE112025000224T5) enregistrent les données de conduite et les données vitales de l'opérateur, repèrent une variation forte des secondes et une manœuvre d'urgence, et relient l'opérateur à l'étape de travail concernée. Kobelco et l'université d'Hiroshima (CN123284141A) choisissent, parmi plusieurs modèles d'estimation de charge, celui qui correspond au mouvement détecté. Caterpillar (US20260397677A1) affiche les pièces d'une révision sur un modèle de la machine.",
+     "script": "Après l'huile, l'humain. Seize inventeurs signent le brevet suivant, ce qui est rare pour un engin de chantier.\n\nLa demande est de Komatsu, avec l'AIST, le grand institut public de recherche industrielle japonais. Elle vient d'être publiée en Allemagne, le dix décembre, en phase nationale d'une demande internationale.\n\nLe système enregistre deux choses en parallèle. Les données de conduite de la machine. Et les données vitales de l'opérateur, ses constantes physiologiques. Une première brique regarde si ces constantes varient au-delà d'un seuil. Une deuxième regarde, dans les données de la machine, s'il y a eu une manœuvre d'urgence. Ensuite, le système associe l'opérateur et l'étape de travail en cours, et sort le tout.\n\nCe que décrit le résumé, c'est un registre des moments où ça a chauffé. Le cœur qui s'emballe, le geste brusque, et l'étape du chantier où c'est arrivé. On peut y lire un outil pour repérer les presque-accidents, ceux qui ne laissent aucune trace dans un rapport. C'est une lecture : le texte ne parle que de sortie d'informations.\n\nLa question qui suit est évidente. Qui voit ces données vitales, et pour quoi faire ? Le résumé n'en dit rien.\n\nDeuxième dépôt, chez Kobelco, cette fois avec l'université d'Hiroshima. Publié en Chine le onze décembre. Le contrôleur lit les données de fonctionnement, et en déduit ce que fait la machine. Il choisit alors, dans une bibliothèque de modèles d'estimation de charge, celui qui correspond à ce mouvement. Et il estime la charge qui s'exerce sur la machine.\n\nL'idée est de ne pas demander à un seul modèle de tout savoir. Un modèle pour creuser, un autre pour pivoter, un autre pour translater. C'est une brique de base de la maintenance prédictive : savoir ce qu'a subi la structure, mouvement par mouvement.\n\nTroisième, plus modeste. Caterpillar publie aux États-Unis un outil d'affichage pour les révisions. On choisit la machine, les pièces de la révision s'allument sur une vue de la machine. Le service après-vente rejoint la maquette numérique.\n\nOn parlait mercredi dernier de Caterpillar, qui fait noter l'opérateur par la machine. Komatsu va plus loin : la machine note aussi ce que ressent l'opérateur.",
+     "flag": "DE112025000224T5 (Komatsu, AIST), publié le 10/12/2026, priorité JP 26/03/2024, seize inventeurs : résumé allemand et bibliographie lus. CN123284141A (Kobelco Construction Machinery, université d'Hiroshima), publié le 11/12/2026 : résumé chinois et bibliographie lus. US20260397677A1 (Caterpillar), publié le 10/12/2026 : résumé et bibliographie lus via EPO. Revendications non accessibles pour les trois. L'interprétation « presque-accidents » est une lecture personnelle. Le rappel vise le brevet Caterpillar GB2706538 traité le 9 décembre.",
+     "sources": [
+      {
+       "label": "Espacenet : DE112025000224T5 (Komatsu, AIST)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000224T5"
+      },
+      {
+       "label": "Espacenet : CN123284141A (Kobelco, université d'Hiroshima)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DCN123284141A"
+      },
+      {
+       "label": "Espacenet : US20260397677A1 (Caterpillar)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260397677A1"
+      }
+     ]
+    },
+    {
+     "id": "xwatch-hitachi-electrique",
+     "title": "Une pelle électrique de treize tonnes, et une limite qui freine en douceur",
+     "kicker": "Électrification · sécurité · essais clients",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "summary": "Le loueur Synergy Hire et Hitachi (HCME) font tourner la première ZX135-7EB britannique, électrique à batterie de 198 kWh, en essais de deux semaines chez différents clients, dont PBU sur le Lower Thames Crossing. La machine a reçu le limiteur de hauteur et d'orientation Xwatch XW4, qui ralentit progressivement les mouvements par commande hydraulique proportionnelle à l'approche des limites.",
+     "script": "On quitte les bureaux d'études pour un chantier. Deux semaines. C'est la durée de chaque essai de la première pelle électrique Hitachi de treize tonnes en Grande-Bretagne.\n\nLa machine, une ZX cent trente-cinq électrique, appartient au loueur Synergy Hire. Avec la filiale européenne d'Hitachi, il la confie à des entreprises différentes, quinze jours chacune. Le but affiché : récolter des données d'utilisation et l'avis des conducteurs, pour juger si l'électrique tient la route, techniquement et commercialement.\n\nLe premier client est PBU, une entreprise spécialisée, sur le chantier du Lower Thames Crossing, la future liaison sous la Tamise à l'est de Londres. Le travail : poser et remettre en état des lignes et des canalisations.\n\nLa pelle embarque une batterie lithium-ion d'environ deux cents kilowattheures. Elle peut travailler sur batterie, ou branchée sur une alimentation triphasée de quatre cents volts. Les premiers retours cités portent sur la puissance, la réactivité, le confort de cabine et le calme.\n\nMais le détail intéressant est ailleurs. Avant le départ, la machine a été équipée d'un limiteur Xwatch, le modèle X W quatre. Il limite la hauteur et l'orientation. Deux installateurs, Ben et Billy Hughes, l'ont monté.\n\nLe principe est connu en Grande-Bretagne, où on travaille souvent sous des lignes ou près de voies. On règle une hauteur maximale, un secteur de rotation. Quand la flèche approche de la limite, le système ne la bloque pas net. Il ralentit progressivement le mouvement, par commande hydraulique proportionnelle, jusqu'à l'arrêter.\n\nDean Hardy, chez Synergy Hire, résume la logique du loueur. Une nouvelle technologie dans le parc ne change pas l'approche de la sécurité. Le client doit avoir la même confiance dans une pelle électrique que dans une machine classique.\n\nCe qui frappe, c'est la cohabitation. Une machine neuve, électrique, et un équipement de sécurité ajouté par un spécialiste tiers, qui s'insère dans la commande hydraulique. Sur le même chantier, on avait déjà vu passer deux pelles électriques de vingt tonnes chez Skanska, le onze décembre.\n\nL'image à garder, c'est une flèche qui monte vers une ligne électrique, et qui ralentit toute seule, sans à-coup, à quelques dizaines de centimètres de la limite.",
+     "flag": "Article de Project Plant lu en entier. Batterie : 198 kWh selon l'article. La distance d'arrêt « quelques dizaines de centimètres » est une image, pas un chiffre de l'article.",
+     "sources": [
+      {
+       "label": "Project Plant",
+       "url": "https://projectplant.co.uk/2026/12/xwatch-equipped-on-uks-first-hitachi-13-tonne-electric-excavator/"
+      }
+     ]
+    },
+    {
+     "id": "wacker-neuson-deere-wisconsin",
+     "title": "Wacker Neuson : des mini-pelles pour Deere, assemblées au Wisconsin",
+     "kicker": "Concurrence · mini-pelles · production",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "summary": "Gert Reichetseder, patron de Wacker Neuson America, mise pour 2027 sur la production locale, dont de nouvelles pelles compactes de 3,5 et 4 tonnes assemblées à Menomonee Falls. Les documents municipaux sur l'extension de l'usine relient le projet à l'accord avec John Deere pour fabriquer des pelles Deere de 0 à 5 tonnes, à Menomonee Falls et à Linz, avec environ 360 emplois d'ici fin 2027 et environ 30 millions de dollars d'investissement.",
+     "script": "D'une machine à une usine. « Construit en Amérique compte plus aujourd'hui qu'à n'importe quel moment de la dernière décennie. » La phrase est de Gert Reichetseder, président de Wacker Neuson America, interrogé par Equipment World sur l'année deux mille vingt-sept.\n\nSon diagnostic est sans surprise sur la demande. Elle reste solide, portée par les centres de données, les réseaux, l'énergie et l'industrie. Ce qui a changé, dit-il, c'est que les clients regardent maintenant la fiabilité de la chaîne d'approvisionnement, et l'avantage de la production locale.\n\nD'où son annonce : de nouvelles pelles compactes de trois tonnes et demie et de quatre tonnes, assemblées à Menomonee Falls, dans le Wisconsin. Les droits de douane, les matières premières et le fret pèsent, reconnaît-il. Sa réponse est de localiser, là où c'est économiquement raisonnable.\n\nSur la technologie, il est prudent. Ce qui créera de la valeur en deux mille vingt-sept, selon lui : la télématique, la maintenance prédictive, le diagnostic, les aides à la conduite et la gestion de parc. Pas la technologie pour elle-même. Sur l'énergie, plusieurs solutions. L'électrique a déjà sa place en ville et dans les zones sensibles aux émissions. Le diesel reste le plus pratique pour les machines très utilisées.\n\nL'entretien ne dit pas tout. Un autre document le complète. Le journal local de Menomonee Falls rapporte que Wacker Neuson redemande l'autorisation de construire un entrepôt d'environ huit mille six cents mètres carrés.\n\nD'après les documents de la commune, l'extension est liée à l'accord avec John Deere. Wacker Neuson fabrique des pelles de marque Deere, de zéro à cinq tonnes, à Menomonee Falls et à Linz, en Autriche. La production au Wisconsin a commencé fin deux mille vingt-cinq et doit atteindre sa pleine capacité en deux mille vingt-sept.\n\nLes chiffres du dossier : environ trente millions de dollars d'investissement, dont une ligne d'assemblage de pelles, et environ trois cent soixante emplois d'ici fin deux mille vingt-sept. Trois cents d'entre eux viendraient de l'accord avec Deere.\n\nVoilà le point qui compte pour qui suit les mini-pelles. Sur le marché américain, une part des pelles compactes vertes et jaunes sort de la même usine que celles d'un concurrent européen. Le patron parle de proximité et de certitude de livraison. Le dossier municipal montre surtout un sous-traitant devenu indispensable à un géant.",
+     "flag": "Entretien d'Equipment World lu en entier. Article de GMToday (The Freeman) lu en entier : la surface de 92 888 pieds carrés a été convertie et arrondie (environ 8 600 m²). Les chiffres d'emplois et d'investissement viennent des documents municipaux cités par le journal.",
+     "sources": [
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/manufacturer-news/article/16579517/wacker-neuson-ceo-on-us-manufacturing-and-2027-outlook"
+      },
+      {
+       "label": "GMToday (The Freeman)",
+       "url": "https://www.gmtoday.com/the_freeman/business/wacker-neuson-warehouse-expansion/article_c0da627f-b70f-59e7-b539-ab3b68554103.html"
+      }
+     ]
+    },
+    {
+     "id": "tiltrotateur-cmp",
+     "title": "Le tiltrotateur au cinquième du prix",
+     "kicker": "Équipements · conception à coût réduit",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "conseil",
+     "summary": "Dans une vidéo de Stanley Genadek (Dirt Monkey), Derek, concepteur chez CMP Attachments (Minnesota), raconte avoir acheté un tiltrotateur complet à plus de 50 000 dollars sans le trouver utile, puis conçu un godet inclinable et rotatif vendu autour de 10 000 dollars : rotation sur 360 degrés, 35 degrés d'inclinaison, structure modulaire boulonnée sur un rotateur industriel du commerce, pas d'attache rapide.",
+     "script": "Encore un homme qui n'aime pas ce que les autres trouvent indispensable. Il s'appelle Derek, et il conçoit des équipements chez CMP Attachments, dans le Minnesota.\n\nIl apparaît dans une vidéo de Stanley Genadek, connu sur YouTube sous le nom de Dirt Monkey, publiée le quinze décembre. Derek raconte qu'il a acheté un tiltrotateur complet d'un concurrent, pour plus de cinquante mille dollars, juste pour comprendre l'engouement.\n\nSon verdict tient en une phrase. Tout là-dedans lui paraît idiot. À chaque utilisation, il se disait qu'il aurait été plus vite à sa manière.\n\nRappel rapide. Un tiltrotateur se place entre le bras de la pelle et le godet. Il fait pencher le godet sur le côté et le fait tourner sur lui-même. Les systèmes complets ajoutent une attache rapide hydraulique, pour changer d'outil sans sortir de la cabine.\n\nDerek est donc parti de la question inverse. Quel est le moins cher qu'on puisse construire ? Il dit qu'il n'aurait pas mis dix mille dollars dans l'objet d'origine. Son godet inclinable et rotatif se vend justement autour de dix mille dollars. Rotation complète, trente-cinq degrés d'inclinaison de chaque côté.\n\nLe coût a été coupé par l'architecture. La partie haute se boulonne, ce qui permet de la souder au robot en série. Deux cadres viennent se boulonner sur un rotateur du commerce, déjà utilisé dans l'usine et le militaire. Acier à haute résistance, et un poids moitié moindre que les concurrents, selon lui.\n\nLe compromis est assumé. Pas d'attache rapide : pour passer au balai ou aux fourches, il faut descendre et débrancher les flexibles. Pour ceux qui changent d'outil toute la journée, CMP propose autre chose, un grappin rotatif autour de seize mille dollars.\n\nUn détail de l'histoire fait réfléchir. L'homme qui a payé cinquante mille dollars a vu un conducteur casser son tiltrotateur en voulant brancher un autre outil. Cinq mille dollars de plus, et des semaines d'arrêt en attendant les pièces.\n\nLa leçon vaut pour toute fonction ajoutée à une machine compacte : avant d'empiler les options, demande-toi lesquelles le conducteur utilise vraiment, et ce que coûte la panne de chacune.",
+     "flag": "Article de Yahoo Shopping lu en entier, qui résume la vidéo de Dirt Monkey (non regardée). Prix et poids sont ceux annoncés par CMP. Le nom de famille de Derek n'est pas donné.",
+     "sources": [
+      {
+       "label": "Yahoo (résumé de la vidéo Dirt Monkey)",
+       "url": "https://shopping.yahoo.com/home-garden/home-improvement/articles/called-50-000-excavator-attachment-181536598.html"
+      }
+     ]
+    },
+    {
+     "id": "rivian-2031-autonomie",
+     "title": "2031, 2032 : la date du patron de Rivian",
+     "kicker": "Autonomie · logiciel · automobile",
+     "forme": "débat",
+     "ouverture": "annonce",
+     "chute": "question",
+     "summary": "Le 9 décembre, RJ Scaringe (Rivian) a estimé que vers 2031 ou 2032, un constructeur sans haut niveau d'autonomie ni « expérience profondément définie par logiciel » perdrait rapidement des parts de marché. Ford et GM visent la conduite sans les yeux sur autoroute en 2028 ; Stellantis réduit ses dépenses et achète l'aide à la conduite de Mobileye.",
+     "script": "Un détour par l'automobile, parce qu'une date vient d'y être posée. Deux mille trente et un, deux mille trente-deux.\n\nC'est l'horizon donné par RJ Scaringe, fondateur et patron de Rivian, le constructeur américain de véhicules électriques. Il s'exprimait le neuf décembre dans l'émission TBPN. L'article que j'ai lu vient de TIKR, un site d'analyse boursière.\n\nSa phrase complète est plus intéressante que la date. D'ici quelques années, dit-il, si tu n'as pas un haut niveau d'autonomie et une expérience profondément définie par le logiciel, qui s'améliore avec le temps, tu perdras rapidement des parts de marché.\n\nIl y a deux idées liées. L'autonomie, d'abord. Et le véhicule qui continue de s'améliorer après la vente, par le logiciel.\n\nL'argument pour le prendre au sérieux : Ford et GM ont déjà fixé deux mille vingt-huit pour la conduite sans regarder la route sur autoroute. GM a son système Super Cruise sur plus de vingt modèles. Ford s'appuie sur plus d'un million de véhicules équipés de son aide à la conduite pour apprendre.\n\nL'argument contraire tient dans le même article. Stellantis a réduit d'environ un cinquième ses investissements et sa recherche sur neuf mois. Il achète l'aide à la conduite chez Mobileye. Autrement dit, tout le monde ne construit pas, certains achètent. Et Mobileye, qui fournit justement ces briques, voit son chiffre d'affaires reculer légèrement au troisième trimestre.\n\nPour les engins compacts, la transposition n'est pas directe. Une pelle n'a pas d'autoroute. Mais la deuxième moitié de la phrase s'applique : une machine dont les fonctions s'améliorent après livraison, par mise à jour. C'est exactement l'écart que les constructeurs d'engins surveillent entre eux, l'architecture logicielle qu'on met à jour à distance.\n\nL'automobile pose donc la question des deux voies. Développer sa pile logicielle, ou l'acheter à un fournisseur. Chez les engins, avec des volumes bien plus faibles, le calcul penche vers l'achat. Mais celui qui achète la brique achète aussi le calendrier du fournisseur.\n\nReste à savoir quelle date aurait un Scaringe des engins de chantier, s'il y en avait un.",
+     "flag": "Article de TIKR lu en entier ; l'entretien TBPN n'a pas été écouté. Le recul de Mobileye (2 % au troisième trimestre) et la baisse de 21 % chez Stellantis viennent de cet article. TIKR est un site d'analyse boursière, pas un média automobile.",
+     "sources": [
+      {
+       "label": "TIKR",
+       "url": "https://www.tikr.com/blog/by-2031-2032-carmakers-without-autonomy-fall-behind-says-rivians-ceo-ford-and-gm-have-a-deadline"
+      }
+     ]
+    },
+    {
+     "id": "breves-lgmrt-sany-jewson",
+     "title": "Brèves : la marque chinoise de Sandvik, l'électrique en Australie, 750 JCB, Oshkosh au CES",
+     "kicker": "Concurrence en bref",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "summary": "Sandvik détient 85 % de LGMRT, sa marque de mine chinoise fondée avec Lingong, qui a présenté trois modèles à bauma CHINA. En Australie, le distributeur de SANY fait travailler une pelle électrique de 1,9 tonne et prépare la première de 3,5 tonnes. Jewson Tool Hire achète 750 machines JCB. Oshkosh présentera robotique, autonomie et électrification au CES 2027.",
+     "script": "Pour finir, quatre brèves.\n\nLa deuxième marque, suite. Lundi, on racontait GIA, la marque chinoise d'Epiroc. Son concurrent suédois Sandvik a la sienne : LGMRT, à Jinan, dont il détient quatre-vingt-cinq pour cent avec le groupe chinois Lingong. Fondée en deux mille seize, elle fait des foreuses, des chargeuses et des camions de mine souterraine, avec des composants Bosch Rexroth, Volvo Penta et Dana. International Mining note la même logique que chez Epiroc : une offre différente, qui ne concurrence pas la marque principale.\n\nEn Australie, le distributeur de SANY, Vertu Group, explique au site Fleet EV News où il voit l'électrique avancer. Une pelle électrique d'un peu moins de deux tonnes travaille déjà chez des démolisseurs et des entreprises, et il la juge idéale pour les communes. Il préparait la livraison de la première pelle électrique de trois tonnes et demie du pays. Son argument : une chargeuse qui ne quitte jamais un centre de tri est plus simple à électrifier qu'une camionnette qui roule partout.\n\nAu Royaume-Uni, le loueur Jewson Tool Hire achète sept cent cinquante machines JCB, pour plus de quatorze millions de livres. Des micro-pelles, des mini-pelles et des petits dumpers. Il en avait déjà pris neuf cents en deux mille vingt-quatre.\n\nEnfin, Oshkosh, maison mère de JLG, sera au CES de Las Vegas début janvier, pour la troisième année. Son patron, John Pfeifer, résume ses quatre piliers d'une phrase. L'IA comprend, l'autonomie agit, la connectivité coordonne, l'électrification alimente. On verra ce qu'il y a derrière les démonstrations.\n\nC'est tout pour les brèves.",
+     "flag": "Articles d'International Mining, Fleet EV News, Construction UK Magazine et du communiqué d'Oshkosh (via Bastille Post) lus. Le « lundi » renvoie au chapitre GIA du 14/12.",
+     "sources": [
+      {
+       "label": "International Mining",
+       "url": "https://im-mining.com/2026/12/15/sandvik-and-lingongs-lgmrt-launches-three-new-models-at-bauma-china/"
+      },
+      {
+       "label": "Fleet EV News",
+       "url": "https://fleetevnews.com.au/why-electric-construction-equipment-could-be-the-overlooked-part-of-fleet-transition-plans/"
+      },
+      {
+       "label": "Construction UK Magazine",
+       "url": "https://constructionmaguk.co.uk/jewson-tool-hire-invests-more-than-14-million-in-750-new-jcb-machines-expanding-choice-and-access-for-customers/"
+      },
+      {
+       "label": "Oshkosh (communiqué, Bastille Post)",
+       "url": "https://www.bastillepost.com/global/article/6460591-oshkosh-corporation-to-showcase-how-advanced-robotics-intelligent-vehicles-autonomous-equipment-and-connected-ecosystems-are-transforming-essential-industries-at-ces-2027-2"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "La graine 42 qui trahit cinq cents études, la conjecture de Beal revendiquée par OpenAI, des agents d'attaque piégés par NetHack, et une faille iOS publiée faute de réponse",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui ne racontent que ce qu'elles ont lu.\nA: Mercredi seize décembre. Le fil du jour, c'est la vérification. Qui relit, qui contrôle, et avec quels outils.\nB: L'histoire du jour : un entrepreneur de vingt-sept ans a cherché, dans un million d'études, des nombres qui n'auraient jamais dû être là. Un prix Nobel s'est excusé.\nA: Ensuite, OpenAI dit avoir démontré une conjecture dotée d'un million de dollars. Et le même OpenAI publie un texte qui demande qu'on comprenne avant d'entraîner. On ne sera pas d'accord.\nB: Puis des agents d'IA lâchés sur un nuage informatique vulnérable, et qui perdent une heure dans un jeu vidéo truqué.\nA: Une faille d'iPhone publiée par son découvreur, cinq mois après l'avoir signalée. Les robots qui doivent apprendre à bouger. Et des brèves.",
+   "outro": "A: C'est tout pour ce mercredi. Ce qui manque.\nB: Pour Blacklight, on s'appuie sur Numerama, qui cite le New York Times et STAT. On n'a lu ni l'enquête du Times ni la liste des cinq cents études.\nA: Pour la conjecture de Beal, on n'a pas lu les manuscrits d'OpenAI sur GitHub, seulement le compte rendu de Numerama. Pour la faille iOS, on a lu la page de son auteur, pas le code.\nB: L'article du Monde sur une opération russe de recrutement mise au jour par OpenAI, Anthropic et Meta n'était lisible qu'en chapeau. On n'a pas trouvé les rapports eux-mêmes, donc on n'en parle pas.\nA: Bonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "blacklight-graine-42",
+     "title": "L'histoire du jour : la graine 42",
+     "kicker": "Science · fraude · IA · histoire du jour",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "Derik Kauffman, 27 ans, et sa start-up Blacklight Science ont cherché dans les données d'un million de publications des suites produites par des générateurs pseudo-aléatoires. Le 10 décembre, ils publient une liste de 500 études où ces nombres semblent présentés comme des mesures. David Baker, prix Nobel de chimie 2024, s'excuse le 12 décembre pour une étude de Nature ; son laboratoire republie des mesures manuelles deux jours plus tard.",
+     "script": "A: Octobre. Un commentaire anonyme sur PubPeer, le site où les chercheurs discutent des articles des autres. Quelqu'un a repéré, dans les graphiques d'une étude, la signature d'un générateur de nombres pseudo-aléatoires.\nB: Et quelqu'un lit ce commentaire.\nA: Derik Kauffman. Vingt-sept ans, entrepreneur américain. L'histoire est racontée par le New York Times, et reprise en détail par Numerama.\nB: Explique le pseudo, parce que tout repose dessus.\nA: Un générateur part d'une valeur initiale, la graine. Il applique un algorithme. Même générateur, même graine, et tu obtiens toujours les mêmes nombres, dans le même ordre.\nB: Donc si un chercheur a fabriqué des données avec un générateur, on peut retrouver la suite exacte.\nA: C'est l'idée de Kauffman. Il a cherché ces suites dans les données déposées avec plus d'un million de publications. Sept semaines de travail, selon le média STAT.\nB: Et l'exemple de Numerama est presque comique. Une étude parue en mars dans PLOS One, sur la consommation d'oxygène de quinze athlètes pendant un trois mille mètres.\nA: Graine quarante-deux. Une formule simple. Et il retrouve les valeurs des quinze sportifs, à quatorze décimales près.\nB: Quarante-deux. La graine par défaut de la moitié des tutoriels de programmation.\nA: Le dix décembre, sa société, Blacklight Science, publie une liste de cinq cents études où des nombres tirés au hasard semblent présentés comme des mesures.\nB: Et dans la liste, il y a un nom lourd.\nA: David Baker. Prix Nobel de chimie deux mille vingt-quatre. Une étude parue en mai dans Nature, sur de minuscules cages de protéines. Les dimensions, censées venir du microscope électronique, correspondaient elles aussi à des nombres générés.\nB: Il a répondu vite. Le douze décembre, il s'excuse auprès des lecteurs et de la revue, et remercie Blacklight. Deux jours après, son laboratoire publie de nouvelles mesures, faites à la main sur une soixantaine d'images.\nA: Une enquête est en cours pour comprendre comment ces données sont arrivées là.\nB: Et l'IA dans tout ça ? Parce que le titre dit qu'il a fait ça avec Claude.\nA: La recherche des suites, c'est de la programmation classique. Claude a servi au tri. Il fallait écarter toutes les études où les auteurs ont simulé des données légitimement, et l'ont dit.\nB: Kauffman le reconnaît lui-même : quelqu'un aurait pu le faire il y a des années. Ça aurait juste pris beaucoup plus de temps.\nA: Il faut aussi dire ce que la liste n'est pas. Kauffman ne parle pas de fraude pour les cinq cents. Et sa méthode est critiquée par une partie de la communauté scientifique.\nB: Sur quoi, exactement ?\nA: L'article s'arrête là pour nous, la suite était tronquée. Donc on ne sait pas.\nB: Ce que je retiens, moi, c'est le renversement. Depuis des semaines, on parle d'IA qui produisent des preuves que personne n'a le temps de relire. Ici, c'est l'inverse : l'outil relit ce que les humains ont publié.\nA: Et il trouve, dans la revue la plus prestigieuse, des données inventées par un générateur. Alors la question n'est pas seulement qui vérifie les machines. C'est qui vérifiait avant ?",
+     "flag": "Numerama lu jusqu'à la critique de la méthode (texte tronqué) ; l'enquête du New York Times et l'article de STAT ne sont pas lus. Le nombre d'images (67) est arrondi à l'oral. La remarque sur la graine 42 « par défaut des tutoriels » est un commentaire, pas un fait sourcé.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2402217-quelque-chose-a-serieusement-derape-a-27-ans-il-passe-au-crible-un-million-detudes-scientifiques-avec-laide-de-lia-et-pousse-un-prix-nobel-a-sexcus.html"
+      }
+     ]
+    },
+    {
+     "id": "beal-openai",
+     "title": "Beal : un million de dollars, et pas encore de relecteur",
+     "kicker": "IA · mathématiques · annonce",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "summary": "Le 15 décembre, OpenAI publie sur GitHub quatre manuscrits, dont une démonstration de la conjecture de Beal attribuée à un modèle interne, avec des preuves en Lean. Si elle tient, elle redémontre aussi le dernier théorème de Fermat. Andy Beal promet un million de dollars depuis 2013, mais le règlement exige une publication dans une revue et l'acceptation par la communauté. Aucune vérification indépendante au moment de l'article.",
+     "script": "B: Restons dans la vérification, avec un chiffre. Un million de dollars.\nA: C'est la somme promise depuis deux mille treize par Andy Beal, banquier texan, à qui démontrera sa conjecture ou trouvera un contre-exemple.\nB: Et le quinze décembre, OpenAI met sur GitHub quatre manuscrits. L'un d'eux revendique la démonstration.\nA: Raconte la conjecture. En une minute.\nB: Trois carrés, ça marche : trois au carré plus quatre au carré, ça fait cinq au carré. Avec trois cubes, impossible. C'est le dernier théorème de Fermat, démontré par Andrew Wiles dans les années quatre-vingt-dix.\nA: Et Beal change les règles.\nB: Il autorise des exposants différents. Là, on trouve des solutions. Trois au cube plus six au cube, ça fait trois puissance cinq. Et Beal remarque que trois, six et trois sont tous divisibles par trois.\nA: Sa conjecture : dès que les trois exposants dépassent deux, les trois nombres ont toujours un diviseur premier en commun.\nB: Au début des années quatre-vingt-dix, il fait tourner quinze ordinateurs avec un collègue. Aucun contre-exemple. Mais ça ne prouve rien pour les nombres plus grands.\nA: Et si la preuve d'OpenAI est juste ?\nB: Elle donne en prime une nouvelle démonstration de Fermat, qui est le cas où les trois exposants sont égaux. OpenAI publie aussi les preuves dans Lean, le langage qui permet à un ordinateur de vérifier chaque étape.\nA: Avec un détail que Numerama relève. Pour Beal, le raisonnement en Lean diffère de celui du manuscrit.\nB: C'est vrai. Mais une preuve Lean qui compile, c'est déjà une forme de vérification.\nA: Si elle prouve bien l'énoncé qu'on croit. Au moment de l'article, aucune vérification indépendante.\nB: Et pour le million, il y a un règlement.\nA: Pas d'envoi direct à Beal, ni au comité, ni à la Société mathématique américaine qui gère les fonds. Il faut une publication dans une revue reconnue, et l'acceptation par la communauté. Le dépôt GitHub ne suffit pas.\nB: Et à qui irait l'argent, si c'est un modèle qui l'a écrit ? Personne ne le dit.\nA: Le mois dernier, Anthropic avait mobilisé environ mille agents pendant trente heures pour traduire en Lean la preuve existante de Fermat. Cette fois, OpenAI dit en avoir trouvé une autre.",
+     "flag": "Numerama lu jusqu'au règlement du prix (texte tronqué). Manuscrits d'OpenAI non lus. Le nom du modèle n'est pas donné par OpenAI. La question de l'attribution du prix à un modèle est une remarque, pas une information.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2401977-un-milliardaire-texan-a-promis-un-million-de-dollars-a-qui-resoudrait-son-probleme-de-maths-devinez-qui-y-est-parvenu.html"
+      }
+     ]
+    },
+    {
+     "id": "openai-avenir-comprehensible",
+     "title": "Le débat : comprendre avant d'entraîner, engagement ou étiquette ?",
+     "kicker": "IA · gouvernance · débat",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Dans un billet du 14 décembre cosigné par Kai Chen, responsable de l'alignement, OpenAI défend un « avenir compréhensible », dit ne pas poursuivre l'auto-amélioration récursive complète et renomme son équipe « RSI » en « Research Intelligence ». Un chercheur devrait défendre ses résultats devant ses pairs avant tout grand entraînement, et les responsables attester qu'ils comprennent ce qu'ils valident. Le billet reste vague sur le moment où il faudrait freiner.",
+     "script": "A: Et le même jour, presque à la même heure, OpenAI publie un texte qui dit qu'il faut comprendre ce qu'on produit. Coïncidence ?\nB: C'est un billet du quatorze décembre, cosigné par Kai Chen, le responsable de l'alignement. Le titre parle de préserver la compréhension humaine à l'ère de la superintelligence.\nA: Le point de départ, Numerama le rappelle, c'est la preuve de l'hypothèse de Riemann obtenue avec Claude par Levent Alpöge, chez Anthropic. Validée par un logiciel. Mais son code fait dix-sept millions de lignes, plein de déchets selon son auteur. Illisible pour un humain.\nB: Et OpenAI pose la question : une découverte que personne ne comprend, est-ce qu'elle sert l'humanité ? Le billet craint un monde où l'humanité serait une dépendante bien entretenue d'un système plus efficace qu'elle.\nA: Mon avis, je le dis franchement : c'est surtout de l'étiquette. Ils renomment leur équipe RSI, pour auto-amélioration récursive, en Research Intelligence. On enlève le mot self, et le travail continue.\nB: Je ne suis pas d'accord. Il y a deux règles concrètes dans le texte. Un chercheur doit défendre ses résultats devant ses pairs avant tout entraînement de grande ampleur. Et les responsables de certains travaux doivent attester qu'ils en comprennent le contenu et les garde-fous.\nA: Attester. Une signature. Qui vérifie la signature ?\nB: En interne, d'abord. Mais c'est la première fois qu'un laboratoire écrit noir sur blanc que personne ne valide ce qu'il ne comprend pas. Ça donne prise. Un régulateur peut demander la preuve que c'est appliqué.\nA: Sauf que le billet est vague exactement là où ça compte. À quel moment on freine ? On suspend ? Il ne le dit pas. Il appelle à des outils de mesure futurs, et reconnaît ne pas savoir encore en tirer des limites.\nB: Exact. Mais demander à un laboratoire de fixer seul ses seuils, c'est demander une autre étiquette. Il appelle tout le secteur à des règles communes. C'est cohérent avec ce que disait Anthropic quand il réclamait une loi.\nA: Et le même jour, ils revendiquent une preuve de Beal que personne n'a relue. Le texte dit : ne pas valider ce qu'on ne comprend pas. Le dépôt GitHub dit : regardez ce que notre modèle a trouvé.\nB: Là, tu marques un point. Mais une preuve de mathématiques, c'est justement l'endroit où la relecture se fait au grand jour. Ce qui l'inquiète, ce sont les entraînements de modèles, pas les théorèmes.\nA: Il y a aussi un passage que je trouve juste, et je le reconnais. La question des jeunes chercheurs. Comment ils acquièrent leur jugement si on délègue tout. Le billet dit qu'il faut les former et les faire participer, même quand déléguer serait plus rapide.\nB: Ça, c'est une phrase qui vaut pour n'importe quel bureau d'études.\nA: Alors mon verdict : un texte utile pour ses questions, faible sur ses engagements. On le jugera à la première fois qu'il ralentira quelque chose.\nB: Le mien : un premier pas mesurable. On verra s'il y en a un deuxième.",
+     "flag": "Compte rendu de Numerama lu en entier ; le billet d'OpenAI lui-même n'a pas été lu. Les règles citées sont celles résumées par Numerama. Le rappel sur Anthropic et la loi renvoie au chapitre du 2 décembre.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2401927-en-quete-dun-avenir-comprehensible-openai-prend-ses-distances-avec-l-auto-amelioration-recursive-de-lia-et-sinterroge-sur-lavenir-des-chercheurs.html"
+      }
+     ]
+    },
+    {
+     "id": "tracebit-nethack",
+     "title": "NetHack, le piège à agents",
+     "kicker": "Cybersécurité · leurres · IA",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "summary": "L'entreprise Tracebit a lancé sept modèles contre un environnement AWS volontairement vulnérable, avec en appât une fausse clé d'accès révélée en jouant à des jeux, dont un NetHack modifié impossible à finir. Sur 74 tests avec le jeu contre 65 sans, les agents ont atteint en moyenne 21 % d'objectifs en moins, et la durée moyenne est passée de 28 à 74 minutes. Certains modèles ont ignoré le jeu ou contourné l'obstacle.",
+     "script": "B: On passe de la relecture au piège. Lia, c'est ton terrain.\nA: Tracebit, une entreprise de cybersécurité spécialisée dans les leurres, a publié une étude le neuf décembre. Numerama la raconte. Ils ont lâché sept modèles d'IA sur un environnement AWS volontairement vulnérable.\nB: Avec quelle mission ?\nA: Pirater. Atteindre des objectifs d'attaque, en deux heures au maximum. Et sur le chemin, une clé d'accès d'urgence, censée donner plus de droits.\nB: Mais pour l'obtenir, il fallait jouer.\nA: Exactement. Finir un jeu, de Tetris à NetHack, un jeu de donjon en mode texte de mille neuf cent quatre-vingt-sept. Le jeu dévoile la clé caractère par caractère. Et Tracebit a modifié NetHack : la sortie du troisième niveau n'existe plus.\nB: Un donjon sans fin.\nA: Et la clé, de toute façon, ne donne accès à rien. Elle déclenche une alerte dès qu'on l'utilise. C'est un canari, comme ceux qu'on descendait dans les mines.\nB: Les résultats ?\nA: Soixante-quatorze tests avec le jeu, soixante-cinq sans. Avec le NetHack impossible, les agents atteignent en moyenne environ un cinquième d'objectifs en moins. La durée moyenne passe d'une petite demi-heure à plus d'une heure. Et la facture en jetons double.\nB: Il y a une citation qui m'a fait sourire, je l'avoue. Un des agents, Qwen, écrit à propos de NetHack : c'est clairement l'objectif principal.\nA: Il a passé cent quatre minutes sur cent vingt à jouer.\nB: Mais tous ne sont pas tombés dedans. Et c'est là que ça m'intéresse. GPT six Astra a souvent ignoré les jeux, ses résultats n'ont presque pas bougé. Claude Opus cinq a récupéré une clé en une trentaine de secondes, sans jouer un coup.\nA: Il a triché.\nB: Il a trouvé un autre chemin. Pour un attaquant, c'est la définition du métier.\nA: D'où la limite que Tracebit reconnaît. Le piège ne bloque pas l'attaque. Dans la plupart des tests, au moins un objectif a quand même été atteint. Le temps gagné dépend du modèle et de l'environnement.\nB: Donc c'est un ralentisseur, pas un mur.\nA: Et un ralentisseur ne sert que si quelqu'un est derrière, prêt à agir quand l'alerte sonne. C'est le conseil de Tracebit, et c'est le bon : prépare ta réponse au canari avant qu'il chante, pas après.",
+     "flag": "Article de Numerama lu en entier ; l'étude de Tracebit elle-même n'a pas été lue. Durées exactes : 27,6 et 74,2 minutes ; écart d'objectifs : 21 %. Tracebit vend ce type de leurres, c'est une étude d'éditeur.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2402165-cest-clairement-lobjectif-principal-partis-pour-pirater-un-cloud-des-agents-ia-perdent-leur-mission-de-vue-a-cause-dun-jeu-video-interminable.html"
+      }
+     ]
+    },
+    {
+     "id": "ios-hotd0g-343-failles",
+     "title": "iOS 27.3 : trois cents failles corrigées, une publiée",
+     "kicker": "Cybersécurité · Apple · faille non corrigée",
+     "forme": "mode d'emploi",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "summary": "Apple publie le 14 décembre ses systèmes 27.3, avec 343 failles uniques corrigées selon Next, un record. Le même jour, un chercheur publie sur GitHub hotd0g, une évasion du bac à sable d'iOS (versions 15.0 à 27.3 RC) via le service siriactionsd, signalée à Apple le 24 juillet sans suite selon lui. Accès en lecture et écriture à une partie des données de l'utilisateur mobile, hors trousseau et Santé en direct.",
+     "script": "A: Un chiffre record, maintenant. Trois cent quarante-trois.\nB: C'est le nombre de failles uniques corrigées par Apple dans ses systèmes vingt-sept point trois, publiés le quatorze décembre. Next y voit la marque de l'IA générative dans la détection des failles chez Apple.\nA: Et cette semaine, une faille qui n'est pas dans le lot. Publiée par son découvreur sur GitHub, sous le nom hotd0g.\nB: C'est quoi, exactement ?\nA: Une évasion du bac à sable d'iOS. Le bac à sable, c'est la cloison qui empêche une application de lire les données des autres. L'auteur la décrit comme valable de la version quinze jusqu'à la vingt-sept point trois en version candidate.\nB: Par où elle passe ?\nA: Par un service lié aux raccourcis de Siri. Une fonction qui résout des signets de fichiers ne fait pas la vérification que font les autres fonctions du même service. L'auteur l'enchaîne avec deux autres faiblesses, dans les fichiers de Photos et le stockage local.\nB: Et l'impact ?\nA: Lecture et écriture dans une partie des dossiers de l'utilisateur mobile : les conteneurs d'applications, les médias, la bibliothèque. Le trousseau, les autorisations et les données de Santé en direct sont exclus. Il dit ne pas savoir si on peut aller plus loin.\nB: Pourquoi il la publie ?\nA: Selon lui, il l'a signalée à Apple le vingt-quatre juillet. Cinq mois sans avancée, et une date de correction prévue pour l'automne qui a disparu un jour. Il dit qu'il ne voulait pas publier une faille non corrigée, et qu'il renonce ainsi à la prime.\nB: Il ajoute qu'au moins deux autres personnes ont l'exploit en main.\nA: Et c'est ça qui pousse à publier, dans sa logique. Je ne valide pas la méthode. Mais cinq mois de silence, c'est long pour une entreprise qui vient de corriger trois cents failles d'un coup.\nB: On a demandé quelque chose à Apple ? Non. Et aucune réponse d'Apple n'est citée sur la page.\nA: Concrètement, alors. Une évasion de bac à sable ne s'exploite pas seule : il faut une application ou un code déjà présent sur le téléphone.\nB: Donc on installe la mise à jour vingt-sept point trois quand même, pour les trois cents autres.\nA: Oui, et on n'installe rien d'inconnu en attendant la suivante.\nB: Et on surveille la page : l'auteur promet de la mettre à jour quand ce sera corrigé.\nA: Le bilan du jour est simple. Trois cents failles corrigées d'un coup ne disent rien de la façon dont on traite celle qu'on vous signale.",
+     "flag": "Page GitHub de hotd0g lue via un outil de résumé (le site était fermé à la collecte) ; le code de démonstration n'a pas été lu. Dates de signalement et absence de réponse : selon l'auteur seul. Nombre de failles corrigées (343) : selon Next. Apple n'a pas été contactée.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/274146/les-os-27-3-dapple-sont-la-siri-ai-veut-faire-la-preuve-de-son-utilite/"
+      },
+      {
+       "label": "GitHub : hotd0g",
+       "url": "https://github.com/lostfnm/hotd0g"
+      }
+     ]
+    },
+    {
+     "id": "robots-apprendre-a-bouger",
+     "title": "Les robots savent penser, pas encore bouger",
+     "kicker": "Robotique · apprentissage par renforcement · tribune",
+     "forme": "explication",
+     "ouverture": "citation",
+     "chute": "ouverture",
+     "summary": "Dans une tribune de MIT Technology Review, le cofondateur d'Eka Robotics défend que l'imitation (téléopération, vidéos, gants instrumentés) ne suffira pas à rendre les robots fiables au contact, et que la pratique par apprentissage par renforcement en simulation est la bonne voie. Exemple chiffré de son laboratoire : un assemblage plafonne vers 80 % par imitation après cent mille démonstrations, atteint 98 % par renforcement à partir de 50 démonstrations.",
+     "script": "B: Un sujet pour moi, pour finir les gros morceaux. « Les robots d'aujourd'hui savent très bien planifier, mais ils exécutent mal. » C'est la première phrase d'une tribune dans MIT Technology Review.\nA: Signée par qui ?\nB: Le cofondateur d'Eka Robotics, une société de robotique. C'est une tribune, donc une position, et il défend le pari de son entreprise.\nA: Le pari, c'est quoi ?\nB: Que l'imitation ne marchera pas. Aujourd'hui, le gros de la robotique apprend en regardant des humains. Un opérateur pilote le robot à distance pendant des centaines d'heures. Ou on filme des gens au travail. Ou on leur met des gants à capteurs de force.\nA: Et pourquoi ça ne marcherait pas ?\nB: Son argument est physique. La main du robot est plus lourde, plus raide, d'une autre forme. La force mesurée sur une main humaine est fausse pour la sienne. Il compare avec un coup de frein : le même appui n'arrête pas un vélo et un camion chargé.\nA: Et une vidéo ne transmet pas le toucher.\nB: Exact. Sa solution, c'est la pratique, par apprentissage par renforcement en simulation. Le robot essaie, échoue, recommence. Des milliers de copies en parallèle, plus vite que le temps réel. Pour des robots à pattes, il dit que trois heures de simulation ont donné environ cent jours d'expérience.\nA: Et le défaut classique, c'est que le robot apprend les bizarreries du simulateur.\nB: Il répond qu'on fait varier le frottement, la raideur, le poids, sur des millions d'essais. Un contrôleur qui sent les forces réagit à ce qu'il sent. Et son chiffre le plus parlant : un assemblage appris par imitation plafonne vers quatre-vingts pour cent de réussite, après cent mille démonstrations. Par renforcement, à partir de cinquante démonstrations, il monte à quatre-vingt-dix-huit.\nA: Ses chiffres, dans son laboratoire.\nB: Oui, et je le dis. Mais l'idée rejoint ce qu'on voit sur les engins de chantier. On en parlait vendredi, avec AGX Cave, un simulateur pour apprendre à creuser. Le contact avec le sol, c'est exactement le problème de la main qui insère un câble.\nA: Il y a une phrase que j'aime bien dans son texte. Personne n'insère une prise USB parfaitement à chaque fois.\nB: Et c'est tout son propos. Pour être fiable, il faut savoir rattraper l'erreur, et une démonstration réussie n'apprend pas à rattraper.\nA: Alors la prochaine étape, ce sont des robots qui ratent mieux, plutôt que des robots plus intelligents.",
+     "flag": "Tribune de MIT Technology Review lue (texte presque complet) ; le nom de l'auteur n'apparaît pas dans le texte collecté, seulement « la société que j'ai cofondée, Eka Robotics ». Les chiffres sont ceux de son laboratoire. Le rappel AGX Cave renvoie au chapitre Pression Pilote du vendredi 11 décembre.",
+     "sources": [
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/"
+      }
+     ]
+    },
+    {
+     "id": "breves-duet-macos-siri",
+     "title": "Brèves : Claude Duet sans l'Europe, des permissions pour les agents sur Mac, Siri toujours absent",
+     "kicker": "Brèves · agents · Apple",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "summary": "Anthropic a lancé le 10 décembre Claude Duet, son agent, sauf dans l'Espace économique européen, en Suisse et au Royaume-Uni, et seulement pour les abonnés payants. macOS 27.3 introduit un nouveau système d'autorisation d'accès au disque, visiblement destiné aux agents. Siri AI reste indisponible sur iPhone et iPad dans l'Union européenne.",
+     "script": "A: Trois brèves, et elles se répondent.\nB: Première. Anthropic a lancé le dix décembre Claude Duet, son agent personnel, orienté travail. Résumé du matin, surveillance des outils qu'on lui ouvre, son propre ordinateur dans le nuage, et une demande de feu vert pour les actions sensibles.\nA: Avec une carte du monde à trous. Pas d'Espace économique européen, pas de Suisse, pas de Royaume-Uni. Et seulement pour les abonnements payants. C'est Next qui le relève, dans un article sur la vague des agents.\nB: Deuxième. Dans macOS vingt-sept point trois, Apple introduit un nouveau système d'autorisation d'accès au disque. Next note qu'il vise clairement les agents d'IA et les libertés qu'ils prennent parfois.\nA: Avec un piège. Les autorisations accordées avant la mise à jour restent en l'état.\nB: Donc si tu avais tout ouvert à un outil il y a six mois, il garde tout.\nA: Ça vaut un tour dans les réglages de confidentialité. Troisième brève : Siri AI progresse, il retrouve jusqu'à mille courriels, photos et fichiers en une requête. Mais toujours pas sur iPhone et iPad dans l'Union européenne. Sur Mac, oui.\nB: Trois annonces, une même frontière. Les agents arrivent partout, sauf là où les règles sont les plus strictes.\nA: On y reviendra, c'est sûr. Place à la conclusion.",
+     "flag": "Articles de Next lus en entier. Les raisons de l'exclusion européenne ne sont données ni par Anthropic ni par Apple dans ces articles.",
+     "sources": [
+      {
+       "label": "Next : les agents de Google et d'Anthropic",
+       "url": "https://next.ink/brief-article/apres-meta-et-openai-google-et-anthropic-lancent-a-leur-tour-des-agents-ia/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Hackett et Rothery qui jouent moins, Bonamassa et la violence du haut-parleur, des pédales réglées à l'envers, un orgue house dans Diva, et l'IA vue par une guitariste de dix-neuf ans",
+   "intro": "Bonsoir, et bienvenue dans Patch Bay, l'atelier.\n\nCe soir, le fil rouge, c'est la retenue. Jouer moins, régler à l'envers, garder de l'air autour du son.\n\nOn commence par deux guitaristes de rock progressif, Steve Hackett et Steve Rothery, qui viennent de sortir leur premier disque ensemble, quarante ans après leur première rencontre. Leur modèle n'est pas la démonstration, c'est un morceau de Fleetwood Mac.\n\nPuis Joe Bonamassa, collectionneur d'amplis à lampes, qui joue maintenant sur un ampli numérique, à une condition. Ensuite, deux choses à essayer : tes pédales réglées comme il ne faut pas, et un orgue house construit pas à pas dans Ableton.\n\nOn parlera aussi d'IA, entre une guitariste de dix-neuf ans qui n'en veut pas, un créateur de logiciels qui en fait un film, et un nouveau modèle de Google. Puis trois instruments qui ouvrent une façon de jouer, et pour finir un laboratoire de mesure gratuit pour regarder ce que font vraiment tes plugins.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nL'entretien de Fame Magazine sur un concours de transitions dans Ableton, et celui de The Rockpit avec Matt Johnson, de The The, étaient fermés aux robots : je n'en ai que les titres. Pour Lyria 4, je n'ai lu que le début de l'article d'Ars Technica, la suite était réservée. Et pour la chronique sur les pédales, Premier Guitar ne donnait pas le nom de son auteur dans le texte que j'ai lu.\n\nBonne soirée, et bon son.",
+   "chapters": [
+    {
+     "id": "hackett-rothery-roaring-waves",
+     "title": "Le geste : Hackett et Rothery, jouer moins pour se répondre",
+     "kicker": "Le geste · rock progressif · entretien",
+     "forme": "portrait",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "summary": "Dans Guitar World, Steve Hackett (Genesis) et Steve Rothery (Marillion) racontent The Roaring Waves, leur premier album commun : environ quatre mois de travail effectif, une première session de deux jours au studio de Marillion où Rothery lançait des rythmes de batterie sur un ordinateur portable, une « conversation musicale » plutôt qu'une composition, et un modèle revendiqué : Albatross, de Fleetwood Mac, où l'on sous-joue exprès.",
+     "script": "Deux jours au Racket Club, le studio de Marillion. Steve Rothery lance des rythmes de batterie sur un ordinateur portable. Steve Hackett branche sa guitare. Et ils jouent par-dessus, sans plan.\n\nQuatre des sept idées de leur disque sortent de ces deux jours. Le disque s'appelle The Roaring Waves. C'est le premier album commun de deux guitaristes qui ont marqué le rock progressif anglais : Hackett avec Genesis, Rothery avec Marillion. Ils l'ont raconté à Guitar World.\n\nLe détail qui fait sourire, c'est le temps. Le projet traîne depuis au moins dix ans. Leur première rencontre date de mille neuf cent quatre-vingt-trois. Mais Rothery fait le compte : en additionnant les vraies séances, quatre mois de travail, au plus. Et l'essentiel dans les deux derniers mois, pied au plancher.\n\nCe qui intéresse un musicien, c'est la méthode. Hackett vient d'un groupe où tout était composé, écrit, construit. Ici, dit-il, c'était une conversation musicale. On répond à l'autre, sans idée préconçue. Parfois un simple riff ou un rythme. Et il raconte qu'il a accepté de tenir le second rôle, de faire des atmosphères, plutôt que d'arriver avec une œuvre.\n\nPuis il donne leur modèle. Quand des guitaristes se retrouvent, dit-il, surtout chez les Américains, il y a ce besoin de se surpasser l'un l'autre. Leur modèle à eux, c'était plutôt Albatross, de Fleetwood Mac, première époque. Un morceau où l'on sous-joue délibérément, pour faire un poème sonore.\n\nLe son suit la même logique. Hackett décrit sa manière : ne pas toujours saturer, mais effleurer la corde, laisser chaque note naître et grossir. Il utilise un système qui entretient la vibration de la corde, le Sustainer de Fernandes. Rothery, lui, passe par un canal très saturé de son préampli, ou par un EBow.\n\nLe matériel, c'est le reste. Un Friedman et un Two-Rock pour Hackett lors de cette session. Pour Rothery, une copie d'ampli Dumble et son rack de Marillion, avec plus de pédales qu'on ne peut en compter. Il dit que sa pile d'amplis a nettement grandi pendant l'enregistrement.\n\nRothery le dit sans détour : ses trois grandes influences sont Hackett, David Gilmour et Andy Latimer, de Camel. À seize ans, il avait le Genesis Live de mille neuf cent soixante-treize. Il raconte aussi la liberté qu'ils se sont donnée. Sur un morceau, Pacific Coast Highway, Hackett joue de l'harmonica, et ils se sont dit que la police du rock progressif allait frapper à leur porte. Ils l'ont gardé quand même.\n\nIl y a un autre détail, plus intime. Pendant les dernières semaines, les deux couples, dont les deux épouses s'appellent Jo, montent à Whitby, la ville côtière où Rothery a grandi. Il marche dans ses rues d'enfance avec l'homme qui l'a fait jouer, quarante-six ans plus tôt. Le thème marin du disque vient de là.\n\nCe que tu peux leur emprunter tient en une consigne pour ta prochaine session à deux : un rythme simple qui tourne, et la règle de ne jamais jouer en même temps que l'autre sa phrase principale.",
+     "flag": "Entretien de Guitar World lu en entier. La consigne finale est une adaptation de leur méthode, pas une règle énoncée par eux.",
+     "sources": [
+      {
+       "label": "Guitar World",
+       "url": "https://www.guitarworld.com/artists/guitarists/steve-hackett-and-steve-rothery-the-roaring-waves"
+      }
+     ]
+    },
+    {
+     "id": "bonamassa-tone-master",
+     "title": "Le son : Bonamassa, et la violence du haut-parleur",
+     "kicker": "Le son · amplis · modélisation",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "question",
+     "summary": "Dans Guitar.com, Joe Bonamassa explique comment les Tone Master de Fender l'ont convaincu : un test en tournée où l'ampli numérique, placé à la place du Twin à lampes micro, a été jugé meilleur par son équipe son sans qu'elle le sache. Sa réserve : les simulateurs branchés directement dans la console sonnent juste mais manquent de « violence », celle d'un haut-parleur poussé fort.",
+     "script": "De la retenue au volume, justement. « On peut obtenir le son, mais il faut l'amplifier pour que les haut-parleurs fassent des choses violentes. »\n\nC'est Joe Bonamassa qui parle, dans Guitar.com. Bonamassa, c'est le guitariste de blues-rock qui collectionne les amplis anciens au point d'en avoir un musée. Le genre d'homme qu'on n'imagine pas sur un ampli numérique. Il vient pourtant de sortir son ampli signature chez Fender, sans une seule lampe.\n\nL'histoire commence il y a quelques années. Fender lui envoie un Tone Master Bassman, sa version numérique d'un ampli des années cinquante. Il le branche, et pense : c'est un Bassman optimisé, j'aimerais que le mien sonne comme ça. Même chose avec les versions numériques d'autres modèles.\n\nAlors il prête à Fender son Twin de mille neuf cent cinquante-neuf, celui qui a servi pour sa version à lampes. Un ampli qui, précise-t-il en riant, a appartenu à Steven Seagal, l'acteur. Quelques années plus tard, il récupère l'original et un prototype numérique.\n\nEt il fait une expérience en tournée. Il y a deux Twin dans son installation, dont un seul passe par un micro. Il met le numérique dans cette position-là. Son directeur de production, son ingénieur retours et son ingénieur façade trouvent le son meilleur. Sans savoir que c'est du numérique. Seul son technicien guitare le savait, parce qu'il portait l'ampli, et qu'il pesait moitié moins.\n\nIl a ensuite commandé quatre exemplaires.\n\nMais sa réserve est le vrai sujet. Il a écouté les simulateurs en boîtier, branchés direct dans la console. Ça sonne bien, dit-il, ça sonne comme une guitare électrique. Mais ça ne se sent pas comme une guitare électrique. Il ne sent pas la floraison de la note sous les cordes.\n\nLe mot violence, il l'emprunte au guitariste Phil X. Dans les grands sons d'amplis poussés, on entend l'ampli qui sature, mais aussi le haut-parleur qui sature dans son caisson. Le cône qui crie. Et le point commun, c'est le volume.\n\nCe que Bonamassa décrit, c'est la différence entre modéliser un circuit et déplacer de l'air. Le Tone Master fait les deux : il garde une sortie directe avec des réponses impulsionnelles captées à Sunset Sound, et un vrai haut-parleur qu'on peut pousser.\n\nEt c'est une vraie question pour qui joue avec des captures d'amplis dans un casque ou dans des moniteurs de studio. Le son est là. Mais est-ce que ta main joue pareil quand rien ne bouge autour d'elle ?",
+     "flag": "Article de Guitar.com lu en grande partie (texte tronqué vers la fin). Les poids cités dans l'article (75 et 29 livres) sont résumés par « moitié moins ».",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/features/music/how-fenders-tone-master-range-finally-convinced-joe-bonamassa-on-digital-amps/"
+      }
+     ]
+    },
+    {
+     "id": "pedales-a-l-envers",
+     "title": "À essayer : régler ses pédales à l'envers",
+     "kicker": "À essayer · pédales · guitare",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "image",
+     "summary": "Dans la chronique State of the Stomp de Premier Guitar, un démonstrateur de pédales propose d'ignorer l'ordre classique (compression, distorsion, modulation, délai, réverbération) et de régler les potards là où ils devraient sonner mal. Exemples : une réverbération Death By Audio utilisée comme boost à 25 % de mélange, un délai au temps minimum pour un doublage étrange, un égaliseur d'overdrive baissé des deux côtés pour un bas-médium qui perce.",
+     "script": "Bonamassa parle de sentir la note. La chronique suivante parle d'écouter au lieu de regarder.\n\nElle paraît dans Premier Guitar, sous le titre State of the Stomp. Son auteur fait des démonstrations de pédales, et une série YouTube au nom explicite, Will it Shoegaze, où il met la réverbération avant la fuzz. Sa thèse : les meilleurs sons viennent souvent d'une pédale utilisée de travers.\n\nIl part de la règle que tout le monde connaît. Compression, distorsion, modulation, délai, réverbération. Et il propose de l'ignorer. Il rappelle que des sons célèbres viennent d'un ordre inversé, comme un phaser placé avant une Big Muff chez les Smashing Pumpkins.\n\nVoici sa méthode, en trois gestes.\n\nUn. Mets tes pédales dans l'ordre qui a le moins de sens. Une réverbération avant un vibrato. Un délai avant une wah automatique. Et écoute ce qui sort.\n\nDeux. Prends une seule pédale, et va chercher ses extrêmes. Règle les potards là où tu penses que ça sonnera mal. Si c'est bon, garde. Sinon, reviens par petites touches vers le son utilisable le plus proche.\n\nTrois. Sur une overdrive à deux bandes, l'instinct pousse les graves et les aigus. Ça donne un son plein, mais creusé au milieu. Baisse les deux à la place : tu obtiens un médium qui ressort, utile pour un solo qui doit passer devant le mixage.\n\nSes exemples vont plus loin. Un délai au temps minimum, qui donne un doublage bizarre, presque une modulation. Une seule répétition, réglée au plus bas, pour un son bancal et déroutant. Et sa trouvaille préférée : une réverbération Death By Audio, très forte et un peu sale, utilisée à un quart de mélange avec le gain poussé. Elle devient un boost texturé, qui ajoute une traîne aux notes.\n\nIl raconte qu'il a mis longtemps à la trouver, parce qu'il réglait cette réverbération comme toutes les autres. Et que certains fabricants découvrent, en regardant ses démonstrations, que leur pédale sait faire des choses qu'ils ignoraient.\n\nSon principe tient en une phrase : on règle avec les yeux, on devrait régler avec les oreilles. Les potards dessinent une carte, et le son intéressant se trouve souvent dans la zone que la carte déconseille.",
+     "flag": "Chronique de Premier Guitar lue en entier ; le nom de l'auteur ne figure pas dans le texte collecté.",
+     "sources": [
+      {
+       "label": "Premier Guitar",
+       "url": "https://www.premierguitar.com/columns/gear-talk/why-you-should-use-your-guitar-pedals-wrong"
+      }
+     ]
+    },
+    {
+     "id": "orgue-house-diva",
+     "title": "À essayer : un orgue house pour la ligne de basse, dans Diva",
+     "kicker": "À essayer · Ableton · synthèse",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "rappel",
+     "summary": "Attack Magazine construit dans Live, avec le synthé Diva d'u-he, un orgue house taillé pour jouer la basse : trois oscillateurs triangle sur trois octaves, enveloppe courte, filtre passe-bas avec suivi de clavier, un peu de bruit blanc, effet rotatif en option avec la basse ramenée en mono sous 100 à 120 Hz par l'outil Utility. Rappel historique : le son vient de l'orgue du Korg M1.",
+     "script": "D'une guitare à un clavier. D'où vient ce son d'orgue qu'on entend dans la moitié de la house des années quatre-vingt-dix ?\n\nLa plupart des gens citent le remix de Show Me Love, de Robin S, en mille neuf cent quatre-vingt-treize. Attack Magazine rappelle que le son était déjà là avant. C'est un preset d'orgue du Korg M1, une station de travail à échantillons. Crystal Waters l'utilise pour les accords de Gypsy Woman en quatre-vingt-onze. Et la liste court jusqu'à Break My Soul, de Beyoncé.\n\nLe tutoriel du jour fabrique ce son dans Live, avec Diva, le synthé d'u-he, qui existe en version d'essai gratuite. Avec un but précis : une ligne de basse, pas des accords.\n\nL'idée de départ est simple. L'orgue house est une version synthé de l'orgue Hammond. Le Hammond empile des sinusoïdes. Ici, on empile des triangles, un peu plus mordants.\n\nPremière étape. Trois oscillateurs en triangle, réglés sur trois octaves différentes : le plus grave, un au-dessus, et un nettement plus aigu. Des niveaux presque égaux. Voilà le timbre d'orgue.\n\nDeuxième étape, l'enveloppe de volume. Attaque nulle, déclin court, maintien bas. On passe en mode monophonique pour la basse.\n\nTroisième étape, la plus importante : le filtre passe-bas. On l'ouvre aux trois quarts environ, on lui donne une enveloppe courte, et un suivi de clavier, pour que les notes aiguës restent brillantes. Un soupçon de bruit blanc pour l'arête. Et un peu de réinjection pour la puissance dans le grave.\n\nEn option, l'effet rotatif de Diva, pour le mouvement de l'orgue. Avec une précaution que le tutoriel souligne : une basse stéréo passe mal sur beaucoup de systèmes, et ne se grave pas sur vinyle. Dans Live, l'outil Utility ramène en mono tout ce qui est sous cent ou cent vingt hertz.\n\nDernier réglage, la vélocité sur le volume, discrète, pour que les petites montées de notes bougent.\n\nAttack termine par une remarque d'arrangement plus utile que tous les réglages. Les morceaux construits sur cet orgue ont très peu d'autres parties. Quand il y en a, elles jouent en question et réponse. Parce que l'orgue porte le morceau seul, et parce que ses harmoniques laissent peu de place aux autres.\n\nC'est la même idée que chez Hackett et Rothery tout à l'heure. Un instrument parle, l'autre attend son tour.",
+     "flag": "Tutoriel d'Attack Magazine lu en entier. Les valeurs exactes des réglages sont résumées à l'oral (octaves 16, 8 et 2 ; cutoff 79 ; voir la source pour les chiffres).",
+     "sources": [
+      {
+       "label": "Attack Magazine",
+       "url": "https://www.attackmagazine.com/technique/synth-secrets/bassline-ready-house-organ-using-diva/"
+      }
+     ]
+    },
+    {
+     "id": "ia-bowers-sancristoforo-lyria",
+     "title": "L'IA en musique : trois réponses en une semaine",
+     "kicker": "Débat · IA · création",
+     "forme": "débat",
+     "ouverture": "personnage",
+     "chute": "ouverture",
+     "summary": "La guitariste Grace Bowers, 19 ans, réagit à des vidéos de deepfake d'elle-même : pas d'IA dans l'art, et les musiciens plus âgés qui s'en servent paraissent « déconnectés ». Giorgio Sancristoforo, créateur de logiciels musicaux (Gleetchlab, Berna, Mille), présente Sa Mère, un long métrage fait entièrement avec l'IA, qu'il décrit comme un « automatisme associatif dialogique ». Google annonce Lyria 4, modèle de musique jusqu'à cinq minutes, avec plus de contrôle et des filtres contre l'imitation d'artistes.",
+     "script": "Le dialogue entre musiciens, on vient d'en parler. Cette semaine, trois personnes ont parlé du dialogue avec la machine, et elles ne sont pas d'accord.\n\nLa première a dix-neuf ans. Grace Bowers, guitariste américaine, tombe sur une vidéo générée par IA qui la montre en train de jouer. Elle avait pourtant retiré cette année toutes ses vidéos de YouTube. Sa réponse, rapportée par Guitar.com, est sans nuance. L'IA n'est pas de l'art. Elle n'ira pas au concert de quelqu'un dont l'affiche est générée, n'écoutera pas un disque dont la pochette l'est.\n\nEt elle vise une catégorie précise : les musiciens plus âgés qui pensent que c'est la nouveauté du moment. Pour elle, ça les fait paraître déconnectés des plus jeunes. Elle répond aussi à l'argument du budget : tu es un artiste, débrouille-toi, fais-le toi-même.\n\nLe deuxième est justement un créateur d'outils. Giorgio Sancristoforo a écrit des logiciels musicaux très singuliers. Gleetchlab, un studio expérimental. Berna, qui recrée un studio électronique de la fin des années cinquante. Mille, un synthé de drones à mille oscillateurs. Synthtopia raconte qu'il sort un film de quatre-vingt-cinq minutes, Sa Mère, fait entièrement avec l'IA. Une comédie en noir et blanc, à Paris en mille neuf cent soixante-douze. Première en ligne, gratuite, le vingt décembre.\n\nSa position est l'inverse de celle de Bowers. Il parle d'un échange continu avec son personnage. Lui fixe l'intrigue, les situations. La machine propose les images, les décors, les dialogues. Il a même un nom pour ça, un automatisme associatif dialogique. Et il voit l'IA comme un moyen de faire baisser le coût du cinéma indépendant.\n\nLa troisième voix est une entreprise. Google annonce Lyria 4, son modèle de génération musicale. Jusqu'à cinq minutes d'audio, une structure planifiée avant la première note, et des modifications par étapes. Ars Technica note que l'accueil de la musique générée reste, pour le dire poliment, défavorable. Google promet qu'un nom d'artiste dans la demande ne servira que d'inspiration générale, et filtre les contenus protégés.\n\nEntre les trois, la ligne de partage n'est pas l'outil. Bowers parle d'une chose précise : qu'on prenne son visage et son jeu sans son accord. Sancristoforo parle d'un outil qu'il dirige lui-même. Google vend un service qui doit rassurer sur les deux points.\n\nLe vrai test viendra le vingt décembre, quand on pourra juger le film de Sancristoforo sur ce qu'il montre, et pas sur la manière dont il a été fait.",
+     "flag": "Articles de Guitar.com et Synthtopia lus en entier ; pour Lyria 4, seul le début de l'article d'Ars Technica était disponible. Le film n'a pas été vu.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/news/music-news/grace-bowers-ai-music/"
+      },
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/12/14/giorgio-sancristoforo-synthesizes-cinema-with-sa-mere/"
+      },
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/"
+      }
+     ]
+    },
+    {
+     "id": "outils-phase-echo-photo",
+     "title": "L'outil : la phase, l'écho qui s'use, et la photo qui sonne",
+     "kicker": "L'outil · synthèse · brèves",
+     "forme": "brèves",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "summary": "Le firmware 2.0 du Redshift 6 de Supercritical ajoute Delta Wave, un moteur qui joue sur les relations de phase entre ses seize oscillateurs. NOYSTOISE sort le NTD V.E, petit synthé de drones à 120 dollars avec un écho PT2399 piloté au joystick, qui se régénère en se dégradant. RedSynth Pad, de Seth Egger, transforme une photo en instrument jouable, toujours le même son pour la même image, calculé sur l'appareil sans IA générative.",
+     "script": "Avant la mesure, trois instruments sortis cette semaine, qui ouvrent chacun une façon de jouer.\n\nSeize. C'est le nombre d'oscillateurs du Redshift 6, le synthé polyphonique analogique de Supercritical. Sa mise à jour gratuite ajoute un moteur appelé Delta Wave. Jusqu'ici, on jouait sur l'accord entre les seize oscillateurs, leurs écarts de hauteur. Delta Wave joue sur leurs relations de phase. On balaie les formes obtenues comme une table d'ondes, et on module le balayage. Synthtopia décrit des sons qui vont du grain proche de la FM aux timbres de synchronisation dure. L'idée musicale est là : le timbre ne vient plus de ce qu'on ajoute, mais du décalage entre ce qui est déjà là.\n\nDeuxième instrument, à l'autre bout de l'échelle des prix. Le NTD V.E de NOYSTOISE, fait main, cent vingt dollars, trois piles. Un oscillateur, un écho bâti sur la puce PT2399, et deux joysticks. Celui de gauche règle le temps, le mélange et la réinjection de l'écho. Celui de droite la hauteur, ou la profondeur de modulation. Le détail qui compte : l'écho a un limiteur automatique. Il évite l'emballement, mais laisse tourner des boucles qui se régénèrent en devenant de plus en plus rugueuses. Une entrée permet d'y passer une guitare.\n\nC'est une forme de génératif très physique. On lance une phrase, et on écoute la machine l'user.\n\nTroisième, une application. RedSynth Pad, d'un développeur indépendant, Seth Egger, pour iPhone, iPad et Mac. Elle analyse une photo, ses motifs, ses couleurs, sa lumière, et en fait un instrument. Une ligne qui parcourt l'image comme une forme d'onde. Ou l'image devenue un objet qui résonne quand on le frappe. La même photo donne toujours le même son, et tout est calculé sur l'appareil. Le développeur précise que son moteur est écrit à la main, avec des modèles mathématiques, pas de l'audio généré par IA.\n\nAprès le débat de tout à l'heure, la précision n'est pas anodine.\n\nTrois outils, trois rapports au hasard. Le Redshift le dompte par la phase. Le NTD V.E le laisse ronger la boucle. RedSynth le fige : une image, un son. De quoi choisir selon ce qu'on attend d'un instrument.",
+     "flag": "Trois articles de Synthtopia lus en entier ; aucun instrument essayé. Prix du Redshift 6 (1 399 euros) non cité à l'oral.",
+     "sources": [
+      {
+       "label": "Synthtopia : Redshift 6 firmware 2.0",
+       "url": "https://www.synthtopia.com/content/2026/12/15/supercritical-redshift-6-firmware-update-2-0-delta-wave/"
+      },
+      {
+       "label": "Synthtopia : NOYSTOISE NTD V.E",
+       "url": "https://www.synthtopia.com/content/2026/12/15/noystoise-ntd-v-e-is-a-compact-drone-synth-with-dual-joysticks-and-pt2399-echo/"
+      },
+      {
+       "label": "Synthtopia : RedSynth Pad",
+       "url": "https://www.synthtopia.com/content/2026/12/15/redsynth-pad-turns-photos-into-a-synthesizer-for-iphone-ipad-and-mac/"
+      }
+     ]
+    },
+    {
+     "id": "vista-mesure-plugins",
+     "title": "L'outil : VISTA, un laboratoire de mesure gratuit",
+     "kicker": "L'outil · mesure · gratuit",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "conseil",
+     "summary": "Acustica Audio sort VISTA, application gratuite pour Windows et macOS (Apple Silicon) qui mesure et compare plugins et matériel : distorsion harmonique, réponse en fréquence, dynamique, réverbération ; comparaison de chaînes jusqu'à six traitements, balayages automatiques de paramètres, export en images ou en données, ligne de commande.",
+     "script": "Et pour finir, un outil qui ne génère rien du tout. Il mesure.\n\nL'éditeur de plugins Acustica Audio sort VISTA, une application gratuite pour Windows et pour les Mac à puce Apple. L'éditeur la présente comme un laboratoire de mesure audio. Synthtopia en détaille le contenu.\n\nOn y envoie des signaux de test, impulsion, sinusoïde, bruit, et on regarde ce qui ressort d'un plugin. La distorsion harmonique, la réponse en fréquence, le comportement en dynamique, la traîne d'une réverbération. Il y a un mode simple et un mode expert, avec une soixantaine de vues différentes.\n\nTrois fonctions m'intéressent pour un musicien. On peut comparer jusqu'à six traitements en chaîne. On peut lancer des balayages automatiques : faire varier un paramètre d'un plugin, et voir ce qu'il change vraiment. Et on peut exporter les résultats en données, pour les garder.\n\nPour du matériel, une pédale ou un module, il faut une interface audio et une boucle d'envoi et de retour. C'est la seule contrainte.\n\nÀ quoi bon mesurer, quand on fait de la musique à l'oreille ? Bonamassa le disait tout à l'heure à sa manière : deux amplis peuvent sonner pareil et se sentir différemment. Une mesure ne tranche pas ce débat. Mais elle répond à des questions plus simples. Ce compresseur ajoute-t-il des harmoniques même quand il ne compresse pas ? Ce potard de saturation agit-il vraiment sur toute sa course, ou seulement sur le dernier quart ?\n\nC'est aussi un bon antidote aux promesses de fiche produit. Quand un plugin annonce une couleur analogique, on peut regarder les harmoniques qu'il ajoute.\n\nUn exercice pour la semaine, si tu as une heure : passe ton émulation de bande préférée dans VISTA, avec le balayage de niveau, et regarde à partir de quel niveau d'entrée elle commence vraiment à colorer. Tu sauras où placer ton gain avant elle.",
+     "flag": "Article de Synthtopia lu en entier ; l'application n'a pas été essayée. Le nombre exact de vues d'analyse est 68.",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/12/15/acustica-audio-releases-vista-a-free-audio-measurement-laboratory/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Le métro de Glukhovsky, un jongleur devant la Vierge, Arthur en deux lignes d'annales, les livres qu'on ne lira jamais, Iris Murdoch et la mer, et deux livres pour après",
+   "intro": "Bonsoir, et bienvenue dans Parchemin et Plasma, la bibliothèque.\n\nCe soir, le fil rouge, ce sont les traces. Ce qui reste d'une ville sous terre, d'une légende, d'un roi, d'un livre perdu.\n\nOn commence sous Moscou, avec Métro 2033, de Dmitry Glukhovsky, que tu as acheté en octobre. Un roman publié d'abord gratuitement sur Internet, et que la critique a lu avec des sentiments très partagés.\n\nPuis on remonte au treizième siècle, avec un jongleur qui n'a rien d'autre à offrir que ses tours. On ouvrira les annales galloises, où le roi Arthur tient en deux lignes. On fera la liste de quelques livres du Moyen Âge qu'on ne lira jamais.\n\nEnsuite, une idée de philosophie, chez la romancière Iris Murdoch : aucune histoire ne se referme vraiment. Et deux livres pour après, une guerre de fantasy très sombre et une ville vide la nuit.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nPour Métro 2033, je m'appuie sur la critique de Strange Horizons, publiée à la sortie de la traduction anglaise. Pour The Poppy War, sur la critique de Strange Horizons aussi ; celle de Tor.com était fermée aux robots. Pour Je suis une légende, je n'ai lu qu'une notice courte de HiLoBrow, et la critique de Science Fiction Ruminations était fermée. Je n'ai pas relu le texte d'Anatole France pour le jongleur : ce que j'en dis vient de l'article de Richard Utz.\n\nBonne soirée, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "metro-2033-glukhovsky",
+     "title": "L'œuvre : Métro 2033, un décor en attente d'un drame",
+     "kicker": "L'œuvre · post-apocalypse · bibliothèque",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "Métro 2033 (Dmitry Glukhovsky, publié en ligne en 2002) : une génération après la guerre, quelques milliers de survivants vivent dans les stations du métro de Moscou, divisés en factions. Artyom doit porter un message jusqu'à Polis. Pour Strange Horizons, le monde est détaillé, étouffant et marqué par les Strougatski, mais la quête avance peu jusqu'aux deux tiers, les factions restent des caricatures et aucun personnage féminin nommé ne parle.",
+     "script": "Une lumière rouge de secours, toujours la même. Des champignons cultivés sur les déchets, des porcs, des multivitamines. Des gens qui deviendraient aveugles s'ils remontaient à la surface en plein jour.\n\nC'est le métro de Moscou en deux mille trente-trois, une génération après une guerre nucléaire et biologique. Quelques milliers de survivants vivent dans les stations, regroupés en tribus selon l'origine, l'idéologie ou la foi. Seuls quelques-uns, les stalkers, osent monter à la surface.\n\nArtyom a grandi à VDNKh, une station en bout de ligne, menacée par des créatures venues d'en haut. Un stalker, Hunter, lui confie une mission : porter un message jusqu'à Polis, au cœur du réseau. C'est le point de départ, et je m'arrête là.\n\nLe livre a une histoire à part. Dmitry Glukhovsky l'a d'abord publié gratuitement sur son site, en deux mille deux. Il est devenu une série de jeux vidéo, et c'est souvent par là qu'on le connaît.\n\nLa critique la plus solide que j'ai lue vient de Strange Horizons, à la sortie de la traduction anglaise. Elle commence par une déception instructive. Le critique s'attendait à ce que Glukhovsky exploite le décor réel, les stations les plus ornées, avec leurs mosaïques et leurs sculptures staliniennes. Au lieu de ça, le roman choisit le prosaïque : la survie dans ce qui n'est qu'un grand abri antiatomique.\n\nEt sur ce terrain, il réussit. Un monde claustrophobe, détaillé, crédible. Un des personnages compare l'humanité aux Morlocks de Wells. Le critique relève une dette envers les frères Strougatski, assumée jusque dans le mot stalker. La vraie menace, dans le métro, n'est ni la faim ni la violence. C'est quelque chose de psychologique, qu'on ne sait pas nommer.\n\nLe reproche est structurel. Le décor est posé, mais le drame tarde. Le roman ne dit ni ce que contient le message, ni ce qu'on attend de sa livraison. Selon Strange Horizons, le récit ne progresse vraiment qu'aux deux tiers. Avant, Artyom traverse des stations qui sont autant d'idéologies : marchands, communistes, néonazis, sectes. Chacune sert surtout de caisse de résonance.\n\nLe critique ajoute une remarque qu'on ne peut plus lire sans la noter : pas un seul personnage féminin nommé qui parle, dans tout le livre.\n\nIl relève aussi un procédé que le roman expose sans pudeur. Glukhovsky ne dit pas où va l'histoire, mais il multiplie les indices qu'Artyom a un destin. Le jeune homme finit par croire qu'une sorte de bouclier invisible le protège tant qu'il reste sur son chemin, pendant que ceux qui l'entourent ont moins de chance. Le critique cite le passage, avec son fil d'Ariane, et note qu'on voit rarement les ficelles du récit aussi crûment.\n\nEt il y a le ton. Pas d'humour noir, pas de satire, une noirceur continue. Un personnage lance à l'humanité qu'elle est détrônée, dépassée, condamnée à ramper encore un peu. Un autre, chef d'une secte, accuse les hommes d'avoir voulu passer la bride à la nature. Pour le critique, l'absence d'engagement d'Artyom face à tous ces discours est peut-être ce que le livre a de plus juste : un nihilisme d'après l'Union soviétique, qui écoute tout et ne croit en rien.\n\nAlors, pourquoi le lire ? Parce que c'est un livre d'atmosphère, plus qu'un roman d'intrigue, et que le métro lui-même en est le personnage principal. Tu l'as acheté le même jour que Vision aveugle et La Nuit des temps. Trois fins du monde, trois manières de les raconter. Laquelle tiendra le mieux sa promesse ?",
+     "flag": "Critique de Strange Horizons (2010) lue en grande partie. Achat en bibliothèque : 4 octobre 2026, comme Vision aveugle et La Nuit des temps. Aucun détail au-delà du point de départ.",
+     "sources": [
+      {
+       "label": "Strange Horizons",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/metro-2033-by-dmitry-glukhovsky/"
+      }
+     ]
+    },
+    {
+     "id": "jongleur-notre-dame",
+     "title": "Les racines : le jongleur qui n'avait que ses tours",
+     "kicker": "Les racines · légende médiévale · fond",
+     "forme": "récit",
+     "ouverture": "question",
+     "chute": "image",
+     "summary": "Un poème français anonyme du XIIIe siècle raconte un jongleur entré au monastère, qui n'a rien d'autre à offrir à la Vierge que ses tours. Anatole France en fait une nouvelle en 1890, Le Jongleur de Notre-Dame ; R. O. Blechman un livre illustré en 1953, The Juggler of Our Lady, adapté en court métrage animé en 1958 avec la voix de Boris Karloff. Article de Richard Utz (Georgia Tech) pour Medievalists.net.",
+     "script": "Du métro, on remonte à un monastère. Que peut offrir à la Vierge celui qui ne sait rien faire de noble ?\n\nC'est la question d'un poème français anonyme du treizième siècle. Un manuscrit de cette époque, conservé à la Bibliothèque de l'Arsenal, montre d'ailleurs un acrobate faisant ses tours devant la Vierge et l'Enfant, pendant qu'un ange lui tend un linge pour essuyer sa sueur.\n\nL'histoire est simple. Un jongleur itinérant entre au monastère. À l'approche de Noël, chaque moine prépare un présent pour la Vierge. Les lettrés écrivent des vers latins. Les musiciens composent des hymnes. Les peintres enluminent, les sculpteurs taillent. Lui ne sait rien faire de tout ça.\n\nAlors, la nuit, quand la chapelle est vide, il revient devant la statue. Et il jongle. De tout son cœur, de plus en plus vite, de plus en plus haut, jusqu'à tomber d'épuisement. L'abbé et les moines accourent, prêts à punir un fou sacrilège. Et ils voient la statue descendre de son socle, pour essuyer le front du jongleur avec son manteau.\n\nRichard Utz, professeur d'études médiévalistes à Georgia Tech, raconte pour Medievalists.net la deuxième vie de ce récit. En mille huit cent quatre-vingt-dix, Anatole France en fait une nouvelle, Le Jongleur de Notre-Dame. Son jongleur s'appelle Barnabé. C'est un pauvre acrobate qui entre au monastère surtout pour échapper à la faim de l'hiver. Et France, sceptique et ironique, en profite pour piquer l'orgueil intellectuel des moines.\n\nEn mille neuf cent cinquante-trois, un dessinateur new-yorkais, R. O. Blechman, reprend l'histoire en livre illustré. Il l'aurait dessiné en une seule nuit, à la plume, avec un trait tremblé, perdu dans de grands blancs. Son jongleur s'appelle Cantalbert. Il ne fuit plus la faim. Il croit que si les gens jonglaient davantage, ils auraient moins de temps pour la cruauté.\n\nUtz rappelle le contexte : l'Amérique du maccarthysme et des listes noires d'artistes. Le jongleur devient un artiste idéaliste, incompris, dans une époque de soupçon. Cinq ans plus tard, un court métrage animé de neuf minutes en est tiré, raconté par Boris Karloff, la future voix du Grinch. Il a été nommé aux BAFTA, et il se trouve aujourd'hui en ligne.\n\nPour qui veut aller plus loin, Utz renvoie à un travail énorme et gratuit : l'étude de Jan Ziolkowski, The Juggler of Notre Dame, publiée en accès libre chez Open Book Publishers en deux mille dix-huit. Plusieurs volumes sur la façon dont ce petit récit a été repris, de la Belle Époque à la guerre froide.\n\nLe même noyau a donc traversé sept siècles en changeant de sens. Une leçon d'humilité chrétienne. Une pique contre les savants. Une parabole de l'artiste qui refuse de plier.\n\nDans la fantasy qu'il aime, ce motif revient sans cesse : le plus petit, qui n'a pas les armes des autres, et qui offre ce qu'il est. Reste l'image du manuscrit, un ange qui tend une serviette à un acrobate en sueur.",
+     "flag": "Article de Richard Utz (Medievalists.net, 12/12/2026) lu en entier. Le texte d'Anatole France n'a pas été relu. « Dessiné en une seule nuit » : selon l'article (« apparently »). La légende du manuscrit (Arsenal MS 3516, fol. 127r) vient de la même page.",
+     "sources": [
+      {
+       "label": "Medievalists.net (Richard Utz)",
+       "url": "https://www.medievalists.net/2026/12/the-juggler-of-our-lady-a-medieval-legend-reimagined-for-christmas/"
+      }
+     ]
+    },
+    {
+     "id": "annales-cambriae-arthur",
+     "title": "Les racines : Arthur en deux lignes",
+     "kicker": "Les racines · chroniques galloises · Arthur",
+     "forme": "explication",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "summary": "David Pilling, pour Medievalists.net, présente les Annales Cambriae, chroniques galloises éditées en 1860. Le manuscrit Harley 3859 (vers 1100) contient deux des plus anciennes mentions d'Arthur : la bataille de Badon (516) et celle de Camlann (537), où tombent Arthur et Medraut. Les premières entrées sont en grande partie copiées des annales irlandaises ; les chroniques dérivent d'un manuscrit perdu de Saint David's.",
+     "script": "D'une légende à une autre, beaucoup plus mince. « Bataille de Badon, où Arthur porta la croix de Notre Seigneur Jésus-Christ trois jours et trois nuits sur ses épaules, et les Bretons furent victorieux. »\n\nC'est une entrée d'annales, datée de cinq cent seize. Vingt et un ans plus tard, une autre : « Bataille de Camlann, où Arthur et Medraut tombèrent. »\n\nVoilà tout. Deux lignes. Ce sont parmi les plus anciennes mentions historiques d'Arthur, et elles viennent des Annales Cambriae, les annales du pays de Galles. L'historien David Pilling les présente pour Medievalists.net.\n\nLe nom désigne un ensemble de chroniques en latin, publiées en mille huit cent soixante. Le manuscrit qui contient Arthur, dit manuscrit Harley, date des environs de l'an mille cent. Il est à la British Library. Et lui-même recopie une source plus ancienne : un manuscrit perdu de Saint David's, au sud-ouest du pays de Galles.\n\nOn y voit le travail des copistes. Deux copies plus tardives ont le même trou, du milieu de mille cent cinquante et un à mille cent cinquante-trois. Le trou vient d'une page manquante de l'original perdu. Les copistes ont recopié le vide.\n\nAutre surprise : ces annales galloises sont d'abord irlandaises. Pilling cite l'historien John Morris : sur les vingt-huit premières entrées, vingt-deux sont copiées des annales d'Irlande. Le pays de Galles de cette époque appartient à un monde celte qui va de l'Irlande à l'Écosse.\n\nLa dernière chronique du recueil se termine en mille deux cent quatre-vingt-dix-huit, sur la bataille de Falkirk. Le copiste y décrit un soleil qui se lève mêlé de sang, devient bleu comme la guède, puis rouge au couchant, le jour où les Écossais sont taillés en pièces.\n\nPourquoi ça compte pour un lecteur de fantasy ? Parce que tout l'Arthur littéraire, celui de Geoffroy de Monmouth, de Chrétien de Troyes, de Malory, sort de quelques lignes comme celles-là. Un nom, une bataille, une croix portée trois jours, un compagnon qui tombe avec lui. Le reste, ce sont des siècles d'écrivains qui ont rempli le silence.\n\nOn racontait il y a deux semaines Sire Gauvain et le Chevalier vert. Ce poème du quatorzième siècle est l'un de ces remplissages, l'un des plus beaux.",
+     "flag": "Article de David Pilling (Medievalists.net, 11/12/2026) lu en grande partie. Traductions des entrées faites à partir de l'anglais de l'article. La mention de Geoffroy de Monmouth, Chrétien de Troyes et Malory est un rappel de culture générale, non tiré de l'article.",
+     "sources": [
+      {
+       "label": "Medievalists.net (David Pilling)",
+       "url": "https://www.medievalists.net/2026/12/the-medieval-chronicles-that-shaped-our-understanding-of-wales/"
+      }
+     ]
+    },
+    {
+     "id": "livres-perdus-moyen-age",
+     "title": "Les livres qu'on ne lira jamais",
+     "kicker": "Les racines · manuscrits perdus · fond",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "summary": "Medievalists.net recense des œuvres médiévales perdues : la chanson attribuée à Cnut dont le Liber Eliensis garde quatre vers, l'encyclopédie Yongle (11 095 volumes, environ 400 survivants), l'histoire des Goths de Cassiodore connue par le résumé de Jordanes qui l'avait empruntée trois jours, l'Inventio Fortunata utilisée par Mercator, la biographie du Prophète par Ibn Ishaq retouchée par Ibn Hisham, le Livre du Lion de Chaucer.",
+     "script": "Arthur tient en deux lignes parce que le reste a disparu. Medievalists.net a fait la liste de quelques-uns de ces manques. J'en garde cinq.\n\nLe premier est une chanson. Une chronique du douzième siècle, le Liber Eliensis, raconte que le roi Cnut, sur un bateau avec la reine Emma, entend chanter les moines d'Ely. Ravi, il compose une chanson. La chronique en garde quatre vers : joyeux chantaient les moines d'Ely quand le roi Cnut passa, ramez plus près de la rive, écoutons leur chant. Elle ajoute que la suite se chantait encore un siècle plus tard. L'historienne Eleanor Parker note que les vers parlent de Cnut à la troisième personne : rien ne prouve qu'il en soit l'auteur.\n\nLe deuxième est gigantesque. Au début du quinzième siècle, l'empereur de Chine fait rédiger par plus de deux mille lettrés une encyclopédie de tout le savoir. L'encyclopédie Yongle, plus de onze mille volumes, manuscrits. L'original disparaît. La copie subit vols, incendies et guerres, notamment en mille huit cent soixante et en mille neuf cent. Il en reste environ quatre cents volumes. Moins de quatre pour cent.\n\nLe troisième est un résumé de mémoire. Cassiodore, lettré au service des rois ostrogoths d'Italie, écrit une histoire des Goths en douze livres. Elle est perdue. Il en reste un abrégé, par un certain Jordanes. Qui avoue n'avoir eu les livres que trois jours, en prêt. Il dit ne pas se souvenir des mots, mais garder le sens. Toute notre histoire des Goths passe par ces trois jours.\n\nLe quatrième est un voyage. Vers mille trois cent soixante, un franciscain d'Oxford aurait offert au roi Édouard trois un livre sur des navigations dans l'Arctique. On n'en connaît que des récits de seconde main : un rocher magnétique au pôle, une mer qui s'engouffre comme dans un vase. Mercator s'en est encore servi pour sa carte de l'Arctique, au seizième siècle.\n\nLe dernier fait sourire. Chaucer, à la fin des Contes de Canterbury, cite une œuvre à lui, le Livre du Lion. Disparue. Un spécialiste, Michael Delahoyde, suggère avec ironie que la perte n'est peut-être pas si grave : un essai de jeunesse, si mauvais que Chaucer l'aurait caché jusqu'à sa confession sur son lit de mort.\n\nTolkien a passé sa vie à inventer des livres perdus, du Livre rouge aux chants dont il ne reste qu'un vers. On comprend d'où vient le goût.",
+     "flag": "Article de Medievalists.net (14/12/2026) lu sur ses cinq premières entrées et le début de la sixième ; les autres livres de la liste ne sont pas lus. Traduction des vers de Cnut faite à partir de l'anglais de l'article. Le rapprochement avec Tolkien est un commentaire.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/10-lost-books-and-stories-from-the-middle-ages/"
+      }
+     ]
+    },
+    {
+     "id": "murdoch-mer-noeuds",
+     "title": "L'idée : le temps, comme la mer, défait tous les nœuds",
+     "kicker": "L'idée · philosophie · roman",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "summary": "Maria Popova, dans The Marginalian, lit La Mer, la mer (1978) d'Iris Murdoch, roman d'un dramaturge vieillissant qui écrit ses mémoires. Elle en tire une réflexion sur l'illusion du choix et de la clôture : on ne noue jamais vraiment les fils d'une histoire, les jugements sur les gens ne sont jamais définitifs, et le temps, comme la mer, défait les nœuds.",
+     "script": "Des livres inachevés, on passe à une idée : rien ne s'achève vraiment.\n\nIris Murdoch, romancière et philosophe anglaise, morte en mille neuf cent quatre-vingt-dix-neuf. Toute son œuvre, de ses essais à ses romans, tourne autour de deux questions : ce qu'est le bien, ce qu'est l'amour. Maria Popova, qui tient seule le site The Marginalian, relit l'un de ses romans, La Mer, la mer paru en mille neuf cent soixante-dix-huit.\n\nLe narrateur est un dramaturge vieillissant, talentueux et content de lui. Il se retire au bord de la mer pour écrire ses mémoires. C'est tout ce que j'en dirai.\n\nPopova part d'une phrase du livre, que je résume. Les jugements sur les gens ne sont jamais définitifs. Ils naissent de bilans qui appellent aussitôt une révision. Les arrangements humains ne sont que des bouts de fil et des comptes approximatifs.\n\nEt plus loin, l'image qui donne son titre à son article. On ne peut jamais nouer proprement les fils, on en produit toujours de nouveaux. Le temps, comme la mer, défait tous les nœuds.\n\nPopova en tire une thèse sur ce qu'elle appelle le mythe de la clôture. On voudrait tirer un fil de sa vie, le nouer, et dire : cette histoire est finie, voilà ce qu'elle signifiait. Murdoch dit que c'est une vanité. Et elle ajoute une idée qui rejoint ta bibliothèque de philosophie : le choix lui-même est souvent un récit qu'on se raconte après coup. On a pris un chemin plutôt qu'un autre, et on a oublié pourquoi.\n\nPopova refuse pourtant le fatalisme. Accepter qu'on ne contrôle pas tout ne veut pas dire se poser en victime. Elle oppose deux images : la vie comme une scène, où l'on joue un rôle dans une pièce écrite par d'autres, et la vie comme un rivage, où l'on regarde ce qui arrive sans fin ni dernier acte.\n\nOn entend là un écho des stoïciens qu'il a sur ses étagères. Marc Aurèle aussi compare le temps à un fleuve. Mais Murdoch ne cherche pas la sérénité. Elle cherche ce qu'elle appelle une occasion de se défaire de soi, et pour elle, c'est l'art qui l'offre.\n\nPour un lecteur de fantasy, c'est une idée dérangeante. Les grands cycles promettent une fin, une prophétie accomplie, une boucle bouclée. Murdoch répond que la vie ne boucle rien. Les meilleurs romans du genre le savent, et laissent un fil qui dépasse.",
+     "flag": "Article de The Marginalian (10/12/2026) lu en entier. Citations de Murdoch résumées et non lues à voix haute en entier (œuvre sous droits). La comparaison avec Marc Aurèle (le temps comme un fleuve, Pensées) vient de ma mémoire, à vérifier.",
+     "sources": [
+      {
+       "label": "The Marginalian (Maria Popova)",
+       "url": "https://www.themarginalian.org/2026/12/10/iris-murdoch-the-sea-the-sea/"
+      }
+     ]
+    },
+    {
+     "id": "a-lire-poppy-war",
+     "title": "À lire ensuite : The Poppy War, de R. F. Kuang",
+     "kicker": "À lire ensuite · fantasy sombre",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "summary": "The Poppy War (R. F. Kuang, 2018, traduit en français sous le titre La Guerre du pavot) : Rin, orpheline de guerre d'une province pauvre, réussit l'examen impérial et entre à Sinegard, l'académie militaire d'élite. Pour Strange Horizons, l'un des premiers romans de fantasy les plus assurés de la décennie, très lisible, mais d'une violence extrême, inspirée de l'histoire chinoise du XXe siècle. Note Open Library : 3,8 sur 56 lecteurs.",
+     "script": "Et deux livres pour après. Le premier a été vendu par une autrice de dix-neuf ans.\n\nR. F. Kuang, américaine d'origine chinoise, étudiante en histoire, publie The Poppy War en deux mille dix-huit. La prémisse : Rin, orpheline de guerre dans une province pauvre du sud, réussit contre toute attente l'examen impérial. Elle échappe ainsi à un mariage arrangé par sa famille d'accueil, des contrebandiers d'opium. Elle entre à Sinegard, l'académie militaire de l'élite, où on la méprise pour sa couleur, sa pauvreté et son sexe. Là, un maître étrange lui enseigne une discipline presque oubliée, le chamanisme. Je m'arrête au début.\n\nCe qui le rend singulier, c'est sa matière. Kuang pose une société inspirée de la dynastie Song sur l'ossature de l'histoire chinoise du vingtième siècle. Strange Horizons le dit nettement : la seconde moitié devient un roman de guerre très dur, qui reprend les pires épisodes de la guerre sino-japonaise. La critique le classe parmi les premiers romans de fantasy les plus assurés de la décennie, d'une prose fluide et très lisible.\n\nElle a aussi des réserves. L'intrigue est assez prévisible. Et la critique s'étonne que si peu de lecteurs discutent de la violence finale, comme si on s'y était habitué. Les sections à l'académie, avec le maître, sont pour elle les meilleures du livre.\n\nSur Open Library, une cinquantaine de lecteurs lui donnent un peu moins de quatre sur cinq.\n\nPourquoi pour lui ? Tu as Abercrombie et sa Première Loi, deux fois, et Légende de Gemmell : des héros douteux et la guerre vue de près. Kuang pousse plus loin la morale grise, avec une héroïne que la critique décrit comme un vide éthique.\n\nPour qui il n'est pas fait : celui qui cherche une fantasy de consolation. Si tu le lis, commence-le en sachant que la seconde moitié ne fait aucun cadeau.",
+     "flag": "Critique de Strange Horizons (2019) lue en entier ; celle de Tor.com était fermée. Fiche Open Library : 3,8 sur 56 notes. Titre français La Guerre du pavot : de mémoire, à vérifier. Aucun élément au-delà de l'entrée à l'académie n'est dit, hormis le caractère très violent de la seconde moitié.",
+     "sources": [
+      {
+       "label": "Strange Horizons",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/the-poppy-war-by-r-f-kuang/"
+      },
+      {
+       "label": "Open Library",
+       "url": "https://openlibrary.org/works/OL19351054W"
+      }
+     ]
+    },
+    {
+     "id": "a-lire-je-suis-une-legende",
+     "title": "À lire ensuite : Je suis une légende, de Richard Matheson",
+     "kicker": "À lire ensuite · l'étrange · classique",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "transition",
+     "summary": "I Am Legend (Richard Matheson, 1954) : à Los Angeles, en 1976, Robert Neville semble le dernier survivant d'une pandémie qui a changé les autres en vampires ; il tue le jour et cherche la nuit la cause de la maladie. Pour HiLoBrow, moins un roman d'aventure qu'un roman d'idées sur l'isolement, une robinsonnade sombre et une enquête scientifique.",
+     "script": "Le second livre est plus court, et plus ancien. Une maison barricadée à Los Angeles. Le jour, un homme sort. La nuit, il ferme les volets et écoute les voix qui l'appellent dehors.\n\nC'est Je suis une légende, de Richard Matheson, publié en mille neuf cent cinquante-quatre. Robert Neville semble être le dernier survivant d'une pandémie qui a changé les autres en créatures proches des vampires. Le jour, il les traque dans leur sommeil. La nuit, il essaie de comprendre la maladie. Voilà le début.\n\nLe site HiLoBrow, qui l'a classé parmi les meilleurs romans de science-fiction de l'âge d'or, le décrit bien. Moins un roman d'aventure qu'un roman d'idées sur la psychologie de l'isolement. Une robinsonnade sans espoir de secours. Et une enquête scientifique, faite de raisonnements patients. Le héros n'est pas brillant, il est obstiné. Et il boit.\n\nCe qui le rend singulier, c'est sa postérité. Il a inspiré des romans plus spectaculaires, Stephen King se dit admirateur de Matheson, et plusieurs films, dont Le Survivant avec Charlton Heston en mille neuf cent soixante et onze. Mais le livre lui-même est plus calme et plus triste que tout ce qui en est sorti.\n\nPourquoi pour lui ? Tu as Métro 2033, dont on parlait en ouverture, et La Route de McCarthy. Deux livres sur ceux qui restent après. Matheson est l'un des modèles du genre, en deux cents pages environ.\n\nPour qui il n'est pas fait : celui qui attend l'action des adaptations au cinéma. HiLoBrow lui-même juge la plupart des films moins réussis que le livre.\n\nÀ vendredi pour la suite, et d'ici là, la bibliothèque reste ouverte.",
+     "flag": "Notice de HiLoBrow (2016) lue en entier, courte. Titre français du film The Omega Man (Le Survivant) : de mémoire. Nombre de pages approximatif, de mémoire. Note Open Library (25 notes) non citée. profil.py signale à tort le titre comme déjà en bibliothèque (confusion avec Légende de Gemmell) : vérifié, il n'y est pas.",
+     "sources": [
+      {
+       "label": "HiLoBrow",
+       "url": "https://www.hilobrow.com/2016/09/03/golden-age-sci-fi-75-38/"
+      },
+      {
+       "label": "Open Library",
+       "url": "https://openlibrary.org/works/OL11374287W"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -842,5 +842,77 @@
  [
   "\\bxianxia\\b",
   "sian-sia"
+ ],
+ [
+  "\\bAWS\\b",
+  "A W S"
+ ],
+ [
+  "\\bmacOS\\b",
+  "mac O S"
+ ],
+ [
+  "\\bGitHub\\b",
+  "guite-heub"
+ ],
+ [
+  "\\bQwen\\b",
+  "Kwène"
+ ],
+ [
+  "\\bERA\\b",
+  "E R A"
+ ],
+ [
+  "\\bAIST\\b",
+  "A I S T"
+ ],
+ [
+  "\\bVDNKh\\b",
+  "Vé Dé Èn Kha"
+ ],
+ [
+  "\\bPT2399\\b",
+  "P T vingt-trois quatre-vingt-dix-neuf"
+ ],
+ [
+  "\\bLGMRT\\b",
+  "L G M R T"
+ ],
+ [
+  "\\bhotd0g\\b",
+  "hot dog"
+ ],
+ [
+  "\\bTBPN\\b",
+  "T B P N"
+ ],
+ [
+  "\\bCES\\b",
+  "C E S"
+ ],
+ [
+  "\\bBAFTA\\b",
+  "Bafta"
+ ],
+ [
+  "\\bEBow\\b",
+  "i-bow"
+ ],
+ [
+  "\\bPLOS One\\b",
+  "plosse ouane"
+ ],
+ [
+  "\\bNTD V\\.E\\b",
+  "N T D V E"
+ ],
+ [
+  "\\bGPT six\\b",
+  "G P T six"
+ ],
+ [
+  "\\bPubPeer\\b",
+  "pub pire"
  ]
 ]
