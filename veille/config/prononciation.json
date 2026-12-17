@@ -914,5 +914,101 @@
  [
   "\\bPubPeer\\b",
   "pub pire"
+ ],
+ [
+  "\\bBMC\\b",
+  "B M C"
+ ],
+ [
+  "\\bCE\\b",
+  "C E"
+ ],
+ [
+  "\\bDADGAD\\b",
+  "D A D G A D"
+ ],
+ [
+  "\\bDD-5\\b",
+  "D D 5"
+ ],
+ [
+  "\\bDOD\\b",
+  "D O D"
+ ],
+ [
+  "\\bEC130\\b",
+  "E C cent trente"
+ ],
+ [
+  "\\bFSB\\b",
+  "F S B"
+ ],
+ [
+  "\\bFX-17\\b",
+  "F X 17"
+ ],
+ [
+  "\\bG20\\b",
+  "G vingt"
+ ],
+ [
+  "\\bIBM\\b",
+  "I B M"
+ ],
+ [
+  "\\bIEEE\\b",
+  "I triple E"
+ ],
+ [
+  "\\bIVT\\b",
+  "I V T"
+ ],
+ [
+  "\\bJC-120\\b",
+  "J C cent vingt"
+ ],
+ [
+  "\\bMPC\\b",
+  "M P C"
+ ],
+ [
+  "\\bOTG\\b",
+  "O T G"
+ ],
+ [
+  "\\bP-4\\b",
+  "P 4"
+ ],
+ [
+  "\\bPRS\\b",
+  "P R S"
+ ],
+ [
+  "\\bPTL\\b",
+  "P T L"
+ ],
+ [
+  "\\bTDS\\b",
+  "T D S"
+ ],
+ [
+  "\\bVCV\\b",
+  "V C V"
+ ],
+ [
+  "\\bVGATE\\b",
+  "V gate"
+ ],
+ [
+  "\\bSMS\\b",
+  "S M S"
+ ],
+ [
+  "\\bTyrell N6\\b",
+  "Tyrell N 6"
+ ],
+ [
+  "\\bINPACT\\b",
+  "Impact"
  ]
 ]
