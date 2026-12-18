@@ -1010,5 +1010,65 @@
  [
   "\\bINPACT\\b",
   "Impact"
+ ],
+ [
+  "\\bkTLS\\b",
+  "k T L S"
+ ],
+ [
+  "\\bMXFP4\\b",
+  "M X F P quatre"
+ ],
+ [
+  "\\bH100\\b",
+  "H cent"
+ ],
+ [
+  "\\bH200\\b",
+  "H deux cents"
+ ],
+ [
+  "\\bLPDDR5X\\b",
+  "L P D D R cinq X"
+ ],
+ [
+  "\\bJSON:API\\b",
+  "jason A P I"
+ ],
+ [
+  "\\bPHP\\b",
+  "P H P"
+ ],
+ [
+  "\\bDeepX\\b",
+  "Dip X"
+ ],
+ [
+  "\\bGovee\\b",
+  "Govi"
+ ],
+ [
+  "\\bGoveeHome\\b",
+  "Govi Home"
+ ],
+ [
+  "\\bSPQR\\b",
+  "S P Q R"
+ ],
+ [
+  "\\bC-22\\b",
+  "C vingt-deux"
+ ],
+ [
+  "\\bEACON\\b",
+  "Iconne"
+ ],
+ [
+  "\\bTÉLUQ\\b",
+  "Téluc"
+ ],
+ [
+  "\\bDSA\\b",
+  "D S A"
  ]
 ]

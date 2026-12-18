@@ -1,0 +1,718 @@
+{
+ "version": 2,
+ "date": "2026-12-18",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Hitachi rachète un spécialiste de l'autonomie multimarque, Kawasaki pilote ses vérins par le couple, la pelle minière électrique de Caterpillar et ses dix mille heures sans fuite, et la Chine qui connecte un million et demi d'engins",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le vendredi dix-huit décembre.\n\nLe fil de ce matin, c'est la question de savoir à qui appartient l'intelligence de la machine. Au constructeur qui fabrique le châssis, ou à celui qui écrit le logiciel qui la fait bouger, quelle que soit la marque peinte dessus.\n\nOn commence par Hitachi Construction Machinery, qui avale une start-up japonaise de l'autonomie et promet de la vendre aussi aux autres. Ensuite, un brevet de Kawasaki qui commande un vérin par le couple plutôt que par la seule vitesse. Puis une pelle minière électrique de Caterpillar, des camions sans chauffeur à cinq mille mètres d'altitude, et une Chine qui surveille déjà un million et demi d'engins par réseau.\n\nOn finira par le point de la semaine, comme promis hier.",
+   "outro": "Voilà pour ce vendredi. Ce qui manque.\n\nPour les brevets, la base européenne m'a donné les résumés, et les revendications de la demande de Kawasaki. Pour la demande australienne de Hitachi sur l'étalonnage et celle de Caterpillar sur le transfert d'énergie, l'outil n'a renvoyé que les fiches : je n'en parle donc pas. La publication allemande de Komatsu sur la commande d'engin n'avait pas de texte accessible. Les dépôts américains complets demandent une clé pour la base américaine, que je n'ai pas.\n\nPlusieurs articles étaient fermés aux robots, dont un dossier d'Industrial Vehicle Technology sur le guidage d'engin monté en usine ou en seconde monte. Je n'en ai que le titre. Rien de solide cette semaine sur l'écoconception ni sur les outils de simulation, et rien de neuf côté normes européennes depuis notre point sur le règlement Machines.\n\nBonne journée, et bon week-end.",
+   "chapters": [
+    {
+     "id": "hitachi-deepx",
+     "title": "La Une : Hitachi achète l'autonomie, et la promet aux autres",
+     "kicker": "Autonomie · Concurrence · fait vérifié",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Hitachi Construction Machinery fait de DeepX, start-up tokyoïte fondée en 2016 (61 salariés), une filiale consolidée depuis le 2 décembre, par augmentation de capital et rachat de parts. DeepX développe des systèmes autonomes pour pelles, bouteurs et compacteurs. HCM annonce vouloir des solutions ouvertes, applicables aux machines d'autres constructeurs. HCM devient Landcros en avril 2027.",
+     "script": "Hitachi Construction Machinery a pris le contrôle de DeepX. L'opération date du deux décembre, le communiqué d'hier. C'est la nouvelle la plus importante de la semaine pour qui suit l'autonomie des engins, et pas seulement à cause du rachat.\n\nD'abord, qui est DeepX. Une société de Tokyo, fondée en avril deux mille seize, soixante et un salariés fin novembre. Son métier : des systèmes de conduite autonome pour engins de chantier. Des pelles hydrauliques, des bouteurs, des compacteurs. Le logiciel reconnaît le terrain et la situation, décide de la tâche à faire, puis génère les mouvements de la machine. DeepX parle aussi d'une plateforme d'IA physique, pensée pour s'adapter à différents types d'engins.\n\nHitachi monte au capital de deux façons. Il souscrit à des actions nouvelles, et il rachète des parts aux actionnaires existants. DeepX devient une filiale consolidée. Le montant n'est pas publié.\n\nCe qui retient l'attention, c'est une phrase du communiqué. Hitachi veut développer des solutions ouvertes, applicables au-delà des produits du groupe, à des machines d'autres constructeurs et de différents modèles. Et le patron de DeepX, Joji Toyama, le redit à sa façon. Son entreprise continuera de fournir de l'automatisation quel que soit le constructeur ou le modèle.\n\nUn grand constructeur qui annonce vouloir piloter les machines de ses concurrents, ce n'est pas anodin. On en parlait le neuf décembre : Komatsu veut proposer un pilote capable de commander plusieurs machines, y compris celles des autres. En dix jours, deux grands constructeurs japonais disent la même chose. Le logiciel d'autonomie devient un produit à part, vendu séparément du châssis.\n\nItaru Nishizawa, directeur technique de Hitachi, résume le pari. Il faut marier deux savoir-faire. Celui qui fait bouger une machine de façon sûre et fiable, c'est le constructeur. Celui qui comprend le chantier, décide et génère les gestes, c'est l'IA. Selon lui, réunir les deux accélère le passage du développement à la vérification, puis au déploiement sur site.\n\nIl y a aussi un calendrier. Hitachi Construction Machinery change de nom en avril deux mille vingt-sept et devient Landcros. Son plan à moyen terme porte déjà ce nom. Le groupe a lancé une série de pelles prévues pour la téléopération et l'automatisation, et il travaille sur des tombereaux miniers autonomes. DeepX lui apporte une équipe logicielle rapide, et Nishizawa promet de respecter sa culture de développement. C'est souvent là que ce genre de rachat se joue.\n\nCe qu'on ne sait pas encore, c'est la forme technique de cette ouverture. Piloter une machine d'une autre marque suppose d'accéder à ses commandes. Par une interface de commande normalisée ? Par un kit monté en seconde monte ? Par des accords bilatéraux entre constructeurs ? Rien n'est dit.\n\nEt c'est justement la bonne question à suivre. Si l'autonomie se vend séparément, qui garantit la sécurité fonctionnelle de l'ensemble, le fabricant de la pelle ou celui du logiciel ?",
+     "flag": "Montant de l'opération non publié. La forme technique de l'ouverture aux autres marques n'est pas décrite.",
+     "sources": [
+      {
+       "label": "Hitachi Construction Machinery",
+       "url": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/"
+      },
+      {
+       "label": "Construction Briefing",
+       "url": "https://www.constructionbriefing.com/news/hitachi-cm-takes-over-autonomous-driving-firm-deepx/8139736.article"
+      }
+     ]
+    },
+    {
+     "id": "brevet-kawasaki",
+     "title": "Brevet du jour : Kawasaki commande le vérin par le couple",
+     "kicker": "Électro-hydraulique · Brevet · demande publiée",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Demande européenne EP4851381A1 de Kawasaki Heavy Industries, publiée le 9 décembre (priorités japonaises de février et octobre 2024) : la commande de vitesse d'un vérin est corrigée pour réduire l'écart entre un couple cible et un couple estimé par dynamique inverse à partir des angles. Les paramètres de masse des segments et des vérins sont recalés en ligne ; le couple cible vient d'un modèle linéarisé ; la consigne peut viser le débit de pompe ou l'ouverture du distributeur.",
+     "script": "Du logiciel qui décide, on passe au logiciel qui exécute. Comment faire suivre une trajectoire précise à une flèche de plusieurs tonnes, quand l'hydraulique ne connaît que des débits ?\n\nKawasaki Heavy Industries propose une réponse dans une demande de brevet européenne publiée le neuf décembre. Deux inventeurs, des priorités japonaises de février et d'octobre deux mille vingt-quatre.\n\nLe point de départ est classique. Une pelle est une chaîne de segments articulés : tourelle, flèche, balancier, godet. Chaque articulation est mue par un vérin ou un moteur hydraulique. Habituellement, on commande ces actionneurs en vitesse : on veut que la flèche monte à telle vitesse, on ouvre le distributeur en conséquence.\n\nKawasaki ajoute une deuxième boucle, en couple. La revendication principale décrit quatre étapes. Un, on mesure l'angle actuel de chaque segment par rapport au précédent. Deux, on estime le couple qui fait tourner ce segment, par un calcul de dynamique inverse à partir de ces angles. Trois, à partir de l'angle cible, on calcule à la fois un couple cible et une vitesse de référence. Quatre, on corrige cette vitesse de référence pour réduire l'écart entre le couple cible et le couple estimé.\n\nDit simplement : la machine ne se contente pas de dire au vérin « va à cette vitesse ». Elle vérifie que l'effort qui s'exerce vraiment sur l'articulation correspond à celui qu'il faudrait pour suivre la trajectoire. Et elle ajuste.\n\nDeux revendications dépendantes rendent le brevet plus concret. La deuxième dit que l'estimation corrige en ligne les paramètres du modèle, notamment les masses des segments et celles des vérins eux-mêmes. Autrement dit, le modèle se recale pendant le travail. Une pelle qui change de godet ou qui porte une charge ne garde pas un modèle faux. La troisième précise que le couple cible vient d'une équation d'état linéarisée, avec comme variables l'écart d'angle et l'écart de vitesse angulaire. C'est la boîte à outils de la commande de robots industriels, appliquée à une pelle.\n\nLa sortie, enfin, peut viser deux organes. La consigne de débit de la pompe, ou l'ouverture du distributeur. Et une revendication précise que la trajectoire cible peut venir de la conduite automatique.\n\nPour toi qui travailles sur des modèles de machine, le geste est familier. C'est exactement le genre de loi de commande qu'on prototype dans un modèle multiphysique avant de la porter sur calculateur. La difficulté réelle sera ailleurs : l'estimation du couple par dynamique inverse dépend de la qualité des capteurs d'angle et du modèle de frottement, deux points que le résumé ne détaille pas.\n\nMon verdict : une demande sérieuse, cohérente avec la course à l'automatisation, et qui montre que les constructeurs japonais vont chercher dans la robotique les méthodes qui manquent à l'hydraulique classique.",
+     "flag": "Demande publiée, non délivrée. Résumé et revendications lus ; description complète non lue. Le traitement du frottement et des capteurs n'est pas détaillé dans ce qui a été lu.",
+     "sources": [
+      {
+       "label": "Espacenet, EP4851381A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4851381A1"
+      }
+     ]
+    },
+    {
+     "id": "brevets-electrique",
+     "title": "Brevets : l'extinction prévenue, l'air entre moteur et onduleur",
+     "kicker": "Électrification · Brevets · demandes publiées",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "Trois demandes européennes. Hitachi Construction Machinery (EP4854959A1, 16 décembre) : une passerelle calcule son heure d'arrêt d'après celle du contrôleur et commande un avertissement interdisant le coupe-batterie jusque-là. Wacker Neuson Linz (EP4854956A1, 16 décembre) : moteur électrique et électronique de puissance refroidis par air, surfaces de refroidissement face à face, canal d'air entre les deux. Kubota (EP4851380A1, 9 décembre) : compartiment moteur divisé en zone chaude et zone froide, le chargeur embarqué aspire l'air de la zone froide.",
+     "script": "Après la commande, trois brevets plus terre à terre. Ils parlent tous de ce qui coince quand on électrifie une machine compacte : l'électronique qu'on éteint mal, et la chaleur qu'on évacue dans un capot trop petit.\n\nLe premier vient de Hitachi Construction Machinery, publié le seize décembre. Le problème est concret. Sur une machine moderne, couper le contact ne coupe pas tout. Le contrôleur exécute une procédure d'arrêt, il enregistre ses données. Si quelqu'un actionne le coupe-batterie trop tôt, on perd des données, voire pire. Hitachi ajoute une passerelle de communication entre le contrôleur et un avertisseur. Quand le contrôleur commence à s'éteindre, il annonce à la passerelle son heure de fin. La passerelle en déduit sa propre heure d'arrêt, et la transmet à l'avertisseur. Celui-ci prévient l'opérateur : ne touche pas au coupe-batterie avant telle heure. C'est un petit brevet, mais il dit quelque chose. Quand la machine embarque une passerelle télématique, l'arrêt devient une séquence, et cette séquence se dessine dès l'architecture.\n\nLe deuxième est autrichien. Wacker Neuson Linz, publié le même jour, un seul inventeur, Markus Schauer. Une machine électrique avec un moteur et une électronique de puissance tous deux refroidis par air. L'idée : placer leurs surfaces de refroidissement face à face, et faire passer entre elles un canal d'air relié à un ventilateur. Un seul flux, deux composants refroidis, dans peu de place. Le texte dit vouloir garantir un refroidissement sûr de plusieurs composants puissants dans un encombrement compact. Pour une petite machine, l'air plutôt que le liquide, c'est moins de pompes et de durites.\n\nLe troisième est de Kubota, publié le neuf décembre. Le compartiment moteur, sur la tourelle, est coupé en deux. D'un côté, une zone chaude, avec notamment l'hydraulique et le chargeur embarqué. De l'autre, une zone plus froide, avec les batteries, le moteur électrique et la pompe. Et le chargeur embarqué, bien que logé côté chaud, refroidit son radiateur avec de l'air pris côté froid.\n\nTrois entreprises, trois façons de traiter le même problème : sur une machine compacte électrique, la thermique se gagne à l'implantation, pas seulement au dimensionnement. Et la chaleur, justement, c'est aussi l'enjeu de la machine dont on parle maintenant, en beaucoup plus gros.",
+     "flag": "Demandes publiées, non délivrées. Seuls les résumés et les fiches ont été lus. On a écarté EP4855027A1 de Kubota : c'est la version européenne de la demande sur le ralenti selon l'huile, déjà présentée le 14 décembre.",
+     "sources": [
+      {
+       "label": "Espacenet, EP4854959A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4854959A1"
+      },
+      {
+       "label": "Espacenet, EP4854956A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4854956A1"
+      },
+      {
+       "label": "Espacenet, EP4851380A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4851380A1"
+      }
+     ]
+    },
+    {
+     "id": "cat-6060",
+     "title": "Caterpillar 6060 électrique : le débit exact, et des flexibles bien rangés",
+     "kicker": "Électro-hydraulique · Mines · annonce",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "summary": "Caterpillar lance la version électrique de sa pelle minière 6060 sur la plateforme de nouvelle génération : circuit de rotation en boucle fermée, récupération d'énergie au freinage de la tourelle, hydraulique qui délivre le débit et la pression exacts de chaque fonction (jusqu'à 15 % plus efficace selon Caterpillar). Plus de 10 000 heures sans fuite majeure en validation grâce au routage des flexibles ; câbles électriques et lignes hydrauliques séparés.",
+     "script": "Dix mille heures. C'est le nombre d'heures de fonctionnement que Caterpillar annonce, en essais de validation, sans une seule fuite hydraulique majeure, sur sa nouvelle pelle minière électrique, la six mille soixante.\n\nOn n'est pas dans ta gamme de taille, évidemment. C'est un engin de mine. Mais la fiche technique, lue par International Mining, raconte une philosophie hydraulique qui descend tôt ou tard vers les petites machines.\n\nD'abord, l'énergie. La pelle reprend la plateforme de la six mille soixante de nouvelle génération, en version électrique. Deux moteurs électriques. Un circuit de rotation de tourelle en boucle fermée. Et une récupération d'énergie au freinage de la tourelle : l'énergie cinétique rendue pendant la décélération sert à entraîner les pompes principales et auxiliaires. On ne la brûle pas dans un limiteur, on la réinjecte.\n\nEnsuite, la commande. Ryan Mitchell, responsable produit chez Caterpillar, l'explique ainsi. Par rapport à une hydraulique classique, la six mille soixante serait jusqu'à quinze pour cent plus efficace, parce qu'elle délivre dynamiquement le débit et la pression exacts dont chaque fonction a besoin. Il parle de supprimer les pertes de laminage et de limiter la chaleur en excès. Quinze pour cent, c'est le chiffre du constructeur, avec le mot « jusqu'à ». Personne ne l'a mesuré de façon indépendante.\n\nC'est pourtant le cœur du sujet. Une hydraulique à centre ouvert gaspille de l'énergie en chaleur dès que plusieurs fonctions se partagent une pompe. Donner à chaque fonction exactement ce qu'elle demande, c'est la promesse de l'électro-hydraulique piloté. Caterpillar la tient déjà sur des machines de plusieurs centaines de tonnes.\n\nLe troisième point est le plus terre à terre, et peut-être le plus utile. Ces dix mille heures sans fuite majeure viennent, selon Caterpillar, d'un meilleur rangement et d'un meilleur cheminement des flexibles. Pas d'un composant miracle. De l'implantation. Le constructeur ajoute un détail : lignes hydrauliques et câbles électriques sont séparés, pour que les techniciens travaillent plus sûrement.\n\nSur une machine électrique, cette séparation n'est pas un luxe. Un flexible qui suinte au-dessus d'un câble haute tension, c'est un risque que le diesel ne connaissait pas sous cette forme.\n\nReste une image à garder : une pelle de plusieurs centaines de tonnes dont la tourelle, chaque fois qu'elle freine, rend un peu d'énergie à ses propres pompes.",
+     "flag": "Les 15 % d'efficacité et les 10 000 heures sans fuite sont des chiffres de Caterpillar, non vérifiés indépendamment.",
+     "sources": [
+      {
+       "label": "International Mining",
+       "url": "https://im-mining.com/2026/12/17/new-cat-6060-electric-mining-shovel-out-to-help-mines-lower-emissions-boost-productivity/"
+      }
+     ]
+    },
+    {
+     "id": "chine-autonomie",
+     "title": "Cinq mille deux cents mètres : trois personnes pour cinquante camions",
+     "kicker": "Autonomie · Chine · annonce",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "summary": "Mine de lithium de Dahongliutan (Xinjiang), à 5 200 m : Huawei et l'entrepreneur Hongda Blasting font travailler des centaines de machines autonomes. Un modèle d'IA planifie le forage et le chargement des explosifs ; des camions électriques sans cabine de 105 tonnes roulent seuls, trois personnes supervisent plus de 50 camions. Ailleurs, EACON et Great Wall Heavy Industry signent pour 300 camions autonomes montés en usine ; 40 premiers déjà en service.",
+     "script": "Après la pelle, la mine entière. Et une mine particulière : celle de Dahongliutan, dans le Xinjiang, à cinq mille deux cents mètres d'altitude.\n\nÀ cette hauteur, l'homme est le maillon faible. International Mining rapporte le témoignage de Shu Xuelai, chef de la division mine intelligente de l'entrepreneur Hongda Blasting. La roche est dure, la structure complexe. Avant, après chaque tir, il fallait reprendre le travail à la main. Les boutefeux remontaient la montagne avec leurs bouteilles d'oxygène, et le coût doublait.\n\nAujourd'hui, selon le même article, des centaines de machines travaillent seules, coordonnées par un système de Huawei. La chaîne commence par le tir. Un grand modèle d'IA de Huawei croise les relevés de drones et de véhicules radar pour calculer où forer, à quelle profondeur, combien d'explosif charger, combien de mètres bourrer. Puis il dirige une foreuse sans opérateur, un robot d'inspection des trous, un camion de chargement qui trouve seul les trous. Après chaque tir, les données reviennent au modèle pour affiner le suivant.\n\nVient ensuite le roulage. Des camions électriques de cent cinq tonnes de charge utile, conçus pour le haut plateau, sans cabine. Liang Jiao, responsable de la conduite autonome chez Hongda, décrit un modèle de conduite entraîné, dit-il, au niveau d'un chauffeur chevronné. Il revendique un agent d'IA de diagnostic qui résoudrait sept problèmes sur dix. Et depuis la salle de contrôle, trois personnes supervisent plus de cinquante camions.\n\nLe texte annonce zéro accident et une production en hausse. Ce sont des affirmations de l'exploitant et de Huawei, relayées sans mesure indépendante.\n\nMême semaine, autre signal. EACON, spécialiste chinois du roulage autonome, signe avec Great Wall Heavy Industry pour un programme de trois cents camions. Le point clé : l'autonomie sera montée en usine, sur la plateforme du constructeur, avec une commande électrique des organes dès la conception. Quarante camions électriques de quatre-vingts tonnes roulent déjà sur une mine de charbon du nord-ouest de la Chine. Et EACON insiste : il travaille avec n'importe quel constructeur.\n\nOn retrouve le mot du jour. Un logiciel d'autonomie indépendant de la marque, comme chez DeepX. On en parlait aussi le quatre décembre avec les trois cents camions sans cabine de XCMG : en Chine, l'autonomie minière ne se teste plus, elle se compte par centaines.",
+     "flag": "Zéro accident, 70 % des problèmes résolus, hausse de production : affirmations de Huawei et de l'exploitant, non vérifiées. L'article d'International Mining s'appuie sur la communication de Huawei.",
+     "sources": [
+      {
+       "label": "International Mining, Huawei",
+       "url": "https://im-mining.com/2026/12/17/huawei-delivers-comprehensive-autonomous-ecosystem-for-high-altitude-dahongliutan-lithium-mine/"
+      },
+      {
+       "label": "International Mining, EACON",
+       "url": "https://im-mining.com/2026/12/16/eacon-signs-strategic-cooperation-agreement-with-battery-wide-body-truck-oem-great-wall-heavy-industry/"
+      }
+     ]
+    },
+    {
+     "id": "chine-non-routier",
+     "title": "L'échéance : la Chine prépare sa phase cinq pour le non-routier",
+     "kicker": "Normes · Chine · annonce officielle",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "summary": "Rapport du ministère chinois de l'Écologie : environ 1,5 million d'engins non routiers sont déjà connectés à la plateforme nationale de surveillance des émissions. Les engins anciens pèsent lourd dans les oxydes d'azote. Selon un chercheur de l'Académie chinoise des sciences de l'environnement, la norme China V pour les engins non routiers « sera publiée bientôt », avec une poussée vers l'électrique dans les secteurs clés.",
+     "script": "De la mine chinoise à la règle chinoise. Un million et demi. C'est le nombre d'engins non routiers déjà reliés à la plateforme nationale de surveillance des émissions en Chine, selon un rapport du ministère de l'Écologie et de l'Environnement.\n\nCe rapport fait le bilan du quatorzième plan quinquennal, de deux mille vingt et un à deux mille vingt-cinq. Il cite aussi environ six millions de poids lourds raccordés, et dix-sept mille organismes d'inspection. Le but affiché : repérer et contrôler précisément les machines qui polluent trop.\n\nLe constat est sévère pour les vieux engins. Les poids lourds aux normes anciennes et les engins non routiers des premières phases pèsent moins d'un pour cent du parc, mais vingt pour cent des oxydes d'azote des sources mobiles. Les engins de chantier des phases trois et antérieures n'ont généralement pas de post-traitement.\n\nLa suite est annoncée par Hao Chunxiao, de l'Académie chinoise des sciences de l'environnement. La norme China VII pour les poids lourds est en préparation. Et la norme China V pour les engins non routiers, je cite sa formule, sera publiée bientôt. Il parle aussi de classements de performance et d'exigences d'ultra-basses émissions pour pousser l'électrique dans les secteurs clés.\n\nAucune date, aucune valeur limite dans l'article. On sait seulement que le texte arrive.\n\nPourquoi ça compte pour un ingénieur européen ? Pour deux raisons. La première : une bonne partie des composants des engins compacts, moteurs, électronique, hydraulique, est produite ou achetée en Chine. Une nouvelle phase là-bas pèse sur les gammes de fournisseurs partout. La seconde : la surveillance connectée. La Chine ne se contente pas d'homologuer, elle suit les machines en service, par réseau, à l'échelle d'un million et demi d'unités. L'Europe en est loin.\n\nSi la télématique d'émissions devient la norme dans le premier marché mondial, la question pour les autres ne sera plus de savoir s'il faut connecter les machines, mais qui lira les données.",
+     "flag": "Pas de date ni de valeurs limites publiées pour China V non routier. Article d'un média de Hong Kong reprenant le rapport du ministère ; rapport original non lu.",
+     "sources": [
+      {
+       "label": "Bastille Post, d'après le ministère chinois de l'Écologie",
+       "url": "https://www.bastillepost.com/global/article/6466540-chinas-mobile-source-pollution-control-to-focus-on-heavy-duty-trucks-construction-machinery"
+      }
+     ]
+    },
+    {
+     "id": "marche-2027",
+     "title": "2027 vu par les compacts : la location monte, l'achat tient",
+     "kicker": "Concurrence · Marché · déclarations",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "conseil",
+     "summary": "Jeff Stewart (Takeuchi US) : demande saine en 2027, le risque des centres de données apparaîtrait plutôt en 2028 ; la demande en plus va à la location. Wacker Neuson vise plus de part de marché en mini-pelles et chargeuses, de nouveaux dumpers électriques, une approche neutre sur l'énergie et prépare Bauma 2028 avec de l'autonomie. Deere : chiffre d'affaires construction et forêt en hausse de 22 % sur l'exercice 2026.",
+     "script": "On quitte la Chine pour les bilans de fin d'année. Trois voix, et pas tout à fait le même optimisme.\n\nLa première est celle de Jeff Stewart, président de Takeuchi aux États-Unis, interrogé par Equipment World. Il attend une demande saine en deux mille vingt-sept. Selon lui, les chantiers de centres de données prévus pour l'an prochain sont déjà financés, matériaux achetés. S'il y a un coup de frein, il le voit plutôt en deux mille vingt-huit.\n\nSa phrase la plus intéressante porte sur la location. Les volumes du secteur montent, mais les achats restent à des niveaux normaux. La demande en plus va à la location : les entrepreneurs comblent leurs trous de parc en louant. Et il refuse de donner une prévision de prix, parce que droits de douane, matières et fret bougent chacun de leur côté.\n\nLa deuxième voix est européenne. Alexander Greschner, directeur commercial de Wacker Neuson, dit entrer en deux mille vingt-sept avec confiance. Il veut gagner des parts de marché en mini-pelles et en chargeuses, et consolider la tête en dumpers et compactage. Nouveaux dumpers électriques dans plusieurs tailles. Approche dite neutre sur l'énergie : thermique et batterie selon l'usage. Et une phrase à noter : les aides à l'opérateur et le guidage doivent rester intuitifs dans les conditions réelles du chantier. Le groupe dit préparer Bauma deux mille vingt-huit avec des applications autonomes.\n\nLa troisième voix, ce sont des chiffres. Le rapport annuel de Deere, résumé par une plateforme financière, montre une division construction et forêt en forte hausse. Plus vingt-deux pour cent de chiffre d'affaires sur l'exercice deux mille vingt-six, quand la grande agriculture recule.\n\nFaut-il y lire une contradiction ? Pas vraiment. Le compact se porte bien, mais il se loue plus qu'il ne s'achète. Et un loueur n'achète pas les mêmes options qu'un propriétaire. Il veut de la robustesse, de la télématique, une prise en main rapide par n'importe quel opérateur.\n\nSi tu dois défendre une fonction en revue de projet l'an prochain, demande-toi comment elle sera vécue par un loueur et par un opérateur qui découvre la machine le lundi matin.",
+     "flag": "Chiffres de Deere tirés d'un résumé automatique de la plateforme TradingView, à vérifier dans le rapport annuel. Déclarations de dirigeants, non vérifiables.",
+     "sources": [
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/manufacturer-news/article/16579513/takeuchi-president-shares-2027-construction-equipment-outlook"
+      },
+      {
+       "label": "The Construction Index",
+       "url": "https://www.theconstructionindex.co.uk/news/view/wacker-neuson-targets-growth-in-2027"
+      },
+      {
+       "label": "TradingView",
+       "url": "https://www.tradingview.com/news/tradingview:95c58270ad9f3:0-john-deere-fy-2026-revenue-47-7b-eps-17-95-10-k-summary/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : la télécommande de CASE, le Volvo de Shanghai, le sol est de la lave",
+     "kicker": "Concurrence · Brèves",
+     "forme": "brèves",
+     "ouverture": "personnage",
+     "chute": "transition",
+     "summary": "CASE : la chargeuse compacte électrique TL100EV, première machine radiocommandée commercialisée par CNH, parmi trois prix Top 100. Volvo CE présente en Chine une EC130 avec nouvelle architecture électrique et électronique. Premier engin de l'usine Volvo de Shippensburg livré. Kubota et Agtonomy étendent leur pilote autonome au tracteur M5L. HKX : kit de troisième fonction hydraulique monté en huit heures au lieu de vingt-quatre. En Nouvelle-Zélande, Steven George gagne un concours d'opérateurs avec une épreuve « le sol est de la lave ».",
+     "script": "Place aux brèves, et on commence par une petite machine qui dit beaucoup.\n\nCASE a reçu trois prix Top cent de Construction Equipment. Parmi eux, la TL cent EV, une mini-chargeuse à chenilles électrique. Batterie de vingt-trois kilowattheures et demi, elle passe par une porte de quatre-vingt-dix centimètres environ. Le communiqué précise que c'est la première machine radiocommandée commercialisée par CNH. Sensibilité de commande réglable, outils et éclairage pilotables à distance. Dans le même palmarès, la nouvelle famille de mini-pelles de trois tonnes, les CX trente D, trente-quatre D et trente-huit D.\n\nEn Chine, Volvo CE présentait à Shanghai sa nouvelle pelle EC cent trente. Le constructeur annonce jusqu'à dix pour cent de gain de consommation par l'optimisation moteur et pompe, et surtout une nouvelle architecture électrique et électronique, avec l'écran tactile Co-Pilot intégré. Même constructeur, autre continent : la première pelle sortie de la nouvelle ligne de Shippensburg, en Pennsylvanie, travaille chez un terrassier de Caroline du Nord. Une EC deux cent trente.\n\nKubota élargit son pilote de tracteur autonome avec Agtonomy, aux vergers et aux fruits à coque, sur le tracteur diesel M5L à profil bas. L'autonomie arrive sur des machines existantes, par logiciel. Encore le fil du jour.\n\nDans le même palmarès Top cent, un accessoire qui parle aux ingénieurs : HKX propose un kit de troisième fonction hydraulique pour chargeuse sur pneus, monté sur les points de fixation d'origine, sans ouvrir le distributeur principal. Le fabricant annonce une pose ramenée d'environ vingt-quatre heures à huit.\n\nEt pour finir, un homme. Steven George, entrepreneur de Whangārei, en Nouvelle-Zélande, vient de gagner pour la cinquième fois de suite le concours régional d'opérateurs de pelle. Au programme : verser une tasse de thé, marquer au basket, peindre des lettres au pinceau. Et une nouvelle épreuve, « le sol est de la lave » : traverser quinze mètres avec la pelle en posant les chenilles uniquement sur des blocs de béton et des pneus, sans toucher le sol. Il dit que le plus dur était de choisir l'ordre des appuis pour ne pas se retrouver coincé.\n\nUne épreuve de précision humaine, une semaine où tout le monde parle d'autonomie. C'est le bon moment pour faire le point.",
+     "flag": "Chiffres de CASE, Volvo et HKX : données des constructeurs.",
+     "sources": [
+      {
+       "label": "CASE, PR Newswire",
+       "url": "https://www.prnewswire.com/news-releases/case-construction-equipment-earns-three-2026-construction-equipment-top-100-product-awards-302971119.html"
+      },
+      {
+       "label": "Construction World",
+       "url": "https://www.constructionworld.in/heavy-construction-equipment/volvo-ce-unveils-ec130-excavator-at-volvo-days-china-2026/102067"
+      },
+      {
+       "label": "Volvo CE",
+       "url": "https://www.volvoce.com/global/en/news-and-events/news-and-stories/2026/first-excavator-from-volvo-ces-new-us-assembly-line-goes-to-work/"
+      },
+      {
+       "label": "OEM Off-Highway",
+       "url": "https://www.oemoffhighway.com/electronics/smart-systems/automated-systems/article/22979909/kubota-tractor-corp-kubota-partners-with-agtonomy-to-bring-autonomous-solutions-to-pilot-phase"
+      },
+      {
+       "label": "Construction Equipment",
+       "url": "https://www.constructionequipment.com/top-100-by-year/ancillary/article/55416009/top-new-attachments-for-2026"
+      },
+      {
+       "label": "ChannelLife",
+       "url": "https://channellife.co.nz/story/steven-george-wins-fifth-straight-northland-excavator-title"
+      }
+     ]
+    },
+    {
+     "id": "semaine",
+     "title": "La semaine : le logiciel se détache de la machine",
+     "kicker": "Synthèse · semaine du 14 décembre",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Point de la semaine, en reliant ce qui a été couvert : jumeau numérique de HD Hyundai pour apprendre à creuser seul, Caterpillar qui ne vend plus une fiche technique, Komatsu et l'arrêt automatique devant un piéton, Hitachi et DeepX. Le logiciel d'autonomie et de sécurité devient un produit à part, qui se valide et se vend séparément.",
+     "script": "Alors, que retenir de cette semaine ? Si on ne devait garder qu'une tendance, laquelle ?\n\nLundi, on parlait de HD Hyundai, qui entraîne une pelle à creuser seule dans un jumeau numérique. Le même jour, un patron de Caterpillar expliquait qu'on n'achète plus une fiche technique, mais ce que la machine produit. Mercredi, un loueur recevait une pelle électrique de treize tonnes. Jeudi, Komatsu faisait passer la détection de personnes de l'alerte à l'arrêt automatique, monté et étalonné en usine. Et le même jour, un brevet Komatsu séparait le calculateur qui planifie de celui qui a le dernier mot.\n\nAujourd'hui, Hitachi rachète DeepX pour vendre de l'autonomie, y compris sur les machines des autres. En Chine, EACON fait la même promesse aux constructeurs de camions.\n\nLe fil, c'est celui-ci : le logiciel se détache de la machine. Il se développe à part, dans des jumeaux numériques. Il se valide à part, avec des architectures où un calculateur surveille l'autre. Et maintenant, il se vend à part, d'une marque à l'autre.\n\nÇa change trois choses pour un service d'ingénierie avancée, quel qu'il soit. La première : les interfaces deviennent stratégiques. Une machine dont les commandes sont propres, documentées, accessibles par logiciel, sera plus facile à automatiser, par soi ou par d'autres. La deuxième : la validation passe devant. Si l'intelligence vient d'ailleurs, la responsabilité de la sécurité doit être claire, et prouvée sur banc avant le terrain. La troisième : la simulation devient un actif. Les jumeaux qui servent à entraîner une IA servent aussi à la tester.\n\nIl reste une limite à garder en tête. Presque tout ce qu'on a entendu cette semaine, ce sont des annonces. Les chiffres de productivité, d'accidents évités, de rendement viennent des constructeurs eux-mêmes. Il faudra des mesures indépendantes.\n\nMon verdict pour la semaine : l'autonomie ne se gagnera pas seulement avec le meilleur algorithme, mais avec la machine la plus facile à commander, et la plus facile à prouver sûre.",
+     "flag": "Synthèse éditoriale des sujets couverts du 14 au 18 décembre ; les faits cités renvoient aux notes de ces jours.",
+     "sources": [
+      {
+       "label": "Hitachi Construction Machinery",
+       "url": "https://www.hitachicm.com/global/en/news/press-releases/2026/26-12-17/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "L'histoire de la semaine : la dette technique qu'on vient réclamer, de Dirty Wrap à Drupal. Puis TikTok et sa machine à sous, quatre États contre les labos d'IA, la lumière de STMicroelectronics, une seule clé pour trente-sept millions d'objets Govee, et Mistral 5",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui ne racontent que ce qu'elles ont lu.\nA: Vendredi dix-huit décembre. Le vendredi, c'est l'histoire de la semaine.\nB: Et cette semaine, l'histoire, c'est une facture. Des années de vieux code, de serveurs oubliés, de correctifs remis à plus tard. Et des outils d'attaque automatisés qui viennent les encaisser.\nA: Une faille Linux vieille de huit ans, un module Drupal exploité, des dizaines de correctifs PHP, et un journaliste qui met des mots sur tout ça.\nB: Ensuite, l'Europe frappe TikTok, quatre États américains attaquent les labos d'IA en justice, et on ne sera pas d'accord.\nA: Puis de la lumière dans les centres de données, une bouilloire pilotée à distance, et un modèle français qui tient sur une seule carte.\nB: On y va.",
+   "outro": "A: Voilà pour cette semaine. Ce qui manque.\nB: Pour Claude Quick Write, l'appli Xbox en Rust et les vidéos virales sur GPT-6.3 Astra, je n'avais que le début des articles de The Verge et d'Ars Technica.\nA: L'article du Monde sur l'accord entre STMicroelectronics et Amazon était fermé aux robots, on s'est appuyés sur Next. Plusieurs billets de Korben aussi, dont la fuite chez Booking et la fin annoncée d'Anna's Archive.\nB: Et pour Dirty Wrap, je n'ai pas lu le billet du chercheur lui-même, seulement Numerama et Next.\nA: Bon week-end. On se retrouve lundi.",
+   "chapters": [
+    {
+     "id": "histoire-semaine",
+     "title": "L'histoire de la semaine : la dette qu'on vient réclamer",
+     "kicker": "Cybersécurité · IA · récit",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "conseil",
+     "summary": "Brian Krebs décrit comment les plateformes d'attaque automatisées (ARTEX, ses copies) réussissent surtout en enchaînant des faiblesses anciennes : la dette technique. Huntress a vu un agent lancer plus de 270 commandes en moins d'une heure. Même semaine : Dirty Wrap, faille du noyau Linux présente depuis 2018 (passage root en local, correctifs du 14 décembre, découverte lors d'un audit assisté par un modèle de langage selon The Hacker News) ; Drupal JSON:API exploité, faille créditée en partie à l'outil d'Anthropic ; quatorze failles corrigées dans PHP.",
+     "script": "A: Je commence par une phrase. Patrick Gray, du podcast Risky Business : beaucoup trop de gens ont compté sur le fait qu'il n'y a pas assez d'heures de travail dans l'underground pour tout exploiter. Et l'IA change ça.\nB: Elle est citée par Brian Krebs, dans un long billet publié lundi. Son titre parle d'appels de marge sur la dette technique.\nA: La dette technique, c'est quoi, pour ceux qui ne vivent pas dans un service informatique ?\nB: C'est tout ce qu'on garde parce que le remplacer coûte trop cher ou dérange trop. Le vieux serveur. Le portail fournisseur que personne ne maintient. L'appli montée par un autre service il y a dix ans.\nA: Et la sécurité de ces trucs-là reposait sur une hypothèse. Personne n'aura le temps de venir voir.\nB: Exactement ce que Krebs démonte. Il raconte ARTEX, un outil de test d'intrusion autonome publié sur GitHub en juillet. Son auteur l'a retiré en octobre, mais il avait déjà été copié en plusieurs dizaines de variantes.\nA: On en parlait le quinze, quand Microsoft décrivait ARTEX dans les attaques sur IIS. Ce qui est neuf chez Krebs, c'est la mécanique.\nB: Tu décris l'objectif en langage naturel. L'outil lance plusieurs agents qui fouillent la cible, ses fournisseurs, ses partenaires. Systèmes pas à jour, mots de passe essayés en masse, clés d'accès oubliées dans du code publié.\nA: Et selon le FBI, cité par Krebs, l'outil excelle sur les systèmes périphériques. Portails partenaires, applis d'employés, vieux services. Pas le site vitrine, tout ce qu'il y a autour.\nB: Un détail qui donne l'échelle. La société Huntress a vu, dans un incident fin novembre, un agent exécuter plus de deux cent soixante-dix commandes en moins d'une heure. Dont plus de quatre-vingts en dix minutes.\nA: C'est bruyant, au moins.\nB: C'est la seule nouvelle rassurante. Ça se repère au comportement, aux rafales, pas aux adresses connues.\nA: Maintenant, la semaine. Mercredi seize, un chercheur publie Dirty Wrap. Juan Agustin Niccolini, le même qui avait montré il y a une dizaine de jours un raccourci fragile dans les ports TCP de Linux. On en avait parlé le neuf.\nB: Cette fois, un simple compte utilisateur devient administrateur. Numerama cite sa formule : en moins d'une seconde, avec une fiabilité parfaite.\nA: Comment ça marche, en une phrase ?\nB: Linux garde en mémoire une copie des fichiers qu'il vient de lire. Le composant qui chiffre les échanges réseau, kTLS, range ses blocs de données dans un anneau. Dans un cas précis, le repère reste pointé au mauvais endroit, les nouvelles données font le tour et écrasent le premier bloc.\nA: Et ce premier bloc peut être la copie en mémoire d'un programme protégé. Le chercheur réécrit su, puis le lance.\nB: Next a testé. Le script de démonstration fait moins de deux cents lignes en Python, et le compte obtient les droits root juste après.\nA: La faille est là depuis la version quatre point vingt du noyau, donc depuis deux mille dix-huit. Treize distributions sont tombées dans les tests, réglages d'origine.\nB: Et on revient au fil. Selon The Hacker News, cité par Next, elle aurait été découverte lors d'un audit réalisé avec un grand modèle de langage.\nA: Je précise : ce n'est pas écrit dans le billet du chercheur.\nB: Juste. Côté correctifs, les branches stables du noyau sont corrigées depuis le quatorze. Mais chaque distribution doit livrer la sienne. Au dix-sept, Debian l'avait fait, pas encore Ubuntu ni Red Hat, selon Numerama.\nA: Même semaine, Drupal. Avis classé très critique sur JSON:API, le module qui expose le contenu d'un site sous forme d'API. Un visiteur anonyme peut lire des données non publiques. Et c'est déjà exploité.\nB: Korben relève un détail. Parmi ceux qui ont trouvé la faille, Drupal crédite l'outil d'analyse de code libre d'Anthropic.\nA: Et Drupal publie exceptionnellement un correctif pour la version dix, pourtant en fin de vie depuis le onze décembre. C'est ça, la dette. Des sites qui tournent sur une branche abandonnée.\nB: Jeudi, PHP publie à son tour une salve, moins d'un mois après la précédente. Quatorze failles avec identifiant, dont quatre notées au-dessus de neuf sur dix.\nA: Alors, l'IA trouve les failles, l'IA les exploite. Qui gagne ?\nB: Pour l'instant, celui qui a le moins de vieux trucs exposés. Krebs le dit, et la Maison Blanche aussi, dans une directive du onze décembre : inventorier, et retirer toute exposition à Internet qui n'est pas indispensable.\nA: Krebs ajoute un constat qui fait froid. Les sociétés de réponse à incident qu'il a contactées ne prennent presque plus de nouveaux clients.\nB: Donc le conseil, pour toi, ce week-end, il est simple. Fais la liste de ce qui chez toi est exposé et que plus personne ne surveille. Et éteins-en un.",
+     "flag": "Le rôle d'un modèle de langage dans la découverte de Dirty Wrap vient de The Hacker News, via Next ; pas confirmé dans le billet du chercheur, non lu. État des mises à jour des distributions au 17 décembre selon Numerama. La directive de la Maison Blanche est citée par Krebs, non lue.",
+     "sources": [
+      {
+       "label": "Krebs on Security",
+       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      },
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2403423-devenir-root-en-moins-dune-seconde-un-chercheur-deniche-dirty-wrap-une-faille-tapie-dans-linux-depuis-2018.html"
+      },
+      {
+       "label": "Next, Dirty Wrap",
+       "url": "https://next.ink/274561/passer-root-en-un-clin-doeil-encore-une-sale-faille-dans-le-noyau-linux/"
+      },
+      {
+       "label": "Korben, Drupal",
+       "url": "https://korben.info/drupal-jsonapi-faille-exploitee.html"
+      },
+      {
+       "label": "Next, PHP",
+       "url": "https://next.ink/brief-article/nouveaux-correctifs-critiques-pour-php-des-versions-8-2-a-8-6/"
+      }
+     ]
+    },
+    {
+     "id": "tiktok-dsa",
+     "title": "TikTok, la machine à sous à deux milliards",
+     "kicker": "Régulation · Europe · décision",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "summary": "La Commission européenne inflige 1,91 milliard d'euros à TikTok au titre du DSA, record pour ce règlement, pour ne pas avoir évalué ni atténué les effets de sa conception addictive (défilement infini, lecture automatique, fil personnalisé). Plan d'action exigé avant fin mai 2027. TikTok dénonce une décision politique et fait appel.",
+     "script": "B: De la dette des entreprises à celle de notre attention. Lia, c'est ton sujet.\nA: Un virgule neuf milliard d'euros. C'est l'amende infligée jeudi à TikTok par la Commission européenne. Le record pour le règlement sur les services numériques, le DSA.\nB: Pour quoi, exactement ? Pas pour un contenu.\nA: Non, et c'est ça qui est nouveau. Pour la conception de l'appli. Le défilement infini, la lecture automatique, le fil de recommandations. La Commission reproche à TikTok de ne pas avoir évalué ni atténué leur effet sur le bien-être, surtout chez les mineurs.\nB: Henna Virkkunen, vice-présidente de la Commission, a eu une formule.\nA: L'appli fonctionne comme une machine à sous, accessible même aux mineurs, vingt-quatre heures sur vingt-quatre. Et la Commission avance des chiffres : on peut regarder facilement plus de cinq cents vidéos par jour, et quinze pour cent des mineurs y passent plus de quatre heures quotidiennes.\nB: Ce sont des données publiques citées par la Commission, pas une mesure maison. Et TikTok conteste justement ça.\nA: Oui. TikTok parle d'une décision politique et fait appel devant les juridictions européennes. Son argument de fond : le temps passé ne dit pas comment on utilise l'appli. Elle cite un chiffre, plus de la moitié des dix-huit à vingt-quatre ans y auraient appris une compétence.\nB: Et elle rappelle ses garde-fous. Limite de soixante minutes par jour pour les moins de dix-huit ans, notifications coupées le soir.\nA: Que la Commission juge insuffisants. Selon Ars Technica, elle demande de désactiver des fonctions comme le défilement infini, d'imposer de vraies pauses, et de bloquer le défilement nocturne pour les mineurs. Avec un plan d'action à rendre avant fin mai deux mille vingt-sept.\nB: Ce qui m'intéresse, moi, c'est le précédent technique. Si le défilement infini devient un risque à évaluer, tout le monde est concerné. Instagram, YouTube, et pas mal d'applis qui n'ont rien d'un réseau social.\nA: C'est bien le but. Les articles trente-quatre et trente-cinq du DSA obligent les très grandes plateformes à évaluer leurs risques systémiques et à les réduire. Jusqu'ici, on pensait désinformation. Maintenant, c'est le design.\nB: Reste la question qui fâche. Est-ce qu'un juge européen confirmera qu'une manière de faire défiler un écran peut être en soi une infraction ?",
+     "flag": "Le montant converti en dollars par Ars Technica (2 milliards) correspond aux 1,91 milliard d'euros de la Commission. Le chiffre de TikTok sur les compétences apprises n'est pas sourcé par l'entreprise.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/274443/bruxelles-inflige-19-milliard-deuros-damende-a-tiktok-lentreprise-conteste/"
+      },
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/"
+      }
+     ]
+    },
+    {
+     "id": "etats-labos",
+     "title": "Le débat : quatre États demandent au juge d'arrêter les labos",
+     "kicker": "Régulation · IA · plainte",
+     "forme": "débat",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "summary": "Le Nouveau-Mexique, le Rhode Island, le Kentucky et le New Hampshire (deux procureurs démocrates, deux républicains) poursuivent OpenAI, Meta, Anthropic, Google, SpaceX et quatre groupes chinois pour activité anormalement dangereuse. Ils demandent une injonction préliminaire nationale suspendant le développement des modèles à haut risque, en attendant des normes de sécurité contrôlées par des organismes indépendants.",
+     "script": "A: De Bruxelles à l'Amérique, où ce ne sont pas des régulateurs mais des procureurs qui frappent. Raúl Torrez, procureur général du Nouveau-Mexique.\nB: Celui qui a fait condamner Meta en octobre.\nA: Lui. Avec ses collègues du Rhode Island, du Kentucky et du New Hampshire, deux démocrates et deux républicains, il porte plainte contre OpenAI, Meta, Anthropic, Google et SpaceX. Plus quatre groupes chinois : DeepSeek, Alibaba, Moonshot et Z.ai.\nB: Le motif est étonnant. Activité anormalement dangereuse.\nA: C'est une notion du droit américain de la responsabilité. Les plaignants disent que ces entreprises jouent à la roulette russe avec la vie de chaque habitant de leurs États. Et ils demandent au juge une injonction préliminaire, valable dans tout le pays, pour suspendre le développement des modèles les plus dangereux.\nB: En attendant quoi ?\nA: Des normes de sécurité contraignantes, contrôlées par des organismes indépendants. Leur logique, telle que Next la résume : les patrons de l'IA alertent toutes les semaines sur les dangers, on les prend au mot.\nB: Et là, je ne te suis pas. Je trouve l'outil complètement inadapté.\nA: Vas-y.\nB: Une injonction nationale, demandée par quatre États, sur une notion floue de modèle à haut risque. Qui définit le seuil ? Un juge, sans expertise technique. Et en pratique, ça freinerait les labos américains qui publient leurs rapports de sécurité, pas les autres.\nA: Les quatre groupes chinois sont dans la plainte.\nB: Sur le papier. Un tribunal du Nouveau-Mexique n'arrêtera pas un entraînement à Hangzhou. C'est mon avis, mais je pense que ça déplace le risque sans le réduire.\nA: Je retourne l'argument. Au G20, on en parlait hier, Donald Trump a écarté toute régulation mondiale. Au niveau fédéral, la ligne est l'autorégulation. Il reste quoi ? Les États, et les tribunaux.\nB: Je ne dis pas qu'il ne faut rien. Je dis qu'il faut une loi, avec des seuils mesurables, pas un juge qui improvise.\nA: Et cette loi, elle arrive quand ? La plainte a au moins un mérite : elle force les entreprises à expliquer, devant un juge, ce qu'elles savent de leurs propres risques.\nB: Là-dessus, d'accord. La phase de découverte des pièces pourrait être plus instructive que le verdict.\nA: Il y a aussi un volet plus classique. La plainte accuse les entreprises de mal protéger les données des moins de treize ans, au titre de la loi fédérale sur la vie privée des enfants.\nB: Ça, c'est solide juridiquement. Le reste, je parie que ça ne passe pas en l'état.\nA: Mon verdict à moi : même si l'injonction échoue, c'est la première fois que des États des deux camps attaquent ensemble le développement lui-même, pas seulement les usages.",
+     "flag": "Plainte non lue directement (PDF cité par Next). La portée exacte de « modèles à haut risque » n'est pas définie dans l'article lu. Les opinions de Lia et Hugo sont des avis.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/"
+      }
+     ]
+    },
+    {
+     "id": "st-lumiere",
+     "title": "STMicroelectronics veut la lumière dans la baie",
+     "kicker": "Puces · Infrastructure · annonce",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "image",
+     "summary": "STMicroelectronics obtient une licence exclusive sur les lasers à phosphure d'indium d'Almae (Marcoussis, propriété du chinois Accelink), reprend une quarantaine d'ingénieurs, lance sa plateforme optique Lumiere et signe avec AWS un contrat pluriannuel de « plusieurs milliards de dollars » pour des lasers fabriqués à Tours, avec plus de 250 millions de dollars d'investissement sur deux ans et des bons de souscription d'actions pour AWS.",
+     "script": "B: Changement de registre, on passe aux puces. Lia, pourquoi un centre de données pour l'IA a-t-il besoin de lasers ?\nA: Parce que le cuivre ne suit plus ? C'est ce que tu vas me dire.\nB: Exactement. Next l'explique bien. Les cartes graphiques d'une même baie échangent des volumes énormes. Sur une liaison à deux cents gigabits par seconde, le cuivre ne porte utilement qu'à un ou deux mètres. Au-delà, il faut des circuits qui réamplifient, et ils consomment.\nA: Et la fibre ?\nB: Elle règle le problème, mais il faut à chaque bout un petit moteur qui transforme l'électricité en lumière et inversement. STMicroelectronics savait faire presque tout ce moteur. Sauf la source de lumière. Le silicium conduit bien la lumière, mais il la produit mal.\nA: D'où Almae.\nB: Une société de Marcoussis, dans l'Essonne, qui fait des lasers au phosphure d'indium. ST obtient une licence exclusive, récupère une quarantaine d'ingénieurs et un site de production. Avec ça, ST lance Lumiere, une plateforme complète : le laser, la photonique sur silicium, l'électronique rapide, et un microcontrôleur pour piloter le tout.\nA: Je te coupe sur un point, parce que le communiqué parle de chaîne d'approvisionnement européenne indépendante.\nB: Je savais que tu le relèverais.\nA: Next le relève aussi. Almae appartient au groupe chinois Accelink. Indépendante, peut-être. Souveraine, non.\nB: Juste. Côté argent, le gros morceau, c'est Amazon Web Services. Un contrat pluriannuel de plusieurs milliards de dollars, selon un document remis au gendarme boursier américain. Les lasers seront fabriqués à Tours, avec plus de deux cent cinquante millions de dollars d'investissement sur deux ans.\nA: Et le montage financier est curieux.\nB: Plus AWS achète de lasers, plus il gagne le droit de devenir actionnaire de ST à prix fixe, jusqu'à environ treize millions et demi d'actions. ST sécurise ses volumes, Amazon prend une option sur son fournisseur.\nA: Pourquoi ça te plaît autant ?\nB: Parce que c'est un des rares maillons de l'IA où un industriel européen a un vrai savoir-faire. Et parce que l'argument de ST est juste : une carte graphique qui attend ses données coûte aussi cher qu'une carte qui calcule.\nA: Tu vois l'image ? Des milliers de puces dans une baie, et entre elles, au lieu de câbles de cuivre qui chauffent, des fils de lumière nés à Tours.",
+     "flag": "Le Monde (accord AWS) fermé aux robots. Détails financiers d'après Next, qui cite le communiqué et le document remis à la SEC.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/274324/stmicroelectronics-veut-devenir-le-maitre-de-la-lumiere-dans-les-datacenters-ia/"
+      }
+     ]
+    },
+    {
+     "id": "govee",
+     "title": "Une seule clé pour trente-sept millions d'objets",
+     "kicker": "Vie privée · Objets connectés · divulgation coordonnée",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "summary": "Le chercheur Sammy Azdoufal a découvert que l'appli Govee Home signait ses jetons d'accès avec une clé unique, le nom de l'appli, ce qui permettait d'usurper n'importe quel compte. Il estime à 37,6 millions les appareils exposés et liste 64 failles. Govee a changé la clé trois jours après le premier rapport, publié trois bulletins critiques le 16 décembre et dit n'avoir vu aucune exploitation.",
+     "script": "A: Des fils de lumière, on passe à des ampoules, et à une bouilloire. Imagine une bouilloire connectée qui se met à chauffer à vide, toute seule, plusieurs fois de suite.\nB: C'est une expérience ?\nA: Oui, menée en environnement contrôlé par un chercheur indépendant, Sammy Azdoufal. Sur une bouilloire Govee, la marque chinoise d'éclairage connecté. Next raconte toute l'histoire.\nB: Et la faille principale ?\nA: Elle est d'une simplicité gênante. Pour signer le jeton qui te connecte au service, l'application Govee Home utilisait une clé unique. Et cette clé, c'était le nom de l'application.\nB: Attends. GoveeHome ?\nA: GoveeHome. Et comme les identifiants des utilisateurs sont de simples numéros, attribués dans l'ordre, avec la clé on pouvait fabriquer un jeton pour n'importe quel compte.\nB: Donc prendre la main sur ses appareils.\nA: Le chercheur estime le périmètre à environ trente-sept millions d'appareils dans le monde. Il dit avoir relevé près de quinze millions de comptes, dont environ deux cent soixante-dix mille en France. Et il liste soixante-quatre failles au total.\nB: Lesquelles t'inquiètent le plus ?\nA: Celles qui touchent à la vie privée. Lire les coordonnées GPS des domiciles, quand l'appli allume la lumière au coucher du soleil. Transférer les appareils d'un autre sur son compte. Programmer sur les serveurs de Govee des automatisations invisibles pour la victime.\nB: Et la réaction de Govee ?\nA: Plutôt bonne, pour une fois. Premier dossier envoyé le deux novembre, clé changée trois jours plus tard, prime versée, publication coordonnée le dix-sept décembre. Trois bulletins critiques, et Govee dit n'avoir trouvé aucune trace d'exploitation.\nB: Et la bouilloire ?\nA: Désaccord. Le chercheur dit qu'elle est restée allumée plus de quatre-vingt-dix secondes à chaque essai avant que la sécurité coupe. Govee dit ne pas avoir reproduit, mais a limité les mises en marche à distance.\nB: Ce qui me frappe, c'est le rapport avec notre histoire de la semaine. Pas besoin d'une IA pour trouver ça.\nA: Non. Mais une IA aurait pu le trouver à grande échelle. Le conseil, pour tes objets connectés : un mot de passe unique pour leur appli, et la commande à distance coupée sur tout ce qui chauffe.",
+     "flag": "Nombres de comptes et d'appareils : estimations du chercheur. Le test de la bouilloire n'a pas été reproduit par Govee. Le chercheur estime que certaines failles n'étaient pas corrigées fin novembre.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/274287/bouilloire-ampoule-ou-mur-lumineux-une-seule-cle-ouvrait-37-millions-dobjets-govee/"
+      }
+     ]
+    },
+    {
+     "id": "mistral-5",
+     "title": "Mistral 5 Nano, un modèle sur une seule carte",
+     "kicker": "IA · Modèles ouverts · publication",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Mistral publie par torrent deux modèles, puis la fiche de Mistral 5 Nano en préversion : environ 95 milliards de paramètres dont 7 actifs, texte et images, contexte d'un million de tokens, entraîné de zéro avec Nvidia, tient sur un seul GPU H100 en MXFP4. Licence MIT modifiée : accord requis au-delà d'un milliard de dollars de chiffre d'affaires. Le modèle Flash (422 milliards) n'a pas encore de fiche.",
+     "script": "B: À moi, et je reste dans le local. Jeudi, Mistral a posté sur X deux liens torrent. Pas de conférence, pas de démo.\nA: Comme en deux mille vingt-trois.\nB: La tradition maison. Deux fichiers, l'un d'environ soixante gigaoctets, l'autre d'environ deux cent soixante. Le soir, la fiche du premier est arrivée sur Hugging Face. Il s'appelle Mistral 5 Nano.\nA: Nano, pour combien de paramètres ?\nB: Environ quatre-vingt-quinze milliards. Mais seulement sept milliards actifs à chaque requête. C'est une architecture à experts : le modèle choisit les morceaux utiles pour chaque question.\nA: Ce qui veut dire, concrètement ?\nB: Qu'au format compressé MXFP4, il tient sur une seule carte H100 ou H200. Pas sur ton PC portable, il faut le dire. Mais dans une petite salle serveur d'entreprise, oui.\nA: Et il vaut quoi ?\nB: Selon Numerama, sur l'indice d'Artificial Analysis, il fait mieux que des modèles de taille comparable, et même qu'un modèle six fois plus gros. Il est surtout bon en agent en ligne de commande et en cybersécurité. Plus faible en culture générale.\nA: Cybersécurité. Après notre histoire de la semaine, ça me fait sourire jaune.\nB: C'est le dilemme de tous les modèles ouverts. Ce qui aide un défenseur à auditer son code aide aussi l'autre camp.\nA: Et la licence ?\nB: Une licence MIT modifiée. Libre, sauf pour les entreprises qui font plus d'un milliard de dollars de chiffre d'affaires ou qui revendent l'accès au modèle : elles doivent signer un accord avec Mistral.\nA: Donc ouvert, mais pas pour les géants.\nB: C'est ça. Et entraîné de zéro avec Nvidia, sur vingt et un mille milliards de tokens, selon Mistral. Contexte d'un million de tokens, texte et images en entrée.\nA: Pour une entreprise européenne qui ne veut pas envoyer ses documents aux États-Unis, c'est l'argument.\nB: C'est mon avis aussi. Le vrai test sera là : combien d'entreprises le feront vraiment tourner chez elles, plutôt que d'appeler une API ?",
+     "flag": "Scores d'après Numerama, qui cite Artificial Analysis ; non vérifiés. Le modèle Flash n'a pas encore de fiche détaillée.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2403697-mistral-publie-deux-nouveaux-modeles-dia-en-torrent-258-go-et-63-go-a-telecharger.html"
+      }
+     ]
+    },
+    {
+     "id": "bots-cloudflare",
+     "title": "Trois requêtes sur cinq : le Web appartient aux robots",
+     "kicker": "IA · Internet · données",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "summary": "Bilan annuel de Cloudflare (via MIT Technology Review) : environ trois requêtes web sur cinq viennent de robots. La part de Google parmi les robots déclarés passe de 37 % à 26 % entre janvier et novembre, quand OpenAI et Apple montent ; les robots qui collectent des données d'entraînement rattrapent ceux des moteurs de recherche. Claude représenterait environ la moitié des requêtes d'agents d'IA au dernier trimestre. Environ 90 réseaux portent la moitié des connexions.",
+     "script": "B: Puisqu'on parle de modèles, parlons de ceux qui lisent le Web à notre place. Trois sur cinq.\nA: Trois quoi ?\nB: Trois requêtes web sur cinq viennent de robots, pas d'humains. C'est le chiffre phare du bilan annuel de Cloudflare, raconté par MIT Technology Review. Cloudflare voit passer environ un cinquième du trafic mondial, d'où la précision.\nA: Des robots, il y en a toujours eu. Les moteurs de recherche.\nB: Justement, c'est la composition qui change. Parmi les robots qui se déclarent, Google pesait trente-sept pour cent en janvier, et vingt-six en novembre. OpenAI et Apple ont grimpé. Et quand Cloudflare classe les robots par usage, ceux qui ramassent des données pour entraîner des modèles ont presque rattrapé ceux qui indexent pour la recherche.\nA: Donc on publie, et ce sont surtout des machines qui lisent.\nB: Avec une nuance que donne Lai Yi Ohlsen, responsable de Cloudflare Radar. Une partie de ce trafic travaille pour des humains. Au lieu d'une personne qui visite cinq sites pour réserver des vacances, ce sont des milliers d'agents qui fouillent pour elle.\nA: Et le trafic humain a augmenté aussi, je précise. On n'est pas remplacés.\nB: Un détail qui va t'amuser. Selon Cloudflare, Claude a dépassé ChatGPT en septembre, et représente en moyenne la moitié des requêtes d'agents d'IA au dernier trimestre.\nA: Ça, c'est le chiffre d'un acteur sur sa propre détection. Mais moi, c'est un autre chiffre qui m'inquiète.\nB: Lequel ?\nA: Sur des dizaines de milliers de réseaux, environ quatre-vingt-dix portent la moitié des connexions. La concentration. Et l'article le dit : une panne chez un de ces géants, y compris chez Cloudflare, coupe d'énormes morceaux du Web d'un coup.\nB: Ça rejoint l'histoire de la semaine. Moins de points d'entrée, c'est plus simple à défendre, mais chaque point compte double.\nA: Et dernier chiffre pour respirer. Le douze août, pendant l'éclipse, le trafic Internet a chuté de près de moitié en Islande. Les gens étaient dehors, à regarder le ciel.\nB: Dans un Web où les robots sont majoritaires, la question qui vient, c'est : pour qui écrit-on, désormais ?",
+     "flag": "Chiffres de Cloudflare, mesurés par son propre algorithme de détection des robots, via MIT Technology Review.",
+     "sources": [
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/"
+      }
+     ]
+    },
+    {
+     "id": "theses-adobe",
+     "title": "Les mots de la machine dans les thèses, et le bouton d'Adobe",
+     "kicker": "IA · Écriture · étude non relue",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Trois chercheurs de la TÉLUQ (Daniel Lemire, Tania Longpré, Christian Jauvin) analysent environ 50 000 mémoires et thèses de six universités québécoises (2015 à 2026) : la part de textes au vocabulaire typique des modèles de langage passe de près de zéro avant 2023 à environ deux tiers en 2026 (rapport non relu par des pairs). Adobe ajoute à Photoshop et Lightroom un réglage pour désactiver l'IA générative, après l'interdiction de Photoshop 2027 aux photographes du New York Times.",
+     "script": "A: Pour qui on écrit, et avec quoi. Hugo, comment reconnaît-on un texte écrit avec l'aide d'une IA ?\nB: Aux mots, visiblement. Trois chercheurs de l'université TÉLUQ, à Montréal : Daniel Lemire, Tania Longpré et Christian Jauvin. Ils ont analysé environ cinquante mille mémoires de maîtrise et thèses, déposés dans six universités québécoises entre deux mille quinze et deux mille vingt-six. Plus de la moitié en français.\nA: Et ils cherchent quoi ?\nB: Les mots que les modèles de langage aiment trop. Garantir, renforcer, accru, notable, précieux, approfondi, crucial. Leur estimation de la part de textes touchés reste proche de zéro jusqu'en deux mille vingt-trois. Puis environ un quart en deux mille vingt-quatre, la moitié en deux mille vingt-cinq, et environ deux tiers en deux mille vingt-six.\nA: Avec une réserve importante. Ils ne disent pas que ces textes sont écrits par une IA.\nB: Non. Ça peut être une reformulation, une correction, une traduction. Next évoque aussi les correcteurs et traducteurs automatiques. Et c'est un rapport technique mis en ligne par les auteurs, pas encore relu par des pairs.\nA: Il y a un détail que j'adore. Le mot anglais « delve », approfondir, a explosé en deux mille vingt-trois et vingt-quatre. Puis il retombe en deux mille vingt-cinq. Les étudiants ont appris à le cacher.\nB: Ou les modèles ont changé de tics. Et les tirets cadratins aussi ont explosé, au passage.\nA: Ce qui m'intéresse, c'est l'autre réponse de la semaine, côté outils. Adobe ajoute à Photoshop et Lightroom un réglage pour désactiver l'IA générative. Les fonctions restent activées par défaut, mais on peut les griser.\nB: Pourquoi maintenant, après avoir mis de l'IA partout ?\nA: Next a une hypothèse. Le New York Times a interdit à ses photographes Photoshop deux mille vingt-sept, précisément à cause de ces fonctions. Adobe ne le cite pas, mais reconnaît qu'un photojournaliste peut avoir besoin de s'en passer complètement.\nB: Je trouve ça sain. Un outil professionnel doit permettre de prouver ce qu'on n'a pas fait.\nA: D'accord avec toi, pour une fois sans réserve. Mon verdict : la valeur d'un travail va se mesurer aussi à sa traçabilité. Ce qu'on a fait avec la machine, et ce qu'on a fait sans elle.",
+     "flag": "Rapport des chercheurs de la TÉLUQ non relu par des pairs, non lu directement (via Next). Le lien entre la décision d'Adobe et le New York Times est une hypothèse de Next.",
+     "sources": [
+      {
+       "label": "Next, thèses québécoises",
+       "url": "https://next.ink/274344/lia-generative-utilisee-dans-une-majorite-de-theses-quebecoises-change-le-vocabulaire/"
+      },
+      {
+       "label": "Next, Adobe",
+       "url": "https://next.ink/274638/apres-avoir-mis-de-lia-generative-partout-adobe-ajoute-un-bouton-pour-la-desactiver/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : la mémoire d'Apple, les puces volées, une voix qui écoute en parlant",
+     "kicker": "Brèves",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "summary": "Apple et Micron : 8,5 milliards de dollars d'engagements pour de la mémoire LPDDR5X produite en Virginie à partir de 2028. Californie : deux hommes inculpés pour le vol de camions chargés de puces Nvidia estimées à 200 millions de dollars, toutes rendues. Google lance Gemini Live Duplex 1, modèle vocal en duplex intégral. Canada : la loi C-22 sur l'accès légal adoptée par les Communes, sans interdiction explicite d'affaiblir le chiffrement. Claude Quick Write : dictée dans d'autres applis.",
+     "script": "A: Les brèves, et on commence par toi.\nB: Apple et Micron annoncent huit milliards et demi de dollars d'engagements pour de la mémoire fabriquée aux États-Unis. De la LPDDR5X, pour les modems d'Apple, produite en Virginie à partir de deux mille vingt-huit. Micron y ajoute plus d'un milliard d'investissement.\nA: En Californie, la police de Fontana a intercepté le neuf décembre un camion volé chargé de puces Nvidia. Valeur estimée, environ deux cents millions de dollars. Une deuxième remorque retrouvée, deux hommes inculpés. Toutes les puces sont rendues à Nvidia, et le FBI enquête sous l'angle de la sécurité nationale.\nB: Chez Google, à côté de Titanium dont on parlait hier, il y avait un modèle vocal qui m'intéresse plus. Gemini Live Duplex un. Duplex intégral : il écoute, regarde et parle en même temps. Il peut donner des signes d'écoute pendant que tu parles, et t'interrompre.\nA: Et chaque flux audio porte un filigrane, selon Next. Je note.\nB: Toi, Lia ?\nA: Le Canada. La Chambre des communes a adopté le neuf décembre la loi C-22 sur l'accès légal. L'association OpenMedia, opposée au texte, explique que le gouvernement a rejeté plusieurs garde-fous du Sénat, dont une interdiction explicite des ordres qui affaiblissent le chiffrement. Le texte permettrait d'imposer la conservation des métadonnées jusqu'à six mois, et des ordres secrets aux fournisseurs. Une contestation constitutionnelle est probable selon eux.\nB: C'est la lecture d'une association militante, à garder en tête.\nA: Absolument. Et une dernière, rapide : Claude, l'assistant d'Anthropic, propose en bêta une dictée qui écrit directement dans les autres applications, sauf les terminaux et les champs de mot de passe. Je n'ai lu que le début de l'article de The Verge.\nB: Une voix de synthèse qui parle d'une IA qui écrit sous la dictée. Bonne façon de finir.",
+     "flag": "C-22 : lecture d'OpenMedia, association opposée au texte ; texte de loi non lu. Claude Quick Write : seul le début de l'article de The Verge a été lu. Puces volées : enquête en cours, suspects présumés innocents.",
+     "sources": [
+      {
+       "label": "Ars Technica, Apple et Micron",
+       "url": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/"
+      },
+      {
+       "label": "Ars Technica, puces volées",
+       "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/"
+      },
+      {
+       "label": "Next, modèles Google",
+       "url": "https://next.ink/274414/batterie-de-nouveaux-llm-chez-google-dont-gemini-titanium-pour-la-cybersecurite/"
+      },
+      {
+       "label": "OpenMedia",
+       "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "La Maison de Piranèse, le Père Noël de L. Frank Baum, les Rus à Constantinople, un roi qui tient dans un fémur, et deux livres pour après : une mosaïque byzantine et une Rome sans empereurs",
+   "intro": "Bonsoir, et bienvenue dans Parchemin et Plasma, la bibliothèque.\n\nCe soir, le fil rouge, ce sont les mondes qu'on habite sans en connaître les bords. Une maison infinie dont la mer occupe les étages du bas. Une forêt peuplée d'immortels, d'où sort un enfant trouvé qui deviendra le Père Noël. Un empire, Byzance, que des marchands venus du Nord découvrent à coups de rames et de raids.\n\nOn commence par Piranèse, de Susanna Clarke, que tu as dans ta bibliothèque depuis mai. Puis on ouvrira un vieux livre pour enfants de mille neuf cent deux, plus sombre qu'on ne croit. On suivra les Rus jusqu'à Constantinople, on passera par Caen où l'on va rouvrir deux tombeaux royaux. Et deux livres pour après.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nPour Piranèse, je m'appuie sur la critique de Gary K. Wolfe dans Locus. Celles de Tor.com et de la Los Angeles Review of Books étaient fermées aux robots. Pour SPQR, la critique du Guardian était fermée aussi ; j'ai lu celles de Kirkus et de The New Republic. Le texte de L. Frank Baum, lui, est lu directement, sur le Projet Gutenberg.\n\nBonne soirée, bon week-end, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "piranese",
+     "title": "L'œuvre : Piranèse, un narrateur qui en sait moins que toi",
+     "kicker": "L'œuvre · Fantasy · fond",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "Piranèse (Susanna Clarke, 2020), en bibliothèque depuis mai : un narrateur naïf vit dans une Maison infinie de salles et de statues, avec la mer aux étages inférieurs, et un seul autre vivant, l'Autre. Pour Gary K. Wolfe (Locus), un roman trois fois plus court que Jonathan Strange, une voix archaïsante à majuscules, un narrateur en retard sur le lecteur, et une structure qui rend le livre hypnotique. Sans dévoiler le mystère.",
+     "script": "Imagine des salles qui s'enchaînent à perte de vue. Des murs couverts de statues de marbre, des faunes, des centaures, un éléphant portant une tour. Aux étages du bas, la mer. Elle monte, elle descend, elle inonde parfois les vestibules. Aux étages du haut, les nuages. Et un homme qui vit là, qui pêche, qui note les marées, et qui croit sincèrement que ce monde est le seul qui existe.\n\nC'est le décor de Piranèse, le deuxième roman de Susanna Clarke, paru en deux mille vingt. Tu l'as acheté en mai. Je ne vais rien te dévoiler au-delà du point de départ, parce que ce livre repose sur ce qu'il cache.\n\nGary K. Wolfe, critique de Locus depuis plus de trente ans, commence par ce que tout le monde remarque. Le livre fait environ un tiers de la longueur de Jonathan Strange et Mr Norrell, le premier roman de Clarke, ce pavé sur des magiciens anglais du dix-neuvième siècle. Et il n'a rien à voir en apparence. Pas d'Angleterre, pas de foule de personnages. Une Maison, un narrateur, et un seul autre vivant, qu'il appelle l'Autre. Le reste de la population, ce sont des squelettes, que le narrateur visite et honore.\n\nCe qui fait le livre, pour Wolfe, c'est la voix. Le narrateur écrit son journal avec des majuscules aux Noms importants, comme au dix-huitième siècle. Il date ses entrées selon son propre calendrier : le septième jour du cinquième mois de l'année où l'albatros vint dans les salles du sud-ouest. Il parle de Science et de Raison avec une déférence presque enfantine. Le ton est archaïque, cérémonieux, et d'une gentillesse désarmante.\n\nPuis Wolfe pointe le vrai pari de Clarke. Son narrateur est ingénu, et il reste plusieurs pas derrière le lecteur pendant une grande partie du roman. Toi, tu remarques des détails qui clochent. Lui ne les voit pas. Le nom même de Piranèse lui a été donné par l'Autre, avec une certaine ironie. Il renvoie au graveur italien du dix-huitième siècle, célèbre pour ses prisons imaginaires, des architectures impossibles d'escaliers et de voûtes.\n\nWolfe compare le décor à Gormenghast, à une sorte d'au-delà existentialiste, et même à une cosmologie fermée comme celles de Ted Chiang. Tu as Chiang, d'ailleurs. Et puis le livre change de nature, et devient une énigme. Wolfe refuse d'en dire plus, et je fais pareil.\n\nSon verdict, c'est un adjectif qu'il dit lui revenir sans cesse : hypnotique. Il parle d'une performance narrative stupéfiante, qui prend de vrais risques. Le risque principal, c'est ce narrateur en retard sur toi. Beaucoup de romans s'effondrent quand le lecteur comprend avant le héros. Celui-ci, selon Wolfe, en tire au contraire sa force, parce que la structure ne pourrait pas être racontée autrement.\n\nUne chose m'intéresse pour toi, lecteur de Gene Wolfe et de L'Ombre du bourreau. C'est la même famille de livres : un narrateur dont la perception est le sujet même du roman. Chez Wolfe, le narrateur dit tout se rappeler. Chez Clarke, il ne se rappelle presque rien.\n\nAlors, au moment d'ouvrir Piranèse, la vraie question n'est pas ce que cache la Maison. C'est : jusqu'où acceptes-tu de voir ce que le narrateur ne voit pas ?",
+     "flag": "Analyse appuyée sur la seule critique de Locus (Gary K. Wolfe, 2020). Aucun élément du mystère n'est dévoilé.",
+     "sources": [
+      {
+       "label": "Locus, Gary K. Wolfe",
+       "url": "https://locusmag.com/2020/09/gary-k-wolfe-reviews-piranesi-by-susanna-clarke"
+      }
+     ]
+    },
+    {
+     "id": "baum-santa",
+     "title": "Les racines : le Père Noël de L. Frank Baum, un enfant trouvé dans la forêt",
+     "kicker": "Les racines · Domaine public · fond",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "image",
+     "summary": "The Life and Adventures of Santa Claus (L. Frank Baum, 1902, domaine public) : Claus, bébé abandonné, est recueilli par une nymphe dans la forêt de Burzee, peuplée de fées, de Knooks et de Ryls. Il taille le premier jouet un soir d'hiver, les Knooks ne lui prêtent leurs rennes qu'une nuit par an, d'où la veille de Noël. Tyler Dean (Reactor) revient sur le film en volumes animés de Rankin/Bass (1985), qu'il juge le plus étrange et le meilleur du studio.",
+     "script": "D'une maison sans bords à une forêt sans route. Je commence par une phrase, traduite du texte original.\n\nAs-tu entendu parler de la grande forêt de Burzee ? Ma nourrice en chantait, quand j'étais enfant.\n\nC'est l'ouverture de La Vie et les Aventures du Père Noël, de L. Frank Baum, publié en mille neuf cent deux. Deux ans après Le Magicien d'Oz. Le livre est dans le domaine public, on le lit sur le Projet Gutenberg, et c'est ce que j'ai fait.\n\nBaum ne raconte pas un saint. Il invente une mythologie complète, comme un auteur de fantasy. La forêt de Burzee est peuplée, dit-il, de Fées, de Knooks, de Ryls et de Nymphes, des immortels. Ak, le Maître Forestier du monde, y règne avec la reine des nymphes. Et la civilisation n'y est jamais entrée. Baum se demande même si elle y entrera un jour.\n\nUn soir, Ak trouve un bébé humain abandonné à la lisière. Une jeune nymphe, Necile, n'a jamais vu d'enfant : chez les immortels, tout le monde est adulte. Elle le recueille, une lionne l'allaite, et elle le nomme Claus.\n\nDevenu jeune homme, Claus découvre le monde des hommes, sa misère, ses guerres. Il quitte la forêt pour s'installer dans la Vallée Riante, près d'un bourg. Et c'est là que Baum place une scène magnifique de simplicité. Un hiver, la neige l'enferme chez lui. Il s'ennuie au coin du feu, avec un chat que lui a donné un Knook. Il prend un bout de bois et un couteau, juste pour passer le temps, en sifflant. Et sans l'avoir voulu, il sculpte un chat. C'est le premier jouet. Baum le dit avec aplomb : avant Claus, aucun enfant n'avait jamais possédé de jouet.\n\nLe livre a aussi sa part sombre. Des démons, les Awgwas, qui poussent les enfants à la méchanceté, s'en prennent à Claus. Il faut une vraie bataille, avec dragons et géants, entre les armées d'Ak et les leurs.\n\nEt puis il y a les rennes. Baum leur donne une origine de conte. Ils appartiennent aux Knooks, maîtres sévères, qui ne les prêtent qu'à une condition et pour une seule nuit par an. Claus demande quand tombe la veille de Noël. C'est cette nuit-là qu'on lui accorde. Voilà pourquoi, chez Baum, le Père Noël ne passe qu'une fois l'an : un contrat avec des créatures de la forêt.\n\nTyler Dean, sur Reactor, revient cette semaine sur l'adaptation en volumes animés du studio Rankin et Bass, en mille neuf cent quatre-vingt-cinq. Le film s'ouvre sur un conseil d'immortels qui débat du sort de Claus. Pour Dean, c'est le plus étrange et le meilleur des films de Noël de ce studio. Un récit de fantasy sur la mort, la cruauté et le mal, autant que sur la distribution des jouets.\n\nGarde cette image pour le vingt-quatre au soir : un homme seul dans la neige, qui taille un chat dans une bûche parce qu'il s'ennuie, et qui invente le jouet sans le savoir.",
+     "flag": "La fin du livre de Baum n'est pas dévoilée. Description du film d'après Reactor.",
+     "sources": [
+      {
+       "label": "Projet Gutenberg, L. Frank Baum",
+       "url": "https://www.gutenberg.org/ebooks/520"
+      },
+      {
+       "label": "Reactor, Tyler Dean",
+       "url": "https://reactormag.com/the-life-and-adventures-of-santa-claus-is-an-overlooked-classic/"
+      }
+     ]
+    },
+    {
+     "id": "byzance-rus",
+     "title": "Une vie partagée : les Rus et Byzance, six siècles de rames",
+     "kicker": "Les racines · Histoire · fond",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "transition",
+     "summary": "Monica White (Medievalists.net) retrace les liens entre Byzance et la Rus : des aventuriers scandinaves venus chercher l'argent des dirhams au huitième siècle, une ambassade de 839 à la cour de Louis le Pieux, des raids sur Constantinople (860), 700 mercenaires rus pour la Crète en 911, le baptême d'Olga dans les années 950 et celui de Vladimir vers 988, que les sources byzantines contemporaines ne mentionnent pas. Puis des pèlerins, des prêtres et des mosaïstes.",
+     "script": "Des immortels de Baum, on passe à des marchands très mortels. Venus du Nord, eux aussi, et poussés par l'argent.\n\nEn huit cent trente-neuf, une ambassade de l'empereur byzantin Théophile arrive à Ingelheim, à la cour de Louis le Pieux, le fils de Charlemagne. Dans la délégation, des hommes qui se disent Rus. Théophile demande à Louis de les aider à rentrer chez eux, parce que la route du retour est bloquée par des peuples féroces et sauvages. C'est la première mention datée des Rus, dans les Annales de Saint-Bertin.\n\nC'est l'historienne Monica White qui raconte cette scène, pour Medievalists.net. Elle la trouve stupéfiante : moins d'un siècle après leurs premières incursions en Europe de l'Est, des Scandinaves probablement païens fréquentent déjà la haute société byzantine.\n\nQui sont-ils ? Des aventuriers de la Scandinavie de l'Est, partis vers le milieu du huitième siècle chercher l'argent raffiné des dirhams que le califat abbasside venait de frapper, à plus de trois mille kilomètres. En échange, ils vendent fourrures, esclaves, cire et miel.\n\nLa relation, dit White, oscille sans cesse entre commerce et guerre. Vers huit cent soixante, les Rus attaquent Constantinople. Moins de dix ans plus tard, le patriarche Photius se vante de les avoir fait baptiser. En neuf cent onze, l'empereur Léon le Sage recrute sept cents Rus pour reprendre la Crète aux Arabes. Pari risqué, avec le souvenir de l'attaque encore frais. Et pourtant, les contingents nordiques continuent de servir dans l'armée et la marine byzantines, entre deux nouveaux raids.\n\nLe christianisme vient lentement. Olga, régente, est baptisée à Constantinople dans les années neuf cent cinquante. Elle a déjà un certain âge et ne convainc pas son fils. Il faut attendre Vladimir, et son alliance avec l'empereur Basile Deux, scellée vers neuf cent quatre-vingt-huit par un mariage avec Anne, la sœur de l'empereur. Un tournant majeur, dit-on toujours. White fait une remarque piquante : les sources byzantines contemporaines ne mentionnent même pas le baptême de Vladimir. Pour l'empire, rien n'avait vraiment changé. Le commerce et les mercenaires continuaient.\n\nCe qui change vraiment, c'est après. Les marchands rus ajoutent à leurs listes du vin, de l'huile, des livres liturgiques, des icônes et des reliques. Des pèlerins viennent voir les églises de Constantinople, et leurs récits sont parmi les meilleurs témoignages sur la ville avant le sac de mille deux cent quatre. Et dans l'autre sens, Byzance envoie des évêques, des prêtres, des peintres d'icônes, des maîtres bâtisseurs. Et des mosaïstes.\n\nGarde ce mot, mosaïste. On le retrouve tout à l'heure dans un roman.",
+     "flag": "D'après l'article de Monica White sur Medievalists.net.",
+     "sources": [
+      {
+       "label": "Medievalists.net, Monica White",
+       "url": "https://www.medievalists.net/2026/12/a-friend-in-a-foreign-land-byzantium-and-rus-in-the-middle-ages/"
+      }
+     ]
+    },
+    {
+     "id": "guillaume-mathilde",
+     "title": "Une vie : le Conquérant, réduit à un fémur",
+     "kicker": "Une vie · Histoire · annonce",
+     "forme": "brèves",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "summary": "Les tombeaux de Guillaume le Conquérant et de Mathilde de Flandre seront ouverts en mars 2027 à Caen, sous la direction du médecin légiste Philippe Charlier, pour l'année européenne des Normands. Il resterait de Guillaume un seul fémur, et 40 à 50 % du squelette de Mathilde, sans le crâne.",
+     "script": "Un fémur. C'est tout ce qui resterait de Guillaume le Conquérant. Et on va l'examiner de près.\n\nMedievalists.net rapporte que les tombeaux de Guillaume et de son épouse, Mathilde de Flandre, seront ouverts en mars deux mille vingt-sept, à Caen. Chacun repose dans l'abbaye qu'il a fondée : lui à Saint-Étienne, l'Abbaye aux Hommes, elle à la Trinité, l'Abbaye aux Dames.\n\nL'étude sera menée par le médecin légiste Philippe Charlier. Quelques jours de fouilles, puis six à neuf mois de laboratoire.\n\nPourquoi si peu de Guillaume ? Parce que son tombeau a été pillé deux fois, pendant les guerres de Religion puis sous la Révolution. Un examen ancien a jugé le fémur compatible avec lui. De Mathilde, il resterait quarante à cinquante pour cent du squelette, mais pas le crâne. Les deux restes sont conservés sous azote.\n\nCe qu'on espère apprendre : l'état de santé de la reine, et peut-être les circonstances de la mort du roi, pendant une campagne militaire en France en mille quatre-vingt-sept. Si l'ADN du fémur est assez conservé, on pourrait estimer la couleur de ses cheveux, de ses yeux et de sa peau.\n\nL'occasion, c'est l'année européenne des Normands, pour le millénaire de la naissance de Guillaume, traditionnellement daté de mille vingt-sept. Expositions en Normandie, une exposition à la British Library, des partenaires en Irlande, au Danemark, en Norvège et en Italie du Sud.\n\nOn en parlait le quatre décembre, avec Lawrence d'Arabie : un homme laisse des traces très inégales. Un livre écrit deux fois pour l'un, un seul os pour l'autre.",
+     "flag": "D'après Medievalists.net, qui cite l'AFP.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/william-the-conqueror-and-matilda-of-flanders-to-be-exhumed-in-2027/"
+      }
+     ]
+    },
+    {
+     "id": "taches",
+     "title": "Les racines : le vin sur la soie verte, et le pain sorti du four",
+     "kicker": "Les racines · Vie quotidienne · fond",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "transition",
+     "summary": "Danièle Cybulskie (Medievalists.net) présente, d'après Drea Leed, un traité de détachage du Kunstbuch, livre du quinzième siècle destiné aux sœurs de Sainte-Catherine de Nuremberg, qui entretenaient des vêtements liturgiques souvent verts : cendres de sarments pour la soie, jaune d'œuf contre la boue, argile contre la graisse de chariot, et la vapeur d'un pain chaud pour sécher la soie.",
+     "script": "Des os d'un roi aux vêtements de ses contemporains. Comment enlevait-on une tache de vin sur de la soie au quinzième siècle ?\n\nDanièle Cybulskie, l'animatrice du Medieval Podcast, raconte la réponse sur Medievalists.net, d'après le travail de la chercheuse Drea Leed. La source est un manuscrit du quinzième siècle, le Kunstbuch, le livre des arts. Il était destiné aux religieuses du couvent Sainte-Catherine de Nuremberg, qui fabriquaient et entretenaient les vêtements des prêtres. Souvent avec des tissus de seconde main, donnés par des familles riches, et qui n'arrivaient pas toujours propres : taffetas, brocart, damas, velours.\n\nLes vêtements liturgiques étaient souvent verts, alors le traité parle surtout de tissu vert. Les taches visées, dans l'ordre : le vin, ce qui se comprend chez des prêtres, l'urine, ce qui se comprend moins, et la graisse de chariot.\n\nVoici une recette, en substance. Pour rendre sa couleur à une soie verte, brûle des sarments de vigne et fais de leurs cendres une lessive. Lave la tache avec, et suspends le tissu à l'air, sans le laisser au soleil. Le conseil d'éviter le soleil revient souvent : signe, pense Cybulskie, que les teintures fanaient vite au contact des détachants.\n\nD'autres recettes sont plus surprenantes. Le jaune d'œuf frotté sur la boue pour l'absorber. L'argile sur la graisse de chariot. Et la préférée de Cybulskie : pour sécher vite une soie, pose dessus un pain chaud, tout juste sorti du four, et laisse sa chaleur entrer dans le tissu. À défaut de pain, une pierre chaude aspergée d'eau. C'est de la vapeur, celle qu'on utilise toujours pour détacher.\n\nLa dernière recette, Leed la trouve à la fois instructive et amusante. Laver une sous-robe : trois mesures de cendres dans un grand récipient, de l'eau bouillante puis froide, et on filtre à travers un tissu. On trempe la robe, et on frotte au savon le col, les manches, et partout où elle est en sueur. Mais attention à laver à froid, sinon le linge jaunit.\n\nJ'aime ce genre de texte pour une raison simple. Quand tu lis de la fantasy médiévale, les héros n'ont jamais de linge à laver. Ce livre rappelle que quelqu'un, quelque part, frottait les cols au savon de cendre.\n\nEt puisque tu aimes les mondes faits de vrais gestes, on passe à un roman construit autour d'un métier.",
+     "flag": "D'après Medievalists.net ; l'article de Drea Leed n'a pas été lu directement.",
+     "sources": [
+      {
+       "label": "Medievalists.net, Danièle Cybulskie",
+       "url": "https://www.medievalists.net/2026/12/how-did-medieval-people-remove-stains-from-their-clothes/"
+      }
+     ]
+    },
+    {
+     "id": "sarantium",
+     "title": "À lire ensuite : Sailing to Sarantium, de Guy Gavriel Kay",
+     "kicker": "À lire ensuite · Fantasy historique",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "conseil",
+     "summary": "Sailing to Sarantium (Guy Gavriel Kay, 1999), premier tome de la Mosaïque sarantine : Crispin, mosaïste qui a perdu sa femme et ses filles de la peste, est appelé par l'empereur à décorer la coupole d'un grand sanctuaire dans une Byzance transposée (règne de Justinien). Kate Nepveu salue une construction en mosaïque de points de vue ; Mary Anne Mohanraj et Christopher Cobb (Strange Horizons) y voient une réflexion sur l'art face au pouvoir, avec une intrigue parfois diffuse.",
+     "script": "D'un couvent de Nuremberg aux chantiers de Byzance. Le mosaïste promis tout à l'heure, le voici. Il s'appelle Crispin, et c'est le héros de Sailing to Sarantium, de Guy Gavriel Kay, paru en mille neuf cent quatre-vingt-dix-neuf.\n\nLa prémisse, rien de plus. Crispin pose des tesselles dans une ville d'Occident en ruine, qui ressemble à l'Italie après la chute de Rome. La peste lui a pris sa femme et ses deux filles. Il ne vit plus que pour son métier, et encore. Un jour arrive une convocation impériale : l'empereur de Sarance, une Byzance à peine déguisée, veut une coupole pour son grand sanctuaire. Crispin part. C'est le premier tome d'un diptyque, la Mosaïque sarantine.\n\nCe qui le rend singulier, c'est qu'il se tient entre l'histoire et la fantasy. Kate Nepveu, dans une critique de mille neuf cent quatre-vingt-dix-neuf, remarque qu'on reconnaît sans peine le règne de Justinien, les courses de chars, les factions bleue et verte. Mais dès le prologue, un cordonnier qui a parié sur une course a vu un fantôme sur le toit d'en face. Il existe un demi-monde de créatures surnaturelles, rare et décisif.\n\nElle insiste surtout sur la forme. Le livre est construit comme une mosaïque : une foule de points de vue, quelques dominants, beaucoup de petits, et chacun ajoute une tesselle. Un petit détail ici répond à un grand événement là-bas.\n\nStrange Horizons a publié une longue conversation entre deux critiques, Mary Anne Mohanraj et Christopher Cobb. Mohanraj lit d'abord le livre pour Crispin : brillant, lunatique, difficile, un homme qui a perdu le goût de vivre et peut-être va le retrouver. Cobb y voit autre chose : une réflexion sur l'art face au pouvoir, où les artistes survivent mais perdent leur liberté. Il rappelle que la coupole imite Sainte-Sophie, et les mosaïques de Crispin celles de Ravenne.\n\nPourquoi pour toi ? Tu as L'Empire n'a jamais pris fin, et tu viens d'entendre les Rus monter à Constantinople. Kay, c'est la même matière, vue de l'intérieur, par un artisan. Et si tu aimes chez Gemmell les hommes usés qui reprennent une dernière tâche, Crispin en est un, sans épée.\n\nPour qui n'est-il pas fait ? Les deux critiques de Strange Horizons le disent : Kay passe beaucoup de temps sur les personnages et les cultures, et l'intrigue n'est pas toujours resserrée. Si tu veux de l'action à chaque chapitre, passe ton chemin.\n\nMon conseil : lis-le lentement, comme on regarde une mosaïque, de près puis de loin.",
+     "flag": "La traduction française existe sous le titre « Voile vers Sarance » : de mémoire, à vérifier. Note de lecteurs Open Library non citable (un seul avis).",
+     "sources": [
+      {
+       "label": "Kate Nepveu, Steelypips",
+       "url": "https://steelypips.org/reviews/sarantium.html"
+      },
+      {
+       "label": "Strange Horizons",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/we-must-learn-to-bend-or-we-break-the-art-of-living-in-guy-gavriel-kays-sarantine-mosaic/"
+      }
+     ]
+    },
+    {
+     "id": "spqr",
+     "title": "À lire ensuite : SPQR, de Mary Beard, une Rome sans grands hommes",
+     "kicker": "À lire ensuite · Histoire",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "SPQR (Mary Beard, 2015), histoire de Rome de ses débuts au règne de Caracalla, centrée sur le Sénat et le peuple plutôt que sur les empereurs. Kirkus salue une historienne qui trie les mythes et l'histoire ; The New Republic note qu'elle ouvre sur Cicéron face à Catilina, ralentit sur les cinq premiers siècles et passe très vite sur les empereurs, avec des inscriptions et des épitaphes de gens ordinaires.",
+     "script": "Et pour finir, une question. Peut-on raconter Rome sans raconter les empereurs ?\n\nMary Beard, professeure de lettres classiques à Cambridge, répond oui dans SPQR, paru en deux mille quinze. Le titre est l'abréviation que les Romains donnaient eux-mêmes à leur État : le Sénat et le peuple romain.\n\nLa critique de The New Republic résume bien son parti pris, en la citant. Les qualités et le caractère de chaque empereur, écrit Beard, n'importaient pas beaucoup à la plupart des habitants de l'empire. Elle refuse de découper l'histoire en tranches de la taille d'un empereur. Caligula, Néron, Marc Aurèle passent en un éclair, dans un seul chapitre.\n\nÀ la place, elle ralentit là où les sources sont rares : les cinq premiers siècles, de Romulus aux guerres puniques, quand se forgent l'identité et les institutions romaines. Et elle va chercher les gens ordinaires dans les pierres. The New Republic cite l'épitaphe d'un ancien esclave, souvent en retard pour payer son loyer, qui se réjouit d'être désormais logé et nourri gratuitement pour l'éternité.\n\nElle ouvre son livre par une scène : Cicéron face à la conjuration de Catilina, son heure de gloire, qui finit pourtant par des exécutions sommaires. Et elle s'arrête à Caracalla, au troisième siècle, quand presque tous les hommes libres de l'empire deviennent citoyens. Le déclin et la chute ne l'intéressent pas. Elle veut comprendre comment une petite cité est devenue un empire.\n\nKirkus insiste sur l'autre qualité de Beard : elle trie les mythes et l'histoire. Les Romains, rappelle la critique, n'ont jamais planifié un empire, ils n'avaient même pas de cartes. Et ce qui les a fragilisés, c'est de n'avoir jamais réglé la succession, laissée à la chance, aux complots, et le plus souvent à la violence.\n\nPourquoi pour toi ? Tu as une histoire de la Rome antique, et le premier tome de L'Empire n'a jamais pris fin. SPQR fait le contrepoint : moins de batailles et de portraits, plus de structures et de vies minuscules.\n\nPour qui n'est-il pas fait ? The New Republic le dit sans détour : si tu veux les empereurs, leurs crimes et leurs passions, Beard ne te les donnera pas.\n\nMon verdict : le livre le plus utile pour lire autrement tous les autres livres sur Rome que tu possèdes déjà.",
+     "flag": "Critique du Guardian fermée. Note Open Library non citable (22 avis). Version française parue sous le même titre : à vérifier.",
+     "sources": [
+      {
+       "label": "Kirkus Reviews",
+       "url": "https://kirkusreviews.com/book-reviews/mary-beard/spqr/print"
+      },
+      {
+       "label": "The New Republic",
+       "url": "https://newrepublic.com/article/123219/citizens-united"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Le volume qui compte plus que le reste, le développé couché à mi-course, cent vingt grammes de glucides par heure et ce que ça coûte au ventre, le coach de Lauren Weeks, et la barre sans danger pour un cœur fragile",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nCe soir, le fil rouge, c'est ce qu'on peut enlever. L'amplitude complète, peut-être. L'allure trop rapide au seuil, sûrement. Des séances de trois fois par semaine quand deux suffisent. Et même, chez certains patients cardiaques, une interdiction de soulever.\n\nOn commence par une revue qui remet le volume au centre, et qui renvoie beaucoup de nos réglages fins au rang de détails.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nPour la revue sur l'hypertrophie, le développé couché à mi-course et l'étude sur les glucides, je n'ai lu que les résumés. Pour la cardiomyopathie, je m'appuie sur la synthèse de l'American College of Cardiology, pas sur l'article original. Pour la périménopause, sur le communiqué de l'université. Plusieurs articles sur HYROX étaient fermés aux robots, dont ceux du Times et du New York Times.\n\nBonne soirée, bonne séance, et bon week-end.",
+   "chapters": [
+    {
+     "id": "volume-hypertrophie",
+     "title": "L'étude : le volume d'abord, le reste ensuite",
+     "kicker": "L'étude · Hypertrophie · revue systématique",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Revue systématique (Journal of Bodywork and Movement Therapies, un auteur, enregistrée sur PROSPERO) des variables d'entraînement et de l'hypertrophie chez des pratiquants entraînés : 297 références, 52 lues en entier, 6 études retenues. Le volume de charge est la variable la plus constamment associée à l'hypertrophie ; répétitions, repos, amplitude, charge et configuration des séries pèsent moins quand volume et effort sont égalisés.",
+     "script": "Tu as sans doute passé des heures à régler des détails. Huit répétitions ou douze. Deux minutes de repos ou trois. Amplitude complète ou partielle. Et si la plupart de ces réglages comptaient moins qu'on le croit ?\n\nC'est la conclusion d'une revue systématique publiée dans le Journal of Bodywork and Movement Therapies. Je n'ai lu que le résumé. L'auteur, un chercheur brésilien qui signe seul, a cherché dans trois grandes bases toutes les études sur des pratiquants déjà entraînés. Pas des débutants, qui progressent avec à peu près n'importe quoi. Des gens qui ont déjà des années de barre.\n\nIl part de près de trois cents références. Il en lit cinquante-deux en entier. Il n'en garde que six.\n\nSix études, c'est peu. Retiens ce chiffre, on y revient.\n\nCe qu'il trouve : la variable la plus constamment liée à la prise de muscle, c'est le volume de charge. Grosso modo, les séries multipliées par les répétitions et par la charge. Les autres variables, la plage de répétitions, le temps de repos, l'amplitude, la charge externe, l'organisation des séries, semblent peser nettement moins. À une condition, que l'auteur répète : quand le volume et l'effort sont égalisés.\n\nCette condition, c'est toute la nuance. Ça ne veut pas dire que le repos ne compte pas. Ça veut dire que si tu te reposes plus longtemps, et que ça te permet de faire plus de travail total avec un vrai effort, c'est le travail total qui fait la différence. Pas le chronomètre en soi.\n\nC'est cohérent avec ce qu'on lisait hier sur le repos entre les séries : une méta-analyse qui ne tranchait rien. Et avec l'idée qui revient dans beaucoup de revues récentes : on cherche des réglages fins là où le gros levier reste la quantité de travail dur.\n\nMaintenant, la limite. Six études seulement, un seul auteur, une synthèse qualitative sans calcul commun. On ne peut pas en tirer une taille d'effet. Et l'auteur ne dit pas, dans le résumé, combien de personnes au total.\n\nEn programmation, ça donne une règle simple. Avant de changer de plage de répétitions, on vérifie que le volume de séries dures sur un groupe musculaire n'a pas baissé.\n\nMon verdict : prometteur, et rassurant pour qui se perd dans les détails, mais trop mince pour être solide.",
+     "flag": "Résumé seul. Six études incluses, synthèse qualitative, un seul auteur ; effectifs totaux non donnés dans le résumé.",
+     "sources": [
+      {
+       "label": "PubMed, J Bodyw Mov Ther",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43200263/"
+      }
+     ]
+    },
+    {
+     "id": "developpe-mi-course",
+     "title": "À tester : le développé couché, moitié basse seulement",
+     "kicker": "À tester · Force · essai croisé",
+     "forme": "mode d'emploi",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "summary": "Essai croisé randomisé chez 16 hommes entraînés (environ trois ans de pratique) : une série à l'échec à 12 RM au développé couché, en amplitude complète ou en ne faisant que la première moitié de la poussée. Gonflement musculaire mesuré par échographie (pectoral, deltoïde antérieur, triceps) et performance identiques. Plus de gonflement au pectoral qu'au triceps quelle que soit l'amplitude.",
+     "script": "La revue disait que l'amplitude compte moins que le volume. Voici une petite étude qui va dans ce sens, et qui donne une idée à essayer.\n\nSeize. C'est le nombre d'hommes entraînés recrutés pour cet essai, publié dans le même journal. Âge moyen vingt-trois ans, environ trois ans de pratique. Là encore, je n'ai lu que le résumé.\n\nLe protocole est un essai croisé : chacun fait les deux conditions, dans un ordre tiré au sort. Une série au développé couché, à l'échec, à la charge de ses douze répétitions maximales. Une fois en amplitude complète. Une fois en ne faisant que la première moitié de la poussée : de la poitrine jusqu'à mi-chemin, pas plus haut.\n\nOn mesure deux choses. Le gonflement des muscles juste après, par échographie, sur le pectoral, le deltoïde avant et le triceps. Et la performance : la charge, le nombre de répétitions, le volume.\n\nRésultat : aucune différence. Même gonflement, même charge, mêmes répétitions. Le seul effet net, c'est que le pectoral gonfle plus que le triceps, quelle que soit l'amplitude.\n\nAttention à ce que ça mesure. Le gonflement juste après une série, c'est un effet aigu. Ce n'est pas de la prise de muscle sur des semaines. Une seule série, seize personnes. On ne peut rien en conclure sur le long terme.\n\nMais ça suggère une option utile, en trois points. Un : si une épaule ou un coude proteste en haut du mouvement, la moitié basse peut garder le stimulus sur le pectoral. Deux : garde la même logique d'effort, à une ou deux répétitions de l'échec, sinon tu perds l'intérêt. Trois : fais-le sur un bloc de quatre semaines, en gardant l'amplitude complète sur une autre séance, pour ne pas perdre la force en fin de poussée.\n\nEt si tu fais du CrossFit, souviens-toi que le standard des pompes ou du développé en compétition exige l'amplitude complète. La moitié basse, c'est un outil de salle, pas une habitude.",
+     "flag": "Résumé seul. Effet aigu (gonflement après une série), pas d'hypertrophie mesurée dans le temps. Seize hommes jeunes entraînés.",
+     "sources": [
+      {
+       "label": "PubMed, J Bodyw Mov Ther",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43200490/"
+      }
+     ]
+    },
+    {
+     "id": "glucides-120",
+     "title": "La perf : cent vingt grammes par heure, et le ventre qui proteste",
+     "kicker": "La perf · Nutrition d'endurance · essai",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "summary": "Liverpool John Moores (avec Andrew Jones, Exeter) : huit marathoniennes très entraînées (record moyen environ 2 h 40) courent trois fois deux heures avec 60, 90 ou 120 g de glucides par heure. À 120 g/h, oxydation totale et exogène plus élevées et coût en oxygène réduit d'environ 1,5 à 2 %. Symptômes digestifs modérés à sévères dans tous les essais, maximaux à 120 g/h. En parallèle, HYROX change son règlement après l'incident de Pékin.",
+     "script": "Du muscle à l'endurance. Et à une question que se posent tous ceux qui courent longtemps : jusqu'où pousser les glucides pendant l'effort ?\n\nUne équipe de l'université John Moores de Liverpool, avec Andrew Jones, de l'université d'Exeter, publie cette semaine un essai dans le Journal of Applied Physiology. D'après le résumé, le point de départ est simple : les recommandations de glucides pour l'endurance viennent surtout d'études sur des hommes. Moins de quatre pour cent des études ont porté uniquement sur des femmes.\n\nIls recrutent donc huit marathoniennes très entraînées, d'un record moyen autour de deux heures quarante. Trois essais de deux heures de course, proches du seuil lactique. À chaque fois, une dose différente de glucides : soixante, quatre-vingt-dix ou cent vingt grammes par heure, en mélange de glucose et de fructose.\n\nLes résultats vont dans le sens de la dose. Plus on boit de glucides, plus le corps en brûle, et plus il brûle ceux qu'on lui apporte. Et à cent vingt grammes, le coût en oxygène de la course baisse d'environ un et demi à deux pour cent par rapport aux deux autres doses. En clair, on court la même allure en consommant un peu moins d'oxygène.\n\nMais il y a le revers, et les auteurs le disent nettement. Des symptômes digestifs modérés à sévères apparaissent dans tous les essais. Et ils sont les plus forts à cent vingt grammes : nausées, remontées, ballonnements, crampes. D'où leur conclusion : il faut personnaliser.\n\nHuit femmes, c'est très peu. Mais c'est un groupe rare, et les mesures au traceur isotopique sont lourdes à faire.\n\nLe ventre, justement, était au cœur d'un autre épisode cette semaine. À HYROX Pékin, une athlète australienne a perdu le contrôle de ses intestins en course, a continué, et a gagné, laissant derrière elle une piste souillée. Après plusieurs jours de polémique, elle s'est excusée et a renoncé à ses points. HYROX a reconnu qu'elle aurait dû être disqualifiée. Désormais, le règlement donne aux directeurs de course le pouvoir explicite de retirer un athlète pour raison médicale, quand des fluides corporels présentent un risque de contamination.\n\nKayla Henningsen, doctorante à l'université Monash, rappelait à ce propos que l'effort prolongé réduit le flux sanguin vers l'intestin, et que déshydratation, chaleur et choix alimentaires aggravent les symptômes.\n\nLe lien avec l'étude est direct. L'intestin s'entraîne, comme le reste. Les auteurs ne donnent pas de protocole dans le résumé, mais la logique de leur conclusion est claire : on ne découvre pas sa tolérance aux glucides le jour de la course. On monte par paliers, sur les sorties longues, en notant ce qui passe et ce qui ne passe pas. Soixante grammes par heure, puis quatre-vingt-dix, et seulement ensuite davantage, si le ventre suit. Et on teste avec les boissons et les gels qu'on utilisera vraiment, à l'allure de course.\n\nRetiens surtout le chiffre de l'étude : un à deux pour cent d'économie de course, contre un risque réel de crampes et de nausées. Sur un marathon, ce gain compte. Sur un HYROX d'une heure et demie, la question se pose autrement. À mon avis, la dose utile y est plus basse, mais personne ne l'a mesurée ici.\n\nCent vingt grammes par heure, ça se travaille à l'entraînement, jamais le jour de la course.",
+     "flag": "Résumé seul pour l'étude. Incident de Pékin d'après l'Illawarra Mercury ; les causes médicales ne sont pas connues. La montée par paliers (60, 90, puis plus) est un usage courant de terrain, pas un protocole tiré de cette étude.",
+     "sources": [
+      {
+       "label": "PubMed, J Appl Physiol",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43204260/"
+      },
+      {
+       "label": "Illawarra Mercury",
+       "url": "https://www.illawarramercury.com.au/story/9351665/hyrox-apologises-after-athletes-on-track-poo-trail-incident/"
+      }
+     ]
+    },
+    {
+     "id": "peressini",
+     "title": "Le geste : Anthony Peressini, le seuil plus lent et la force tous les jours",
+     "kicker": "La perf · HYROX · entretien",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "question",
+     "summary": "Anthony Peressini, coach et mari de Lauren Weeks (trois fois championne du monde HYROX), ingénieur de formation, au podcast Rox Lyfe : copier la qualité des répétitions, pas le volume (plus de 20 heures par semaine) ; le travail au seuil est souvent fait trop vite, viser au plus l'allure tenue une heure en course ; décomposer les ateliers (burpee broad jump, fentes) ; de la force six jours par semaine en petites doses.",
+     "script": "On ne se relève pas au niveau de la course, on retombe au niveau de ce qu'on a pratiqué. C'est une phrase d'Anthony Peressini, et elle résume assez bien sa façon d'entraîner.\n\nQui est-il ? Le mari et l'entraîneur de Lauren Weeks, trois fois championne du monde de HYROX. Il est dans le sport depuis deux mille dix-neuf, ingénieur de formation, membre du conseil scientifique de HYROX. Et, de son propre aveu, il passe un temps déraisonnable dans les statistiques de course. Il était cette semaine l'invité du podcast Rox Lyfe.\n\nPremière question : que copier d'une championne qui s'entraîne plus de vingt heures par semaine, quand on en a huit ou dix ? Sa réponse : la qualité des répétitions. Le squat des wall balls fait trop haut à l'entraînement, parce que personne ne compte, tu le referas en course. Le volume, en revanche, ne se copie pas. Lauren l'a construit en plusieurs années. Lui-même a essayé de faire une semaine de son programme. Il dit qu'il n'a pas tenu une journée.\n\nDeuxième point, le plus utile à mon avis : l'intensité du seuil. Peressini aime beaucoup le travail à faible intensité, mais pour ceux qui manquent de temps, il met l'accent sur l'intensité modérée. Et il pense que la plupart des gens font leur seuil trop vite. Son repère : l'allure que tu pourrais tenir une heure en course. Pour quelqu'un qui court le dix kilomètres en quarante minutes, c'est donc plus lent que quatre minutes au kilomètre. Et même cette allure-là, il la voit comme un plafond. Courir un peu trop vite à chaque séance, c'est accumuler de la fatigue et perdre le bénéfice du volume.\n\nTroisième point : décomposer. Lauren est connue pour ses burpees sautés en longueur. Pas seulement parce qu'elle en fait beaucoup. Peressini travaille les morceaux à part : pompes pour décoller du sol plus vite, soulevé de terre pour la charnière de hanche, mobilité, sauts verticaux et en longueur. Même logique pour les fentes avec sac : si c'est la remontée explosive qui coince, il essaie quelques semaines de fentes sautées ou de squats bulgares sautés.\n\nEnfin, la force. Même chez un athlète déjà bien plus fort que ce dont HYROX a besoin, il ne l'enlève pas. Ses athlètes en font six jours par semaine, mais à petites doses. Un jour du travail unilatéral, un autre un squat, ou trois séries de cinq au développé couché vers soixante pour cent.\n\nCe n'est pas une étude, c'est l'expérience d'un coach d'élite. Mais elle rejoint ce qu'on disait en début d'émission sur le volume dur, bien dosé.\n\nAlors, ta prochaine séance au seuil, tu la cours à quelle allure ?",
+     "flag": "Expérience de coach, pas une étude. Entretien rapporté par Rox Lyfe.",
+     "sources": [
+      {
+       "label": "Rox Lyfe",
+       "url": "https://roxlyfe.com/anthony-peressini/"
+      }
+     ]
+    },
+    {
+     "id": "deux-fois-semaine",
+     "title": "L'étude : deux séances suffisent, et le cœur fragile peut soulever",
+     "kicker": "L'étude · Force et santé · essai et cohorte",
+     "forme": "analyse",
+     "ouverture": "personnage",
+     "chute": "image",
+     "summary": "UNSW Sydney : essai randomisé de 12 semaines chez 48 femmes de 38 à 50 ans en périménopause ; deux séances de musculation par semaine donnent environ 1 kg de masse maigre et 55 kg de force aux jambes de plus que le groupe témoin, sans effet sur graisse, os ni marqueurs cardiométaboliques. Johns Hopkins (JACC Clinical Electrophysiology, résumé par l'ACC) : chez 355 personnes atteintes de cardiomyopathie arythmogène ou porteuses du gène, 2 à 4 heures de force par semaine ne sont pas associées à plus d'arythmies, contrairement à l'endurance.",
+     "script": "On passe à deux études qui parlent de doses minimales, et qui concernent peut-être quelqu'un dans ta salle.\n\nLa première vient de Mandy Hagstrom, professeure associée à l'université de Nouvelle-Galles du Sud, à Sydney. Son sujet, la périménopause, ces années de transition avant la ménopause. Elle le dit franchement dans le communiqué de l'université : ça ressemble à une étude basique, mais personne ne l'avait faite chez des femmes à ce moment de leur vie.\n\nQuarante-huit femmes de trente-huit à cinquante ans. Douze semaines. La moitié fait deux séances de musculation par semaine, quarante-cinq minutes à une heure, sur machines et poids modérés : presses, tirages, extensions, pompes. L'autre moitié ne change rien.\n\nRésultat : environ un kilo de masse maigre en plus que le groupe témoin. Et environ cinquante-cinq kilos de plus à la presse à jambes. Hagstrom souligne que deux séances par semaine donnent des gains proches de ce qu'on voit d'habitude avec trois séances sur des périodes plus longues chez des femmes plus jeunes.\n\nLes limites sont dites aussi. Pas d'amélioration de la graisse, de l'os, ni des marqueurs comme la glycémie ou le cholestérol. Pour l'os, il faudrait des impacts ou des charges lourdes, qu'ils n'ont pas testés.\n\nLa seconde étude est plus inattendue. Elle concerne la cardiomyopathie arythmogène, une maladie du cœur, souvent génétique, où l'endurance intense accélère la maladie et le risque d'arythmie. Les recommandations demandent donc de limiter l'effort aérobie intense. Mais personne n'avait vraiment étudié la musculation.\n\nUne équipe de Johns Hopkins a repris son registre, et la synthèse publiée par l'American College of Cardiology en donne les grandes lignes. Trois cent cinquante-cinq personnes, malades ou porteuses du gène. Celles qui faisaient surtout de la force, au moins deux heures par semaine, n'avaient pas plus d'arythmies graves que les sédentaires. Celles qui faisaient de l'endurance en avaient plus, comme attendu. Et ajouter de la force à l'endurance n'aggravait pas leur risque.\n\nLes auteurs restent prudents. Étude rétrospective, peu d'athlètes purement de force, presque personne au-delà de quatre heures par semaine. Il faudra des études prospectives. Et ce n'est en rien un conseil individuel : ce genre de décision se prend avec un cardiologue.\n\nMais l'idée est forte. Pour quelqu'un à qui on a interdit de courir, la barre pourrait rouvrir une porte.",
+     "flag": "Périménopause : d'après le communiqué de l'UNSW, article non lu. Cardiomyopathie : d'après la synthèse de l'ACC ; étude rétrospective, pas un conseil médical.",
+     "sources": [
+      {
+       "label": "UNSW Sydney",
+       "url": "https://www.unsw.edu.au/newsroom/news/2026/12/resistance-training-twice-a-week-improves-strength-and-lean-body"
+      },
+      {
+       "label": "American College of Cardiology",
+       "url": "https://www.acc.org/Latest-in-Cardiology/Articles/2026/12/14/16/00/Lifting-Exercise-Restrictions-in-Arrhythmogenic-Cardiomyopathy"
+      }
+     ]
+    },
+    {
+     "id": "trois-resumes",
+     "title": "L'étude en bref : le genou de l'ultra, la VO2max et les mains du partenaire",
+     "kicker": "L'étude · Trois résumés",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "transition",
+     "summary": "Trois résumés. 147 ultra-traileurs avec douleur fémoro-patellaire regroupés en cinq profils selon la zone douloureuse et les gestes qui la déclenchent. Sur 1 158 athlètes d'endurance (jeu de données public), le sexe n'explique qu'une part infime de la VO2max et rien du score d'efficacité. Essai de huit semaines (30 adultes) : la musculation contre la résistance manuelle d'un partenaire et la musculation aux poids progressent en force ; la prise de masse maigre expliquerait une partie du gain, analyse exploratoire.",
+     "script": "Avant les brèves, trois résumés lus cette semaine, plus courts, mais chacun avec une idée à garder.\n\nCent quarante-sept. C'est le nombre d'ultra-traileurs, de vingt à cinquante ans, qui ont eu mal à l'avant du genou dans l'année, et qu'une équipe a classés selon leurs symptômes. D'après le résumé, publié dans le Journal of Bodywork and Movement Therapies, un algorithme de regroupement fait apparaître cinq profils. Douleur sous la rotule déclenchée par l'appui à genoux. Douleur côté interne déclenchée par la course. Douleur autour de la rotule après un squat ou une longue position assise. Douleur des deux côtés déclenchée par les sauts, les escaliers et le squat. Et douleur sous la rotule déclenchée par la marche en côte. L'intérêt n'est pas de se diagnostiquer seul. C'est de comprendre que « mal au genou » recouvre sans doute plusieurs problèmes différents, qui ne relèvent pas du même traitement.\n\nDeuxième résumé, sur la VO2max, la consommation maximale d'oxygène, cet indicateur qu'on brandit pour tout. Une équipe a repris un jeu de données public de mille cent cinquante-huit athlètes d'endurance. Elle trouve un effet du sexe sur la VO2max statistiquement net, mais minuscule : il explique à peine plus d'un pour cent des écarts entre athlètes. Et sur un score d'efficacité, aucun effet. Les auteurs en tirent une leçon pour la détection des talents : ne pas tout miser sur la VO2max. Je la prolonge pour toi : à l'échelle d'un athlète entraîné, ce chiffre dit moins de choses qu'on ne le croit.\n\nTroisième résumé, plus modeste. Trente jeunes adultes, huit semaines, deux séances par semaine. Un groupe soulève des poids. Un autre fait les mêmes exercices, mais contre la résistance manuelle d'un partenaire, qui pousse ou retient. Un troisième ne fait rien. Les deux groupes actifs progressent nettement à la presse à jambes. Et une analyse exploratoire suggère qu'une partie de ce gain passe par la prise de masse maigre, même petite. Les auteurs insistent : étude minuscule, pas d'équivalence démontrée entre les deux méthodes. Mais la résistance manuelle reste une option crédible quand il n'y a pas de matériel. Un déplacement, un hôtel sans salle, un partenaire : il y a de quoi faire une séance.\n\nTrois résumés, trois rappels qu'un chiffre isolé, une douleur, un test, un groupe minuscule, ne vaut que par ce qu'on sait de lui. Place aux brèves.",
+     "flag": "Résumés seuls pour les trois études. La troisième est une analyse secondaire exploratoire d'un petit essai.",
+     "sources": [
+      {
+       "label": "PubMed, genou et ultra",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43200313/"
+      },
+      {
+       "label": "PubMed, VO2max et sexe",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43203083/"
+      },
+      {
+       "label": "PubMed, résistance manuelle",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43200423/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : un deuil à Londres, Yohan Durand quitte la route, l'historique des ultras",
+     "kicker": "Brèves",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "summary": "Mike Flavell, entraîneur de rugby d'une soixantaine d'années, est mort après un malaise lors du HYROX de Londres le 5 décembre ; troisième décès en course HYROX cette année selon The Athletic. Yohan Durand (2 h 09 au marathon) arrête la route à 41 ans, vise un trail de 30 km en mai et l'UTMB, après une opération au talon. RacePace intègre la base de la DUV (plus de 10 millions de performances en ultra).",
+     "script": "Pour finir, trois brèves, dont une grave.\n\nMike Flavell, entraîneur du club de rugby de Caithness, en Écosse, est mort après s'être effondré pendant le HYROX de Londres, le cinq décembre. Il avait une soixantaine d'années. Il courait en double mixte avec sa fille Emily, pour une association de soutien aux malades du cancer. Selon The Athletic, cité par Bleacher Report, c'est le troisième décès en course HYROX cette année. Les causes ne sont pas publiées, et il serait faux d'en tirer des conclusions. Mais ça rappelle qu'une épreuve de masse demande un vrai dispositif médical, et qu'un bilan cardiaque avant de s'y lancer n'est jamais du temps perdu.\n\nYohan Durand arrête la route. À quarante et un ans, le coureur de Bergerac, record personnel de deux heures neuf au marathon, a bouclé Valence le six décembre en deux heures dix-neuf, et tourne la page. Pas celle de la compétition : il s'est inscrit en mai à un trail de trente kilomètres en Dordogne, avec l'intention de le gagner, et parle déjà de l'UTMB. Il est opéré aujourd'hui même d'un problème osseux au talon. U-Trail fait remarquer, à juste titre, que le trail n'est pas plus doux pour le tendon d'Achille : les montées chargent fort le mollet.\n\nEnfin, un outil pour ceux qui préparent un ultra. La plateforme autrichienne RacePace, qui construit des plans de course segment par segment, intègre maintenant les résultats de la base de l'association allemande d'ultramarathon. Plus de dix millions de performances, plus de deux millions et demi de coureurs. L'idée : ton historique de courses complète ce que dit ta montre.\n\nUn plan d'ultra commence toujours par la même ligne, la plus simple : tester sa nutrition à l'entraînement.",
+     "flag": "Décès : causes non publiées. RacePace : communiqué de l'entreprise.",
+     "sources": [
+      {
+       "label": "Bleacher Report",
+       "url": "https://bleacherreport.com/articles/25546474-rugby-coach-dies-after-being-hospitalized-following-collapse-hyrox-race"
+      },
+      {
+       "label": "U-Trail",
+       "url": "https://www2.u-trail.com/yohan-durand-le-champion-de-france-de-semi-marathon-arrete-sa-carriere-sur-route-et-vise-les-trails-de-30-km/"
+      },
+      {
+       "label": "Fitt Insider",
+       "url": "https://insider.fitt.co/press-release/racepace-partners-with-duv-to-bring-ultramarathon-race-history-into-personalized-race-planning/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
