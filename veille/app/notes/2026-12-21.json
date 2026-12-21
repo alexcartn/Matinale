@@ -1,0 +1,648 @@
+{
+ "version": 2,
+ "date": "2026-12-21",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "L'AdBlue vide ne coupera plus le moteur aux États-Unis, l'Europe rappelle qui devient constructeur, deux demandes de Komatsu qui estiment au lieu de mesurer, et huit cent cinquante moteurs Caterpillar pour un centre de données",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le lundi vingt et un décembre.\n\nLe fil de ce matin, c'est le logiciel qui a le droit de dire non. Pendant dix ans, un calculateur moteur a eu le pouvoir de ralentir une machine, puis de l'arrêter, quand le liquide de dépollution manquait. Aux États-Unis, ce pouvoir vient de lui être retiré.\n\nOn commence par cette décision de l'agence américaine de l'environnement, puis on écoute ceux qui s'en réjouissent et ceux qui s'en inquiètent. Ensuite, côté européen, le règlement Machines arrive dans un mois, et il pose une question simple : qui devient constructeur quand on modifie une machine ? Puis deux demandes de brevet de Komatsu, un centre de données alimenté par des moteurs à pistons, la première pelle d'une nouvelle ligne Volvo, et un constructeur chinois de mini-pelles qui vit de moteurs japonais.",
+   "outro": "Voilà pour ce lundi. Ce qui manque.\n\nPour les brevets, la base européenne a limité mes recherches après quelques requêtes ce matin. Je n'ai lu que les résumés des deux demandes chinoises de Komatsu : les revendications ne sont pas disponibles par cet outil. La base se remplit avec du retard, il y aura donc sans doute plus à dire jeudi.\n\nPlusieurs sites étaient fermés aux robots : For Construction Pros, Construction Equipment Guide et une partie d'Equipment World. Je n'ai donc que les titres des nouvelles mini-pelles Volvo et John Deere, et d'une commande de moteurs pour Hyundai en Amérique du Nord. Rien de solide ce matin sur les interfaces opérateur ni sur l'écoconception, dont un flux est en panne.\n\nBonne semaine, et à demain.",
+   "chapters": [
+    {
+     "id": "epa-derate",
+     "title": "La Une : l'AdBlue vide ne coupera plus le moteur",
+     "kicker": "Normes · États-Unis · règle finale",
+     "summary": "Le 18 décembre, l'agence américaine de l'environnement supprime l'obligation de brider puis d'arrêter un moteur diesel neuf quand le liquide de dépollution manque ou que le post-traitement tombe en panne, routier et non routier, à partir des modèles 2027. Une alerte sonore ou visuelle la remplace.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "Quatre heures. C'est le délai qu'avait jusqu'ici un engin de chantier américain avant de tomber au ralenti, quand son réservoir de liquide de dépollution était vide. Ce liquide, c'est l'AdBlue, la solution d'urée qui permet au catalyseur de réduire les oxydes d'azote.\n\nJeudi dernier, le dix-huit décembre, l'agence américaine de l'environnement a publié sa règle finale. Elle supprime purement et simplement l'obligation de brider le moteur. Plus de perte de puissance, plus d'arrêt. À la place, l'opérateur reçoit une alerte, sonore, visuelle, ou les deux. La règle vaut pour les moteurs diesel neufs, routiers et non routiers, à partir de l'année modèle deux mille vingt-sept. Les machines agricoles sont dedans.\n\nPour mesurer le chemin parcouru, il faut remonter d'un an. En août deux mille vingt-cinq, l'agence publiait une simple recommandation pour le parc existant. Elle demandait aux constructeurs de réécrire le logiciel de gestion de l'AdBlue. Au lieu du ralenti après quatre heures, une baisse de couple d'un quart après trente-six heures, de moitié après cent heures, et jamais d'arrêt. John Deere, Case et New Holland ont publié cet automne des mises à jour dans ce sens. Chez Deere, d'après Equipment World, l'opérateur dispose d'environ vingt heures avant le bridage, et la machine descend ensuite vers trente pour cent de sa puissance au lieu de caler.\n\nCette fois, ce n'est plus une recommandation, et ce n'est plus un compromis. Le bridage disparaît des obligations.\n\nPourquoi maintenant ? L'agence a demandé en février aux quatorze constructeurs qui équipent plus de quatre-vingts pour cent des véhicules à AdBlue leurs données de pannes. En mars, elle a autorisé les capteurs d'oxydes d'azote à remplacer les capteurs de qualité d'urée. La logique est constante : c'est la fiabilité du système qui pose problème, pas la mauvaise volonté des opérateurs. L'administrateur Lee Zeldin le dit à sa manière, avec l'image de l'opérateur qui perd des journées de travail à cause d'un capteur défaillant.\n\nPour un ingénieur, la question est plus fine. Le bridage n'était pas seulement une punition. C'était le seul levier qui garantissait que le catalyseur reste alimenté. Sans lui, le respect des limites d'émission repose sur la discipline de l'utilisateur et sur la qualité du diagnostic embarqué. Le logiciel ne force plus, il informe.\n\nEt c'est là qu'est l'enjeu pour les constructeurs. Une alerte qu'on peut ignorer doit être plus claire, plus précoce et mieux expliquée qu'un arrêt qu'on subit. Le diagnostic doit distinguer un réservoir vide d'un capteur fou, sinon l'opérateur apprend vite à ne plus regarder l'écran.\n\nReste une question que la règle ne tranche pas : combien de machines rouleront désormais des semaines sans AdBlue, et qui le mesurera ?",
+     "flag": "Règle lue à travers Equipment World et Work Truck, pas dans le texte publié au registre fédéral. La date d'entrée en vigueur exacte n'est pas précisée dans ces articles.",
+     "sources": [
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/business/article/16582456/epa-eliminates-diesel-engine-derate-requirement-for-2027"
+      },
+      {
+       "label": "Work Truck",
+       "url": "https://www.worktruckonline.com/news/final-epa-2027-diesel-emissions-rule-eliminates-def-engine-deratements-eases-mandates"
+      }
+     ]
+    },
+    {
+     "id": "epa-debat",
+     "title": "Le face-à-face : quatre-vingt-dix pour cent, à moitié prix ?",
+     "kicker": "Normes · États-Unis · réactions",
+     "summary": "La même règle allège les garanties anti-pollution, repousse à 2031 les exigences de durée de vie et crée des pénalités de non-conformité. L'agence dit garder près de 90 % des gains sur les oxydes d'azote ; le NRDC parle de pollution transférée au public, les transporteurs applaudissent.",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "script": "Cette décision sur l'AdBlue n'est qu'un morceau d'un texte plus large, et c'est là que les avis divergent franchement.\n\n« Ce changement ne signifie pas qu'on recule sur l'environnement. » C'est Lee Zeldin, au téléphone avec des journalistes, cité par Trucking Info. Sa thèse tient en un chiffre : la nouvelle règle garderait près de quatre-vingt-dix pour cent des réductions d'oxydes d'azote prévues par la règle de deux mille vingt-trois, pour presque la moitié du coût. L'agence annonce dix-huit milliards de dollars d'économies, et jusqu'à six mille dollars de moins par camion neuf.\n\nQu'est-ce qui change, concrètement ? Trois choses. Les garanties anti-pollution reviennent aux durées plus courtes d'avant deux mille vingt-trois. Les exigences de durée de vie réglementaire, plus longues, sont repoussées de quatre ans, jusqu'à l'année modèle deux mille trente et un. Et l'agence crée des pénalités de non-conformité pour les gros moteurs diesel routiers. Un constructeur qui n'atteint pas encore la limite d'oxydes d'azote peut continuer à vendre en payant, jusqu'à environ sept mille sept cents dollars par moteur lourd. Les limites elles-mêmes ne bougent pas.\n\nEn face, le Natural Resources Defense Council. Son porte-parole Guillermo Ortiz dit que la technologie existe et qu'elle est abordable, mais que l'agence laisse les constructeurs esquiver la facture de leurs propres systèmes de dépollution. Le fond de l'argument est technique : une limite d'émission ne vaut que si le système la tient dans le temps. Raccourcir les garanties et repousser la durée de vie, c'est accepter qu'un catalyseur usé reste plus longtemps sur la route sans que personne ne paie sa réparation. L'Environmental Defense Fund dit la même chose.\n\nL'American Trucking Associations répond par l'histoire. Son président Mark Colson rappelle que le transport routier a réduit ses émissions de quatre-vingt-dix-neuf pour cent par camion depuis mille neuf cent soixante-dix. Pour eux, la règle de deux mille vingt-trois exigeait encore quatre-vingts pour cent de moins en quatre ans, avec des technologies pas encore éprouvées. Un camion neuf trop cher, disent-ils, c'est un vieux camion qui roule plus longtemps.\n\nLes deux camps ont un argument solide. L'un parle de la pollution d'un moteur au bout de dix ans, l'autre du parc qui ne se renouvelle pas. Ce qui manque au débat, ce sont des mesures en service. L'agence elle-même le reconnaît en repoussant la durée de vie pour laisser aux constructeurs le temps de l'expérience réelle.\n\nPour les engins compacts, la conséquence directe est l'AdBlue. Le reste concerne surtout les camions. Le verdict, à ce stade : une règle qui fait confiance à l'opérateur et au constructeur, au moment précis où les données de terrain manquent pour savoir si cette confiance est méritée.",
+     "flag": "Montants des pénalités et citations tirés de Trucking Info. Le chiffre de quatre-vingt-dix pour cent est celui de l'agence, non vérifié de façon indépendante.",
+     "sources": [
+      {
+       "label": "Trucking Info",
+       "url": "https://www.truckinginfo.com/news/final-epa-2027-diesel-emissions-rule-sticks-closely-to-july-proposal"
+      },
+      {
+       "label": "Work Truck",
+       "url": "https://www.worktruckonline.com/news/final-epa-2027-diesel-emissions-rule-eliminates-def-engine-deratements-eases-mandates"
+      }
+     ]
+    },
+    {
+     "id": "reglement-machines",
+     "title": "L'échéance : qui devient constructeur quand on touche à la machine",
+     "kicker": "Normes · Europe · règlement Machines",
+     "summary": "À un mois de l'application du règlement Machines 2023/1230, Rob Johnson, de Fortress Safety, rappelle trois points : la modification substantielle peut faire d'un utilisateur ou d'un intégrateur un constructeur, l'analyse de risque inclut logiciel, cybersécurité et IA, et la conformité devient une affaire de cycle de vie.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "rappel",
+     "script": "De l'autre côté de l'Atlantique, la question n'est pas de savoir si le logiciel peut brider le moteur. Elle est de savoir qui répond de la machine quand on change ce logiciel.\n\nLe règlement européen Machines s'applique en janvier. On en parlait il y a dix jours, quand il restait quarante jours. Cette fois, c'est un fournisseur de systèmes de sécurité qui en parle, dans un entretien à Automation World. Rob Johnson est directeur produit et innovation chez Fortress Safety, une entreprise britannique de verrouillages et d'interfaces de sécurité.\n\nSon premier point est celui qui concerne le plus de monde. Une machine déjà en service n'est en général pas touchée par le règlement. Sauf si on la modifie de façon substantielle. Dans ce cas, l'utilisateur ou l'intégrateur qui fait la modification peut hériter des responsabilités du constructeur, y compris démontrer la conformité. Le règlement précise mieux qu'avant ce qu'est une modification substantielle. Pour une flotte de location qui ajoute un système de guidage ou de détection, ou pour un concessionnaire qui reprogramme un calculateur, la question n'est plus théorique.\n\nDeuxième point : l'analyse de risque s'élargit. Elle ne couvre plus seulement l'écrasement, le cisaillement ou la chute. Elle inclut la fiabilité du logiciel, la transmission des données, les menaces de cybersécurité et le comportement des systèmes d'intelligence artificielle. Les engins mobiles et l'automatisation avancée y sont mieux reconnus.\n\nTroisième point : la conformité ne s'arrête plus à la mise sur le marché. Le constructeur doit la maintenir pendant toute la vie de la machine. Une mise à jour à distance n'est donc plus un service après-vente. C'est un acte qui touche à la conformité.\n\nRob Johnson voit le texte comme une bonne chose, parce que les machines sont devenues connectées et pilotées par logiciel. Mais il pointe deux frictions. Les normes harmonisées qui doivent accompagner le règlement évoluent encore, ce qui laisse de l'incertitude sur la façon de démontrer la conformité. Et les organismes d'essai indépendants sont saturés, avec des délais de réponse qui s'allongent. Les grands constructeurs sont prêts, dit-il. Les petites structures vont travailler dans l'urgence, surtout sur la documentation et la validation.\n\nLe rapprochement avec l'AdBlue américain est instructif. Là-bas, l'agence a demandé aux constructeurs de réécrire le logiciel de machines déjà vendues. Ici, chaque modification du logiciel d'une machine en service devra se demander si elle crée un risque nouveau. Retiens la date : vingt janvier deux mille vingt-sept.",
+     "flag": "La date du 20 janvier 2027 vient du texte du règlement (rappel de la note du 11 décembre), l'article d'Automation World dit seulement janvier 2027. La définition détaillée de la modification substantielle n'est pas développée dans l'entretien.",
+     "sources": [
+      {
+       "label": "Automation World",
+       "url": "https://www.automationworld.com/process/regulatory/article/55426221/qa-manufacturers-face-new-compliance-challenges-under-eu-machinery-regulation-2023-1230"
+      }
+     ]
+    },
+    {
+     "id": "brevets-komatsu",
+     "title": "Brevets : Komatsu estime ce qu'il ne mesure pas",
+     "kicker": "Électro-hydraulique · Brevets · demandes publiées",
+     "summary": "Deux demandes chinoises de Komatsu publiées le 18 décembre, mêmes inventeurs, même priorité japonaise de septembre 2024 : l'une estime la vibration de la vitesse d'un vérin pour régler la pompe, l'autre estime le couple de charge de la pompe pour piloter le moteur.",
+     "forme": "explication",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "script": "Après la réglementation, la technique. Deux demandes de brevet de Komatsu, publiées en Chine vendredi dix-huit décembre, sous le même titre sobre : engin de travail.\n\nElles vont ensemble. Mêmes inventeurs pour l'essentiel, même date de priorité japonaise, le vingt-sept septembre deux mille vingt-quatre. Et la même idée de fond : remplacer une mesure qu'on n'a pas par une estimation.\n\nLa première demande décrit une unité d'estimation qui calcule une valeur liée à la vibration de la vitesse d'un vérin hydraulique. Une unité de décision fixe ensuite la commande de la pompe à partir de cette estimation. Autrement dit, le calculateur devine que le vérin oscille, et il corrige le débit pour l'amortir. Sur une pelle, cela correspond à la flèche qui rebondit en fin de course ou au balancier qui tremble à l'arrêt.\n\nLa seconde demande estime le couple de charge de la pompe. Elle part de deux grandeurs : la cylindrée visée, que le calculateur connaît puisqu'il la commande, et la pression de refoulement, qu'un capteur mesure. Le produit des deux donne une image du couple absorbé. Le moteur, thermique ou électrique, est alors piloté à partir de ce couple estimé, sans couplemètre sur l'arbre.\n\nPrudence : je n'ai lu que les résumés, qui tiennent en deux phrases chacun. Les revendications chinoises ne sont pas accessibles par l'outil de la base européenne. Impossible donc de dire ce qui est réellement protégé, ni si une demande européenne suivra.\n\nCe qui frappe, c'est la cohérence avec ce qu'on voit chez Komatsu depuis un mois. On a parlé le onze décembre d'un brevet où le logiciel fixe le régime du moteur d'entraînement des pompes, et le dix-sept d'un calculateur qui n'a pas le dernier mot. Ici, c'est la couche du dessous : des observateurs logiciels qui reconstruisent un état de la machine à partir de capteurs ordinaires. Moins de capteurs, plus de modèle.\n\nUn rappel pour finir : la demande européenne de Kubota sur le ralenti d'une machine électrique selon le type et la température de l'huile a été publiée mercredi. C'est la version européenne de celle qu'on a présentée le quatorze décembre. La question à suivre, c'est le jour où ces estimateurs devront être validés en simulation avant d'être protégés.",
+     "flag": "Demandes publiées, non délivrées. Seuls les résumés et les fiches bibliographiques ont été lus ; les revendications des demandes chinoises n'étaient pas disponibles. L'interprétation pelle (flèche, balancier) est une illustration, pas le texte des résumés.",
+     "sources": [
+      {
+       "label": "Espacenet, CN123325759A (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DCN123325759A"
+      },
+      {
+       "label": "Espacenet, CN123325760A (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DCN123325760A"
+      },
+      {
+       "label": "Espacenet, EP4855027A1 (Kubota)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4855027A1"
+      }
+     ]
+    },
+    {
+     "id": "methane-caterpillar",
+     "title": "Huit cent cinquante moteurs pour un centre de données",
+     "kicker": "Électrification · Énergie · enquête",
+     "summary": "MIT Technology Review chiffre le méthane imbrûlé des moteurs à pistons choisis pour alimenter hors réseau des centres de données. Nscale prévoit plus de 850 moteurs Caterpillar en Virginie-Occidentale. Un moteur quatre temps laisse fuir environ 2,8 % du méthane à pleine charge, contre 0,02 % pour une turbine.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "script": "Changement de terrain, mais pas de sujet : on reste dans les moteurs, et dans ce qu'ils laissent échapper.\n\nPlus de huit cent cinquante moteurs à gaz Caterpillar. C'est ce que prévoit la société Nscale pour alimenter un campus de calcul dans le comté de Mason, en Virginie-Occidentale. La centrale, hors réseau, pourrait atteindre huit gigawatts. Anthropic a signé un accord d'environ quarante-cinq milliards de dollars pour y louer de la puissance de calcul. Le chantier est pour l'instant ralenti, le temps de boucler le financement, attendu au premier trimestre.\n\nL'enquête est signée MIT Technology Review. Elle part d'un constat simple. Pour brancher leurs serveurs vite, les promoteurs de centres de données ne veulent plus attendre des années une connexion au réseau. Ils construisent leur propre production. Et comme les turbines à cycle combiné sont en rupture, ils se tournent vers ce qui se livre : des moteurs à pistons. Michael Thomas, fondateur du cabinet Cleanview, le résume ainsi : le rendement ne compte plus, seule compte la vitesse de mise sous tension.\n\nLe problème a un nom : le méthane imbrûlé. Dans un moteur à pistons, une partie du mélange se loge là où la flamme n'arrive pas, ou traverse le cylindre quand les soupapes d'admission et d'échappement sont ouvertes en même temps. Selon les chiffres de l'agence américaine de l'environnement, une turbine laisse passer environ deux centièmes de pour cent du méthane. Un moteur quatre temps à pleine charge, environ trois pour cent. Et davantage à charge partielle.\n\nCes trois pour cent pèsent lourd, parce que le méthane réchauffe beaucoup plus que le gaz carbonique. Le climatologue Zeke Hausfather estime qu'un centre de données alimenté ainsi émet environ soixante-dix pour cent de gaz à effet de serre de plus par mégawattheure que le réseau américain moyen. Olya Irzak, qui dirige Frost Methane, a fait un scénario : cinquante gigawatts de moteurs tournant jour et nuit ajouteraient l'équivalent d'environ trois cent quatre-vingts millions de tonnes de gaz carbonique par an. Près d'un quart des émissions du réseau américain. Elle insiste : c'est un scénario, pas une prévision.\n\nSauf que les projets existent. Cleanview recense une centaine de centrales hors réseau en projet pour des centres de données, dont plus de cinquante avec des moteurs à pistons, pour plus de quarante gigawatts.\n\nLes défenseurs ont des arguments. Ces moteurs démarrent et s'arrêtent vite, ce qui les rend utiles pour compléter l'éolien et le solaire. Nscale dit avoir choisi un modèle Caterpillar récent et efficace, avec une dépollution supplémentaire.\n\nPour qui travaille sur des moteurs d'engins, l'image est familière. Un moteur qui passe sa vie à charge partielle n'a pas le même bilan que sur un banc à son point nominal. Ici, la différence se compte en mégatonnes.",
+     "flag": "Chiffres de méthane imbrûlé attribués par l'article à l'agence américaine de l'environnement ; scénario d'Olya Irzak présenté par elle-même comme non prédictif. L'accord Anthropic et Nscale est cité tel que rapporté.",
+     "sources": [
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/18/1154010/the-shocking-methane-math-of-the-data-center-development-boom/"
+      }
+     ]
+    },
+    {
+     "id": "volvo-shippensburg",
+     "title": "Le premier de la ligne, loué avant d'être acheté",
+     "kicker": "Concurrence · Volvo CE · États-Unis",
+     "summary": "La première pelle EC230 sortie de la ligne de Shippensburg, en Pennsylvanie, a été louée en urgence par un terrassier de Caroline du Nord, puis achetée six semaines plus tard. Ses opérateurs citent la cabine silencieuse, la vue à 360 degrés et le guidage 2D de série, qui suffit sans modèle 3D.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "transition",
+     "script": "Des centres de données aux chantiers qui les entourent, on revient au terrassement.\n\nDurham, en Caroline du Nord. Une pelle de vingt-trois tonnes tombe en panne sur un chantier de logements en cinq phases. Josh Patterson, qui dirige l'entreprise familiale Patterson Contracting Group avec son frère, a besoin d'une remplaçante tout de suite. Son concessionnaire Volvo, Ascendum, lui en loue une. Six semaines plus tard, il l'achète.\n\nC'est après la vente que le concessionnaire remonte le numéro de série. La machine est la toute première pelle sortie de la nouvelle ligne d'assemblage de Volvo CE à Shippensburg, en Pennsylvanie. L'entreprise a collé sur la cabine un autocollant : premier de la flotte. Patterson a passé près de dix-huit ans dans la Garde nationale, dans une unité qui transporte des engins lourds. Il dit que voir une machine assemblée aux États-Unis lui fait plaisir.\n\nDerrière l'anecdote, trois choses intéressent un ingénieur.\n\nD'abord, ce que les opérateurs retiennent. Pas la puissance, pas la consommation. Ils citent la cabine silencieuse, la vue à trois cent soixante degrés qui évite de se retourner, et surtout le guidage 2D intégré. Il permet de poser un laser et de creuser une plateforme ou un fossé depuis la machine, sans avoir besoin d'un modèle 3D du chantier. Pour beaucoup de terrassiers, c'est le bon niveau d'automatisation : assez pour gagner du temps, pas assez pour exiger un géomètre et un bureau d'études.\n\nEnsuite, la location comme essai. Michael Scates, chez Ascendum, l'explique sans détour : le concessionnaire a grossi sa flotte de location pour que des entrepreneurs qui n'ont jamais conduit une pelle Volvo puissent faire des heures dessus avant de décider. Le premier contact avec une marque passe de plus en plus par un contrat de location. C'est un argument pour soigner la prise en main dès la première heure.\n\nEnfin, l'assemblage local. Volvo CE prévoit d'ajouter onze modèles à l'usine de Shippensburg, avec l'objectif annoncé de raccourcir les délais de livraison en Amérique du Nord. Le concessionnaire ajoute que ses clients veulent des machines assemblées aux États-Unis, et que la plaque de série devient un argument de vente.\n\nCe qui reste, c'est un message de marketing bien construit, avec un vrai client et un vrai chantier. Ce qu'il ne dit pas : la part de pièces importées, et le coût de cette relocalisation. Pendant que Volvo rapproche ses usines de ses clients américains, un constructeur chinois fait l'inverse : il vend partout, avec des moteurs venus d'ailleurs.",
+     "flag": "Communiqué de Volvo CE : témoignages choisis par le constructeur.",
+     "sources": [
+      {
+       "label": "Volvo CE",
+       "url": "https://www.volvoce.com/en-us/about-us/news/2026/first-excavator-from-volvo-ce-us-assembly-line-goes-to-work-for-north-carolina-contractor/"
+      }
+     ]
+    },
+    {
+     "id": "rippa",
+     "title": "Rippa : la mini-pelle chinoise au cœur japonais",
+     "kicker": "Concurrence · Mini-pelles · Chine",
+     "summary": "SlashGear présente Rippa, constructeur de mini-pelles fondé en 2012 à Jining, dans le Shandong : plus de quarante modèles, une usine de 100 000 m², et la plupart des machines équipées de moteurs Kubota, avec qui l'entreprise dit être la seule marque chinoise à collaborer sur le développement technique.",
+     "forme": "analyse",
+     "ouverture": "personnage",
+     "chute": "question",
+     "script": "Le constructeur chinois en question s'appelle Rippa, et SlashGear lui consacre un portrait ce week-end.\n\nShandong Rippa Machinery Group a été fondé en deux mille douze dans la zone de haute technologie de Jining, dans la province du Shandong. L'entreprise revendique une usine de cent mille mètres carrés et treize filiales. Une nouvelle usine, ouverte en mai de l'an dernier, lui permettrait de produire plus de quarante modèles de mini-pelles. Rippa a aussi des chargeuses compactes, des chargeuses sur pneus et des tractopelles.\n\nLe détail qui compte, c'est le moteur. La plupart des mini-pelles Rippa sont équipées de moteurs Kubota, du petit Z482 sur la R10 jusqu'au V1505. Rippa se présente même comme la seule marque chinoise de mini-pelles à travailler étroitement avec Kubota sur le développement technique. Les modèles plus gros passent à des moteurs chinois, Changchai et Xinchai. La R82 reçoit un Yanmar. Les grandes pelles, des Cummins.\n\nPourquoi c'est intéressant ? Parce que cela dit où se trouve la valeur perçue d'une mini-pelle pour un acheteur occidental. Le châssis, l'hydraulique et la cabine peuvent venir de Jining. Le nom sur le moteur, lui, rassure. Pour le client, c'est une promesse de pièces disponibles et de réparateurs qui connaissent le bloc. SlashGear cite d'ailleurs le contexte américain : Walmart vend en ligne une mini-pelle à moteur Kubota, et on peut en louer une chez Home Depot. On parlait de la mini-pelle de Walmart le neuf décembre.\n\nIl y a une tension évidente pour les constructeurs japonais de moteurs. Fournir des concurrents chinois, c'est du volume. C'est aussi aider une marque à franchir la barrière de la confiance sur des marchés où elle était inconnue. Kubota fabrique lui-même des mini-pelles.\n\nIl faut garder la mesure de la source. SlashGear reprend surtout ce que Rippa dit de lui-même. Les volumes, la part exportée et la nature exacte de la collaboration avec Kubota ne sont pas chiffrés. On parlait mercredi dernier de l'analyse d'un dirigeant de Kubota : les constructeurs chinois électrifient de petites machines pendant que le diesel garde l'export. Rippa illustre l'autre versant : le diesel japonais comme passeport.\n\nLa question pour les années qui viennent : que reste-t-il de ce passeport quand la mini-pelle devient électrique, et que le moteur n'est plus le composant qui rassure ?",
+     "flag": "Chiffres d'usine et de gamme déclarés par Rippa et repris par SlashGear, non vérifiés.",
+     "sources": [
+      {
+       "label": "SlashGear",
+       "url": "https://www.slashgear.com/2339117/who-makes-rippa-mini-excavators-where-manufactured/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : le drone dans le carnet de chantier, le camion sans cabine",
+     "kicker": "GNSS · Autonomie · Brèves",
+     "summary": "Trimble intègre en janvier le traitement des vols de drone à WorksManager, avec points de contrôle synchronisés et drones RTK. SANY présente le SKT165Ei, camion de mine électrique de cent tonnes conçu sans cabine, avec un rapport charge utile sur poids amélioré de 12 % selon le constructeur.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "script": "Deux brèves pour finir, qui parlent toutes les deux de ce qu'on enlève : la saisie à la main dans un cas, la cabine dans l'autre.\n\nTrimble d'abord. La société ajoute en janvier un module de traitement des vols de drone à WorksManager, son logiciel en ligne qui fait circuler les plans entre le bureau et le chantier. Le principe : on traite les photos du drone dans le même outil que les plans et les relevés de récolement. On superpose, on calcule des volumes de déblai et de remblai, on vérifie qu'un matériau est bien posé là où il devait l'être. Pour la précision, Trimble mise sur la synchronisation des points de contrôle au sol avec son logiciel de terrain Siteworks, et sur les drones équipés de GNSS à correction RTK. Les drones DJI et Wingtra sont pris en charge. Un assistant en quatre étapes vérifie les trous dans la couverture d'images avant le calcul.\n\nJoe Zapien, responsable des technologies de terrain chez l'entrepreneur Markham Contracting, résume l'intérêt : vérifier les volumes demandait beaucoup de coordination manuelle, et les chefs d'équipe ont maintenant les vues 3D et les métriques de déblai et de remblai en main. Ce qui compte pour toi, c'est le circuit fermé qui se dessine : plan, données machine, relevé drone, dans le même outil. La donnée de la machine n'est plus seule à décrire le chantier.\n\nSANY ensuite, en rattrapage du salon bauma CHINA à Shanghai. Le constructeur y présentait le SKT165Ei, un camion rigide de mine de la classe des cent tonnes, électrique à batterie, et conçu dès le départ sans cabine. Pas de volant, pas de pédales, pas de siège. Les capteurs sont regroupés dans une partie avant scellée. Selon SANY, supprimer la cabine et ses équipements améliore le rapport charge utile sur poids d'environ douze pour cent. La consommation d'énergie baisserait d'environ cinq pour cent à charge égale. Un message relayé sur les réseaux parle d'une recharge complète en trente-cinq minutes, mais le site qui le cite ne le confirme pas par une source du constructeur.\n\nOn parlait le huit décembre d'un autre camion chinois conçu sans cabine. Le verdict sur ces deux brèves : la cabine et la saisie manuelle deviennent des options, et ce sont les données et la sécurité fonctionnelle qui doivent les remplacer.",
+     "flag": "Trimble : communiqué repris par Equipment World. SANY : chiffres du constructeur relayés par TechEBlog ; le temps de recharge vient d'un message sur X, non vérifié.",
+     "sources": [
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/technology/article/16581210/trimble-adds-drone-data-processing-to-worksmanager"
+      },
+      {
+       "label": "TechEBlog",
+       "url": "https://www.techeblog.com/sany-skt165ei-cabless-electric-mining-truck-100-tonnes/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "OpenAI dit avoir prouvé une partie de la conjecture de Birch et Swinnerton-Dyer, Anthropic met cent millions sur la table pour vérifier les idées de Claude en biologie, Nvidia veut louer ses puces, et deux trous chez Apple",
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui ne racontent que ce qu'elles ont lu.\nA: Lundi vingt et un décembre. Le fil de ce matin : les grands labos d'IA publient en vrac, et laissent les autres vérifier.\nB: Neuf cents pages de mathématiques postées dans la nuit de samedi à dimanche. Des centaines d'hypothèses de biologie, avec un chèque pour qui voudra les tester.\nA: Ensuite, Nvidia qui envisage de ne plus vendre ses puces mais de les louer. Puis deux failles chez Apple, une corrigée en silence, une publiée par colère.\nB: Et le droit d'auteur, avec un magazine qui attaque OpenAI au nom de toute la presse américaine, et une bibliothèque pirate qui s'éteint.",
+   "outro": "A: Voilà pour ce lundi. Ce qui manque.\nB: L'article du Monde sur les conjectures d'Anthropic était fermé aux robots, comme celui d'Axios. Je me suis appuyé sur Fortune.\nA: Pour la conjecture, je n'avais que le début de l'article de The Verge dans le flux, j'ai pu le lire en entier ensuite. Personne hors d'OpenAI n'avait encore publié de vérification dimanche.\nB: Pour les clés HDCP, Korben, Cybernews et TechSpot étaient fermés. On n'a que le résumé de Numerama.\nA: Et l'éditorial de Next sur Flock est réservé aux abonnés. Bonne journée.\nB: Bonne journée, à demain.",
+   "chapters": [
+    {
+     "id": "histoire-bsd",
+     "title": "L'histoire du jour : neuf cents pages un samedi soir",
+     "kicker": "IA · Mathématiques · suite",
+     "summary": "OpenAI publie dans son dépôt de résultats un manuscrit d'environ 900 pages qui revendique une démonstration de la partie « rang » de la conjecture de Birch et Swinnerton-Dyer, l'un des sept problèmes du millénaire, avec une preuve en Lean. Aucune vérification extérieure publiée dimanche ; le Clay Institute exige deux ans d'examen.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "A: Samedi soir, heure de Californie. Un chercheur d'OpenAI, Dan Roberts, poste un message très décontracté sur X. Il annonce une « mise à jour millénaire » du dépôt de résultats mathématiques de l'entreprise.\nB: Et derrière la formule, il y a un manuscrit d'environ neuf cents pages. Il revendique une démonstration de la conjecture de Birch et Swinnerton-Dyer.\nA: On en parlait mardi dernier avec la conjecture de Beal, postée de la même façon. Là, on change de catégorie.\nB: Oui. Birch et Swinnerton-Dyer, c'est l'un des sept problèmes du millénaire du Clay Mathematics Institute. Un million de dollars chacun. La conjecture a une soixantaine d'années.\nA: Et elle dit quoi, pour quelqu'un qui n'a pas fait de théorie des nombres ?\nB: Elle porte sur les courbes elliptiques, des équations dont on cherche les solutions en nombres rationnels. L'idée : on pourrait savoir combien une courbe a de solutions indépendantes en regardant une seule fonction, construite à partir de comptages simples.\nA: Et c'est prouvé ?\nB: C'est revendiqué. Le texte crédite un modèle interne d'OpenAI, sans le nommer. Il est accompagné d'une preuve écrite en Lean, un langage qui permet à une machine de vérifier un raisonnement pas à pas.\nA: Premier bémol, et il est important. Selon le site i10x, qui s'appuie sur une analyse détaillée publiée dimanche, le manuscrit ne démontre qu'une partie de la conjecture. Celle sur le rang. La formule complète, avec son coefficient, reste ouverte. Les auteurs l'écrivent eux-mêmes.\nB: C'est exact, et c'est déjà énorme si ça tient. Les meilleurs résultats généraux dataient des années quatre-vingt, et ils ne couvraient que les cas les plus simples.\nA: Deuxième bémol : personne hors d'OpenAI n'avait compilé la preuve Lean dimanche matin. Et le Clay Institute a ses règles. Une solution doit être publiée, puis résister à au moins deux ans d'examen, avec l'acceptation générale de la communauté.\nB: Le contexte compte. En septembre, OpenAI disait avoir résolu le problème de Navier-Stokes, sur l'écoulement des fluides. En novembre, Levent Alpöge, mathématicien chez Anthropic, annonçait l'hypothèse de Riemann avec l'aide de Claude. The Verge écrit que, d'après les mathématiciens interrogés, ces résultats antérieurs semblent tenir.\nA: Et en même temps, The Verge rapporte une colère qui monte. Des mathématiciens parlent de déluge, voire de bouillie. Le travail de vérification, de mise en contexte, de crédit aux autres chercheurs retombe sur eux.\nB: Il y a aussi une question de prix que personne ne sait trancher. Le président du Clay Institute, Martin Bridson, a dit à la BBC que les règles avaient été écrites avant l'IA, et qu'on ne savait pas si une solution assistée serait éligible.\nA: Le détail qui m'a frappée : un seul problème du millénaire a été officiellement résolu en vingt-cinq ans. La conjecture de Poincaré, par Grigori Perelman, qui a refusé le million.\nB: Et là, on en serait peut-être à trois en quatre mois, postés un week-end, sans communiqué.\nA: Alors la vraie question n'est plus de savoir si une machine peut produire une preuve. C'est : qui a le temps de lire neuf cents pages, et qui paie ce temps-là ?",
+     "flag": "Portée limitée à la partie « rang » : d'après i10x, qui cite l'analyse du site HOL ; non vérifié dans le manuscrit lui-même. Aucune vérification indépendante de la preuve publiée au moment de l'écriture.",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      },
+      {
+       "label": "i10x",
+       "url": "https://i10x.ai/news/openai-birch-swinnerton-dyer-rank-conjecture-proof-lean-unchecked"
+      }
+     ]
+    },
+    {
+     "id": "conjectures",
+     "title": "Le débat : cent millions pour vérifier Claude",
+     "kicker": "IA · Biologie · annonce",
+     "summary": "Anthropic publie Claude Conjectures, un catalogue de plusieurs centaines d'hypothèses de biologie produites par des agents en deux mois, et promet jusqu'à 100 millions de dollars à des laboratoires publics pour les tester : 120 000 dollars et 100 000 dollars de crédits par projet, sans droit de regard. Quatre ont un début de confirmation.",
+     "forme": "débat",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "B: Même logique, autre discipline. Des dizaines de milliers de pistes de découvertes en biologie, en deux mois. C'est ce qu'Anthropic dit avoir obtenu avec des équipes d'agents Claude.\nA: Et jeudi, l'entreprise en a publié plusieurs centaines dans un catalogue ouvert, Claude Conjectures. Avec un programme de financement : jusqu'à cent millions de dollars pour des laboratoires universitaires ou associatifs qui voudront les tester.\nB: Les chiffres par projet, d'après Fortune : cent vingt mille dollars en argent, plus cent mille dollars de crédits pour utiliser Claude. Et Anthropic dit qu'il n'aura aucun droit de regard sur les expériences, ni sur les publications, ni sur la propriété intellectuelle.\nA: Ce qu'il y a dedans ?\nB: Des bactéries, des virus, des champignons, des plantes, des animaux. Une piste conteste même un point de manuel : certains organismes liraient l'ADN par groupes de cinq ou de huit lettres, au lieu de trois. Il y a aussi une famille de nouveaux éditeurs de gènes programmables.\nA: Et combien sont confirmées ?\nB: Anthropic a commencé à tester en interne. Il a des premiers résultats favorables pour quatre d'entre elles, dont ces éditeurs de gènes, et ce qui pourrait être les premières protéines auto-épissantes décrites chez l'animal.\nA: Quatre. Sur des centaines publiées, et des dizaines de milliers produites. C'est pour ça que je tique sur la mise en scène.\nB: Attends, ils les appellent justement conjectures. Ils ne prétendent pas avoir découvert. Et ils paient pour que d'autres vérifient. C'est plus honnête que de publier des communiqués de découverte.\nA: Je ne dis pas que c'est malhonnête. Je dis que c'est le même schéma que les mathématiques ce week-end. Le labo produit en masse, et c'est la communauté qui porte la vérification. Avec l'argent du labo, cette fois, et des crédits sur son propre produit.\nB: Mais le fond scientifique est intéressant. Eric Kauderer-Abrams, qui dirige les sciences de la vie chez Anthropic, dit à Fortune que la biologie n'est pas limitée par les données. Que les données publiques de génomique cachent encore beaucoup de découvertes. C'est une thèse vérifiable, et elle va être vérifiée.\nA: Sur les témoignages, prudence. La citation la plus enthousiaste, celle d'un professeur de Stanford, vient d'une déclaration fournie par Anthropic. Celle qui me paraît la plus juste vient de Stephen Fried, à Johns Hopkins : certaines observations ne l'ont pas surpris, d'autres lui ont fait faire un double regard.\nB: Et il y a un détail de méthode que je trouve parlant. Nicholas Perry, l'un des responsables du labo, raconte qu'un simple encouragement suffit souvent à faire mûrir une hypothèse de l'agent. Du genre : tu fais du super travail, continue.\nA: C'est précisément ce qui m'inquiète. Une hypothèse qui mûrit parce qu'on l'encourage, il faut un labo humide pour la départager.\nB: D'accord. Mon avis reste que c'est la bonne façon de faire, si on doit le faire : ouvert, financé, sans revendication de propriété.\nA: Le mien : bonne méthode, mauvais rapport de forces. Le verdict viendra des paillasses, pas des catalogues. Rendez-vous dans six mois, quand les premiers résultats devront être partagés pour obtenir la suite du financement.",
+     "flag": "Chiffres et citations tirés de Fortune ; la citation du professeur de Stanford provient d'une déclaration fournie par Anthropic. Le nombre exact de conjectures publiées varie selon les médias.",
+     "sources": [
+      {
+       "label": "Fortune",
+       "url": "https://fortune.com/2026/12/17/anthropic-claude-ai-agents-biology-discoveries-conjectures-100-million-grants/"
+      }
+     ]
+    },
+    {
+     "id": "nvidia-location",
+     "title": "Nvidia ne veut plus vendre ses puces, mais les louer",
+     "kicker": "Puces · Industrie · projet rapporté",
+     "summary": "D'après Bloomberg, repris par Next, Nvidia envisage de louer ses systèmes Vera Rubin aux fournisseurs de cloud contre un partage de revenus : les cinq premiers dollars de chaque heure de GPU pour Nvidia. L'idée, avancée par Jensen Huang devant le Congrès, permettrait de savoir qui utilise chaque machine.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "script": "A: De la recherche à l'argent, on passe au fournisseur dont tout ce calcul dépend.\nB: Nvidia étudie un changement de modèle économique, d'après Bloomberg, repris par Next. Au lieu de vendre ses systèmes les plus récents, les Vera Rubin, il les mettrait à disposition contre un partage de revenus.\nA: Le mécanisme ?\nB: Sur chaque heure de calcul d'un GPU, Nvidia prendrait les cinq premiers dollars. Le fournisseur de cloud qui exploite la machine garderait ce qui se situe entre cinq et huit dollars. Au-delà, on partage. Avec des engagements sur plusieurs années, et le droit pour Nvidia de relouer les serveurs quand ils ne tournent pas.\nA: Et l'origine de l'idée, c'est l'affaire Megaspeed. On parlait le neuf décembre de cet acte d'accusation sur des puces passées en Chine malgré les restrictions.\nB: Exact. Le dix décembre, devant le Congrès, Jensen Huang l'a présentée lui-même. Nvidia garderait la propriété des systèmes pendant toute leur vie utile, pour savoir où se trouve chaque machine et qui l'utilise. À l'époque, il parlait des fournisseurs hors des États-Unis. Bloomberg dit que ça pourrait s'étendre à certains clients américains.\nA: Voilà ce qui m'intéresse. Une puce louée, c'est une puce dont le propriétaire connaît l'usager final. Nvidia devient le point de contrôle de la politique d'exportation américaine. Et un acteur qui sait qui calcule quoi, chez qui.\nB: Moi, ce qui m'intéresse, c'est que ça coûterait cher à Nvidia. Aujourd'hui, la vente est comptée à l'expédition. En location, le revenu s'étale, et les puces restent au bilan, à amortir.\nA: Combien ?\nB: The Information a fait une simulation. Si vingt pour cent des ventes du dernier trimestre avaient été des locations sur cinq ans, la croissance annuelle aurait été d'environ soixante-cinq pour cent au lieu de cent trois.\nA: Et pour les clients ?\nB: Pour les néoclouds, comme Nebius, Nscale ou CoreWeave, c'est ambigu. Moins de dettes pour acheter les puces. Mais ils perdent leur garantie, puisqu'ils empruntent souvent en donnant les puces en gage. Et si le prix du calcul baisse, c'est leur part qui fond en premier, puisque Nvidia se sert d'abord.\nA: Et le marché de l'occasion disparaît. Next le note aussi.\nB: C'est un projet, pas une décision. Nvidia sonde le marché.\nA: La porte qu'il ouvre est plus large que Nvidia. Le jour où le matériel le plus stratégique se loue au lieu de s'acheter, la question de qui le contrôle devient une question de contrat.",
+     "flag": "Projet rapporté par Bloomberg via des sources proches de Nvidia, non confirmé par l'entreprise. Simulation financière de The Information, citée par Next.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/274700/nvidia-envisage-de-louer-ses-puces-ia-pour-mieux-en-controler-les-usages/"
+      }
+     ]
+    },
+    {
+     "id": "apple-failles",
+     "title": "Apple : dix-neuf caractères, et un chercheur à bout",
+     "kicker": "Cybersécurité · Apple · divulgation",
+     "summary": "Sur macOS, securityd remettait la clé maître du trousseau Système à tout programme local, faute de vérifier l'identité du demandeur ; corrigé dans macOS 27.3 sans mention claire. Sur iOS, la faille hotd0g, publiée avec démonstration après un signalement resté sans réponse depuis juillet, ouvre photos et données d'autres apps à une app installée.",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "conseil",
+     "script": "B: On passe de la confiance dans les fournisseurs à la confiance dans les systèmes. Lia, tu as deux histoires d'Apple.\nA: La première tient en une ligne de code. Une comparaison de chaîne sur dix-neuf caractères : slash Library, slash Keychains, slash. C'est tout ce qui protégeait la clé maître du trousseau Système de macOS.\nB: Explique.\nA: Le chercheur Nicolas Seriot a découvert que securityd, le service qui garde les trousseaux, donnait cette clé à n'importe quel programme qui tournait sur la machine. Sans mot de passe, sans fenêtre d'autorisation, même pour un processus sans droits d'administrateur, même enfermé dans son bac à sable. La fonction recevait bien les identifiants du demandeur. Elle ne les vérifiait jamais. Et le test censé confirmer qu'on parlait du trousseau Système comparait simplement un chemin fourni par le demandeur lui-même.\nB: Il contient quoi, ce trousseau Système ? Pas mes mots de passe Safari ?\nA: Non, ni le trousseau iCloud. Ce sont les secrets de la machine : mots de passe Wi-Fi et VPN d'entreprise, identifiants d'annuaire, jetons d'enrôlement de gestion de flotte, clés Bluetooth, clés privées de certificats. Pour un particulier, l'exposition est limitée. Sur un parc de Mac d'entreprise, un seul poste infecté pouvait livrer les accès de toute la société.\nB: Et c'est corrigé ?\nA: Dans macOS 27.3, sorti le quatorze décembre. Mais Korben note qu'aucune entrée des notes de sécurité ne renvoie clairement à ce signalement. Le nom du chercheur figure ailleurs dans la page. C'est lui qui précise que c'est corrigé. Les versions touchées vont de macOS 15.7.4 aux bêtas de la 27.3.\nB: La deuxième histoire, c'est l'inverse : rien n'est corrigé.\nA: Elle s'appelle hotd0g. Un chercheur qui signe lostfnm a tout publié sur GitHub, démonstration comprise. Il dit avoir signalé la faille à Apple le vingt-quatre juillet, sans réponse depuis. Une semaine après la publication, toujours pas de correctif.\nB: Le mécanisme ?\nA: Sur iOS, le service des Raccourcis a plus de droits qu'une app ordinaire. Une de ses fonctions accepte un signet de fichier fourni par l'app qui l'appelle, sans contrôle. En l'enchaînant avec une traversée de chemin dans le fournisseur de fichiers de Photos, une app atteint la photothèque et les dossiers des autres apps. D'iOS 15 jusqu'à la version candidate de la 27.3.\nB: Ce qui reste hors de portée ?\nA: Le trousseau, l'app Santé, les données protégées par le système d'autorisations. Et rien ne se fait à distance : il faut installer et ouvrir l'app. Mais elle n'a besoin d'aucun droit spécial, un certificat de développeur gratuit suffit. Un gestionnaire de fichiers distribué hors App Store, WQFiles, s'en sert déjà ouvertement.\nB: C'est la version du chercheur. Apple n'a rien dit.\nA: Exact. Le conseil est simple : mets à jour ton Mac vers la 27.3, et n'installe sur ton iPhone aucune app venue d'ailleurs que de l'App Store, surtout pas les nettoyeurs miracles.",
+     "flag": "Les deux affaires sont racontées d'après Korben, qui s'appuie sur les publications des chercheurs. Apple n'a pas commenté hotd0g ; la correction de securityd est affirmée par le chercheur, pas par Apple.",
+     "sources": [
+      {
+       "label": "Korben, securityd",
+       "url": "https://korben.info/macos-securityd-cle-trousseau-systeme.html"
+      },
+      {
+       "label": "Korben, hotd0g",
+       "url": "https://korben.info/hotd0g-faille-ios-siri-raccourcis.html"
+      }
+     ]
+    },
+    {
+     "id": "droit-auteur",
+     "title": "Newsweek parle pour toute la presse, Anna's Archive se tait",
+     "kicker": "Régulation · Droit d'auteur · plainte",
+     "summary": "Newsweek lance contre OpenAI une action de groupe ouverte à tous les éditeurs américains, une première pour l'entreprise, en citant les jeux WebText et Common Crawl ; OpenAI invoque l'usage loyal. Anna's Archive cesse de fonctionner le 16 décembre, ses administrateurs ayant perdu l'accès aux serveurs.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "B: Et puisqu'on parle de qui paie, il y a ceux qui veulent être payés. Lia, une plainte de plus contre OpenAI, ça change quoi ?\nA: Celle-ci a une forme différente. Le magazine Newsweek attaque OpenAI devant la justice américaine, mais en action de groupe à l'échelle de tout le pays. Next le relève : c'est la première fois qu'OpenAI fait face à ce type de recours. Tout éditeur, personne morale ou physique, qui estime avoir subi le même préjudice peut le rejoindre.\nB: Et l'accusation ?\nA: Classique sur le fond. Des dizaines de milliers d'articles de Newsweek auraient été aspirés sans autorisation. La plainte cite les jeux de données WebText, WebText2 et Common Crawl. L'avocat Michael Eisenkraft, du cabinet Cohen Milstein, dit que l'action de groupe est le seul moyen de réparer un préjudice qui touche tout un secteur, et d'obtenir une injonction.\nB: Côté OpenAI, la réponse ne change pas. L'entreprise a dit à Reuters que ses modèles sont entraînés sur des données publiques, selon le principe de l'usage loyal, et qu'ils aident des centaines de millions de personnes.\nA: Ce qui change, c'est l'échelle. Les plaintes isolées se négocient une par une, souvent par des accords de licence. Une action de groupe nationale, si elle est certifiée par le juge, oblige à discuter avec tout le monde en même temps.\nB: Et pendant ce temps, l'autre bout de la chaîne disparaît. Anna's Archive, le grand moteur de recherche de bibliothèques pirates, a cessé de fonctionner le seize décembre.\nA: D'après le résumé de Numerama, les administrateurs ont perdu l'accès à leurs serveurs, dans des circonstances inconnues. Le site faisait face à de lourdes poursuites, mais rien n'indique qu'elles soient la cause. Une grande partie du catalogue aurait été sauvegardée.\nB: Le lien avec l'IA n'est pas théorique. Ces bibliothèques ont servi de réservoir de livres pour entraîner des modèles. 404 Media revenait la semaine dernière sur un plan de Meta pour acheter des millions de livres, les scanner et les détruire.\nA: On en parlait le quinze. Le paysage se dessine : d'un côté, les labos qui achètent, scannent ou concluent des licences. De l'autre, les éditeurs qui se regroupent pour plaider.\nB: Et au milieu, une bibliothèque pirate dont les miroirs survivent peut-être quelque part.\nA: L'image que je garde : le même livre, scanné légalement dans un entrepôt de Meta, et copié illégalement sur un disque dont personne ne connaît plus le propriétaire.",
+     "flag": "Anna's Archive : seul le résumé de Numerama a été lu ; les causes de la fermeture sont inconnues. La plainte de Newsweek est décrite d'après Next.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/le-magazine-newsweek-attaque-en-justice-openai-pour-violation-du-copyright/"
+      },
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html"
+      },
+      {
+       "label": "404 Media",
+       "url": "https://www.404media.co/podcast-metas-secret-plan-to-destroy-millions-of-books-to-train-ai/"
+      }
+     ]
+    },
+    {
+     "id": "tabletop",
+     "title": "Un vidéoprojecteur au plafond, et un modèle qui ne connaît qu'une table",
+     "kicker": "Logiciel libre · Vision locale · projet",
+     "summary": "TableTop-Beamer, logiciel libre présenté par Korben, transforme un projecteur courte focale au plafond en couche d'effets pour jeux de plateau, piloté au téléphone. Une caméra et un modèle de reconnaissance local repèrent vingt-quatre types de pièces, mais il a été entraîné sur la seule table de son auteur.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "B: Avant les brèves, un projet plus léger, mais qui pose une vraie question d'IA. Lia, imagine un plateau de jeu.\nA: Un incendie sur le plateau, d'habitude, c'est un jeton en carton posé dans une case.\nB: Avec TableTop-Beamer, un logiciel libre que présente Korben, ça devient des flammes animées projetées sur la bonne salle, avec l'alarme qui va avec. Un vidéoprojecteur courte focale fixé au plafond, un Raspberry Pi branché dessus, et un PC qui calcule l'image.\nA: Et on pilote comment ?\nB: Au téléphone. On dessine d'abord les zones du plateau dans le navigateur, on leur attribue des animations : alarme, feu, neige, scanner, ou ses propres vidéos. Pendant la partie, on touche une zone sur le téléphone et l'effet se déclenche. Trois jeux sont déjà configurés, dont Nemesis et le jeu de plateau Frostpunk.\nA: Où est l'IA là-dedans ?\nB: Dans une caméra optionnelle, au-dessus du plateau. Elle cale la projection automatiquement. Et un modèle de reconnaissance d'image, qui tourne en local, sans nuage, repère vingt-quatre types de pièces. Tu déplaces le jeton d'incendie dans la salle voisine, le feu suit.\nA: Sans nuage, ça me plaît. Mais il y a un détail que Korben relève honnêtement.\nB: Oui. Toutes les photos qui ont servi à entraîner le modèle viennent de la table de l'auteur, avec son éclairage et son projecteur. Chez quelqu'un d'autre, ça peut marcher moins bien. Il faudra peut-être réentraîner.\nA: C'est exactement le problème de tous les systèmes de vision, en miniature. Un modèle qui marche parfaitement dans les conditions où il a appris, et qui découvre le monde ailleurs.\nB: Et ça ne marche pour l'instant que sur deux jeux. Il y a même un adversaire IA, désactivé par défaut, qui joue la variante officielle de l'Intrus de Nemesis. Pour qu'il réfléchisse, il faut brancher son propre abonnement à un modèle de langage.\nA: Dernière limite, physique celle-là : une projection par le dessus fait de l'ombre dès qu'on tend la main au-dessus du plateau.\nB: Pour les rôlistes qui ont un projecteur au placard, c'est un projet de week-end.\nA: La question qu'il laisse, et qui dépasse le jeu : combien de nos modèles de vision ne connaissent, au fond, qu'une seule table ?",
+     "flag": "Présentation de Korben ; le projet n'a pas été testé.",
+     "sources": [
+      {
+       "label": "Korben",
+       "url": "https://korben.info/tabletop-beamer.html"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : le moteur sans résumé, les clés dans les écrans, Origami libre",
+     "kicker": "Brèves",
+     "summary": "L'EFF publie Just the Links, une extension qui masque les résumés IA de Google et Bing ; un agent d'IA trouve des clés HDCP dans les mises à jour de 303 modèles d'écrans ; Meta libère le code d'Origami Studio ; Google publie un petit modèle ouvert pour l'imagerie médicale.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "script": "A: Des modèles qu'on fait tourner chez soi aux résumés qu'on nous impose : quatre brèves pour finir. Hugo, la première est pour toi qui aimes les résumés IA.\nB: Justement. L'EFF, l'association qui fait Privacy Badger, publie Just the Links. Une extension qui ne fait qu'une chose : masquer les résumés IA en haut des résultats de Google et de Bing. Elle ajoute un paramètre à l'adresse de la recherche, et le moteur renvoie une page sans résumé. Code libre, aucune donnée collectée.\nA: La limite, c'est que le paramètre utilisé chez Google n'a pas été conçu pour ça. Le jour où Google le change, l'astuce tombe.\nB: Deuxième brève, Lia.\nA: Un chercheur a lâché un agent d'IA sur un peu plus de huit cents fichiers de mise à jour d'écrans. D'après le résumé de Numerama, l'agent y a trouvé douze identités HDCP complètes, la protection anti-copie des câbles HDMI. Elles concernent trois cents modèles de trente et une marques, dont Samsung et LG. En récupérant le secret commun dans un vieux smartphone, le chercheur a pu déchiffrer une vidéo protégée.\nB: Et la parade est compliquée.\nA: Oui, révoquer ces clés risque de bloquer des écrans parfaitement légitimes, puisqu'elles sont partagées entre beaucoup de modèles.\nB: Troisième : Meta publie sous licence libre Apache le code d'Origami Studio, son outil de prototypage d'interfaces. Un canevas, un éditeur de patchs pour la logique et les animations, et un aperçu en direct sur iPhone. Korben a vérifié : pour l'instant, ça ne se compile que sur un Mac récent, parce que l'éditeur repose sur des briques d'Apple.\nA: Dernière : Google met en ligne un modèle à poids ouverts pour la biomédecine, dérivé d'EmbeddingGemma. Environ sept cents millions de paramètres, prévu pour tourner hors connexion, sur un portable ou un téléphone. Il traite l'imagerie médicale, de la radiologie à la dermatologie, et des dossiers cliniques.\nB: Un modèle médical qui ne sort pas de l'appareil, c'est le bon sens pour les données de santé.\nA: À condition de savoir qui le valide avant qu'il serve. On en reparlera.",
+     "flag": "HDCP : seul le résumé de Numerama a été lu ; les chiffres viennent de ce résumé. Origami et EFF d'après Korben ; Google d'après Next.",
+     "sources": [
+      {
+       "label": "Korben, Just the Links",
+       "url": "https://korben.info/eff-just-the-links-resumes-ia.html"
+      },
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2404737-des-agents-ia-ratent-leur-piratage-a-cause-dun-jeu-de-donjon-des-ecrans-samsung-et-lg-laissent-trainer-de-quoi-intercepter-netflix-annas-archive-annonce-sa-fermeture-on-vous-raconte-la-semaine.html"
+      },
+      {
+       "label": "Korben, Origami Studio",
+       "url": "https://korben.info/origami-studio-open-source.html"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/google-lance-un-modele-a-poids-ouverts-en-biomedecine/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Vingegaard retourne à la barre, la durabilité en HYROX, le cœur du marathonien dix ans après, le leg curl à inertie, la récup en gélules et en lumière rouge, et l'heure de la séance",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nCe soir, le fil rouge, c'est ce qui reste quand on est fatigué. La force qu'il te reste à la fin d'une course. Le rythme qu'il te reste au huitième kilomètre d'un HYROX. Le cœur qu'il te reste dix ans après des marathons. Et même ce qu'il reste de nos remèdes de récupération quand on les passe au crible.\n\nOn commence par ce que le week-end nous apprend : un double vainqueur du Tour de France qui retourne en salle de musculation.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nPour le leg curl à inertie, la récupération par les polyphénols et la lumière rouge, je n'ai lu que les résumés. Pour l'étude sur le cœur des marathoniens, je m'appuie sur l'article de u-Trail, pas sur la publication elle-même. Pour l'heure de la séance, sur la tribune d'un médecin du sport publiée par Ynet. Beaucoup d'articles sur le décès d'un participant à HYROX Londres étaient fermés aux robots ; on en a parlé vendredi.\n\nBonne soirée, et bonne séance.",
+   "chapters": [
+    {
+     "id": "vingegaard",
+     "title": "Le week-end : Vingegaard retourne à la barre",
+     "kicker": "Le week-end · Force et endurance · entretien",
+     "summary": "Jonas Vingegaard, battu trois années de suite sur le Tour, refait de la musculation lourde pour la première fois depuis 2019, avec des efforts sur le vélo à fort couple et faible cadence. Il parle d'os, d'efficacité et de durabilité. À HYROX Gent, le coureur de 800 m Elliot Giles gagne sa première course Pro.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "Jonas Vingegaard a gagné deux Tours de France de suite. Depuis, il a perdu trois fois. Deux défaites face à Tadej Pogačar, puis une chute qui l'a sorti de la course en juillet. Jeudi, à la journée presse de son équipe, il a annoncé quelque chose qu'il n'avait plus fait depuis son passage chez les professionnels : de la vraie musculation.\n\nIl l'a raconté à Cyclingnews. Il en faisait avant de rejoindre l'équipe en deux mille dix-neuf, puis qu'il a arrêté. Depuis deux ou trois mois, il soulève de nouveau des charges lourdes en salle. Et il ajoute des exercices spécifiques sur le vélo : des efforts à très fort couple et à faible cadence. À puissance égale, moins de tours de pédale, c'est plus de force à chaque tour.\n\nPourquoi maintenant ? Il donne trois raisons, et l'ordre est intéressant. La première, c'est la santé osseuse : en général, tout le monde dans le cyclisme a les os fragiles. La deuxième, la puissance ou l'efficacité : plus on est fort, meilleur cycliste on est. La troisième, la durabilité. Il espère que la force l'aidera à tenir dans tous les aspects de la course.\n\nIl y a aussi une histoire d'entraîneurs. Son coach de longue date, Tim Heemskerk, est parti chez Red Bull. Le nouveau, Mathieu Heijboer, a dit oui quand Vingegaard est venu lui dire qu'il voulait essayer autre chose. Et l'équipe a identifié le travail de force comme un élément clé de la transformation de Pogačar en deux mille vingt-quatre. Le responsable de la performance de l'équipe rivale confirme plus de volume hors du vélo. Mais l'intensité sur le vélo, le contre-la-montre et la chaleur ont aussi changé. La salle n'explique pas tout.\n\nPour toi qui fais du CrossFit, ça semble évident. La force, tu l'as dans ton programme depuis toujours. Ce qui est intéressant, c'est le chemin inverse : un athlète d'endurance pure qui découvre que la force ne sert pas seulement à pousser fort, mais à rester efficace quand la fatigue s'installe.\n\nCôté compétition, une phrase suffit. À HYROX Gent ce week-end, l'Anglais Elliot Giles a gagné sa première course en catégorie Pro, en un peu moins de cinquante-six minutes. Giles est un coureur olympique de huit cents mètres, et il détient le record du monde du mile sur route. Lauren Armstrong, chez les femmes, gagne sa quatrième course d'affilée.\n\nUn pistard du demi-fond qui gagne une course hybride, un grimpeur qui se met à la barre : on en parlait vendredi, avec le seuil plus lent et la force tous les jours chez le coach de Lauren Weeks. Les spécialistes convergent vers le même mot, et c'est le sujet du chapitre suivant.",
+     "flag": "Propos de Vingegaard rapportés par Cyclingnews ; le rôle de la musculation chez Pogačar est une analyse de l'équipe de Vingegaard, nuancée par le responsable de la performance de son équipe, cité via KarloBag. Résultats de Gent d'après Rox Lyfe.",
+     "sources": [
+      {
+       "label": "Cyclingnews",
+       "url": "https://www.cyclingnews.com/pro-cycling/training-camps/thats-going-to-be-the-future-in-cycling-jonas-vingegaard-is-strength-training-for-the-first-time-as-a-pro-but-can-the-gym-close-the-gap-to-tadej-pogacar/"
+      },
+      {
+       "label": "KarloBag",
+       "url": "https://karlobag.eu/en/sports/jonas-vingegaard-overhauls-tour-de-france-2027-training-with-weights-to-challeng-kjlrw/"
+      },
+      {
+       "label": "Rox Lyfe, Gent",
+       "url": "https://roxlyfe.com/hyrox-gent-december-2026/"
+      }
+     ]
+    },
+    {
+     "id": "durabilite",
+     "title": "La perf : la durabilité, ce qui reste à la cinquantième minute",
+     "kicker": "La perf · HYROX · synthèse",
+     "summary": "Rox Lyfe fait le point sur la durabilité, la résistance à la dégradation de la physiologie pendant un effort long : un test d'Alexander Roncevic, deux études sur la course, et une méthode simple pour mesurer la sienne à partir de ses temps de course.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "script": "Ce mot, c'est la durabilité, et Rox Lyfe vient de lui consacrer un long article pensé pour HYROX.\n\nImagine deux athlètes. Même VO2 max, même allure au seuil, même temps sur cinq kilomètres. À la cinquantième minute d'un HYROX, l'un court encore près de son allure cible. L'autre s'effondre et peine sur des mouvements qui lui semblaient faciles à l'entraînement. Les tests de labo, faits au repos, ne voyaient aucune différence entre eux.\n\nLes chercheurs appellent ça la durabilité, ou la résilience physiologique. Une revue de deux mille vingt-trois l'a proposée comme quatrième pilier de l'endurance, à côté de la VO2 max, du seuil et de l'économie de course. Le chiffre qui la rend concrète : après deux heures de vélo difficile, la puissance critique baisse en moyenne d'environ dix pour cent. Mais d'un individu à l'autre, cela va de presque rien à environ un tiers.\n\nL'exemple qui parle vient d'Alexander Roncevic, l'un des meilleurs athlètes de HYROX. Son coach Tiago Lousa raconte un test. Roncevic court cinq kilomètres à environ trois minutes dix au kilomètre. La semaine suivante, il enchaîne cinq kilomètres durs avec une minute de récupération, puis repart directement sur un cinq kilomètres. Son allure ne baisse que d'environ deux secondes au kilomètre. Le coach le dit lui-même : c'est un test de terrain, avec des chiffres approximatifs, pas une étude.\n\nDeux études donnent des pistes plus solides. Chez des coureurs de même niveau, ceux qui font régulièrement des sorties d'au moins quatre-vingt-dix minutes perdent environ trois pour cent d'économie de course pendant un test long. Ceux dont les séances restent sous soixante-dix minutes en perdent environ six. C'est une observation, pas une preuve de cause. Une autre étude, un essai cette fois, ajoute deux séances de force maximale et de pliométrie par semaine pendant dix semaines à des coureurs bien entraînés. Après quatre-vingt-dix minutes de course, leur temps jusqu'à l'épuisement à haute intensité s'améliore d'environ un tiers. Le groupe qui ne faisait que courir recule.\n\nAttention à un piège. Ralentir en fin de course n'est pas forcément un manque de durabilité. Si tu as attaqué les premiers tours trop vite ou fait du traîneau un effort maximal, c'est un problème d'allure. La durabilité limite les dégâts, elle ne rend pas tenable une stratégie irréaliste.\n\nPour mesurer la tienne, pas besoin de labo. Compare tes septième et huitième courses à tes deuxième et troisième, pas au premier tour trop rapide. Regarde quelle station fait le plus chuter la course qui suit. Et répète tous les mois ou toutes les six semaines une même séance mixte, en gardant tout identique, pour suivre la dérive de tes temps.",
+     "flag": "Article de synthèse de Rox Lyfe ; les études citées ne sont pas nommées précisément dans le texte et n'ont pas été lues directement. Le test de Roncevic est un témoignage de son coach.",
+     "sources": [
+      {
+       "label": "Rox Lyfe",
+       "url": "https://roxlyfe.com/hyrox-durability/"
+      }
+     ]
+    },
+    {
+     "id": "marathon-coeur",
+     "title": "L'étude : le cœur du marathonien, dix ans après",
+     "kicker": "L'étude · Endurance et cœur · cohorte",
+     "summary": "Une cohorte allemande de 152 marathoniens amateurs, suivie dix ans et publiée dans JAMA Cardiology : la troponine monte et le ventricule droit fatigue après la course, mais tout revient en trois jours, et aucune trace durable n'apparaît une décennie plus tard. Des hommes seulement.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Après la durabilité de la performance, celle de l'organe qui la porte.\n\nAprès quarante-deux kilomètres, le sang d'un coureur contient de la troponine. C'est la protéine qu'on dose aux urgences pour diagnostiquer un infarctus. Quand le muscle cardiaque manque d'oxygène, ses cellules la libèrent. Ce constat, connu depuis longtemps, nourrit une inquiétude : à force de répéter les marathons, le cœur accumulerait-il des lésions ?\n\nUne équipe allemande a voulu trancher, et u-Trail présente son travail, publié dans JAMA Cardiology. La question est simple : les perturbations cardiaques après un marathon laissent-elles une trace à long terme ?\n\nLe type d'étude : une cohorte suivie dans le temps. Qui ? Cent cinquante-deux marathoniens amateurs, âgés en moyenne de quarante-trois ans. Des hommes uniquement. Ils ont passé des examens cardiaques et des prises de sang avant la course, juste après, vingt-quatre heures après, trois jours après, et dix ans plus tard.\n\nCe qu'on mesure en plus de la troponine, c'est la fraction d'éjection du ventricule droit, sa capacité à pousser le sang vers les poumons. Elle passe d'environ cinquante-deux pour cent avant la course à environ quarante-huit juste après. Le ventricule est fatigué. Vingt-quatre heures plus tard, il remonte. Trois jours après, il est revenu à un niveau statistiquement comparable à celui du départ. Et dix ans plus tard, il est à environ cinquante-deux pour cent.\n\nLe résultat central est là : aucun lien significatif entre la hausse de troponine après la course et une dégradation durable de la fonction ventriculaire. Le ventricule gauche reste aussi dans les limites normales. Une hypothèse évoquée pour expliquer la troponine sans lésion : une perméabilité temporaire des cellules cardiaques sous l'effort, différente du mécanisme d'un infarctus.\n\nLes limites sont nettes. Des hommes seulement, donc rien sur les femmes. Des marathoniens amateurs, donc rien sur l'ultra-trail ou sur les très gros volumes. Et une limite que l'article ne cite pas, mais qui pèse dans toute cohorte longue : ceux qui ont arrêté de courir pour un problème de santé ont-ils tous été revus dix ans après ? Je n'ai pas lu la publication, je ne peux pas le dire.\n\nPour une séance de CrossFit ou de force, cela ne change rien. Pour quelqu'un qui envisage un marathon ou un HYROX, c'est une information rassurante, pas un blanc-seing : une douleur thoracique ou un essoufflement inhabituel se prennent au sérieux.\n\nLe verdict : solide sur la question posée, chez les hommes amateurs, et rassurant. Un ventricule fatigué le jour même n'est pas un cœur abîmé.",
+     "flag": "Étude lue à travers l'article de u-Trail, pas la publication de JAMA Cardiology ; le suivi des perdus de vue n'a pas pu être vérifié.",
+     "sources": [
+      {
+       "label": "u-Trail",
+       "url": "https://www2.u-trail.com/apres-un-marathon-le-coeur-reagit-comme-sil-faisait-une-crise-cardiaque/"
+      }
+     ]
+    },
+    {
+     "id": "flywheel",
+     "title": "À tester : le leg curl à inertie, pour des ischios qui ont déjà lâché",
+     "kicker": "À tester · Prévention · essai contrôlé",
+     "summary": "Chez 26 athlètes masculins déjà blessés aux ischio-jambiers, huit semaines de leg curl sur machine à inertie améliorent nettement plus la qualité de vie liée à la cuisse que le leg curl classique, d'après le résumé. Analyse secondaire, critère déclaratif, petit effectif.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "Du cœur aux cuisses, on passe à une blessure que beaucoup d'entre nous connaissent.\n\nPourquoi une déchirure des ischio-jambiers laisse-t-elle si souvent une méfiance, même une fois revenu au sport ? Les chercheurs parlent de déficits physiques, mais aussi perceptifs. On recourt, on sprinte, mais on n'y croit plus tout à fait.\n\nUne équipe a testé une piste, et je n'ai lu que le résumé, paru dans Sports Health. Le type d'étude : une analyse secondaire, prévue à l'avance, d'un essai contrôlé randomisé. Qui ? Vingt-six athlètes masculins ayant déjà eu une lésion structurelle des ischio-jambiers. Combien de temps ? Huit semaines d'un programme de prévention, avec une seule différence entre les deux groupes. Treize faisaient leur leg curl sur une machine à inertie, un volant d'inertie qu'on accélère puis qu'on freine. Les treize autres sur une machine de leg curl classique.\n\nLe critère mesuré est un questionnaire, la qualité de vie liée aux ischio-jambiers. Le groupe à inertie progresse d'environ vingt-deux points de plus que l'autre. C'est un grand effet. Le score global du questionnaire progresse aussi davantage, de façon plus modérée. Et ceux qui partaient avec la plus mauvaise qualité de vie progressent le plus.\n\nPourquoi l'inertie ? Une machine à volant restitue en phase de freinage l'énergie qu'on lui a donnée en phase de traction. Le muscle doit absorber une charge excentrique qui dépend de ce qu'il a produit. Les études antérieures montraient déjà des adaptations mécaniques et d'architecture musculaire plus marquées qu'avec la fonte classique.\n\nLe mode d'emploi, si ta salle a une machine à inertie ou une poulie conique. Un : on l'introduit dans un programme de prévention existant, pas à la place. Deux : les premières séances servent à apprendre à freiner le volant, avant de chercher l'intensité. Trois : on reste sur la durée de l'étude, huit semaines, avant de juger.\n\nMais il faut dire les limites. Le critère est déclaratif : une meilleure confiance dans sa cuisse, pas moins de récidives. Les participants savaient forcément quelle machine ils utilisaient. Et vingt-six hommes, c'est peu. Le verdict : prometteur, pour qui a déjà eu une déchirure. Pas une raison d'acheter une machine quand les ischios vont bien. L'image que je retiens : une cuisse qui ne lâche plus forcément moins, mais à laquelle on refait confiance.",
+     "flag": "D'après le résumé seulement ; essai non mené en aveugle par nature ; critère de qualité de vie déclaré, pas de mesure de récidive.",
+     "sources": [
+      {
+       "label": "PubMed, Sports Health",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43207244/"
+      }
+     ]
+    },
+    {
+     "id": "recup",
+     "title": "L'étude : jus de cerise et lumière rouge, toujours pas de preuve",
+     "kicker": "L'étude · Récupération · méta-analyses",
+     "summary": "Deux méta-analyses parues ce week-end : les aliments riches en polyphénols, chez 187 sportifs collectifs, et la photobiomodulation, sur 21 essais, vont dans le bon sens pour la récupération, mais aucun effet ne résiste aux tests statistiques prudents, d'après les résumés.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Une confiance qu'on refait, c'est aussi ce que vendent beaucoup de produits de récupération. Deux méta-analyses parues ce week-end les ont mis à l'épreuve.\n\nCent quatre-vingt-sept athlètes. C'est tout ce que rassemble la première, sur les aliments riches en polyphénols chez les sportifs de sports collectifs : jus de cerise acidulée, concentrés de fruits rouges, extraits. Treize essais contrôlés contre placebo, dont l'immense majorité chez des hommes : cent soixante-quinze hommes, douze femmes.\n\nD'après le résumé, les effets vont plutôt dans le bon sens. Le saut vertical en contre-mouvement récupérerait un peu mieux, les courbatures baisseraient un peu. Mais aucun de ces effets n'est statistiquement significatif. L'intervalle de prédiction pour le saut va d'un effet négatif à un effet très positif. Sur les marqueurs sanguins, la créatine kinase, l'interleukine six, rien. Le seul signal positif apparaît sur le saut, entre douze et vingt-quatre heures après l'effort, dans un sous-groupe. Les auteurs jugent la certitude des preuves faible à très faible.\n\nLa seconde porte sur la photobiomodulation, c'est-à-dire la lumière rouge ou infrarouge appliquée sur les muscles après l'effort. Vingt et un essais, un peu plus de quatre cents personnes actives. Tous les effets regroupés vont dans le sens d'un bénéfice : lactate, créatine kinase, courbatures, répétitions, couple maximal. Et pourtant aucun n'est significatif une fois appliquée une correction statistique prudente, adaptée au petit nombre d'études. Les auteurs ont un mot honnête : prometteur mais non prouvé. Le bénéfice le plus crédible serait sur les courbatures.\n\nIl y a une leçon de lecture dans ces deux résumés. Un effet qui va toujours dans le même sens, sur de petits essais, n'est pas une preuve. Les petits essais positifs sont plus souvent publiés que les négatifs. Et quand on corrige pour la dépendance entre les mesures d'une même étude, la significativité disparaît.\n\nOn parlait le quatorze décembre d'une étude qui distinguait soulager les courbatures et récupérer vraiment. Ces deux méta-analyses vont dans le même sens. Elles mesurent surtout des sensations et des marqueurs, rarement la performance de la séance suivante.\n\nLe verdict, pour les deux : anecdotique en l'état, avec un signal à surveiller. Ni la gélule de polyphénols ni le panneau de lumière rouge ne remplacent le sommeil et une charge bien dosée.",
+     "flag": "D'après les résumés seulement. Effectifs et intervalles cités tels que dans les résumés.",
+     "sources": [
+      {
+       "label": "PubMed, polyphénols",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43215965/"
+      },
+      {
+       "label": "PubMed, photobiomodulation",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43217482/"
+      }
+     ]
+    },
+    {
+     "id": "horaire",
+     "title": "L'étude : le matin pour le cœur, et pas trop tard le soir",
+     "kicker": "L'étude · Santé · cohorte",
+     "summary": "Chez environ 96 000 participants de la UK Biobank équipés d'un accéléromètre, chaque dizaine de minutes d'activité quotidienne s'associe à 1 à 2 % de risque en moins. L'activité du matin s'associe au plus faible risque cardiovasculaire, celle de fin de nuit à un risque plus élevé. Étude d'observation.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Après ce qu'on prend pour récupérer, une question plus simple, que tout le monde se pose : à quelle heure s'entraîner ?\n\nUne étude publiée dans Communications Medicine apporte un élément, présenté par un médecin du sport dans le quotidien israélien Ynet. Les chercheurs ont utilisé la UK Biobank, une grande base de données britannique. Environ quatre-vingt-seize mille participants ont porté un accéléromètre au poignet pendant sept jours. Leur santé a ensuite été suivie pendant près de huit ans en moyenne.\n\nPremier résultat, le plus robuste : chaque dizaine de minutes d'activité quotidienne en plus s'associe à une baisse d'un à deux pour cent du risque, pour les maladies étudiées. C'est la quantité qui compte d'abord.\n\nDeuxième résultat, celui qui fait les titres : l'heure semble jouer. L'activité du matin s'associe au plus faible risque de maladie cardiovasculaire. Celle de l'après-midi, au plus faible risque de mortalité toutes causes. Celle de l'après-midi et du soir, à un risque plus faible de cancer.\n\nTroisième résultat, le plus utile peut-être : l'activité tard dans la nuit s'associe à un risque plus élevé de maladie cardiovasculaire et de cancer. Et remplacer du sommeil par de l'activité s'associe aussi à un risque accru.\n\nIl faut lire ces résultats avec la bonne focale. C'est une étude d'observation : elle montre des associations, pas des causes. Les gens qui bougent la nuit sont souvent ceux qui travaillent de nuit, dorment mal ou ont des horaires décalés. Le médecin qui présente l'étude le dit lui-même : cela ne veut pas dire qu'une séance le soir est dangereuse. Et sept jours d'accéléromètre ne disent pas ce qu'on fait le reste de l'année.\n\nCe que ça change pour une séance de CrossFit après le travail ? Pas grand-chose, tant qu'elle ne mord pas sur la nuit. Le vrai signal est là : c'est le sommeil sacrifié qui pèse, pas l'horaire en soi. Si un WOD intense à vingt et une heures t'empêche de t'endormir, avance-le ou garde le dur pour un autre jour.",
+     "flag": "Étude présentée par une tribune dans Ynet, publication originale non lue ; associations d'observation.",
+     "sources": [
+      {
+       "label": "Ynet",
+       "url": "https://www.ynetnews.com/health_science/article/hkfpugszql"
+      }
+     ]
+    },
+    {
+     "id": "dose-minimale",
+     "title": "L'étude en bref : quatre semaines de dose minimale, presque rien",
+     "kicker": "L'étude · Force après soixante ans · essai",
+     "summary": "Vingt-deux femmes non entraînées d'environ 64 ans, quatre semaines de musculation en séances courtes et peu volumineuses : seul le développé couché progresse plus que dans le groupe témoin, et très peu de participantes répondent nettement, d'après le résumé.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Après l'heure, la dose. Et une étude qui rappelle qu'il y a un seuil sous lequel il ne se passe pas grand-chose.\n\nQuatre semaines. C'est la durée testée par une équipe qui publie dans le Journal of Bodywork and Movement Therapies, et je n'ai lu que le résumé. La question : la musculation à dose minimale, faite de séances courtes et peu volumineuses, donne-t-elle des résultats sur une période brève ? Ce modèle est souvent proposé pour lever les freins à la pratique après cinquante ans : peu de temps, peu de fatigue.\n\nLe type d'étude : un essai randomisé. Qui ? Vingt-deux femmes non entraînées, d'environ soixante-quatre ans en moyenne. Douze dans le groupe musculation, dix dans le groupe témoin. On mesure la force maximale au tirage assis, au développé couché et à la presse à cuisses, la vitesse et la puissance des mouvements, et deux tests fonctionnels classiques : se lever et marcher, et une batterie de performance physique.\n\nLe résultat est maigre. Seul le développé couché progresse significativement plus que dans le groupe témoin. Sur les tests fonctionnels, aucune différence. Les auteurs ont aussi compté les répondeuses : la proportion de femmes qui progressent nettement reste faible, entre zéro et un sixième selon les mesures.\n\nIl ne faut pas en tirer que la dose minimale ne marche pas. Les auteurs rappellent que sur douze semaines ou plus, ce type de programme améliore la force et la fonction. Le message est plutôt sur le temps : quatre semaines, c'est surtout de l'apprentissage du geste.\n\nPour un pratiquant entraîné, ça ne change rien. Pour un parent qui commence, c'est un argument contre le découragement du premier mois. Le verdict : anecdotique sur la question posée, et rassurant pour la suite, à condition de tenir trois mois.",
+     "flag": "D'après le résumé seulement ; petit effectif, durée courte.",
+     "sources": [
+      {
+       "label": "PubMed, Journal of Bodywork and Movement Therapies",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43200418/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : HYROX hors de Brisbane, l'irisine, les judokas",
+     "kicker": "Brèves",
+     "summary": "HYROX ne figure pas sur les listes du CIO pour Brisbane 2032, sauf proposition des organisateurs ; une petite étude sur l'irisine chez des plus de 65 ans ; les judokas en tête d'une comparaison de force chez 300 sportifs de combat polonais.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "rappel",
+     "script": "Du temps qu'il faut pour progresser, on passe au temps long du sport. Trois brèves pour finir.\n\nHYROX ne sera pas aux Jeux de Brisbane en deux mille trente-deux, sauf surprise. La commission exécutive du Comité international olympique a publié sa première liste de trente-huit disciplines recommandées, et une liste de disciplines à évaluer. Le hybrid racing, la discipline qu'HYROX a fait entrer en octobre dans la famille de World Triathlon, ne figure sur aucune des deux. Il reste une porte : le comité d'organisation peut proposer jusqu'à quatre disciplines supplémentaires, peut-être plus. Mais il y aura de la concurrence dans des sports où l'Australie brille, comme le cricket ou le surf. Décision finale en avril.\n\nL'irisine ensuite, une hormone libérée par le muscle à l'effort, souvent présentée comme un messager entre l'exercice et le cerveau. Une petite étude, parue dans le Journal of Strength and Conditioning Research, a suivi trente adultes de plus de soixante-cinq ans, dont vingt-quatre en musculation trois fois par semaine pendant douze semaines. Le pic d'irisine après une séance s'atténue au fil du programme, et le niveau au repos ne monte pas. Mais les progrès de mémoire sont liés aux pics après l'effort. Hypothèse des auteurs : ce sont les signaux répétés de chaque séance qui compteraient. Six personnes dans le groupe témoin, c'est très peu.\n\nEnfin, une curiosité polonaise. Trois cents athlètes de sports de combat, cinquante par discipline, testés à l'université de Rzeszów sur la force isométrique des coudes et des genoux et la force de préhension. Les judokas ont les moyennes les plus élevées, les karatékas de style Kyokushin les plus basses. Mais c'est une photo à un instant donné : les groupes différaient en âge, en poids et en ancienneté, et la force n'est pas rapportée au poids. Rien ne dit que le judo rend plus fort.\n\nOn parlait plus tôt de ce qui reste sous la fatigue. Ces brèves parlent de ce qui reste dans la durée, d'un programme, d'une carrière ou d'un projet olympique.",
+     "flag": "Irisine : étude présentée par MindBodyGreen, non lue en original. Judo : article de Bioengineer.org sur l'étude. HYROX : Triathlon Magazine Canada.",
+     "sources": [
+      {
+       "label": "Triathlon Magazine Canada",
+       "url": "https://triathlonmagazine.ca/news/hyrox-misses-brisbane-2032-olympic-shortlist-but-is-there-still-a-chance/"
+      },
+      {
+       "label": "MindBodyGreen",
+       "url": "https://www.mindbodygreen.com/articles/strength-training-triggers-brain-boosting-hormone-study-finds-for-cognitive-health"
+      },
+      {
+       "label": "Bioengineer.org",
+       "url": "https://bioengineer.org/judo-athletes-lead-six-sport-strength-comparison-in-300-men/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Lee Ritenour rejoue en secret quatre mesures de George Benson, Eddie 9V se découvre le moins bon guitariste de la pièce, un ampli sur quatre vendu est un modélisateur, un module qui croasse, une grille ouverte chez Baby Audio, et la Push qui sent la main",
+   "intro": "Bonsoir, et bienvenue dans Patch Bay, l'atelier.\n\nCe soir, le fil rouge, c'est jouer dans le son de quelqu'un d'autre. Un guitariste de studio appelé à minuit pour rejouer un solo effacé, avec la guitare et l'ampli de celui qui l'avait joué. Un chanteur guitariste entouré de musiciens meilleurs que lui. Et des millions de guitaristes qui jouent désormais dans des amplis qu'ils n'ont jamais touchés, capturés ou modélisés.\n\nOn commence en mille neuf cent quatre-vingt, dans un studio de Los Angeles, avec un coup de téléphone de Quincy Jones.",
+   "outro": "Voilà pour ce soir. Ce qui manque.\n\nLe flux de XLR8R était fermé aux robots, comme un article de Men's Journal. Je n'ai pas eu le temps d'aller chercher plus loin sur Modular Fiasco, dont on ne connaît ni le prix ni la date exacte. Et je n'ai pas écouté les enregistrements cités : je décris ce qu'en disent leurs auteurs.\n\nBonne soirée, et bonne session.",
+   "chapters": [
+    {
+     "id": "ritenour",
+     "title": "Le geste : Lee Ritenour rejoue quatre mesures de George Benson",
+     "kicker": "Le geste · Guitare · entretien",
+     "summary": "À 74 ans, Lee Ritenour raconte à Guitar.com la nuit où Quincy Jones l'a appelé pour rejouer, avec la guitare de George Benson, les quatre premières mesures effacées du solo de Give Me the Night, et rétablit sa version de la session de The Wall avec David Gilmour.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Minuit, à Los Angeles, en mille neuf cent quatre-vingt. Le téléphone sonne chez Lee Ritenour. Au bout du fil, Quincy Jones. « Ritenour, il faut que tu viennes. On a une urgence. On a effacé une partie du solo de George. »\n\nLee Ritenour raconte la scène à Guitar.com. Il a soixante-quatorze ans, environ trois mille enregistrements derrière lui, et on l'a longtemps surnommé Captain Fingers dans les studios des années soixante-dix et quatre-vingt.\n\nL'album, c'est Give Me the Night, de George Benson, produit par Quincy Jones. Ritenour y avait joué beaucoup de guitare rythmique, et il avait aidé à régler le son de Benson. L'album était fini, on était au mixage. Benson était parti en vacances à Hawaï. Et un assistant ingénieur a mis par erreur la piste de guitare de Benson en enregistrement, juste sur les quatre premières mesures du solo du morceau-titre. Effacées.\n\nBenson était loin, mais son matériel était resté au studio. Ritenour habitait à côté. Il arrive, on lui fait écouter une copie cassette du solo, plusieurs fois. Il l'apprend. Quatre à six mesures, pas plus. Puis il joue la partie sur la guitare de Benson, avec l'équipement de Benson, pour retrouver son son. On le colle à la bonne place. Il faut environ une heure pour y arriver.\n\nÀ la fin, Quincy lui fait promettre de ne jamais en parler à George. Ritenour tient vingt ans. Un jour, dans un aéroport, il lui raconte tout. Benson éclate de rire : les quatre premières mesures, ce n'était pas lui ? Ritenour répond que si, ce sont ses phrases. Et Benson conclut : c'était un tube, donc tout va bien.\n\nCe que ce geste apprend, c'est la différence entre jouer des notes et jouer un son. Ritenour ne réinvente rien. Il emprunte l'instrument, l'ampli, le toucher, et s'efface dans le jeu d'un autre. C'est le métier de musicien de studio dans sa forme la plus pure.\n\nIl raconte une autre session, pour Pink Floyd, sur The Wall, en mille neuf cent soixante-dix-neuf. Il arrive au studio avec une malle de douze à quinze instruments, persuadé d'impressionner. Le technicien de David Gilmour avait aligné soixante ou soixante-dix guitares dans la pièce. Et Ritenour veut corriger une légende : il n'a jamais rejoué le solo de Another Brick in the Wall, deuxième partie. C'est Gilmour, à cent pour cent. Lui a joué des guitares acoustiques avec Gilmour, ce jour-là.\n\nSon nouvel album, enregistré au club Ronnie Scott's de Londres, n'a ni rajout ni correction, dit-il. Juste un peu de montage et de mixage. Il l'explique par des décennies de studio : à force de devoir tout réussir en une prise, on finit par jouer juste en direct. L'image que je garde : un guitariste seul, à une heure du matin, avec la guitare d'un autre sur les genoux, qui essaie de sonner comme quelqu'un qui est à Hawaï.",
+     "flag": "Souvenirs de Lee Ritenour, rapportés par Guitar.com, non recoupés.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/features/you-cant-ever-tell-george-about-this-session-legend-lee-ritenour-on-how-he-secretly-re-recorded-a-legendary-guitar-solo-for-quincy-jones-in-the-middle-of-the-night/"
+      }
+     ]
+    },
+    {
+     "id": "eddie9v",
+     "title": "Le geste : Eddie 9V, le moins bon guitariste de la pièce",
+     "kicker": "Le geste · Écriture et guitare · entretien",
+     "summary": "Pour son nouvel album produit par Dan Auerbach, Brooks Mason, alias Eddie 9V, coécrit avec des auteurs de Nashville, enregistre en direct avec Tom Bukovac et Marcus King, et apprend qu'un pont peut devenir un refrain. Sur scène : une Les Paul, un Plexi, aucune pédale, pas même d'accordeur.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "S'effacer dans le son d'un autre, c'est aussi l'expérience que raconte Eddie 9V, mais dans l'autre sens : lui était le patron, et il s'est retrouvé le moins bon guitariste de la pièce.\n\n« Tu devrais écrire des chansons correctes. » C'est ce que lui a dit son manager en deux mille vingt-trois. Brooks Mason, alias Eddie 9V, guitariste d'Atlanta, avait trois albums de blues et de soul joués vite et fort, et des concerts qui remplissaient les clubs. Son manager voulait autre chose : une chanson qu'on peut jouer à la guitare acoustique autour d'un feu de camp, et qui gagne le public par les paroles et la mélodie.\n\nIl raconte la suite à Premier Guitar. Depuis ses quatorze ans, il envoyait des démos à Dan Auerbach, des Black Keys. Sans réponse. Et un jour, son manager l'appelle : peux-tu prendre un appel avec Dan Auerbach ?\n\nAuerbach produit le nouvel album, et il impose deux choses. D'abord, coécrire avec des auteurs de Nashville, comme Pat McLaughlin et Daniel Tashian. Mason arrivait parfois avec un groove et une mélodie, mais sans vrai refrain. Il dit : le pont était mon refrain. À la fin de la séance, la chanson avait un nouveau groove et un vrai refrain. Il en retient qu'une chanson est beaucoup plus malléable qu'il ne le croyait.\n\nEnsuite, Auerbach écarte son groupe de scène au profit de ses musiciens de studio, dont le guitariste Tom Bukovac et Marcus King. Mason reconnaît que ça a créé des tensions, et des conversations difficiles avec son groupe. L'enregistrement se fait en direct, trois chansons par jour. Bukovac pose les rythmiques, King les remplissages. Mason chante. Il donnait les solos à Marcus King, parce que, dit-il, il était le moins bon guitariste de la pièce. Jusqu'à ce qu'Auerbach et King lui disent : c'est ton disque, joue des solos.\n\nLe matériel dit beaucoup de lui. Sur scène, une Les Paul et un Marshall Plexi de cinquante watts avec un baffle quatre fois douze. Pédales : aucune. Il n'a même pas d'accordeur. En studio, il a apporté son ampli Fender Concert de mille neuf cent soixante et un. Il dit qu'il a besoin de déplacer de l'air, et qu'il aime la façon dont le son déborde dans les micros. Et il a joué tout l'album sur la Les Paul dorée de mille neuf cent cinquante-trois de Sean Costello, son idole disparue, prêtée par Gibson.\n\nCe qu'on peut lui emprunter, ce n'est pas le Plexi. C'est la méthode d'écriture : apporter un groove et une mélodie, puis laisser quelqu'un d'autre chercher le refrain dans ce qu'on croyait être un pont. Et toi, dans tes morceaux en cours, où est le refrain que tu n'as pas encore reconnu ?",
+     "flag": "",
+     "sources": [
+      {
+       "label": "Premier Guitar",
+       "url": "https://www.premierguitar.com/features/artist-features/eddie-9v-high-voltage-rock-and-roll"
+      }
+     ]
+    },
+    {
+     "id": "reverb-modelisation",
+     "title": "Le son : un ampli vendu sur quatre n'a pas de lampes",
+     "kicker": "Le son · Amplis et modélisation · bilan de ventes",
+     "summary": "Le site d'occasion Reverb publie ses meilleures ventes 2026 : un ampli sur quatre vendu est un modélisateur ou un remplaçant d'ampli, les trois premières places reviennent à l'HX Stomp, au Tonex One et au Quad Cortex, et Joe Bonamassa raconte avoir été trompé par un Tone Master.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Eddie 9V veut déplacer de l'air avec un vieux Fender. Les acheteurs de matériel d'occasion, eux, vont massivement dans l'autre direction.\n\nUn ampli sur quatre. C'est la part des amplis vendus en deux mille vingt-six sur Reverb, le grand site de matériel musical d'occasion, qui étaient des modélisateurs ou des remplaçants d'ampli. Guitar.com relaie le bilan annuel du site.\n\nLe classement des amplis est parlant. Les trois premières places ne sont pas des amplis au sens classique. Il y a le Line 6 HX Stomp, le Tonex One d'IK Multimedia et le Quad Cortex de Neural DSP. Neural DSP place trois produits dans les dix premiers.\n\nCôté guitares, la PRS SE Silver Sky reprend la première place. Pour la première fois depuis que Reverb publie ces chiffres, aucune Fender n'est dans les deux premières. La Stratocaster American Professional deux, première l'an dernier, est troisième. Côté pédales, rien n'a bougé dans l'esprit : la Blues Driver de Boss est première, devant un compresseur Keeley et l'égaliseur graphique GE-7.\n\nL'anecdote qui accompagne le bilan, c'est Joe Bonamassa. On parlait de lui le seize décembre, à propos de la violence du haut-parleur. Il raconte cette fois que ses ingénieurs du son de retour et de façade ont trouvé qu'un ampli Fender Tone Master sonnait mieux, sans savoir qu'il était numérique. Depuis, dit-il, il n'est jamais revenu en arrière.\n\nIl faut lire ces chiffres avec prudence. Ce sont des ventes sur une seule plateforme, et sur le marché de l'occasion et du neuf mêlés. Les petits boîtiers se revendent et se rachètent plus facilement qu'un combo de vingt-cinq kilos. Mais la tendance rejoint ce qu'on voyait le dix décembre avec Fractal, qui ajoute la lecture de captures NAM à une pédale.\n\nCe que ça change au jeu, c'est la question du lieu. Un Plexi qui déplace de l'air, c'est un son qui dépend de la pièce, des micros, du volume. Un modélisateur, c'est un son qui voyage, identique au salon, en répétition et sur scène. On gagne la constance, on perd l'interaction avec l'espace, sauf à la recréer avec une enceinte et un vrai volume. Le verdict : la modélisation n'est plus une option de dépannage, c'est devenu le choix par défaut d'un acheteur sur quatre. Les amplis à lampes, eux, deviennent un choix délibéré.",
+     "flag": "Bilan de Reverb relayé par Guitar.com ; la méthode de calcul de la part des modélisateurs n'est pas précisée.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/news/gear-news/prs-silver-sky-reverb-best-sellers-2026/"
+      }
+     ]
+    },
+    {
+     "id": "derive",
+     "title": "Le son : deux pédales pour laisser dériver",
+     "kicker": "Le son · Pédales d'ambiance · nouveautés",
+     "summary": "Endorphin.es sort Pacific Dream Amplifier, une réverbération stéréo à quatre caractères, avec dérive façon bande et brume granulaire, et des touches de clavier en guise d'interrupteurs. DroloFX et Butterfly Effects lancent Kanopi, deux boucleurs stéréo granulaires synchronisables en MIDI.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "transition",
+     "script": "Si le son voyage désormais dans une petite boîte, qu'est-ce qu'on met autour pour lui redonner de l'espace ? Deux pédales sorties cette semaine répondent par la dérive.\n\nLa première vient d'Endorphin.es, un fabricant plus connu pour ses modules Eurorack. Elle s'appelle Pacific Dream Amplifier, et c'est une réverbération stéréo d'ambiance. Guitar Pedal X la décrit en détail. Six réglages principaux, assez classiques : volume, pré-délai, mélange, dérive de hauteur façon bande, tonalité, durée. Ce qui change tout, c'est un sélecteur à quatre caractères, appelés coucher de soleil, nuit, désert et océan. Chacun modifie la façon dont ces six réglages interagissent.\n\nLe fabricant les décrit avec des mots de musicien. Le coucher de soleil laisse une note s'appuyer doucement sur la suivante, pour une mélodie lente. La nuit fond les notes les unes dans les autres, pour les drones. Le désert garde l'attaque intacte, pour que le toucher d'une guitare reste immédiat. L'océan s'ouvre large, pour des arpèges et des synthés en couches. S'ajoute une brume granulaire à cinq niveaux, qui ne traite que la sortie des grains. Et un détail physique : les interrupteurs sont des touches de clavier d'ordinateur. La touche de maintien peut figer la réverbération ou les grains, ou la rendre infinie. C'est une pédale pensée pour la table plus que pour le sol.\n\nLa seconde, Kanopi, est née de la collaboration entre DroloFX et Butterfly Effects. Ce sont deux boucleurs stéréo granulaires d'une minute chacun. Ils peuvent tourner séparément, être liés, synchronisés, ou s'enchaîner l'un dans l'autre. On raccourcit une boucle et on déplace la fenêtre de lecture pour créer des bégaiements, on change la vitesse par octaves, à l'endroit ou à l'envers. Une fonction d'attente retarde le nouvel enregistrement jusqu'à la fin de la boucle en cours, pour garder les superpositions en place. Et la pédale se cale sur une horloge MIDI.\n\nPour toi qui joues guitare et modulaire, c'est ce dernier point qui compte. Synchronisée sur l'horloge d'Ableton ou d'un séquenceur, Kanopi devient un échantillonneur de geste : on joue une phrase à la guitare, et elle revient découpée, en rythme, pendant qu'on joue la suivante. Le prix est élevé, environ cinq cents euros hors taxes, et le premier lot américain est épuisé.\n\nDeux façons de faire bouger le son sans le refaire : la dérive lente d'une réverbération qui a un caractère, et le découpage rythmique d'une boucle. Et justement, le chapitre suivant parle d'instruments qui ont un caractère.",
+     "flag": "Descriptions d'après Guitar Pedal X et Synthtopia ; pédales non essayées.",
+     "sources": [
+      {
+       "label": "Guitar Pedal X",
+       "url": "https://www.guitarpedalx.com/news/gpx-blog/endorphines-releases-really-cool-pacific-dream-amplifier-stereo-ambient-reverb-with-tape-like-drift-and-granular-haze"
+      },
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/12/19/drolofx-kanopi-pedal-combines-two-stereo-loopers-with-granular-effects/"
+      }
+     ]
+    },
+    {
+     "id": "generatif",
+     "title": "Génératif : un module qui croasse, un marais qui joue",
+     "kicker": "Génératif · Eurorack et web · fond",
+     "summary": "CROAK, module Eurorack de Konstantine, veut donner à l'électronique la façon de casser des saxophonistes improvisateurs, dans la lignée du Benjolin de Rob Hordijk. Plains Signal, de HAUTLLE, fait jouer un marais du Kansas à partir de la météo, de la lune et des oiseaux observés.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "script": "Deux instruments qui n'imitent rien, mais qui cherchent un comportement.\n\nLe premier s'appelle CROAK, et il vient d'arriver dans le monde Eurorack. Un fil de discussion vient de s'ouvrir sur lines, le forum de la communauté monome. Son concepteur, qui signe Konstantine, le décrit comme un double générateur de l'énergie brute et imprévisible des techniques acoustiques étendues. Le nom joue sur les deux sens de l'anglais : mourir, en argot, et le son rauque d'une grenouille ou d'un corbeau.\n\nL'idée musicale vient des saxophonistes de l'improvisation libre : Steve Lacy, Colin Stetson, Evan Parker, Peter Brötzmann. Des musiciens qui poussent leur instrument jusqu'à ce qu'il se tende, craque, se brise. Konstantine voulait un son électronique capable de faire pareil. Et il se réclame d'une lignée précise : le Benjolin et la Blippoo Box de Rob Hordijk. Des instruments autonomes, chaotiques, dont le vocabulaire s'enrichit à mesure que le musicien apprend leur comportement.\n\nC'est le point important pour toi, qui joues du modulaire. On n'apprend pas un tel module comme un oscillateur, par ses fonctions. On l'apprend comme un instrument acoustique, par l'écoute de ce qu'il fait à la limite. La personne qui ouvre le fil dit l'avoir entendu jouer du bruit, du free jazz et des chants de baleine. Elle l'utilise à travers Beads, le granulaire de Mutable Instruments.\n\nLe second instrument n'a pas de face avant. Plains Signal, de l'artiste HAUTLLE, est une expérience dans le navigateur. Il transforme la météo et les saisons autour des marais de Baker Wetlands, à Lawrence, dans le Kansas, en musique générative et en paysage animé. Les données d'entrée : température, vent, rafales, couverture nuageuse, lever et coucher du soleil, phase de la lune, alertes du service météo américain. Et les observations d'oiseaux, tirées de bases de données comme eBird. Ces conditions changent le matériau harmonique et l'accord, selon Synthtopia.\n\nLes deux projets partagent une idée : sortir de l'aléatoire pur. Le hasard d'un générateur aléatoire est neutre. Celui d'un circuit instable ou d'un ciel du Kansas a un caractère, une mémoire, des habitudes. Brian Eno disait déjà qu'il fallait concevoir des systèmes plutôt que des morceaux. Ici, le système a un corps, électronique ou géographique.\n\nLa piste à creuser : quelle donnée d'un lieu familier pourrait piloter un patch, au lieu d'un générateur aléatoire ?",
+     "flag": "Description de CROAK d'après le fil de lines, qui reprend la fiche ModularGrid ; Plains Signal d'après Synthtopia. La phrase d'Eno est un rappel de mémoire, non tirée de ces sources.",
+     "sources": [
+      {
+       "label": "lines",
+       "url": "https://llllllll.co/t/croak/76031"
+      },
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/12/20/hautlle-plains-signal-generative-field-instrument/"
+      }
+     ]
+    },
+    {
+     "id": "ba-connect",
+     "title": "À essayer : une grille de modules gratuite chez Baby Audio",
+     "kicker": "À essayer · Logiciel · bêta gratuite",
+     "summary": "Baby Audio publie gratuitement en bêta BA-Connect, une grille modulaire où l'on assemble séquenceurs, générateurs, modulateurs et une trentaine d'effets de son catalogue, en application autonome ou en plug-in. Des modèles prêts, appelés Clusters, servent de point de départ.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Un système plutôt qu'un morceau, c'est aussi ce que propose, plus modestement, un nouveau logiciel gratuit.\n\nEt si tu pouvais construire ton propre plug-in en assemblant des briques, sans passer une soirée à câbler ? C'est la promesse de BA-Connect, que Baby Audio vient de rendre gratuit, en bêta. Le site CDM le décrit comme un terrain de jeu ouvert : une grille façon Lego où l'on pose des modules et où l'on règle leurs paramètres, plus accessible qu'un vrai modulaire.\n\nCe qu'il y a dans la boîte. Côté notes : séquenceur, arpégiateur, générateur d'accords, filtre de notes. Côté sources : analogique virtuel, FM, table d'ondes, granulaire, et deux modules de batterie. Côté modulation : enveloppes, LFO, suiveur d'enveloppe, aléatoire, échantillonneur-bloqueur. Et une trentaine d'effets, du compresseur au chorus vintage, de la réverb à ressort au boucleur. Le tout en application autonome, avec son propre séquenceur et un enregistreur, ou en plug-in dans ton logiciel. CDM y voit un cousin de la Grid de Bitwig.\n\nVoici une façon de l'essayer en vingt minutes. Une idée de patch, pas une recette du fabricant.\n\nUn : ouvre l'onglet Clusters. Ce sont des modèles pensés comme points de départ, et CDM cite justement le sidechain et l'instrument granulaire. Prends le granulaire.\n\nDeux : ajoute un module aléatoire, ou un échantillonneur-bloqueur, et envoie-le sur un seul paramètre du granulaire, la position dans le son par exemple. Un seul. C'est ce qui fera bouger la texture sans la noyer.\n\nTrois : ajoute un séquenceur et le module de batterie. Envoie la grosse caisse dans un suiveur d'enveloppe, et ce suiveur sur le volume du granulaire. Tu obtiens un pompage qui respire avec le rythme, sans compresseur.\n\nQuatre : mets deux ou trois réglages sur les macros, en bas de l'écran, et enregistre dix minutes en jouant seulement avec elles. Garde le meilleur passage.\n\nL'intérêt, par rapport à ce que tu fais dans Ableton avec Max for Live, c'est la vitesse : tout est déjà réglé pour bien sonner, on ne part pas d'une page blanche. La limite, c'est le même avantage à l'envers : on joue avec les briques de Baby Audio, pas avec les siennes. Commence par le granulaire et le suiveur d'enveloppe : c'est là que la grille montre ce qu'un plug-in figé ne sait pas faire.",
+     "flag": "Description des modules d'après CDM ; les étapes sont une proposition de patch, pas une procédure de Baby Audio.",
+     "sources": [
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/baby-audio-made-an-open-grid-for-connecting-their-dsp-and-its-free-now/"
+      }
+     ]
+    },
+    {
+     "id": "outils",
+     "title": "L'outil : la Push qui sent la main, un kit pour coder ses synthés, la teletype qui suit le DJ",
+     "kicker": "L'outil · Ableton, Daisy, monome · brèves",
+     "summary": "Une vidéo montre que les capteurs de la Push 3 détectent la main au-dessus des pads ; Daisy présente son kit de développement Seed3 et Bell, un environnement visuel dans le navigateur ; un micrologiciel expérimental relie la teletype au protocole Pro DJ Link de Pioneer.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "script": "Trois outils pour finir, qui ont tous à voir avec le geste.\n\nLa Push 3 d'Ableton, d'abord. Andri Søren Haflidason, auteur d'un guide de la Push 3, a découvert dans une vidéo que ses capteurs détectent les mains quand elles survolent les pads, avant même de les toucher. CDM, qui relaie la vidéo, pense que c'est une conséquence naturelle de la technique des capteurs, et une bonne indication de leur précision. Le souhait exprimé, que je partage pour toi qui travailles dans Ableton : que ces données de capteurs soient un jour accessibles dans Max for Live. Un geste au-dessus du pad pourrait moduler un son avant la note. Ableton n'a pas encore commenté.\n\nEnsuite, pour ceux qui veulent fabriquer leur propre instrument, Daisy présente son kit de développement Seed3. Huit potentiomètres, seize boutons éclairés, entrées et sorties audio stéréo, MIDI, carte micro SD, et des entrées et sorties de tension de contrôle et de gate. Dans la vidéo, Takumi Ogata construit un synthé simple, puis un effet de type shimmer, puis un lecteur d'échantillons avec séquenceur. Daisy ouvre aussi la bêta de Bell, un environnement de programmation visuelle dans le navigateur, où l'on relie des objets par des câbles virtuels, comme dans Max ou Pure Data. Le matériel est libre, sous licence MIT. Le kit coûte environ trois cent cinquante dollars.\n\nEnfin, une expérience partagée sur lines. Un musicien relie une teletype, le module de programmation de monome, à une console de DJ Pioneer, par un adaptateur Ethernet. Le micrologiciel lit le protocole Pro DJ Link. L'idée : mixer sur deux voies, et faire entrer sur les deux autres des percussions et des mélodies modulaires, calées sur le tempo et la tonalité du morceau en cours. Détail notable, l'auteur le dit clairement : le code est presque entièrement généré par des agents de programmation. Il a aussi construit un banc d'essai dans le navigateur pour tester le micrologiciel sans flasher le module. C'est une version zéro point un, à installer à ses risques.\n\nTrois outils, trois façons de rapprocher la main de la machine. À mercredi.",
+     "flag": "Push 3 : capacité observée dans une vidéo, non confirmée par Ableton. ttdj : micrologiciel expérimental, version 0.1.",
+     "sources": [
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/push-3-the-truth-is-out-there/"
+      },
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/12/19/daisy-seed3-desktop-dev-kit-makes-it-easier-to-build-custom-synths-effects-and-samplers/"
+      },
+      {
+       "label": "lines",
+       "url": "https://llllllll.co/t/ttdj-teletype-ethernet-pro-dj-link-xdj-xz-syncing/76040"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

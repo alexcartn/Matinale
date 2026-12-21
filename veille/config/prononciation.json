@@ -1070,5 +1070,81 @@
  [
   "\\bDSA\\b",
   "D S A"
+ ],
+ [
+  "\\bCDM\\b",
+  "C D M"
+ ],
+ [
+  "\\bDJI\\b",
+  "D J I"
+ ],
+ [
+  "\\bDSP\\b",
+  "D S P"
+ ],
+ [
+  "\\bEFF\\b",
+  "E F F"
+ ],
+ [
+  "\\bHDCP\\b",
+  "H D C P"
+ ],
+ [
+  "\\bHX\\b",
+  "H X"
+ ],
+ [
+  "\\bIK Multimedia\\b",
+  "I K Multimedia"
+ ],
+ [
+  "\\bMIDI\\b",
+  "midi"
+ ],
+ [
+  "\\bRTK\\b",
+  "R T K"
+ ],
+ [
+  "\\bPRS SE\\b",
+  "PRS S E"
+ ],
+ [
+  "\\bSKT165Ei\\b",
+  "S K T cent soixante-cinq E I"
+ ],
+ [
+  "\\bR10\\b",
+  "R dix"
+ ],
+ [
+  "\\bR82\\b",
+  "R quatre-vingt-deux"
+ ],
+ [
+  "\\bV1505\\b",
+  "V quinze cent cinq"
+ ],
+ [
+  "\\bZ482\\b",
+  "Z quatre cent quatre-vingt-deux"
+ ],
+ [
+  "\\bXLR8R\\b",
+  "Accelerator"
+ ],
+ [
+  "\\bCROAK\\b",
+  "Croak"
+ ],
+ [
+  "\\bGE-7\\b",
+  "G E sept"
+ ],
+ [
+  "\\bBA-Connect\\b",
+  "B A Connect"
  ]
 ]
