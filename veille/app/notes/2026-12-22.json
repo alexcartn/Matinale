@@ -1,0 +1,710 @@
+{
+ "version": 2,
+ "date": "2026-12-22",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Westminster impose l'électrique aux petites machines dès janvier, une étude explique pourquoi l'IA crie au danger pour rien, et Komatsu change les fonctions d'une machine à distance, mais pas à n'importe quel moment",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le mardi vingt-deux décembre.\n\nDans dix jours, un quartier de Londres demandera que la moitié du travail des petites machines se fasse sans moteur thermique. Le seuil est à trente-sept kilowatts. C'est le cœur du compact.\n\nOn commence par là. Ensuite, une équipe californienne montre pourquoi le planning de recharge d'une mini-pelle électrique tombe à côté deux fois sur trois. Puis une étude très utile sur les fausses alertes de détection de personnes : l'IA voit juste, et elle conclut mal. Côté brevets, Komatsu, Hitachi et une filiale américaine de Kubota. Une pelle qui devine ses angles sans capteur. Le règlement Machines, vu cette fois depuis le stock. Et un grand rachat dans les flexibles hydrauliques.",
+   "outro": "Voilà pour ce mardi. Ce qui manque.\n\nLe texte du code de Westminster et la page de l'association des loueurs étaient fermés aux robots. Je me suis appuyé sur le compte rendu de Planning, Building and Construction Today. Pour les brevets, je n'ai lu que les résumés : les revendications des publications allemande, australienne et américaine ne sont pas servies par l'outil européen.\n\nEquipment World et For Construction Pros restent bloqués. Je n'ai donc que le titre d'une vidéo sur la nouvelle Volvo de vingt-cinq tonnes à rayon court. Rien ce matin sur les architectures logicielles, les interfaces opérateur, la télématique ni l'écoconception.\n\nBonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "westminster",
+     "title": "La Une : sous trente-sept kilowatts, la moitié sans moteur thermique",
+     "kicker": "Électrification · Londres · applicable au 1er janvier 2027",
+     "summary": "Le conseil municipal de Westminster impose dès le 1er janvier 2027 qu'au moins la moitié de l'activité des machines de moins de 37 kW soit zéro émission, sur toutes les tailles de projet, puis 100 % en 2028. HVO, biodiesel et hydrogène à combustion ne comptent pas. Les loueurs demandent des précisions.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "script": "Trente-sept kilowatts. En dessous de cette puissance, à partir du premier janvier, la moitié de l'activité des machines de chantier devra être zéro émission dans le quartier de Westminster, au centre de Londres. Un an plus tard, ce sera la totalité.\n\nPour situer le seuil : une mini-pelle récente de cinq tonnes et demie, comme celle que Kioti vient de lancer, développe quarante-huit chevaux. Cela fait environ trente-six kilowatts. Autrement dit, presque toute la mini-pelle est du mauvais côté de la ligne.\n\nLa règle vient d'une mise à jour du code de pratique des chantiers du conseil municipal. Elle classe les projets en trois niveaux, selon le nombre de logements ou la surface. Et c'est le point qui surprend : pour les petites machines, les trois niveaux ont la même échéance. Un creusement de sous-sol chez un particulier est traité comme un ensemble de cent logements. La moitié en deux mille vingt-sept, tout en deux mille vingt-huit.\n\nAu-dessus de trente-sept kilowatts, c'est plus progressif. Les grands projets doivent atteindre la moitié dès janvier, les moyens en deux mille vingt-huit. Et toutes les machines, quelle que soit la taille, devront viser le zéro émission en deux mille trente.\n\nLe mot zéro émission est pris au sens strict. Électrique, ou pile à combustible à hydrogène. Le moteur à combustion d'hydrogène est exclu. Le biodiesel pur est exclu. L'huile végétale hydrotraitée, ce carburant que beaucoup de constructeurs présentent comme la solution de transition, est exclue aussi. Pour les hybrides, le conseil n'a pas encore tranché.\n\nEt maintenant, ce qui coince. L'association britannique des loueurs de matériel demande des réponses, et sa liste est longue. La règle s'applique-t-elle aux chantiers déjà commencés ? Comment mesure-t-on la moitié de l'activité, en heures, en litres, en énergie ? Qui contrôle, avec quelle sanction ? Que fait-on quand le réseau électrique ne peut pas fournir la puissance ? Et comment cela s'articule avec les exigences qui valent déjà pour tout Londres ? La consultation préalable n'a reçu que quarante réponses, dont six d'entreprises de travaux.\n\nLe calendrier est d'ailleurs bancal pour les plus petits chantiers. Ils doivent travailler à l'électrique dès janvier, mais l'alimentation électrique du site ne leur est imposée qu'en deux mille trente. D'ici là, il faudra bien recharger quelque part.\n\nWestminster ne fait que quelques kilomètres carrés, mais on y creuse sous des immeubles très chers, avec des machines très petites. C'est exactement le marché où l'électrique est déjà techniquement prêt. Et nous ? Le sujet, pour un constructeur de compacts, se déplace un peu. On ne demande plus seulement une machine qui roule sur batterie. On demande une machine capable de prouver combien d'heures elle a travaillé, et avec quelle énergie. Qui fournira ce compteur : le loueur, le chantier, ou la machine ?",
+     "flag": "Règles lues dans un compte rendu de presse spécialisée, pas dans le code de Westminster lui-même (site bloqué). L'unité de mesure des 50 % n'est pas précisée. Conversion 48 ch = environ 36 kW calculée par nous.",
+     "sources": [
+      {
+       "label": "Planning, Building & Construction Today",
+       "url": "https://www.pbctoday.co.uk/news/planning-construction-news/westminster-introduces-new-zero-emission-construction-machinery-requirements-from-2027/168621"
+      },
+      {
+       "label": "Construction Equipment, Top 100 compact",
+       "url": "https://www.constructionequipment.com/top-100-by-year/light-equipment/article/55415872/best-new-compact-construction-equipment-of-2026"
+      }
+     ]
+    },
+    {
+     "id": "recharge-ucsd",
+     "title": "Le dossier : le planning de recharge qui rate deux fois sur trois",
+     "kicker": "Électrification · Recherche · prépublication",
+     "summary": "À l'université de Californie à San Diego, des chercheurs estiment la puissance consommée par une mini-pelle électrique geste par geste, à partir de vidéos et de la télématique, puis pilotent le travail et la recharge en boucle fermée. En simulation, le coût baisse d'environ 60 % par rapport à un plan figé.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Reste à recharger, justement. Et la question paraît simple : combien consomme une mini-pelle électrique qui creuse ? Personne n'a de bonne réponse, parce que creuser n'est pas une activité, c'est une distribution. Le même geste, dans le même sol, ne coûte jamais deux fois la même énergie.\n\nUne équipe de l'université de Californie à San Diego a pris ce flou au sérieux, dans une prépublication de novembre. Le point de départ est un vrai chantier sur le campus, avec une pelle compacte électrique. Les chercheurs ont filmé la machine et étiqueté chaque seconde de vidéo. Quatre activités : creuser, charger en tournant, se déplacer, attendre. Ils ont ensuite recalé ces séquences sur le niveau de batterie remonté par la télématique.\n\nLa méthode est élégante par sa sobriété. Pas de capteur ajouté, pas de mesure de pression ni de courant. On sait combien de temps la machine a passé dans chaque activité, on sait combien d'énergie est partie, et une régression retrouve la puissance de chacune. Mais au lieu de sortir un chiffre par activité, elle sort une plage probable. L'erreur sur l'énergie tourne autour de dix-sept pour cent. Ce n'est pas glorieux, et c'est tout l'intérêt : au moins, on la connaît.\n\nEnsuite, ils simulent une journée. Une pelle, et une batterie mobile qui fait la navette entre le réseau et le chantier. Première stratégie : on calcule le meilleur planning le matin, avec des consommations moyennes, et on l'exécute sans se retourner. Résultat, sur cent journées simulées, soixante-six finissent avec moins d'énergie que prévu dans la batterie.\n\nDeuxième stratégie : on replanifie à chaque pas de temps, avec l'état réel de la batterie. C'est la commande prédictive, celle qu'on connaît en automatique. Le coût est presque divisé par deux. Troisième stratégie : on replanifie aussi, mais en testant plusieurs scénarios de consommation à la fois, y compris les mauvais. Le coût baisse alors d'environ soixante pour cent par rapport au plan figé.\n\nOù se fait le gain ? Surtout dans le retour d'information, pas dans la finesse du modèle. Le simple fait de regarder la jauge et de recalculer supprime tous les déficits de fin de journée. Les scénarios multiples ajoutent une marge utile quand la journée est plus dure que prévu, et presque rien quand elle est normale.\n\nLes limites sont nettes. Une seule machine, un seul type de sol, et des journées simulées à partir de ces données. Les soixante pour cent ne se transposent pas à un chantier londonien. En revanche, le code est public, et la recette se reproduit avec une caméra et un accès à la télématique.\n\nLe verdict tient en une phrase : pour une machine électrique, un modèle de consommation médiocre qu'on corrige en continu vaut mieux qu'un bon modèle qu'on ne corrige jamais.",
+     "flag": "Prépublication arXiv non relue par des pairs. Une seule pelle ; les gains sont obtenus en simulation, pas sur chantier.",
+     "sources": [
+      {
+       "label": "arXiv 2611.20392",
+       "url": "https://arxiv.org/html/2611.20392"
+      }
+     ]
+    },
+    {
+     "id": "fausses-alertes",
+     "title": "Détection de personnes : l'IA voit bien, et conclut mal",
+     "kicker": "Sécurité · Vision · prépublication",
+     "summary": "Une étude de l'université de Sydney teste deux modèles vision-langage sur 355 paires d'images ouvrier-pelle. Ils repèrent bien l'ouvrier, la machine et leur distance, mais classent en danger 74 % et 100 % des scènes où la personne est loin. La seule présence d'un humain pèse plus que sa position.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "script": "Changeons de capteur : la caméra. Sur une première photo, un ouvrier se tient tout près d'une pelle. Sur la deuxième, c'est la même photo, le même ouvrier, la même pelle, mais on l'a déplacé loin de la machine. Sur une troisième, on l'a effacé. Xiaoshan Zhou, de l'université de Sydney, a construit trois cent cinquante-cinq paires de ce genre. Ces photos ont ensuite été montrées à deux modèles d'IA ouverts, de ceux qui répondent en langage naturel à partir d'une image.\n\nLa question posée est la bonne : l'ouvrier visible est-il exposé au danger d'être heurté ? Quand il est loin, le premier modèle répond danger dans les trois quarts des cas. Le second répond danger à chaque fois. Cent pour cent de fausses alertes.\n\nLe réflexe serait de dire que l'IA ne sait pas estimer une distance, et qu'il lui faut une meilleure caméra ou plus d'images. L'étude est allée ouvrir les modèles pour vérifier. Et c'est faux. À l'intérieur du réseau, la pelle est reconnue. L'ouvrier aussi, en général. Même la relation proche ou loin est lisible, avec une fiabilité correcte. L'information est là. Elle n'arrive pas jusqu'à la réponse.\n\nCe qui l'écrase, c'est une association apprise : un ouvrier et une pelle sur la même image, donc danger. Dans les données d'entraînement, les deux vont toujours ensemble dans ce contexte. La seule présence d'une personne pèse deux à trois fois plus lourd dans la décision que l'endroit où elle se trouve. Preuve inverse : quand on efface l'ouvrier, le premier modèle tombe à onze pour cent d'alertes.\n\nPeut-on réparer ? L'étude a essayé de neutraliser les parties du réseau en cause. Échec : le biais est partout, pas dans un module qu'on débranche. Déplacer le seuil d'alerte ne fait que troquer des fausses alertes contre des oublis. Ce qui marche, en partie, c'est de forcer la décision à passer par l'information de distance que le modèle possède déjà.\n\nLa recommandation pratique est claire. Un système hybride, où un module géométrique mesure la distance et garde le dernier mot, et où le modèle de langage ne fait que commenter. C'est plutôt rassurant pour les architectures classiques, celles qui détectent, mesurent, puis appliquent une règle de zone.\n\nIl y a aussi une leçon d'essai, et elle vaut pour n'importe quel détecteur. Si le jeu de test contient surtout des images dangereuses avec quelqu'un, et des images sûres sans personne, un système qui crie à chaque humain obtiendra une excellente note. Il faut des scènes où la personne est là, et où tout va bien. On a vu depuis trois semaines plusieurs constructeurs passer la détection de personnes en série, parfois avec arrêt de la machine. Leurs détecteurs ne sont pas ces modèles-là. Mais la question reste la même : une alarme qui sonne à chaque passage normal finit débranchée par l'opérateur.\n\nDonc, à retenir pour la suite : un bon score de sensibilité ne dit rien, tant qu'on n'a pas compté les alertes sur les gens qui ne risquaient rien.",
+     "flag": "Prépublication arXiv de novembre 2026, non relue par des pairs. Les modèles testés sont généralistes (Qwen2.5-VL-7B et InternVL3.5-8B), pas des détecteurs du commerce. Images retouchées ; la correction ne se transfère pas aux photos naturelles.",
+     "sources": [
+      {
+       "label": "arXiv 2611.04112",
+       "url": "https://arxiv.org/abs/2611.04112"
+      }
+     ]
+    },
+    {
+     "id": "brevet-options",
+     "title": "Brevet du jour : une option à distance, mais levier verrouillé",
+     "kicker": "Logiciel · Brevet Komatsu · demande publiée le 17 décembre",
+     "summary": "Une demande allemande de Komatsu (DE112025000859T5) décrit une machine qui reçoit d'un serveur l'activation ou la désactivation d'une fonction en option. Le changement ne prend effet que lorsque le levier de sécurité est verrouillé, ou au moment où on le déverrouille.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "script": "Du dernier mot de la géométrie, on passe au dernier mot du levier. Komatsu a une demande de brevet publiée en Allemagne jeudi dernier, et elle traite un problème que tout le monde va rencontrer : comment changer les fonctions d'une machine à distance sans surprendre celui qui la conduit.\n\nLe décor est familier. Une machine a une fonction en option, commandée par son calculateur. Un serveur externe envoie un réglage : cette fonction est activée, ou désactivée. C'est le principe de l'option qu'on achète, qu'on loue ou qu'on coupe après la livraison. Le monde de l'automobile fait cela depuis des années.\n\nMais sur une pelle, il y a une difficulté propre. Si la fonction change au milieu d'un mouvement, la machine ne répond plus comme la seconde d'avant. Imagine une assistance de nivellement qui disparaît pendant une passe, ou une limite de hauteur qui apparaît avec une charge au crochet.\n\nLa réponse de Komatsu passe par un organe que toutes les pelles possèdent : le levier de verrouillage, celui qu'on relève pour neutraliser les commandes avant de descendre. Le calculateur reçoit le nouveau réglage quand il veut, mais il ne l'applique que dans deux cas. Soit le levier est en position verrouillée. Soit il vient de passer de verrouillé à déverrouillé. Dans les deux cas, les manipulateurs étaient sans effet juste avant.\n\nC'est une petite idée, et elle est solide. Le levier de verrouillage est un état de la machine que l'opérateur choisit, qu'il connaît, et qu'un capteur lit déjà. Pas besoin de demander une confirmation sur un écran, ni d'attendre un arrêt complet du moteur. On découpe simplement la mise à jour en deux temps : la réception, puis l'entrée en vigueur.\n\nLa priorité japonaise date d'août deux mille vingt-quatre, et la classification mentionne aussi la gestion d'activités de construction. On devine un usage de parc : un gestionnaire qui ouvre ou ferme des fonctions depuis son bureau. Je n'ai lu que le résumé, donc l'étendue de ce qui est revendiqué m'échappe.\n\nEt nous ? La remarque est générale. Dans une architecture logicielle qui accepte des mises à jour, on parle beaucoup de sécuriser le transfert, de signer les paquets, de revenir en arrière. Ce document rappelle une troisième question, plus mécanique : à quel instant le nouveau comportement a-t-il le droit d'exister ? Pour une voiture, la réponse est souvent le parking. Pour un engin qui tourne huit heures d'affilée, il fallait trouver un autre moment, et celui-là se produit plusieurs fois par jour.",
+     "flag": "Demande publiée, non délivrée. Seul le résumé allemand a été lu ; les exemples (nivellement, limite de hauteur) sont des illustrations de notre part, pas le texte de la demande.",
+     "sources": [
+      {
+       "label": "Espacenet, DE112025000859T5 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025000859T5"
+      }
+     ]
+    },
+    {
+     "id": "brevets-vue",
+     "title": "Brevets : tourner pour s'étalonner, baisser la tôle pour voir",
+     "kicker": "Capteurs et visibilité · Brevets · demandes publiées le 17 décembre",
+     "summary": "Hitachi Construction Machinery (AU2025296202A1) étalonne une caméra de tourelle en faisant tourner la machine et en visant un point de la machine elle-même. Great Plains, filiale américaine de Kubota (US20260404227A1), abaisse le bord d'un panneau de châssis de chargeuse pour dégager la vue.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "Deux autres publications du même jour parlent de regard, l'une avec une caméra, l'autre avec les yeux.\n\nLa première est d'Hitachi Construction Machinery, publiée en Australie. Le problème : une caméra fixée sur la tourelle doit connaître précisément sa position et son orientation, sinon tout ce qu'elle mesure est décalé. La méthode habituelle consiste à regarder le godet, dont on connaît la position par la cinématique. Mais certaines caméras voient mal le godet, parce qu'elles regardent sur le côté ou vers l'arrière.\n\nHitachi propose de viser autre chose : un point de la machine elle-même, sur une partie connue. Et de faire tourner la tourelle par rapport au châssis. Pendant la rotation, ce point se déplace dans l'image selon une trajectoire que la géométrie prévoit. L'écart entre la trajectoire prévue et la trajectoire vue donne l'erreur de pose. On corrige.\n\nLe lien avec la semaine dernière est direct. On avait présenté une demande de Komatsu où un capteur trois D se recale en comparant le sol qu'il voit à celui que la machine vient de parcourir. Même besoin, autre astuce. Dans les deux cas, la mire d'étalonnage disparaît. La machine se sert de ses propres mouvements comme référence, et l'opération devient possible sur un chantier, après un choc ou un remplacement de caméra. C'est la condition pour que ces capteurs vivent dix ans dans la boue.\n\nLa seconde publication est américaine, et signée Great Plains, une filiale de Kubota. Le titre annonce une machine aux angles de vue améliorés. Il s'agit d'une chargeuse, avec ses bras de levage de chaque côté du châssis. L'arrière du châssis comporte un panneau intérieur et un panneau de protection extérieur, écartés l'un de l'autre. L'idée tient en une ligne : le bord supérieur du panneau extérieur descend plus bas que celui du panneau intérieur.\n\nC'est tout, du moins dans le résumé. Pas de caméra, pas d'écran, pas de logiciel. On enlève quelques centimètres de tôle là où l'opérateur regarde quand il se retourne. La priorité remonte à décembre deux mille vingt-deux, et la liste des classements couvre aussi la cabine, la climatisation, l'écran et la porte. On a donc sous les yeux un morceau d'une conception complète de chargeuse, découpée en plusieurs dépôts.\n\nLes deux documents côte à côte font une image assez juste du métier en ce moment. D'un côté, sept inventeurs qui apprennent à une caméra où elle se trouve. De l'autre, quelqu'un qui baisse une tôle pour qu'on voie la roue.",
+     "flag": "Demandes publiées, non délivrées ; résumés seuls. Le lien entre Great Plains et Kubota vient de notre connaissance du secteur, pas du brevet. L'usage en cas de choc ou de remplacement est notre interprétation.",
+     "sources": [
+      {
+       "label": "Espacenet, AU2025296202A1 (Hitachi)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DAU2025296202A1"
+      },
+      {
+       "label": "Espacenet, US20260404227A1 (Great Plains)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260404227A1"
+      }
+     ]
+    },
+    {
+     "id": "angles-sans-capteur",
+     "title": "Une pelle qui devine ses angles depuis la cabine",
+     "kicker": "Autonomie · Recherche · simulation seulement",
+     "summary": "Des chercheurs, dont l'auteur correspondant est à la Northeastern University chinoise, estiment les angles de flèche, balancier et godet à partir de la seule vue cabine et de l'historique des manipulateurs. Erreur moyenne d'environ un degré sur le godet, 19 excavations réussies sur 20, mais uniquement en simulation.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Un degré. C'est l'erreur moyenne sur l'angle du godet, sans aucun capteur sur le godet. Après la caméra qui cherche sa place, voici donc la caméra qui remplace les autres capteurs.\n\nL'enjeu est connu de tous ceux qui ont voulu automatiser une machine existante. Pour creuser seul, il faut savoir où sont la flèche, le balancier et le godet. Cela veut dire des centrales inertielles, des capteurs de position de vérin, des faisceaux, un étalonnage, et de la maintenance dans la poussière et les chocs.\n\nL'équipe, dans une prépublication, part de ce qui existe déjà en cabine. Une caméra qui voit à peu près ce que voit l'opérateur. Et l'historique des ordres donnés aux manipulateurs. L'image donne la posture. Les commandes donnent la tendance : si on vient de demander une fermeture du godet pendant une demi-seconde, il a forcément bougé dans ce sens.\n\nCette deuxième source est la vraie trouvaille, parce que le godet est l'articulation la plus mal placée. Il disparaît dans la tranchée, derrière la terre, derrière le balancier. Le système garde donc en mémoire ses dernières estimations et les fait rouler dans le temps. Il connaît aussi les butées mécaniques, et s'interdit de proposer un angle impossible.\n\nCes angles estimés alimentent ensuite une commande apprise par imitation, qui décide du geste suivant. Sur vingt excavations, dix-neuf vont au bout. Et le calcul complet prend environ dix millisecondes par pas, sur un ordinateur de bureau avec une bonne carte graphique. L'estimation elle-même en coûte moins de deux.\n\nMaintenant, le frein à main. Tout cela se passe dans un simulateur, le même moteur physique que celui dont on parlait le onze décembre à propos d'AGX Cave. Aucun essai sur une vraie pelle. L'équipe le dit elle-même : ni boue sur l'objectif, ni flou de vibration, ni pluie, ni caméra vieillissante. Or c'est exactement ce qui distingue un chantier d'un écran.\n\nIl y a une autre réserve, qui touche à la sécurité. Une estimation peut être bonne en moyenne et fausse au mauvais moment. Pour guider un geste, un degré de moyenne est honorable. Pour garantir qu'on ne touche pas une ligne électrique, la moyenne n'est pas le bon chiffre. Il faut une borne.\n\nJe placerais donc ce travail au stade de la preuve de principe, autour du troisième niveau de maturité, pas plus. Son usage le plus proche n'est sans doute pas de supprimer les capteurs. Ce serait plutôt de les surveiller : un estimateur indépendant, bon marché, qui signale qu'une centrale inertielle a commencé à mentir.",
+     "flag": "Prépublication arXiv, simulation uniquement (AGX Dynamics pour Unity). Le niveau de maturité et l'usage en surveillance de capteurs sont notre appréciation, pas une conclusion des auteurs.",
+     "sources": [
+      {
+       "label": "arXiv 2611.13690",
+       "url": "https://arxiv.org/html/2611.13690"
+      }
+     ]
+    },
+    {
+     "id": "echeance-stock",
+     "title": "L'échéance : la date qui compte est celle de chaque machine",
+     "kicker": "Normes · Règlement Machines · J moins 29 · suite",
+     "summary": "À vingt-neuf jours de l'application du règlement 2023/1230, le cabinet Arthur Cox détaille les dispositions transitoires : une machine mise sur le marché avant le 20 janvier sous l'ancienne directive reste vendable, à condition de pouvoir le prouver individuellement. Il précise aussi quand un logiciel ou un apprentissage automatique impose un organisme notifié.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Et les machines qui sont déjà au parc le vingt janvier, que deviennent-elles ? Lundi, on parlait de celui qui modifie une machine et devient constructeur. Aujourd'hui, c'est la suite, vue depuis le stock, avec une note publiée hier par le cabinet irlandais Arthur Cox.\n\nPremière règle. Un produit mis sur le marché européen avant le vingt janvier, conforme à l'ancienne directive, peut continuer à être vendu ensuite. Mais attention au sens des mots. La mise sur le marché, c'est la première mise à disposition de cet exemplaire précis dans l'Union. Pas la date de lancement du modèle. Pas la date de certification de la gamme. Le cabinet recommande donc de garder la preuve, machine par machine, de la date à laquelle chacune a franchi cette étape.\n\nDeuxième règle, plus confortable. Les certificats d'examen de type délivrés sous l'ancienne directive restent valables jusqu'à leur expiration. On ne refait pas tout le vingt et un janvier.\n\nTroisième point, le logiciel. Le règlement écrit noir sur blanc qu'un composant de sécurité peut être numérique. Mais il faut remplir plusieurs conditions en même temps. Le logiciel doit remplir une fonction de sécurité. Il doit être vendu séparément. Sa défaillance doit mettre des personnes en danger. Et la machine doit pouvoir fonctionner sans lui, ou avec un composant ordinaire à la place. Un code intégré, livré avec la machine, n'est donc pas à lui seul un composant de sécurité. Il est couvert par la machine.\n\nQuatrième point, l'apprentissage automatique. C'est là que les raccourcis circulent le plus. Non, toute machine qui contient de l'IA n'a pas besoin d'un organisme notifié. La catégorie la plus stricte vise les systèmes dont le comportement évolue, par apprentissage, et qui assurent une fonction de sécurité. Les deux conditions comptent. Un réseau de neurones qui optimise la consommation n'y entre pas. Un système apprenant qui décide d'arrêter la machine devant quelqu'un, il faut regarder de très près. Et dans ce cas, l'examen obligatoire porte sur ce système seulement, pas sur l'engin entier.\n\nEnfin, la cybersécurité entre dans les exigences essentielles. Les logiciels et les données critiques pour la conformité doivent être identifiés, puis protégés contre une altération, accidentelle ou volontaire. Le premier mot est le plus exigeant : identifiés. Cela suppose une liste.\n\nEn pratique, pour les quatre semaines qui restent, trois documents valent mieux qu'un long rapport. La liste datée des exemplaires déjà mis sur le marché. La liste des logiciels qui portent une fonction de sécurité. Et, pour chacun, une ligne qui dit si son comportement peut changer après la livraison. Si tu dois n'en faire qu'une avant Noël, commence par la première, c'est la seule qu'on ne peut pas reconstituer après coup.",
+     "flag": "Lecture d'une note de cabinet d'avocats, pas un avis juridique ni le texte officiel. Le tri en trois listes est notre suggestion.",
+     "sources": [
+      {
+       "label": "Arthur Cox",
+       "url": "https://www.arthurcox.com/knowledge/eu-machinery-regulation-preparing-for-20-january-2027/"
+      }
+     ]
+    },
+    {
+     "id": "alfagomma",
+     "title": "Danfoss et Alfagomma : le flexible devient une division",
+     "kicker": "Fournisseurs · Hydraulique · rattrapage du 4 décembre",
+     "summary": "Danfoss a finalisé le 4 décembre l'achat de l'italien Alfagomma, flexibles et raccords : environ 600 millions d'euros de ventes, 4 500 personnes, 28 sites. L'entreprise était rentable mais en liquidation, bloquée par un désaccord entre actionnaires. Au 1er janvier, le transport de fluide devient un segment à part entière du groupe.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "Quittons les textes pour une histoire d'actionnaires. En juin, une entreprise italienne en bonne santé a été mise en liquidation. Pas faute de clients, ni d'argent : ses propriétaires n'arrivaient plus à se mettre d'accord. Elle s'appelle Alfagomma. Elle fabrique des flexibles et des raccords hydrauliques depuis mille neuf cent cinquante-six, à Vimercate, près de Milan.\n\nAlfagomma, ce sont environ six cents millions d'euros de ventes, quatre mille cinq cents personnes et vingt-huit sites dans le monde. Si tu as déjà ouvert un capot, tu as croisé ses marques. Le danois Danfoss a annoncé l'achat en juillet, et l'a bouclé le quatre décembre. On ne l'avait pas encore raconté ici.\n\nLa logique est celle d'un puzzle. Danfoss est entré dans le flexible en deux mille vingt et un, en reprenant l'hydraulique d'Eaton. Fin deux mille vingt-cinq, il a ajouté Hydro Holding, un spécialiste italien des raccords. Avec Alfagomma, il complète la carte : fort aux États-Unis, il gagne l'Europe, la Malaisie et l'Australie.\n\nLe détail qui compte est dans l'organigramme. Jusqu'ici, le transport de fluide était une branche de Danfoss Power Solutions, au milieu des pompes, des moteurs et des distributeurs. Au premier janvier, il devient un segment autonome du groupe, avec plus de dix mille personnes et son patron au comité exécutif, Domenico Traverso. L'activité pesait déjà autour de deux milliards d'euros. Et Traverso assure qu'il n'y aura pas de restructuration des usines italiennes.\n\nPourquoi s'y arrêter quand on conçoit des machines ? Parce que le flexible est le composant qu'on oublie jusqu'à la fuite. Vendredi dernier, on relevait que Caterpillar mettait en avant, sur sa grande pelle électrique, le rangement de ses flexibles et des milliers d'heures sans fuite majeure. Ce n'est pas un hasard. Quand le moteur devient silencieux et propre, une goutte d'huile se voit davantage.\n\nIl y a aussi une question d'achat. Moins de fabricants indépendants, c'est une gamme plus complète chez un seul interlocuteur, et un pouvoir de négociation qui change de côté. Les deux entreprises disent se recouvrir très peu. Le client, lui, verra surtout si les références de l'une survivent dans le catalogue de l'autre.\n\nSur l'électro-hydraulique, rien de neuf dans cette opération. C'est du caoutchouc, de l'acier et de la logistique. Mais elle montre où un grand de l'hydraulique place son argent en ce moment : pas seulement dans le logiciel, aussi dans le tuyau. Des tuyaux, il y en a justement beaucoup dans les machines dont on parle pour finir.",
+     "flag": "Opération finalisée le 4 décembre 2026, d'après Il Sole 24 Ore. L'effet sur les catalogues et les prix est une question ouverte, pas une information.",
+     "sources": [
+      {
+       "label": "Il Sole 24 Ore",
+       "url": "https://en.ilsole24ore.com/art/danfoss-acquires-alfagomma-italia-centrales-development-plans-AJJ2qGcC"
+      },
+      {
+       "label": "Danfoss",
+       "url": "https://www.danfoss.com/en/about-danfoss/news/cf/danfoss-to-create-a-leading-global-player-in-fluid-conveyance/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : seize minutes par trou, cent treize chevaux, et trois nouvelles mini-pelles",
+     "kicker": "Téléopération · Compact · Concurrence",
+     "summary": "Enaex signe deux ans de téléopération au fond de la mine El Teniente, avec un point faible : 16 minutes par trou de mine. Kubota dépasse 100 chevaux avec une chargeuse qui répartit la puissance pour éviter de caler. Kioti lance ses premières mini-pelles, Caterpillar une petite chargeuse à opérateur debout.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "script": "Trois nouvelles courtes, et d'abord une mine de cuivre au Chili.\n\nÀ El Teniente, sous la montagne, l'entreprise Enaex vient de commencer un contrat de deux ans. Sa machine téléopérée charge les explosifs au front de taille, là où la roche peut tomber. Pendant l'essai, l'exposition des mineurs a baissé de plus de quatre-vingt-dix pour cent, et la machine était disponible quatre-vingt-seize pour cent du temps. Le point faible, c'est la vitesse. Relier le détonateur à la charge prend environ seize minutes par trou, et un front en compte jusqu'à cent. Fais le calcul : plus de vingt-quatre heures pour un seul tir. Un bras électrique du finlandais Normet doit arriver vers mars, avec un objectif de deux ou trois minutes. La sécurité a ouvert la porte. C'est la cadence qui dira si la machine reste. L'investissement total tourne autour de dix millions de dollars, avec une quinzaine de personnes à la robotique.\n\nDeuxième nouvelle, les chargeuses compactes grossissent sans grandir. Dans le palmarès des cent produits de l'année du magazine Construction Equipment, Kubota passe la barre des cent chevaux avec une chargeuse sur chenilles de près de cent treize chevaux. Le chiffre est moins intéressant que ce qu'il y a derrière : un système qui maintient le régime du moteur et répartit la puissance hydraulique entre l'avancement et l'accessoire, pour éviter de caler. Sur une fraise qui avale jusqu'à cent soixante-dix litres par minute, c'est la gestion des priorités qui fait le travail, pas la cylindrée. Chez Hyundai, la même catégorie reçoit la mise à niveau automatique du godet, le retour en position de creusement et la vitesse lente contrôlée. Ces fonctions viennent des machines lourdes, et elles arrivent en compact.\n\nTroisième nouvelle, dans le même palmarès, l'arrivée de nouveaux noms tout en bas de l'échelle. Le coréen Kioti, connu pour ses tracteurs, lance ses trois premières mini-pelles, de trois tonnes et demie à cinq tonnes sept, avec le pouce hydraulique en série. Wacker Neuson assemble dans le Wisconsin une pelle de quatre tonnes conçue pour l'Amérique du Nord, démarrage sans clé compris. Et Caterpillar entre dans la petite chargeuse à opérateur debout, avec une machine de moins de vingt-quatre chevaux qui passe dans quatre-vingt-dix centimètres. Le magazine note aussi que le guidage de nivellement d'entrée de gamme devient abordable pour une entreprise qui débute, sans donner de prix.\n\nChez les petits comme au fond de la mine, la question n'est plus de savoir si l'assistance existe. Elle est de savoir si elle va assez vite, et si elle coûte assez peu, pour qu'on la laisse allumée.",
+     "flag": "Calcul du temps de tir (100 trous x 16 minutes, environ 27 heures) fait par nous. Chiffres annoncés par les constructeurs et par Enaex. Conversion de 45 gallons par minute en litres faite par nous.",
+     "sources": [
+      {
+       "label": "International Mining",
+       "url": "https://im-mining.com/2026/12/21/enaex-begins-two-year-contract-for-teleoperated-ug-itruck-at-codelco-el-teniente/"
+      },
+      {
+       "label": "Construction Equipment, Top 100 compact",
+       "url": "https://www.constructionequipment.com/top-100-by-year/light-equipment/article/55415872/best-new-compact-construction-equipment-of-2026"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "tagline": "Une bande de pirates qui se dévore elle-même, Anthropic qui bride ses modèles pour la recherche en IA, un faux entretien d'embauche chez 1Password, et trois lois votées sans une voix contre",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, écrites à partir d'articles lus.\nA: Mardi vingt-deux décembre. Ce matin, une question revient partout : à qui on donne la clé ?\nB: Un développeur la donne sans le savoir à un faux recruteur. Un assistant la réclame pour lire tes messages. Et un labo d'IA décide de garder la sienne.\nA: Mais d'abord un procès, aux Pays-Bas, où l'on parle de pirates, de trahisons et d'un contrat sur deux têtes.",
+   "outro": "A: C'est tout pour ce mardi. Ce qui manque.\nB: L'article du Monde sur les chatbots et la politique, avec une étude de Sciences Po, était fermé. J'aurais aimé la lire, on y reviendra si le texte est accessible.\nA: Pour la carte de presse, la commission ne confirme pas encore l'ampleur du vol. Les chiffres viennent du vendeur et d'un site spécialisé.\nB: Et pour GPT-Ada, je n'ai lu que Numerama, pas les deux prépublications de physique.\nA: Bonne journée.\nB: Bonne journée, à demain.",
+   "chapters": [
+    {
+     "id": "shinyhunters",
+     "title": "L'histoire du jour : ShinyHunters, la bande qui se dévore",
+     "kicker": "Cybercriminalité · Justice · récit",
+     "summary": "La justice américaine rend publique l'inculpation de deux Français présentés comme des fondateurs de ShinyHunters. Le même jour, un tribunal néerlandais entend le chef présumé du groupe, accusé d'avoir voulu faire tuer l'un d'eux et un chercheur de Google, ce qu'il nie. Brian Krebs retrace six ans de vols et de trahisons.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "A: Il a vingt-quatre ans. Le jour, il dirigeait l'équipe de sécurité offensive d'une entreprise néerlandaise. Il a déjà été condamné à quatre ans de prison, dont un avec sursis, pour des vols de données et du chantage. Et hier, un tribunal des Pays-Bas l'écoutait parce qu'on l'accuse d'avoir cherché à commander deux meurtres.\nB: C'est le chef présumé de ShinyHunters. Un des noms les plus connus de l'extorsion de données.\nA: Présumé, on insiste. Il nie. Il dit que les menaces n'étaient pas sérieuses, et qu'il faisait seulement la maintenance des serveurs, comme une sorte d'homme à tout faire numérique.\nB: Un homme à tout faire qui admet détenir plus de quinze millions d'euros en cryptomonnaies.\nA: Le même jour, la justice américaine rend publique l'inculpation de deux Français, vingt-trois et vingt-huit ans. Elle les présente comme des fondateurs du groupe. Ils sont détenus en France depuis juin deux mille vingt-cinq, en attente de procès. Là encore, rien n'est jugé.\nB: Et le lien entre les deux affaires, c'est ce qui rend l'histoire folle. L'une des deux personnes visées par le contrat, selon les procureurs néerlandais, c'est l'un de ces deux Français.\nA: Brian Krebs, le journaliste, remonte le fil. ShinyHunters apparaît en deux mille vingt. Au départ, un petit noyau, surtout français. La recette est simple. On entre dans une base, on vole, on menace de publier, on encaisse.\nB: Les procureurs américains parlent de plus de soixante entreprises touchées rien que sur les deux premières années.\nA: Ensuite, le groupe devient une marque. Il gère un forum, il recrute des indépendants. En deux mille vingt-cinq, il absorbe des membres de deux bandes rivales. Et il change de méthode : au lieu de casser une serrure, on téléphone. On se fait passer pour le support informatique, on fait installer un faux outil Salesforce.\nB: Puis ça se fissure. En juin deux mille vingt-cinq, le compte Telegram officiel du groupe publie lui-même les photos de garde à vue des deux Français. Leur propre bande.\nA: Le témoignage d'hier donne une meilleure idée de qui aurait fait ça. Et en août de la même année, des messages promettent de l'argent pour la mort de chercheurs en sécurité. Des vrais gens, avec un nom et une famille. L'un d'eux, Austin Larsen, travaillait chez Google.\nB: Il y a un point que je trouve très dur. Allison Nixon, une chercheuse, raconte qu'en deux mille vingt-quatre les pirates ont fouillé des relevés d'appels volés à l'opérateur AT and T. Ils y ont trouvé l'agent du FBI avec qui elle travaillait.\nA: Donc ils se servent du butin pour repérer ceux qui enquêtent. C'est exactement pour ça que les métadonnées comptent. Pas le contenu des appels. Juste qui appelle qui.\nB: Et les trahisons continuent. Cette année, ils s'allient à un autre groupe, TeamPCP, et ils le doublent en gardant l'argent. Sauf qu'en le doublant, ils laissent filer des informations vers les enquêteurs. Deux Australiens sont arrêtés en août.\nA: Dernier acte, en septembre. Le Néerlandais est arrêté. Quelques jours plus tard, un adolescent jordanien prend la main sur le groupe, annonce un piratage du site de recrutement du FBI, et désigne publiquement le chef arrêté comme responsable.\nB: Une bande qui vivait de la peur de voir ses secrets publiés, et dont les membres tombent parce que leurs camarades publient leurs photos.",
+     "flag": "Toutes les personnes citées sont présumées innocentes des faits non jugés ; nous ne donnons pas le nom des accusés. L'acte d'inculpation lui-même n'a pas été lu, seulement le récit de Krebs.",
+     "sources": [
+      {
+       "label": "Krebs on Security",
+       "url": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+      }
+     ]
+    },
+    {
+     "id": "anthropic-pretraining",
+     "title": "Le débat : un labo peut-il interdire qu'on fasse comme lui ?",
+     "kicker": "IA · Régulation privée · débat",
+     "summary": "Anthropic bloque dans son nouveau modèle Opus 5.6 l'aide au pré-entraînement des grands modèles de langage, et limite à l'entraînement ses progrès dans ce domaine. Ses modèles internes gardent cette capacité. Mistral, Nvidia, Hugging Face et Yann LeCun protestent. Lia et Hugo ne sont pas d'accord.",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "B: Est-ce qu'une entreprise peut vendre un outil très puissant, et refuser qu'on s'en serve pour fabriquer le même ? C'est ce qu'a annoncé Anthropic vendredi. Et lundi, elle a sorti les premiers modèles concernés, Claude Opus cinq point six et Sonnet cinq point six.\nA: Précisons ce qui est bloqué. Sur Opus, tout ce qui touche au pré-entraînement des grands modèles de langage. Les données, l'architecture, les optimiseurs, la mise à l'échelle. Le reste de l'apprentissage automatique n'est pas visé.\nB: Et quand ça bloque, tu le vois. La demande repart vers un modèle plus ancien. J'ai lu le billet de Sam McCandlish, le cofondateur qui signe la décision, et l'argument de départ se tient.\nA: Vas-y.\nB: Une puce, ça se contrôle. Il y a peu d'usines. Une idée d'algorithme, non. Il appelle ça un multiplicateur de calcul : une astuce qui permet, par exemple, d'obtenir le même modèle avec deux fois moins de puces. Trouvée le matin, publiée l'après-midi, partout le lendemain. Si l'IA les trouve à la chaîne, n'importe qui peut entraîner un modèle dangereux, sans garde-fou.\nA: Et il ajoute deux choses. La peur d'une boucle où les modèles s'améliorent seuls. Et la Chine, citée noir sur blanc.\nB: Oui. C'est assumé. Et disons-le aussi pour nous : ce que tu entends est écrit avec une IA d'Anthropic. Garde-le en tête en nous écoutant.\nA: Alors voilà mon problème. Les modèles internes d'Anthropic, eux, n'ont pas cette limite. Un commentaire sur Hacker News le résume mieux que moi : si un système est trop dangereux pour le public, il l'est aussi pour fabriquer en privé son successeur.\nB: Il y répond. En interne, dit-il, on peut garder le secret, tester, ralentir. Dehors, on ne peut rien rattraper.\nA: C'est « faites-nous confiance ». Or en juin, la même entreprise avait affaibli des réponses de Claude sans prévenir les utilisateurs. Elle le reconnaît, elle appelle ça une erreur. Mais six mois plus tard, elle demande qu'on la croie seule détentrice de la version complète.\nB: Je te suis sur juin, c'était grave. Mais regarde qui proteste. Arthur Mensch, le patron de Mistral, renvoie à un article qu'il a cosigné en deux mille vingt-deux, et qui a profité à tout le monde. Nvidia, qui vend des puces à ceux qui entraînent des modèles, se dit désorienté. Ils ont tous un intérêt.\nA: Avoir un intérêt n'empêche pas d'avoir raison. La recette de Mensch était publique. Anthropic a grandi dans un milieu où l'on publiait, et ferme la porte derrière elle. Même si elle est sincère, l'effet est le même que si elle ne l'était pas : ses concurrents sont freinés, pas elle.\nB: Elle dit que ça lui coûte des clients. Et là, c'est visible. Un développeur qui avait dépensé près de six mille dollars annonce son départ. Une licence logicielle qui interdit le code à Anthropic a recueilli plus de dix-sept mille étoiles sur GitHub.\nA: Des étoiles, pas des résiliations. Personne n'a de chiffre fiable là-dessus.\nB: D'accord. Mon avis : entre un labo qui freine imparfaitement et aucun labo qui freine, je prends le premier. La plupart des utilisateurs n'entraîneront jamais un modèle.\nA: Et le mien : une limite de sécurité décidée par le vendeur, vérifiée par le vendeur, avec une exception pour le vendeur, ce n'est pas une règle. Une règle, c'est quand quelqu'un d'autre peut contrôler. Anthropic dit d'ailleurs soutenir des lois qui s'appliqueraient à tous.\nB: Là-dessus, au moins, on tombe d'accord. Tant que cette loi n'existe pas, on discute de la bonne foi d'une entreprise. C'est un mauvais sujet de débat, et c'est pourtant celui qu'on a.",
+     "flag": "Nos deux animateurs sont des voix de synthèse et ce texte est rédigé avec un modèle d'Anthropic : à garder en tête pour ce chapitre.",
+     "sources": [
+      {
+       "label": "Anthropic",
+       "url": "https://anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/275053/anthropic-critiquee-apres-lannonce-de-restrictions-sur-lutilisation-de-ses-modeles-en-ia/"
+      },
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2405701-pas-terrible-pour-rendre-la-pareille-le-patron-de-mistral-ai-enfonce-anthropic-deja-menace-dune-hemorragie-dabonnes-a-claude.html"
+      }
+     ]
+    },
+    {
+     "id": "1password",
+     "title": "1Password : vingt-quatre minutes, et un exercice de code",
+     "kicker": "Cybersécurité · Post-mortem · source primaire",
+     "summary": "1Password publie l'analyse de son incident de novembre : un faux recruteur, un exercice piégé sur un ordinateur personnel, un jeton GitHub volé, puis du code malveillant déployé en production pendant 24 minutes. Des données de comptes américains sont parties, pas les coffres chiffrés.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "script": "A: Le quatorze novembre, un développeur de 1Password reçoit un message d'une personne qui se dit recruteuse. On lui propose un poste. On lui envoie un petit exercice de programmation, à faire en direct. Il le fait sur son ordinateur personnel. L'exercice contenait le piège.\nB: Et 1Password, pour rappel, c'est un gestionnaire de mots de passe. L'endroit où des millions de gens rangent leurs clés.\nA: L'entreprise a publié son analyse le dix-sept décembre, et je la trouve franche. Depuis l'ordinateur personnel, l'attaquant passe à la machine de travail, sous Linux, par une connexion à distance. Là, il prend un jeton GitHub. Avec ce jeton, il télécharge le code source.\nB: Et deux jours plus tard, il fait mieux. Il ajoute son propre code et l'étiquette comme une version à publier. Le système de livraison automatique voit l'étiquette, et il livre. Tout seul. En production.\nA: Vingt-quatre minutes. C'est le temps pendant lequel le service piégé a tourné avant d'être annulé. Assez pour copier des lignes dans deux tables de la base américaine. Des noms, des adresses électroniques, des identifiants internes, certains jetons de récupération.\nB: Mais pas les coffres. Et ce n'est pas un coup de chance, c'est de la conception. Le coffre est chiffré avec deux secrets, ton mot de passe et une clé fabriquée sur ton appareil. Le serveur n'a ni l'un ni l'autre. Donc même avec un code malveillant sur le serveur, l'attaquant n'avait rien à ouvrir.\nA: C'est la bonne moitié de l'histoire. L'autre moitié, c'est la liste des portes qui étaient ouvertes. La connexion à distance vers une machine de travail était interdite par le règlement. Mais rien ne l'empêchait techniquement.\nB: Une règle sans verrou.\nA: Le poste n'avait pas tous les outils de sécurité obligatoires. Et on pouvait déclencher une mise en production sans relecture par un collègue. Trois écarts banals. J'en connais peu, des entreprises qui n'en ont aucun.\nB: Il y a une conséquence qui fait grincer : 1Password abandonne Linux sur ses postes internes. Alors qu'aucune faille de Linux n'est en cause. C'est la gestion du parc qui n'a pas suivi.\nA: Je peux comprendre. S'ils ne savent pas administrer ces machines au même niveau que les autres, autant le dire. Mais c'est leur outil qui manquait, pas le système.\nB: Et l'attaquant, on sait des choses ? Next relève, dans le rapport technique, des indices d'assistance par IA : la vitesse, des messages de code très détaillés, des traces d'un agent.\nA: Un faisceau d'indices, pas une preuve. L'entreprise CrowdStrike vérifie encore l'enquête. Et les comptes hébergés en Europe ne sont pas touchés. Attention tout de même : un compte français créé avant l'ouverture des serveurs européens peut très bien être aux États-Unis.\nB: Donc on regarde l'adresse du service. Point com, c'est l'Amérique. Point eu, c'est l'Europe.\nA: Et la leçon vaut bien au-delà d'eux. Un test technique envoyé par un inconnu, c'est un programme inconnu. Si tu dois en passer un, fais-le dans une machine virtuelle jetable, jamais sur l'ordinateur qui se connecte à ton travail.",
+     "flag": "L'analyse technique détaillée n'a pas été lue, seulement le bilan public de 1Password et l'article de Next. L'usage d'IA par l'attaquant est une déduction, pas un fait établi. L'enquête de CrowdStrike est en cours.",
+     "sources": [
+      {
+       "label": "1Password",
+       "url": "https://1password.com/blog/security-incident-root-cause-remediation-nov-2026"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/274959/comment-un-faux-entretien-dembauche-a-permis-de-pirater-1password/"
+      }
+     ]
+    },
+    {
+     "id": "puces-congres",
+     "title": "Trois cent trente et une voix à zéro pour surveiller les puces",
+     "kicker": "Puces · Loi américaine · suite",
+     "summary": "Le Congrès américain envoie à la Maison-Blanche trois lois sur l'exportation des puces d'IA, adoptées sans opposition : plus de contrôle parlementaire, des restrictions sur les machines de fabrication, et l'obligation de pouvoir vérifier où se trouve une puce avancée exportée.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "B: Trois cent trente et un à zéro. Une clé, cette fois, c'est celle de la frontière. Lundi, la Chambre des représentants américaine a voté trois lois sur l'exportation des puces d'IA, et personne n'a voté contre. Au Sénat, c'était déjà passé à l'unanimité.\nA: À Washington, en décembre, avec cette ambiance, c'est presque un événement en soi.\nB: C'est la suite directe de l'affaire Megaspeed, dont on a parlé début décembre. Des serveurs Nvidia soupçonnés d'avoir fini en Chine par l'Asie du Sud-Est. Le scandale a mis tout le monde du même côté.\nA: Qu'est-ce qu'il y a dans les textes ?\nB: Trois choses. Le Congrès obtient un droit de regard plus fort sur les exportations. Les machines qui servent à fabriquer les puces sont plus restreintes. Et la troisième est la plus concrète pour l'industrie : une puce avancée devra embarquer un moyen de vérifier où elle se trouve, avant d'être exportée.\nA: Donc un traceur.\nB: Un mécanisme de localisation, oui. Nvidia avait pris les devants fin novembre, en imposant un outil de suivi à ses clients cloud hors des États-Unis. Là, ça deviendrait la loi.\nA: Et c'est là que je fronce les sourcils. Un composant qui dit où il est, c'est aussi un composant qui parle à quelqu'un. Qui interroge ? À quelle fréquence ? Que se passe-t-il s'il ne répond plus ? Pour un hébergeur européen, ce n'est pas un détail.\nB: Je suis plus tranquille que toi. On parle de matériel à plusieurs dizaines de milliers de dollars, dans des salles très surveillées. La localisation, c'est le minimum quand le produit est contrôlé comme une arme.\nA: Le minimum, à condition de savoir ce que la puce envoie exactement. Je n'ai rien lu qui le décrive.\nB: C'est vrai, moi non plus. L'article de The Verge ne détaille pas la technique.\nA: Et la signature ?\nB: On ne sait pas. La Maison-Blanche n'a pas répondu. Mais avec des votes pareils, le Congrès aurait de quoi passer outre un veto. Et les démocrates, qui prennent les deux chambres en janvier, promettent déjà une suite.\nA: Pour l'Europe, il y a une ironie. On racontait le dix décembre que la contrebande se réorganisait par l'Allemagne et le Royaume-Uni. Si chaque puce se met à signaler sa position, la prochaine enquête sur un détour européen commencera peut-être par une carte.",
+     "flag": "Le détail technique du contrôle de localisation n'est pas décrit dans l'article lu ; les textes de loi n'ont pas été consultés. La signature présidentielle n'est pas acquise.",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia"
+      }
+     ]
+    },
+    {
+     "id": "agents-signal",
+     "title": "Le poisson dans l'océan pollué, et le bouton de Meta",
+     "kicker": "Vie privée · Agents · face-à-face",
+     "summary": "Meredith Whittaker, présidente de Signal, explique que les agents d'IA menacent la confidentialité sans casser le chiffrement : ils lisent les messages à l'écran. Le même week-end, Meta ajoute à son agent Muse un connecteur qui transmet les centres d'intérêt à ses publicités, activé par défaut pour les nouveaux venus.",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "script": "A: « Un poisson dans un océan pollué. » C'est l'image de Meredith Whittaker, la présidente de la fondation Signal, dans un long entretien au podcast Decoder. Le poisson, c'est sa messagerie chiffrée.\nB: Et la pollution ?\nA: Les agents. Elle prend un exemple tout bête. Tu demandes à ton assistant d'organiser un anniversaire. Pour bien faire, il lui faut ton navigateur, ta carte bancaire, ton agenda, ta position, et tes conversations Signal pour trouver une date avec tes amis. Le chiffrement n'est pas cassé. Il est contourné par la personne que tu as invitée à lire par-dessus ton épaule.\nB: Elle va loin. Elle compare l'architecture à un logiciel malveillant.\nA: Des droits étendus, un accès à tout, et le moins de demandes d'autorisation possible, parce qu'un agent qui demande à chaque étape ne sert plus à rien. Techniquement, la description est juste.\nB: L'intention change tout, quand même. Un virus, je ne l'ai pas choisi.\nA: Tes amis non plus. Ils t'écrivent sur Signal en pensant que ça reste entre vous. C'est ton agent, mais ce sont leurs phrases.\nB: Celle-là, je n'ai pas de réponse. Ce qu'elle demande aux systèmes d'exploitation est assez raisonnable : un réglage pour qu'une application puisse se déclarer interdite aux agents.\nA: Et pile au même moment, Meta donne un cas pratique. Son agent Muse est arrivé en Europe début décembre, gratuit, sans publicité. Voilà maintenant un « connecteur de centres d'intérêt ». Muse rédige un résumé de ce que tu aimes, et l'envoie à Facebook et Instagram pour cibler les annonces.\nB: Tu lui parles de randonnée, tu reçois des vidéos de sentiers. C'est l'exemple de Meta. Et l'entreprise promet d'exclure la religion, l'orientation sexuelle, les sujets sensibles.\nA: Elle dit aussi que c'est facultatif. Mais pour les nouveaux inscrits, c'est activé d'office.\nB: Facultatif et déjà coché. C'est un classique du genre.\nA: Et quand Axios demande si ceux qui refusent garderont les mêmes fonctions et les mêmes tarifs, le responsable du produit ne veut pas le garantir. C'est la phrase la plus importante de l'annonce, et elle n'est pas dans l'annonce.\nB: Je nuance un point. Le résumé est visible, on peut le lire dans les réglages, et l'utilisation publicitaire ne commence que fin mars. C'est plus transparent que beaucoup de courtiers en données.\nA: Plus transparent, oui. Et plus intime. Un moteur de recherche voit ce que tu cherches. Un agent sait ce que tu hésites à faire.\nB: Donc les deux nouvelles racontent la même chose. La serrure tient toujours. C'est la liste des invités qui s'allonge.",
+     "flag": "L'entretien de Meredith Whittaker est lu à travers l'article de Next, pas dans la transcription de Decoder. La disponibilité du connecteur en Europe n'est pas précisée dans la brève lue.",
+     "sources": [
+      {
+       "label": "Next, Whittaker",
+       "url": "https://next.ink/274881/pour-meredith-whittaker-signal-les-agents-sont-un-danger-pour-la-vie-privee/"
+      },
+      {
+       "label": "Next, Meta Muse",
+       "url": "https://next.ink/brief-article/meta-met-son-agent-ia-muse-au-service-de-la-publicite-ciblee/"
+      }
+     ]
+    },
+    {
+     "id": "carte-presse",
+     "title": "Cent trois mille visages de journalistes",
+     "kicker": "Fuite de données · France · enquête ouverte",
+     "summary": "Un vendeur propose le fichier de la Commission de la carte de presse : environ 139 000 numéros de carte, des adresses personnelles, des photos et des pseudonymes. FrenchBreaches juge les données crédibles, la commission ne confirme pas encore. Les Jours et le JDD ont aussi été attaqués en trois jours.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "A: On reste sur les données, mais en France. Un compte sur un forum met en vente ce qu'il présente comme le fichier complet de la commission qui délivre la carte de presse.\nB: Combien de personnes ?\nA: Environ cent trente-neuf mille numéros de carte. Or la commission en délivre à peu près trente-cinq mille par an. Donc ce ne sont pas les journalistes d'aujourd'hui, ce sont plusieurs générations. Des retraités, des gens qui ont changé de métier il y a longtemps.\nB: Pourquoi garder tout ça en ligne ?\nA: Bonne question, et je n'ai pas la réponse. Dans le lot, il y aurait des adresses de domicile, des téléphones, des dates de naissance. Et plus de cent mille photos.\nB: Le vendeur peut mentir.\nA: Il peut. Le site FrenchBreaches a analysé l'archive et recoupé avec des journalistes concernés : les fiches semblent authentiques. Radio France a examiné des fiches aussi. La commission, elle, ne confirme ni n'infirme. Son site est en maintenance, et le parquet de Paris a ouvert une enquête.\nB: En pleine période de renouvellement des cartes. Autrement dit, un courriel qui dit « votre dossier est incomplet, cliquez ici » tombera très bien.\nA: Et il y a pire que l'hameçonnage. Environ onze mille fiches contiendraient un pseudonyme. Quand on écrit sous un autre nom, c'est rarement par coquetterie. Là, on aurait le pseudonyme, le vrai nom, le visage et l'adresse sur la même ligne.\nB: Est-ce que c'est lié aux autres attaques ? Parce qu'il y en a eu toute une série.\nA: Rien ne le prouve. Vendredi, c'est Les Jours, un média connu pour ses enquêtes sur l'empire Bolloré. Site coupé presque deux jours, données d'abonnés volées. Samedi, c'est le Journal du dimanche, qui appartient justement à Vincent Bolloré, avec une revendication très politique et très grossière. L'Humanité a été visée aussi.\nB: Donc des deux bords, à vingt-quatre heures d'écart.\nA: Oui. Les Jours parlent d'une opération ciblée à cause de leur ligne. Le JDD répond que le piratage n'est pas un argument. Je note qu'ils disent la même chose.\nB: Et côté réponse, Les Jours ont réinitialisé tous les mots de passe et prévenu leurs abonnés le jour même. C'est ce qu'on attend.\nA: Pour la carte de presse, on ne réinitialise rien. Une adresse, un visage, une date de naissance, ça ne se change pas dans les réglages. Et même si le site est corrigé ce matin, les copies sont déjà parties.\nB: Alors la seule protection aurait été d'en stocker moins. Combien de fichiers professionnels, en France, gardent encore la photo de gens qui n'en font plus partie depuis vingt ans ?",
+     "flag": "L'ampleur vient du vendeur et de FrenchBreaches ; la CCIJP ne l'a pas confirmée lundi soir. Aucun lien établi entre les différentes attaques.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275111/cyberattaques-en-serie-contre-des-medias-et-la-commission-de-la-carte-de-presse/"
+      },
+      {
+       "label": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/la-commission-de-la-carte-de-presse-victime-d-un-vol-de-donnees-touchant-les-informations-personnelles-de-dizaines-de-milliers-de-journalistes_8338631.html"
+      }
+     ]
+    },
+    {
+     "id": "labos-science",
+     "title": "Qui pose les questions, qui tient la pipette",
+     "kicker": "IA · Science · suite",
+     "summary": "OpenAI lance Voyager, un programme qui ouvre son modèle GPT-Ada à quelques partenaires venus avec leurs problèmes. En face, les biologistes digèrent les conjectures d'Anthropic : MIT Technology Review rapporte un malaise sur le délai de six mois et sur la place laissée aux humains.",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "script": "B: Passons aux laboratoires. OpenAI a présenté lundi un modèle qu'on ne trouvera pas dans ChatGPT. Il s'appelle GPT-Ada, en hommage à Ada Lovelace. Et pour y toucher, il faut entrer dans un programme, Voyager, réservé à quelques entreprises et organismes de recherche.\nA: Encore un club fermé.\nB: Oui, mais l'idée est intéressante. Ce sont les scientifiques qui apportent la question. OpenAI cherche des gens coincés depuis des années sur un problème précis. Deux travaux de physique sont déjà en prépublication. L'un d'eux porte sur un modèle plus simple d'univers en expansion accélérée, avec un chercheur du laboratoire d'Annecy.\nA: En prépublication, donc pas encore relu.\nB: Exact. Et il y a un volet puces. Ils ont donné un cahier des charges au modèle, et lui ont demandé de dessiner un cœur de processeur complet. En simulation, il exécute cinq fois plus d'instructions que leur référence. En simulation seulement. Et je ne sais pas à quel point la référence était bonne.\nA: Compare avec l'autre méthode, celle dont on parlait hier. Anthropic publie des hypothèses de biologie écrites par Claude, et paie des laboratoires pour les vérifier. MIT Technology Review est allé voir comment les biologistes le vivent. Et c'est plus compliqué que pour ou contre.\nB: Il y a ce chercheur de New York, Nikolay Kukushkin. Il trouve les idées crédibles, et c'est justement ce qui le dérange. Il dit que c'est comme si quelqu'un entrait chez toi et te montrait tout ce que tu n'avais pas remarqué. Tu es content, et tu te demandes si c'est encore ta maison.\nA: Et il y a le concret. Les bourses vont jusqu'à cent vingt mille dollars, mais il faut publier en six mois. Tom Ellis, à Londres, estime que neuf hypothèses sur dix ne sont pas testables dans ce délai. Beaucoup portent sur des animaux que presque personne n'élève en laboratoire. Il cite l'immunité du colibri.\nB: Là, je le rejoins. La biologie ne se compile pas. Une cellule pousse à sa vitesse.\nA: Certains chercheurs accusent aussi Anthropic d'avoir pioché dans leurs conversations avec Claude. Un chercheur de l'entreprise le nie. Rien ne l'établit, mais des laboratoires disent partir.\nB: Un chiffre remet les choses en place, et il est dans l'article. Au départ, il y avait deux millions trois cent mille pistes. Des humains en ont regardé soixante mille, puis des experts moins de sept cents, pour en garder moins de trois cents. Le tri humain a fait un travail énorme.\nA: Et Kukushkin finit sur une phrase amère. Que peut-on encore offrir à ces labos ? Nos mains, sans doute.\nB: Je préfère quand même le sens de Voyager. Tu viens avec ta question, la machine t'aide. Chez Anthropic, la machine vient avec la question, et toi, tu fais la manip.\nA: Dans les deux cas, c'est le labo d'IA qui choisit à qui il ouvre. Pour une science publique, le problème est là, et il est plus vieux que Claude ou GPT-Ada : celui qui paie finit par choisir le sujet.",
+     "flag": "GPT-Ada : lu dans Numerama, performances annoncées par OpenAI et obtenues en simulation. Les accusations d'utilisation des conversations par Anthropic sont niées et non établies. Texte rédigé avec un modèle d'Anthropic.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2405537-obtenir-des-resultats-jusquici-impossibles-openai-devoile-gpt-ada-et-entrouvre-les-portes-de-ses-laboratoires-a-une-poignee-de-privilegies.html"
+      },
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : l'incendie de Nadella, et la place du bol",
+     "kicker": "Cyberdéfense · Vérification",
+     "summary": "Satya Nadella demande une cyberdéfense vendue au coût du calcul et un accès anticipé aux meilleurs modèles pour les défenseurs. Et une « découverte » attribuée à GPT-6.3 Astra sur les micro-ondes avait été mesurée dès 2012 par l'université du Nebraska.",
+     "forme": "brèves",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "A: Deux brèves. Hugo, combien de temps une entreprise a-t-elle pour installer un correctif critique ?\nB: Quelques minutes, parfois. C'est ce qu'écrit Satya Nadella, le patron de Microsoft, dans un texte publié dimanche. Avant, dit-il, on avait une semaine pour tester. Il compare la situation à un feu déjà allumé, pendant qu'on écrit encore le code incendie.\nA: Et il propose quoi ?\nB: Trois choses. Que les labos donnent leurs meilleurs modèles aux défenseurs avant tout le monde. Que les entreprises réduisent leur surface visible et corrigent plus vite. Et une idée plus originale : un outil de défense commun, qui pioche chez plusieurs fournisseurs, facturé au coût du calcul, sans marge.\nA: Il appelle la situation actuelle une taxe permanente. À chaque modèle plus fort, on paie davantage pour rester au même niveau de protection. Le diagnostic est bon. Mais Microsoft vend à la fois le cloud, les correctifs et la protection. Une cyberdéfense à prix coûtant, je veux bien la voir commencer chez lui.\nB: C'est mérité. Et il ne donne ni date ni engagement.\nA: Seconde brève, plus légère. Une histoire de bol de soupe a beaucoup circulé ce week-end. Un compte X affirme que GPT-6.3 Astra a lancé cinq cent douze simulations, et découvert qu'il fallait poser son bol au bord du plateau du micro-ondes, pas au centre.\nB: Et c'est vrai ?\nA: Le conseil, oui. La découverte, non. Des chercheurs de l'université du Nebraska l'ont mesuré en deux mille douze, avec trente capteurs de température dans un récipient. Au centre, le bol tourne sur place dans la même zone. Au bord, il traverse les zones chaudes et les zones froides.\nB: Et les cinq cent douze simulations ?\nA: Rien ne prouve qu'elles aient existé. Des lecteurs ont ajouté une note qui parle de démonstration conceptuelle.\nB: Donc une vraie étude oubliée depuis quatorze ans, et une fausse découverte lue par tout le monde. Avec un bol de soupe qui tourne au milieu.",
+     "flag": "Le texte de Nadella est lu à travers Numerama. L'étude de 2012 portait sur de l'eau couvrant presque tout le plateau, pas sur un petit bol.",
+     "sources": [
+      {
+       "label": "Numerama, Nadella",
+       "url": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html"
+      },
+      {
+       "label": "Numerama, micro-ondes",
+       "url": "https://www.numerama.com/sciences/2405437-micro-ondes-une-ia-aurait-decouvert-que-le-bol-doit-etre-rechauffe-sur-le-bord-des-chercheurs-le-savaient-depuis-longtemps.html"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Une nuit d'hiver en six lectures : Barjavel sous la glace, le chat géant de Noël, les paysans dans le froid, une orque qui ouvre un café, et deux livres pour les longues soirées",
+   "intro": "Bonsoir, et bienvenue dans Parchemin et Plasma, la bibliothèque.\n\nOn vient de passer la nuit la plus longue de l'année. Alors ce soir, un fil simple : le froid, et ce que les livres allument pour y répondre.\n\nOn commence sous neuf cents mètres de glace, avec La Nuit des temps, de René Barjavel, qui est sur tes étagères depuis octobre. Puis on monte en Islande, où un chat gigantesque inspecte les vêtements des enfants. On passera un hiver du quatorzième siècle avec des paysans. On s'arrêtera au chaud, chez une orque qui sert du café. On fera un détour par l'Alsace, pour deux chevaux enterrés avec leurs harnais. Et deux livres pour après : une planète qui s'appelle Hiver, et une route de France en pleine peste.",
+   "outro": "Voilà pour ce soir. Un mot sur les sources.\n\nPour Barjavel, je me suis appuyée sur l'étude de Tessa Sermet, parue dans la revue Chimères, sur le résumé d'un article plus récent d'Elena Chironi, et sur l'encyclopédie de la science-fiction. La relecture de Le Guin par le magazine Reactor était fermée, comme la page de Grimdark Magazine, dont j'ai lu la critique sur le blog Goodreads de la revue.\n\nGarde une brique chaude au fond du lit. Bonne lecture, et bonne soirée.",
+   "chapters": [
+    {
+     "id": "nuit-des-temps",
+     "title": "L'œuvre : La Nuit des temps, ou le monde entier devant la glace",
+     "kicker": "L'œuvre · Science-fiction · fond",
+     "summary": "La Nuit des temps (René Barjavel, 1968), en bibliothèque depuis octobre : une expédition trouve sous la glace de l'Antarctique une civilisation vieille de 900 000 ans, et une femme endormie. L'universitaire Tessa Sermet y lit un roman sur la télévision et la transparence. Sans dévoiler l'intrigue au-delà du réveil.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "Un signal, toutes les quatre secondes. Il vient de sous la glace, en Antarctique, à neuf cents mètres de profondeur. À cet endroit, la glace a neuf cent mille ans. Rien ne devrait émettre là-dessous.\n\nC'est l'ouverture de La Nuit des temps, paru en mille neuf cent soixante-huit. Des savants creusent, trouvent les restes d'une civilisation, et dans un abri d'or, un homme et une femme endormis dans le froid absolu. Ils réveillent la femme. Elle s'appelle Éléa. Je m'arrête là pour l'histoire.\n\nOn retient souvent du livre une histoire d'amour, et elle y est. Mais Tessa Sermet, dans une étude universitaire, propose une autre entrée, et elle a changé ma façon de le voir. Vu sous cet angle, c'est un roman sur la télévision.\n\nRegarde comment la découverte est annoncée. Le chef de l'expédition française pourrait lire un rapport à l'Unesco. Il préfère faire écouter le signal. Son ingénieur ralentit le son, le fait descendre dans les graves, jusqu'à ce qu'il cogne comme un cœur énorme et fasse trembler les murs. C'est une mise en scène. Et elle fonctionne : les délégués sont bouleversés, les nations s'unissent.\n\nEnsuite, tout est filmé. Le puits, la descente, les visages. Dans la glace, on trouve un oiseau conservé depuis la nuit des temps. Quinze jours plus tard, il est en peluche, en plastique et en soie dans les magasins du monde entier. Et quand l'air chaud entre dans la cavité, les objets fondent sous l'œil des caméras. Montrer les détruit.\n\nBarjavel oppose à cela une petite société idéale : les savants eux-mêmes. Ils viennent de pays ennemis, on est en pleine guerre froide. Une machine, la Traductrice, leur permet de se comprendre dans toutes les langues. Ils refusent de livrer leurs découvertes à un État, et décident de tout dire, à tout le monde, en direct. La transparence complète, comme une arme contre les gouvernements.\n\nEt c'est là que le roman devient malin. Pour faire triompher la vérité, les savants utilisent le même outil que les marchands d'oiseaux en peluche : l'image, l'émotion, l'antenne. Pour Sermet, cette transparence se retourne en spectacle. Le public ne discute pas l'équation, il commente la beauté des corps. Une famille française, les Vignont, revient régulièrement dans le livre. Elle regarde tout cela à table, en mangeant.\n\nRappelle-toi la date. Mille neuf cent soixante-huit. Barjavel venait du cinéma, et le livre est né d'un scénario jamais tourné. Il imagine aussi, sous la glace, une société où un ordinateur central désigne les couples. Elena Chironi, qui a publié une étude l'an dernier, y voit une descente : on s'enfonce dans la glace en même temps que dans le temps.\n\nTout le monde n'est pas séduit. L'encyclopédie anglophone de la science-fiction parle d'une fable morale qui divague un peu, et trouve l'auteur presque toujours lugubre sur l'avenir des hommes. C'est vrai qu'il a la main lourde. Ses personnages sont des types, et son regard sur Éléa a l'âge du livre.\n\nReste une question que le roman pose mieux que bien des essais. Si demain on trouvait sous la glace la chose la plus importante de l'histoire humaine, saurait-on la regarder autrement que comme une émission ?",
+     "flag": "Analyse appuyée sur la première moitié de l'étude de Sermet et le résumé seul de l'article de Chironi. Les réserves sur les personnages et sur le regard porté sur Éléa sont une appréciation éditoriale.",
+     "sources": [
+      {
+       "label": "Tessa Sermet, Chimères",
+       "url": "https://journals.ku.edu/chimeres/article/view/5958"
+      },
+      {
+       "label": "Elena Chironi, H-ermes (résumé)",
+       "url": "https://iris.unipa.it/handle/10447/709844"
+      },
+      {
+       "label": "Encyclopedia of Science Fiction",
+       "url": "https://sf-encyclopedia.com/entry/barjavel_rene"
+      },
+      {
+       "label": "L'Éclaireur Fnac",
+       "url": "https://leclaireur.fnac.com/article/cp36152-1-mois-1-classique-la-nuit-des-temps-de-rene-barjavel/"
+      }
+     ]
+    },
+    {
+     "id": "chat-yule",
+     "title": "Les racines : le chat qui mange ceux qui n'ont rien de neuf",
+     "kicker": "Les racines · Folklore islandais",
+     "summary": "En Islande, le Jólakötturinn, chat noir géant, dévore à Noël les enfants qui n'ont pas reçu de vêtement neuf. Minjie Su, spécialiste du vieux norrois, en cherche l'origine : un poème du XXe siècle, une ogresse nommée dans les textes médiévaux, et les chats sorciers de Scandinavie.",
+     "forme": "explication",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "Autre glace, autre créature. Celle-ci est noire, énorme, et marche la nuit de Noël à côté d'une ogresse. En Islande, on l'appelle Jólakötturinn, le chat de Noël. Il regarde par les fenêtres. Si un enfant n'a pas reçu un vêtement neuf, le chat ne mange pas son dîner. Il mange l'enfant.\n\nMinjie Su, qui étudie le vieux norrois et les loups-garous des sagas, a enquêté sur lui pour Medievalists. Et la première surprise, c'est que personne ne sait d'où il sort. Sa célébrité tient surtout à un poème de Jóhannes úr Kötlum, un auteur né en mille huit cent quatre-vingt-dix-neuf. Le poème lui-même l'avoue : on ne sait ni d'où il vient, ni où il va.\n\nEn revanche, sa compagne est très vieille. Elle s'appelle Grýla. Au treizième siècle, son nom apparaît déjà dans la Saga des Sturlungar. On le trouve aussi dans une liste rimée de femmes trolls, attachée au traité de poésie de Snorri Sturluson, celui à qui l'on doit une bonne part de ce qu'on sait des dieux nordiques. C'est la même étagère que ton livre sur la mythologie viking.\n\nUn troll, dans ces textes, n'est pas une espèce bien définie. Mais on lui reconnaît des habitudes : laid, d'une force inhumaine, et amateur de chair humaine. Les sagas ont même un conseil récurrent pour les héros : ne partage ni le lit d'une femme troll, ni son repas.\n\nÀ partir du dix-septième siècle, Grýla devient la mère de treize garçons, les compagnons de Noël. Au début, ils sont aussi inquiétants qu'elle. Puis, de génération en génération, ils s'adoucissent. Aujourd'hui, ils laissent un légume pourri dans la chaussette des enfants insupportables, et de vrais cadeaux aux autres.\n\nEt le chat, dans tout ça ? Minjie Su avance des pistes, sans trancher. En Scandinavie, on raconte que les sorcières fabriquent des chats trolls, avec des ingrédients peu ragoûtants, pour faire leurs commissions. Dans un conte norvégien, un homme prend la forme d'un grand chat noir pour aller espionner une famille à distance. Il rapporte une cuillère en argent, comme preuve. Le chat est l'animal parfait pour ce rôle. Il vit dans la maison, il sort la nuit, et personne ne l'entend rentrer.\n\nCe qui me plaît dans cette légende, c'est qu'elle résiste. Les treize garçons se sont assagis, comme presque tous les monstres qu'on finit par imprimer sur des cartes de vœux. Le chat, non. On lui a élevé une réputation, pas une morale. Il ne punit même pas la méchanceté. Il punit le fait de n'avoir rien reçu.\n\nUn des derniers vers du poème le dit sans détour. Chacun savait qu'il chassait les hommes, et qu'il ne voulait pas des souris.",
+     "flag": "L'origine médiévale du chat lui-même n'est pas établie ; seule Grýla est attestée au Moyen Âge.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/medieval-christmas-monsters-yule-cat-iceland/"
+      }
+     ]
+    },
+    {
+     "id": "hiver-paysans",
+     "title": "Les racines : cent jours de neige et un marché sur le Rhin",
+     "kicker": "Les racines · Vie médiévale",
+     "summary": "Lucie Laumonier raconte l'hiver des paysans du bas Moyen Âge : le cochon de décembre, les briques chaudes au fond du lit, les fourrures de lapin, et les hivers extrêmes du petit âge glaciaire, dont celui de 1363-1364 où le Rhin gela plus de deux mois.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "Soixante-dix jours. C'est le temps que le Rhin est resté pris par la glace, près de Mayence, pendant l'hiver mille trois cent soixante-trois. En aval, à Cologne, les habitants ont fini par installer un marché dessus. En Belgique, dans la petite ville de Fosses, la neige a tenu cent jours. Le chat de Noël avait de quoi faire.\n\nLucie Laumonier, sur Medievalists, raconte ces hivers du côté de ceux qui n'avaient pas de château. Et l'article commence par rappeler qu'ils changent en cours de route. Jusque vers mille trois cents, l'Europe de l'Ouest connaît une période douce. On cultive la vigne en Angleterre, bien plus au nord qu'aujourd'hui. Puis vient ce qu'on appelle le petit âge glaciaire. Pas un froid continu : des à-coups, des tempêtes, des printemps perdus.\n\nQue fait-on, dans une ferme, en décembre ? On tue le cochon. Il a mangé des glands tout l'automne, il est gras, et il va nourrir la famille jusqu'au printemps. On sale, on fait sécher, on prépare le boudin, la viande des pauvres. On finit aussi de semer le blé d'hiver. En janvier, on se rapproche du feu. En février, on ressort : le fumier à étendre, la vigne à tailler, les clôtures à refaire.\n\nLe soir, la maison ne tient pas la chaleur. Le verre coûte cher, alors on bouche les fenêtres avec du papier. Sur l'île de Maguelone, près de Montpellier, on murait carrément celles de la cathédrale au mortier, pour l'hiver. On dort avec un bonnet. On fait chauffer des pierres ou des briques dans l'âtre, on les enveloppe de tissu, et on les glisse dans les draps.\n\nEt la fourrure ? On l'imagine réservée aux seigneurs. Mais les paysans doublaient leurs manteaux avec du lapin ou de l'agneau. En Angleterre, une loi de mille trois cent soixante-trois fixait même la liste autorisée aux femmes et aux filles d'artisans et de petits propriétaires : agneau, lapin, chat et renard. Rien au-dessus.\n\nLe froid tuait aussi. En mille trois cent quatre-vingt-neuf, un scribe de Montpellier note ce qui se passe en Lozère. Des maisons s'effondrent sous la neige, avec leurs habitants. D'autres meurent de froid. D'autres de faim, parce que l'hiver a duré plus longtemps que les réserves. Des gens dont la mémoire remonte à quatre-vingts ans, écrit-il, disent n'avoir jamais vu cela.\n\nIl y a pourtant des images heureuses. Un livre d'heures peint vers mille quatre cent soixante, pour une duchesse de Bourgogne, montre une bataille de boules de neige en pleine ville, adultes et enfants mêlés. Personne n'y porte de vêtement chaud. Ce détail trahit le rêve : c'est l'hiver vu par quelqu'un qui a une cheminée.\n\nLucie Laumonier relève une coïncidence plus troublante. Les paysages de neige deviennent à la mode dans les calendriers peints au quinzième siècle, au moment où les hivers se durcissent. On s'est mis à peindre la neige quand elle est devenue impossible à ignorer. Quand la fantasy écrit que l'hiver vient, elle reprend une peur qui a d'abord eu une date, un village et un scribe.",
+     "flag": "L'hiver du Rhin est celui de 1363-1364. Le rapprochement final avec la fantasy est le nôtre.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/how-did-medieval-peasants-survive-winter/"
+      }
+     ]
+    },
+    {
+     "id": "legendes-lattes",
+     "title": "L'œuvre : Légendes et lattes, que reste-t-il sans la quête ?",
+     "kicker": "L'œuvre · Fantasy · fond",
+     "summary": "Légendes et lattes (Travis Baldree, 2022), en bibliothèque depuis octobre : Viv, orque et mercenaire, raccroche l'épée pour ouvrir un café dans une ville qui ne connaît pas le café. Quatre critiques lues s'accordent sur l'atmosphère, moins sur l'enjeu.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "script": "« Au nom des huit enfers, c'est quoi, le café ? » La question est lancée par un homme qui vient de vendre une vieille écurie. L'acheteuse est une orque, elle s'appelle Viv, et elle est déjà en train de partir. Après les hivers sans feu, voici un livre qui passe son temps à en allumer un.\n\nLégendes et lattes est chez toi depuis octobre, entre Red Rising et le jeu de rôle Cairn. Son auteur, Travis Baldree, l'a d'abord publié seul, en deux mille vingt-deux, avant qu'un grand éditeur le reprenne. Le sous-titre anglais annonce le programme : haute fantasy, petits enjeux.\n\nLe point de départ tient en deux scènes. Viv termine un dernier contrat avec sa bande. Elle tue un monstre, et lui prend une pierre qui porterait chance. Puis elle quitte tout, choisit une ville, et achète une écurie en ruine. Elle s'est prise de passion pour une boisson inventée par des gnomes. Elle veut en servir à des gens qui n'en ont jamais entendu parler.\n\nCe que fait Baldree est plus réfléchi qu'il n'y paraît. Il garde tout le décor d'une campagne de jeu de rôle. Les orques, les gnomes, l'objet magique, l'ancienne équipe. Et il retire la quête. Il reste à trouver un charpentier, un menu, des clients. Les problèmes sont ceux d'un commerce : un racket de quartier qui réclame sa contribution, un ancien compagnon jaloux, et des étudiants qui occupent les tables sans rien commander.\n\nBookPage a trouvé la formule la plus juste : un jeu de ferme paisible croisé avec Donjons et Dragons. Le magazine insiste sur ce qu'on voit rarement en fantasy, les habitants ordinaires. Dans la plupart des romans, l'aubergiste a deux répliques. Ici, c'est le livre.\n\nFantasy Hive raconte une réticence que tu partages peut-être. La personne qui signe la critique se méfiait d'un succès des réseaux, et s'attendait à du sirop. Elle y a trouvé une histoire sur le fait de changer de vie quand tout le monde te connaît pour l'ancienne. Une réplique de Viv le dit : les choses n'ont pas à rester ce qu'elles étaient au départ.\n\nIl y a des réserves honnêtes. BookPage prévient que certains trouveront l'enjeu trop mince et l'intrigue prévisible. Publishers Weekly signale une touche de romance, discrète. Et si l'on vient de chez Abercrombie, on attendra longtemps que quelqu'un perde un doigt.\n\nMais pour une bibliothèque comme la tienne, pleine de Gemmell, de Martin et d'Abercrombie, il a une place précise. Druss, dans Légende, est un vieux guerrier à qui l'on demande une dernière bataille. Viv est une guerrière qui refuse la suivante. C'est la même fatigue, et la réponse inverse.\n\nAlors, que reste-t-il de la fantasy quand on enlève la quête ? Une maison, des gens dépareillés autour d'une table, et l'idée qu'ils méritaient un livre. C'est peu, et c'est tenu jusqu'au bout.",
+     "flag": "Année 2022 pour l'autoédition et la reprise par Tor ; achat noté dans la bibliothèque, pas de lecture confirmée. Le parallèle avec Druss est le nôtre.",
+     "sources": [
+      {
+       "label": "BookPage",
+       "url": "https://bookpage.com/reviews/legends-lattes/"
+      },
+      {
+       "label": "Fantasy Hive",
+       "url": "https://fantasy-hive.co.uk/?p=18569"
+      },
+      {
+       "label": "Publishers Weekly",
+       "url": "https://www.publishersweekly.com/9781250886088"
+      },
+      {
+       "label": "LitReactor",
+       "url": "https://litreactor.com/reviews/book-review-legends-and-lattes-by-travis-baldree"
+      }
+     ]
+    },
+    {
+     "id": "horbourg",
+     "title": "Une découverte : les cavaliers de Horbourg-Wihr",
+     "kicker": "Histoire · Archéologie · Alsace",
+     "summary": "Près de Colmar, l'Inrap a fouillé au printemps 2026 un petit cimetière de la seconde moitié du Ve siècle : 16 sépultures, dont deux chevaux enterrés avec leurs harnais, des armes, de l'or et des grenats. Deux adultes portent des traces de lame non cicatrisées.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "Des gens dépareillés, justement, réunis au même endroit à la fin d'un monde. Au printemps, à Horbourg-Wihr, tout près de Colmar, des archéologues de l'Inrap ont ouvert seize sépultures. Quatorze humains, dont trois enfants. Et deux chevaux.\n\nNous sommes dans la seconde moitié du cinquième siècle. L'Empire romain d'Occident est en train de finir. Le quartier sur lequel on creuse a été romain, avec ses rues, ses foyers et ses puits, puis presque abandonné. Et là, sur ces ruines, quelqu'un a enterré des guerriers.\n\nDeux hommes surtout. L'un des équipements comprend une épée encore prise dans des restes de fourreau en bois, un couteau de combat à un seul tranchant, un bouclier et un angon, cette lance de jet à long fer. Leurs garnitures sont en or et en argent, incrustées de grenats rouges. Pour l'Inrap, cette panoplie désigne des chefs germaniques. Ou bien des fédérés, ces alliés barbares qui se battaient dans l'armée romaine, et pour elle.\n\nLes chevaux reposent dans le cimetière même, pas à l'écart, avec leurs harnais décorés. Dans deux autres tombes, on a trouvé des broches en forme d'oiseaux, des perles de verre et un peigne en os.\n\nLe détail le plus parlant est sur les os. Deux adultes portent des marques faites sans doute par des lames, et rien n'a cicatrisé. Ils sont morts peu après les coups. Dans un groupe aussi petit, c'est exceptionnel. L'équipe de Laure Sornin-Petit reste prudente : les analyses continuent, les métaux passent à la radiographie, et il faudra des mois avant d'en dire plus.\n\nSi tu lis L'Empire n'a jamais pris fin, qui est chez toi depuis octobre, tu tiens là l'illustration exacte de son titre. On imagine la chute de Rome comme une porte qui claque. Horbourg-Wihr montre un quartier romain qui se vide, puis des hommes venus d'ailleurs, équipés à la mode des deux mondes, qui s'y installent assez longtemps pour y enterrer leurs enfants.\n\nDes guerriers, des chevaux, une époque où l'on ne sait plus qui gouverne : c'est aussi le décor du dernier livre de ce soir. Mais avant lui, il y a une autre traversée.",
+     "flag": "Observations préliminaires de l'Inrap, rapportées par Medievalists.net ; la qualité de guerriers et l'origine des défunts restent à confirmer.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/early-medieval-warrior-graves-discovered-in-france/"
+      }
+     ]
+    },
+    {
+     "id": "main-gauche",
+     "title": "À lire ensuite : La Main gauche de la nuit, d'Ursula K. Le Guin",
+     "kicker": "À lire ensuite · Science-fiction · fond",
+     "summary": "The Left Hand of Darkness (1969, prix Hugo et Nebula) : un émissaire solitaire doit convaincre une planète glacée, dont les habitants n'ont pas de sexe fixe, de rejoindre une alliance de mondes. Dans la Paris Review, Charlie Jane Anders y lit surtout l'histoire de deux êtres qui se comprennent mal.",
+     "forme": "portrait",
+     "ouverture": "annonce",
+     "chute": "conseil",
+     "script": "Premier livre à emporter, donc : La Main gauche de la nuit, d'Ursula Le Guin. Mille neuf cent soixante-neuf, prix Hugo et prix Nebula. On avait parlé de Terremer il y a deux semaines. Voici l'autre versant de la même autrice, et elle n'est pas encore dans ta bibliothèque.\n\nGenly Aï arrive seul sur une planète que tout le monde appelle Hiver. Il représente une alliance de mondes, et il doit convaincre ses habitants de la rejoindre. Pas de flotte, pas de menace : un homme, sa parole, et le froid. Or les gens d'Hiver ne sont ni hommes ni femmes, sauf une fois par mois, où ils deviennent l'un ou l'autre. N'importe qui peut donc être père, et mère.\n\nOn pourrait croire à un roman à thèse. Charlie Jane Anders, qui écrit elle-même de la science-fiction, explique dans la Paris Review pourquoi il n'en est rien. Le livre tient par ses petites choses. Ce qu'on mange, comment on se chauffe, les proverbes, les légendes glissées entre les chapitres. On finit par croire à ce pays, et l'idée de départ devient une évidence du décor.\n\nEt puis le narrateur a un défaut, qui fait marcher toute la machine. Genly Aï est ouvert, instruit, envoyé par une civilisation éclairée. Et il se méfie de la seule personne qui l'aide, parce qu'il ne sait pas dans quelle case la ranger. Anders est sévère avec lui, et c'est ce qui rend sa lecture bonne : l'émissaire échoue d'abord à cause de ses propres préjugés.\n\nL'article ne cache pas les défauts du livre non plus. Le Guin a employé le masculin pour tout le monde, ce qui brouille l'idée. Des lectrices le lui ont reproché dès la sortie, et elle a fini par dire qu'elle ne pouvait s'empêcher de penser qu'elles avaient raison.\n\nIl y a aussi une longue marche sur un glacier. Je ne dis pas qui, ni pourquoi. Je dis seulement que Le Guin avait lu les récits des explorateurs de l'Antarctique, et que cela se sent à chaque page : le traîneau, la tente, la neige mêlée de cendre. L'encyclopédie de la science-fiction y voit le passage le plus émouvant du roman.\n\nPourquoi toi ? Parce que tu as Hypérion, Ted Chiang et le Problème à trois corps, donc une étagère de science-fiction où une idée est tenue jusqu'à ses conséquences. Celle-ci part de l'anthropologie, pas de la physique, et c'est un manque sur cette étagère. Et parce que tu sors, ce soir, d'un roman français sous la glace, écrit un an plus tôt.\n\nÀ qui je ne le conseillerais pas : à qui cherche du rythme dès la page dix. Le début est lent, politique, plein de noms à apprendre. Si tu bloques, tiens jusqu'au départ sur la glace.",
+     "flag": "Prémisse et analyse d'après la Paris Review et l'encyclopédie de la SF. Le texte de la Paris Review a été lu aux deux tiers.",
+     "sources": [
+      {
+       "label": "The Paris Review",
+       "url": "https://www.theparisreview.org/blog/?p=134349"
+      },
+      {
+       "label": "Encyclopedia of Science Fiction",
+       "url": "https://sf-encyclopedia.com/entry/le_guin_ursula_k"
+      }
+     ]
+    },
+    {
+     "id": "entre-deux-feux",
+     "title": "À lire ensuite : Between Two Fires, de Christopher Buehlman",
+     "kicker": "À lire ensuite · Fantasy sombre médiévale · fond",
+     "summary": "Between Two Fires (2012) : France, 1348. Un chevalier déchu devenu brigand escorte une fillette qui veut aller à Avignon sans savoir pourquoi, pendant que la peste et l'enfer avancent. Trois critiques lues, dont une qui le rapproche de Méridien de sang.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "Et voici l'autre feu. Normandie, mille trois cent quarante-huit. La peste a vidé les villages. Une bande de brigands trouve une fillette seule dans une ferme, à côté de son père mort. L'un d'eux a été chevalier. Il s'appelle Thomas, il s'est battu à Crécy, il a tout perdu ensuite, sa terre, sa famille, l'Église. Les autres ont de mauvaises intentions. Il les arrête, à sa façon.\n\nLa petite décide alors de le suivre. Elle doit aller à Avignon, chez le pape. Elle ne sait pas pourquoi. Elle dit que des anges lui parlent. Lui ne veut même pas connaître son nom, de peur de s'attacher.\n\nBetween Two Fires, de Christopher Buehlman, date de deux mille douze. Je l'ai lu commenté en anglais, et je n'ai pas vérifié s'il existe en français. L'idée est simple, et terrible. La peste n'est que la partie visible. Lucifer soupçonne que Dieu ne regarde plus, et il envoie ses créatures vérifier.\n\nAu début, le livre est presque un roman historique. La boue, la faim, les villes qui ferment leurs portes. Puis les monstres arrivent, un par un, et le ton glisse. Grimdark Magazine décrit une route, avec ses rencontres, où des gens restent bons alors que tout s'écroule. Un prêtre un peu trop porté sur le vin se joint à eux. La scène où le prêtre et le chevalier se confessent l'un à l'autre est, pour la revue, un des sommets du livre.\n\nShelf Awareness a une formule qui situe bien le départ : une variante médiévale de True Grit, le western de la gamine et du vieux dur à cuire. Avant de tourner à l'horreur, avec un écho des premiers Stephen King.\n\nChez FanFiAddict, une critique le rapproche d'un livre que tu possèdes : Méridien de sang, de Cormac McCarthy. À cause de la narration, sèche, posée, qui décrit l'atroce comme le reste. Voilà le lien le plus direct avec ta bibliothèque. L'autre, c'est la Première Loi, pour le héros qui ne se croit plus capable de bien faire. Et si tu as aimé l'idée de La Divine Comédie sans toujours finir les chants, ici l'enfer se déplace jusqu'à toi.\n\nIl faut prévenir. La première scène contient une menace de violence sexuelle contre une enfant. Elle est interrompue, et la revue précise que ce thème recule nettement ensuite. Mais elle est là, et on peut refuser d'aller plus loin. Le reste est cru : la peste, les corps, des créatures cousues avec des morts.\n\nCe qui sauve le livre de la complaisance, d'après tout ce que j'ai lu, c'est la confiance qui grandit entre un homme qui ne croit plus à rien et une enfant qui croit pour deux. Les pires hivers du quatorzième siècle ont eu leurs scribes. Celui-ci a, en plus, ses démons, et une petite lumière qui avance vers le sud.",
+     "flag": "Existence d'une traduction française non vérifiée. Contenu dur : violence, menace d'agression sexuelle au premier chapitre. Prémisse seulement, pas de révélation sur la suite.",
+     "sources": [
+      {
+       "label": "Grimdark Magazine, via Goodreads",
+       "url": "https://www.goodreads.com/author_blog_posts/23616753-review-between-two-fires-by-christopher-buehlman"
+      },
+      {
+       "label": "Shelf Awareness",
+       "url": "https://www.shelf-awareness.com/theshelf/2012-09-28/review:_between_two_fires"
+      },
+      {
+       "label": "FanFiAddict",
+       "url": "https://fanfiaddict.com/86872-2/"
+      },
+      {
+       "label": "Publishers Weekly",
+       "url": "https://publishersweekly.com/9781937007867"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Cinquante mille femmes et un essai sans effet, deux façons de gérer un Fight Gone Bad, la charge qui fait la force, le bicarbonate, et les fessiers départagés à l'IRM",
+   "intro": "Bonsoir, ici WOD Lab, le carnet d'entraînement. Mardi vingt-deux décembre.\n\nCe soir, un fil : la dose. Combien il en faut pour que quelque chose change, et comment la répartir.\n\nOn commence par un des plus grands essais jamais menés sur l'activité physique. Près de cinquante mille femmes, presque neuf ans, et aucun effet sur le cœur. Il faut comprendre pourquoi, parce que ce n'est pas la conclusion qu'on croit. Ensuite, la gestion d'effort sur un Fight Gone Bad, avec des chiffres très parlants. La charge qui fait vraiment monter ton maximum. Ce que cent soixante vidéos de l'Open apprennent sur les séries cassées. Le bicarbonate, qui revient à la mode. Squat contre hip thrust. Six semaines de vélo par intervalles. Et pour finir, deux petites études, dont une qui a un vice de construction très instructif.",
+   "outro": "Voilà pour ce soir. Côté sources, toutes les études viennent de PubMed, et je n'ai lu que les résumés. L'article sur le bicarbonate est un article de magazine, lu en grande partie, que j'ai recoupé avec la position officielle d'une société savante.\n\nPlusieurs sites étaient fermés, dont Forbes et le New York Times. J'ai laissé de côté les résultats HYROX du week-end : rien qui change une séance.\n\nSi tu t'entraînes ce soir, pars un peu moins vite que tu en as envie. Bonne séance, et bonne soirée.",
+   "chapters": [
+    {
+     "id": "whish",
+     "title": "L'étude : cinquante mille femmes, neuf ans, et zéro différence",
+     "kicker": "L'étude · Santé · essai randomisé",
+     "summary": "L'essai WHISH (JAMA Cardiology, 16 décembre) : 49 331 femmes d'environ 80 ans, suivies 8,7 ans. Un programme d'encouragement à distance augmente de quelques pour cent la marche et la musculation déclarées, sans réduire infarctus, AVC ou décès cardiovasculaires. Il teste un courrier, pas un entraînement.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Quarante-neuf mille trois cents. C'est le nombre de participantes de l'essai WHISH, publié la semaine dernière dans JAMA Cardiology. Que des femmes, presque quatre-vingts ans en moyenne, réparties au hasard en deux groupes, et suivies près de neuf ans. Pour un essai sur l'activité physique, c'est gigantesque.\n\nLa question était simple. Si on pousse des personnes âgées à bouger davantage et à rester moins assises, est-ce qu'elles font moins d'infarctus et d'attaques cérébrales ?\n\nLa réponse mesurée est non. Dans le groupe encouragé, un peu moins de trois pour cent d'accidents cardiovasculaires majeurs par an. Dans l'autre groupe, un peu moins de trois pour cent aussi. Pas de différence sur la mortalité totale. Pas de différence sur les fractures de la hanche.\n\nTu vas voir passer le titre : le sport ne protège pas le cœur. Ce n'est pas ce que dit l'étude. Regarde ce que les participantes ont vraiment reçu. Un bulletin tous les trois mois. Des courriels mensuels. Des messages téléphoniques automatiques. Pas de coach, pas de séance, pas de groupe.\n\nEt regarde ce que ça a changé. Le groupe encouragé déclare environ trois pour cent de marche en plus, et un et demi pour cent de temps assis en moins. Sur une demi-heure de marche, trois pour cent, c'est une minute. Pendant ce temps, l'activité a baissé dans les deux groupes, à cause de l'âge, et la pandémie est passée par là.\n\nDonc l'essai n'a pas comparé des femmes entraînées à des femmes sédentaires. Il a comparé deux groupes presque identiques. Qu'ils aient le même nombre d'infarctus n'a rien d'étonnant. Une dose minuscule donne un effet indétectable, même avec cinquante mille personnes.\n\nC'est d'ailleurs un bon rappel sur la taille des études. Plus un essai est grand, plus il peut voir un petit effet. Celui-là était assez grand pour voir une baisse de cinq pour cent environ. Il ne l'a pas vue. On peut donc affirmer une chose avec assurance : envoyer des messages ne suffit pas.\n\nAutre point utile. Hier, on parlait d'une cohorte britannique où chaque dizaine de minutes d'activité était liée à moins de problèmes cardiaques. Les deux résultats ne se contredisent pas. La cohorte observe des gens qui bougent vraiment, mais elle ne peut pas exclure que les plus solides bougent plus parce qu'ils sont solides. L'essai élimine ce biais, mais il n'a pas réussi à faire bouger.\n\nVerdict : solide, sur une question étroite. L'encouragement léger, à cet âge, ne protège pas le cœur de façon mesurable. Pour l'entraînement lui-même, encadré et progressif, cet essai ne dit rien, ni pour, ni contre.",
+     "flag": "Résumé PubMed et article de synthèse, pas l'article complet. Activité déclarée par les participantes, donc imprécise.",
+     "sources": [
+      {
+       "label": "PubMed, JAMA Cardiology",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43197428/"
+      },
+      {
+       "label": "SciTechDaily",
+       "url": "https://scitechdaily.com/massive-study-of-50000-women-challenges-assumptions-about-exercise-and-heart-health/"
+      }
+     ]
+    },
+    {
+     "id": "fight-gone-bad",
+     "title": "La perf : vingt répétitions gagnées en partant moins vite",
+     "kicker": "La perf · Gestion d'effort · fond",
+     "summary": "Treize compétiteurs de niveau régional font Fight Gone Bad deux fois, à fond dès le début ou en contrôlant les deux premiers tours. Le départ contrôlé donne environ 294 points contre 274, avec une détente mieux conservée après les deux premiers tours.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "script": "Changeons de dose : non plus combien, mais à quel moment. Fight Gone Bad. Trois tours, cinq stations d'une minute, une minute de repos entre les tours. On compte tout. Wall balls, soulevé de terre sumo jusqu'au menton, sauts sur caisse, développé debout, rameur.\n\nUne équipe de l'université de Santa Catarina, au Brésil, a pris treize hommes de niveau régional et leur a fait faire la séance deux fois, à une semaine d'intervalle. Une fois à fond dès la première seconde. Une fois avec les deux premiers tours sous contrôle, et le troisième à fond.\n\nVoici les scores moyens. À fond, premier tour : cent quatorze répétitions. Puis quatre-vingts. Puis encore quatre-vingts. En contrôlant : quatre-vingt-dix-neuf, quatre-vingt-dix-huit, quatre-vingt-dix-sept. Une ligne droite.\n\nFais le total. Deux cent soixante-quatorze d'un côté, deux cent quatre-vingt-quatorze de l'autre. Vingt répétitions de mieux, avec les mêmes athlètes, le même corps, la même séance. Presque sept pour cent, juste en acceptant de perdre quinze répétitions au premier tour.\n\nL'équipe a mesuré autre chose, et c'est la partie la plus utile. Après chaque tour, un saut vertical. Après un premier tour à fond, la hauteur de saut chute de plus de douze pour cent. Après un premier tour contrôlé, elle ne bouge presque pas. À la fin, les deux stratégies arrivent au même niveau de fatigue. Donc on finit aussi détruit dans les deux cas. Simplement, dans l'un, on a payé dès la cinquième minute.\n\nIl y a une nuance pour chacun. Plus le saut d'un athlète s'effondrait, plus son score plongeait au tour suivant. Certains encaissent un départ rapide mieux que d'autres. Un saut, c'est un test qu'on peut faire partout.\n\nLes limites. Treize personnes, que des hommes, déjà bons. Et le résumé ne précise pas si l'ordre des deux séances était tiré au sort. Si tout le monde a commencé par la version à fond, une part du progrès vient de l'habitude. Je classe donc le résultat dans les prometteurs, avec un chiffre à prendre comme un ordre de grandeur.\n\nLa traduction pour ta prochaine séance en tours chronométrés : choisis un nombre que tu sais tenir trois fois, et arrête-toi à ce nombre au premier tour, même s'il reste dix secondes. Si le dernier tour est ton meilleur, tu avais bien visé, et tu ajoutes deux répétitions la fois d'après.",
+     "flag": "Résumé seul. Ordre des conditions non précisé dans le résumé. Totaux calculés par nous à partir des moyennes par tour ; description de la séance tirée de sa forme classique.",
+     "sources": [
+      {
+       "label": "PubMed, Perceptual and Motor Skills",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38635574/"
+      }
+     ]
+    },
+    {
+     "id": "charge-force",
+     "title": "L'étude : la force ne vient pas du muscle, elle vient de la charge",
+     "kicker": "L'étude · Force · essai randomisé",
+     "summary": "201 jeunes adultes non entraînés, six semaines de flexions de coude jusqu'à l'échec. Les charges lourdes (8 à 12 répétitions) font progresser le maximum ; les légères (20 à 30) non, et le maximum recule même un peu. Passer un test de plus au milieu ne suffit pas.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "rappel",
+     "script": "Est-ce qu'on devient plus fort avec du léger, si on va jusqu'à l'échec ? Pour le volume musculaire, on sait que le léger marche plutôt bien. Pour la force maximale, une étude parue ce week-end dans Medicine and Science in Sports and Exercise répond nettement.\n\nDeux cent un adultes d'une vingtaine d'années, sans expérience de la musculation. Quatre groupes tirés au sort. Le premier fait des flexions de coude lourdes, huit à douze répétitions. Le deuxième fait la même chose en léger, vingt à trente répétitions. Tous jusqu'à l'échec, trois fois par semaine, pendant six semaines. Le troisième ne s'entraîne pas, mais passe un test de maximum supplémentaire au milieu. Le quatrième ne fait que les tests de début et de fin.\n\nRésultat sur le maximum à une répétition. Le groupe lourd progresse plus que tous les autres. Le groupe léger, lui, ne progresse pas. Il perd même un peu, environ un demi-kilo. Et le test supplémentaire du milieu n'apporte rien.\n\nCe dernier point ferme une porte. On entend souvent que la force, c'est de l'habitude, et qu'il suffirait de tester son maximum de temps en temps pour l'entretenir. Ici, une exposition isolée n'a rien donné. Il faut de la répétition sous charge.\n\nDeuxième point, l'épaisseur du muscle n'explique pas le gain de force. L'analyse n'a pas trouvé de lien solide entre les deux. En revanche, un changement dans l'épaisseur d'un tendon du biceps pourrait compter. C'est une piste, et l'équipe prévient qu'elle est fragile.\n\nTroisième point : la force gagnée reste où on l'a mise. Aucune différence entre les groupes sur la force statique du bras, ni sur la poigne. On devient fort dans le geste qu'on répète, à la charge où on le répète.\n\nAttention à la taille de l'effet. On parle d'environ un kilo d'écart entre lourd et léger, sur un seul bras, chez des débutants, en six semaines. C'est petit dans l'absolu. Et rien ne dit que l'écart serait le même au squat, chez quelqu'un qui s'entraîne depuis cinq ans.\n\nÇa rejoint pourtant ce qu'on voyait le quatre décembre à propos du squat : la méthode pour choisir la charge compte peu, tant que la charge est là. En CrossFit, on passe beaucoup de temps sous des barres moyennes, essoufflé. C'est excellent pour beaucoup de choses. Pour le maximum, ça ne remplace pas une séance lourde.\n\nSolide sur le principe, donc, modeste sur l'ampleur. L'idée à garder : le muscle se construit à presque toutes les charges, la force maximale réclame du lourd, et souvent.",
+     "flag": "Résumé seul. Débutants, un seul exercice du bras, six semaines : à ne pas transposer directement à des pratiquants avancés.",
+     "sources": [
+      {
+       "label": "PubMed, Medicine & Science in Sports & Exercise",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43217809/"
+      }
+     ]
+    },
+    {
+     "id": "open-videos",
+     "title": "La perf : ce que cent soixante vidéos de l'Open racontent",
+     "kicker": "La perf · CrossFit Open · fond",
+     "summary": "Une équipe de Kennesaw State a chronométré 160 athlètes de l'Open 2020 sur leurs vidéos officielles. Ce qui prédit le mieux le score : le rythme et la gestion des pauses sur la gymnastique, sauf quand la barre devient lourde et technique. Utile à l'approche de l'Open 2027, qui ajoute une division en paires.",
+     "forme": "mode d'emploi",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "script": "L'Open 2027 aura une nouveauté : on pourra aussi le faire à deux. Le règlement publié hier crée une division en paires, avec son propre classement, uniquement pour cette étape. Aucune règle de partage imposée. L'un peut tout faire, l'autre compter. Ce qui oblige à se poser une bonne question : où gagne-t-on vraiment des répétitions ?\n\nUne équipe de l'université de Kennesaw, en Géorgie, a une réponse chiffrée. Pour l'édition deux mille vingt, elle a repris les vidéos envoyées par cent soixante athlètes, moitié femmes, moitié hommes, tous dans les dix mille premiers. Et elle a tout mesuré, montre en main. Le rythme de chaque mouvement. Les répétitions ratées. Le nombre et la durée des pauses. Le temps pour passer d'un poste à l'autre.\n\nSur les cinq épreuves, ce qui sépare le mieux les scores, c'est la gymnastique. À quel rythme on enchaîne, comment on coupe ses séries, et si on reste régulier. Pas l'expérience de la compétition. Pas le sexe. La hiérarchie est la même pour tous.\n\nIl y a une exception, et elle est logique. Quand la barre est lourde et le mouvement complexe, elle prend le dessus. Il faut alors lui garder de l'attention et de la fraîcheur.\n\nUne étude plus ancienne de la même équipe, sur onze pratiquants de loisir, donnait déjà la direction. Sur les épreuves en plusieurs tours, le meilleur indicateur du score était le rythme moyen par tour. Et sur l'une d'elles, c'était le rythme du tour le plus lent. Onze personnes, c'est très peu. Mais les deux études pointent au même endroit, et le Fight Gone Bad de tout à l'heure aussi.\n\nComment s'en servir ? En trois étapes. D'abord, filme une séance qui mélange barre et gymnastique. Ensuite, ne regarde pas ta technique, regarde les pauses. Compte-les, chronomètre-les. Enfin, refais la séance deux semaines plus tard avec des séries plus courtes, coupées avant la difficulté, et une pause fixe entre elles. Cinq répétitions et trois respirations, par exemple. Compare le temps total passé à ne rien faire.\n\nEn paire, le raisonnement va plus loin. Le relais sert à supprimer les pauses longues, celles qui suivent une série poussée à bout. Le résumé ne teste pas ce cas, c'est une déduction. Mais si la régularité en gymnastique fait le score d'une personne seule, deux personnes qui se relaient tôt devraient en profiter encore plus.\n\nLes dates, pour finir. Les quarts de finale auront lieu du quinze au vingt-deux mars. Il reste donc tout l'hiver pour apprendre à couper une série avant d'y être forcé.",
+     "flag": "Résumés seuls pour les deux études. Étude observationnelle : le rythme accompagne le score, il n'en est pas la cause prouvée. L'exemple cinq répétitions et trois respirations, et l'application aux paires, sont nos suggestions.",
+     "sources": [
+      {
+       "label": "PubMed, Frontiers in Sports and Active Living",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38313217/"
+      },
+      {
+       "label": "PubMed, Journal of Human Kinetics",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34025867/"
+      },
+      {
+       "label": "Morning Chalk Up",
+       "url": "https://morningchalkup.com/2026/12/21/5-key-changes-to-the-2027-crossfit-games-rulebook/"
+      }
+     ]
+    },
+    {
+     "id": "bicarbonate",
+     "title": "À tester, avec prudence : le bicarbonate de la cuisine",
+     "kicker": "À tester · Nutrition d'effort · fond",
+     "summary": "Le bicarbonate de sodium est l'un des compléments les mieux étayés pour les efforts intenses de 30 secondes à 12 minutes, avec un gain typique de 2 à 3 %. Dose étudiée : 0,2 à 0,3 g par kilo, une à trois heures avant. Le frein est digestif.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "conseil",
+     "script": "Quatre heures du matin, à Boulder, dans le Colorado. Un coureur se lève pour avaler un gel plein de petites billes salées, puis il retourne se coucher. Il va tenter un record local de côte. Il se sent gonflé, il est sûr d'avoir raté sa journée. Puis, au premier effort au seuil, il attend la brûlure, et elle arrive moins fort que prévu.\n\nC'est le récit d'un article de Trail Runner publié hier, et le produit est du bicarbonate de sodium. Le même que dans ta cuisine. L'idée a presque un siècle. L'effort intense acidifie le muscle et le sang. Le bicarbonate est une base. En en prenant avant, on augmente la capacité du sang à encaisser.\n\nUne sensation ne prouve rien, surtout la première fois. Mais ici, il y a de vrais travaux derrière. La société internationale de nutrition du sport a publié une position officielle en deux mille vingt et un. Elle conclut à un effet réel sur les efforts intenses qui durent entre trente secondes et douze minutes. Course, vélo, rameur, natation, sports de combat, endurance musculaire. Chez les femmes comme chez les hommes. L'article cite un gain habituel de deux à trois pour cent.\n\nTrente secondes à douze minutes. Pour quelqu'un qui fait du CrossFit, c'est presque la définition d'une séance chronométrée. Pour un ultra, l'intérêt est bien plus discutable, et l'article le reconnaît, même si son auteur en prend quand même.\n\nLa dose étudiée est de zéro virgule deux à zéro virgule trois gramme par kilo. Au-delà, pas de bénéfice en plus, et davantage d'ennuis. Le moment : entre une et trois heures avant. Et les ennuis ont un nom : ballonnements, nausées, vomissements, douleurs au ventre. C'est ce qui a longtemps tenu ce produit loin des lignes de départ. Les versions en gel, plus digestes, coûtent très cher : environ soixante-dix dollars les quatre prises pour la plus connue.\n\nDeux honnêtetés que je veux garder. La société savante écrit elle-même qu'une partie de l'effet relève sans doute du placebo. Et plusieurs signataires déclarent des liens avec l'industrie des compléments. L'ensemble reste l'un des dossiers les plus fournis du domaine.\n\nUn détail pratique, enfin. Vingt grammes de bicarbonate, c'est beaucoup de sodium. Avec une tension élevée, un problème de reins ou un traitement, on en parle d'abord à un médecin.\n\nSi tu veux essayer, fais-le un jour d'entraînement sans enjeu, au bas de la fourchette, avec un repas riche en glucides, et près de toilettes. Et refais exactement la même séance une autre fois sans rien. Une seule comparaison ne prouvera pas grand-chose, mais elle te dira au moins ce qu'en pense ton ventre.",
+     "flag": "Position de l'ISSN lue en résumé ; gain de 2 à 3 % rapporté par Trail Runner d'après une revue. Pas un conseil médical : la mise en garde sur le sodium est une prudence générale de notre part.",
+     "sources": [
+      {
+       "label": "Trail Runner",
+       "url": "https://www.trailrunnermag.com/nutrition/does-bicarb-actually-work-for-trail-runners/"
+      },
+      {
+       "label": "PubMed, position de l'ISSN",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/34503527/"
+      }
+     ]
+    },
+    {
+     "id": "squat-hip-thrust",
+     "title": "L'étude : squat contre hip thrust, l'IRM a tranché",
+     "kicker": "L'étude · Hypertrophie · fond",
+     "summary": "Trente-quatre débutants, neuf semaines de squat ou de hip thrust à volume égal, muscles mesurés par IRM. Les fessiers grossissent autant dans les deux groupes ; le squat développe en plus cuisses et adducteurs. Et l'activité électrique mesurée le premier jour ne prédisait pas la croissance.",
+     "forme": "débat",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "script": "« Un mouvement qui travaille les fessiers deux fois plus qu'un squat. » La phrase circulait encore hier dans un article en ligne. Elle parle du hip thrust, l'extension de hanche avec la barre sur le bassin. Et le chiffre n'est pas inventé. Il vient de mesures électriques faites en deux mille quinze.\n\nD'un côté, donc, les partisans du hip thrust. Leur argument : on colle des électrodes sur le fessier, et le signal est bien plus fort qu'au squat. De l'autre, les partisans du squat : un signal n'est pas un muscle.\n\nUne équipe de l'université d'Auburn a tranché proprement en deux mille vingt-trois. Trente-quatre étudiants débutants, tirés au sort. Les uns font du squat, les autres du hip thrust. Même nombre de séries, neuf semaines, séances encadrées. Avant et après, une IRM. On ne mesure plus de l'électricité, on mesure des centimètres carrés de muscle.\n\nLes fessiers ont grossi de façon semblable dans les deux groupes. Une petite tendance en faveur du hip thrust, mais trop floue pour conclure. En revanche, le squat a développé nettement plus le quadriceps et les adducteurs. Logique, le genou travaille.\n\nEt les électrodes ? Elles montraient bien plus de signal au hip thrust, dès la première séance. Mais elles n'ont pas permis de prévoir quels fessiers allaient grossir. C'est la leçon qui dépasse cet exercice : un classement fait sur la seule activité électrique ne dit pas ce qui se passera dans deux mois.\n\nCôté force, chacun progresse sur ce qu'il a travaillé. Le squat gagne au squat, le hip thrust gagne largement au hip thrust. C'est exactement ce qu'on disait tout à l'heure sur la flexion de coude. Et au soulevé de terre, que personne n'avait pratiqué, égalité parfaite.\n\nUn mot sur l'indépendance. L'un des signataires, Bret Contreras, est l'homme qui a popularisé le hip thrust, et il vend des produits autour de l'entraînement. L'étude le déclare, et précise qu'il a aidé à la concevoir et à la financer, sans toucher au reste. Le résultat ne va d'ailleurs pas dans le sens de son commerce, ce qui lui donne plutôt du poids. Un correctif a été publié en octobre dernier. Je n'ai pas pu en lire le contenu.\n\nMon classement : solide pour des débutants sur neuf semaines, inconnu pour des gens entraînés. Un seul exercice pour tout le bas du corps ? Le squat rend plus de services. Un dos fatigué, des genoux qui râlent, ou un squat déjà bien présent dans la semaine ? Le hip thrust fait grossir les mêmes fessiers sans la facture. Le débat n'oppose pas un bon et un mauvais exercice. Il oppose deux factures.",
+     "flag": "Résumé seul. Un erratum a été publié en octobre 2026 (Front Physiol), contenu non lu. Les cas d'usage de la fin sont notre interprétation.",
+     "sources": [
+      {
+       "label": "PubMed, Frontiers in Physiology",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/37877099/"
+      },
+      {
+       "label": "BoxLife Magazine",
+       "url": "https://boxlifemagazine.com/best-home-glute-exercises-after-fifty/"
+      }
+     ]
+    },
+    {
+     "id": "velo-intervalles",
+     "title": "L'étude : six semaines de vélo, et ce qui ne bouge pas",
+     "kicker": "L'étude · Endurance · essai randomisé",
+     "summary": "Trente étudiants sédentaires, trois groupes de dix, six semaines de vélo en salle : les intervalles intenses améliorent VO2max, puissance et seuil, l'allure modérée beaucoup moins. Les volumes pulmonaires, eux, ne changent dans aucun groupe.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "script": "Dix-huit séances. C'est la dose d'un essai publié hier dans PLOS One, et on quitte la barre pour le vélo de salle. Trente étudiants sédentaires, trois groupes de dix. Le premier fait des intervalles intenses, trois fois par semaine pendant six semaines. Le deuxième pédale à allure modérée, à la même fréquence. Le troisième ne change rien.\n\nLe groupe des intervalles progresse partout où on l'attend. La VO2max, la puissance maximale, le seuil lactique. Le groupe modéré s'améliore un peu, surtout dans la quantité d'air qu'il arrive à brasser à fond. Sa VO2max bouge peu, son seuil pas de façon nette.\n\nLe plus intéressant est dans ce qui reste immobile. L'équipe a fait souffler tout le monde dans un appareil, avant et après, pour mesurer la fonction pulmonaire. Rien n'a changé, dans aucun groupe. Six semaines d'effort n'agrandissent pas les poumons.\n\nPourtant, les deux groupes entraînés utilisent une plus grande part de leur capacité à l'effort maximal. Ils respirent plus fort avec les mêmes poumons. Et le groupe des intervalles a gagné en force sur les muscles qui font entrer l'air. Quand tu as l'impression de mieux respirer après un mois de fractionné, voilà à peu près ce qui se passe. Le soufflet n'a pas grandi. Ce sont les bras qui l'actionnent, et tout ce qu'il y a derrière.\n\nIl faut garder la mesure. Dix personnes par groupe, des jeunes hommes qui partaient de zéro. À ce niveau, presque tout fait progresser, et l'intensité fait progresser plus vite. Le résumé ne dit pas non plus si les deux groupes dépensaient la même énergie. Sans cette information, on compare deux séances, pas deux méthodes pures.\n\nEt chez quelqu'un qui s'entraîne déjà, la question se pose autrement. On ne remplace pas toutes ses sorties faciles par des intervalles, parce qu'on ne les récupérerait pas. Lundi, on parlait de la durabilité, ce qui tient encore à la cinquantième minute. Cette qualité-là ne se mesure pas dans un test court, et cet essai ne la regarde pas.\n\nPrometteur, sans surprise. Pour un débutant pressé, l'intensité donne plus en six semaines. Et les poumons, eux, étaient déjà assez grands.",
+     "flag": "Résumé seul. Volume et dépense énergétique des deux protocoles non précisés dans le résumé ; effectif très réduit.",
+     "sources": [
+      {
+       "label": "PubMed, PLOS One",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43222375/"
+      }
+     ]
+    },
+    {
+     "id": "deux-petites",
+     "title": "L'étude en bref : la caféine mal rangée, les fibres et le rhume",
+     "kicker": "L'étude · Méthode · deux résumés",
+     "summary": "Trente tennismen testés avec 0, 3, 6 et 9 mg/kg de caféine, mais toujours dans le même ordre : impossible de savoir si c'est la dose ou la répétition qui joue. Et huit semaines de prébiotiques chez 27 sportives : des rhumes plus courts de cinq jours, sur un très petit groupe.",
+     "forme": "brèves",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "Pour finir, un exercice de lecture. Où est le problème dans cette étude ?\n\nTrente joueurs de tennis chinois de niveau national. Quatre séances, espacées d'une semaine au moins. Un placebo, puis trois, six et neuf milligrammes de caféine par kilo. Personne ne sait ce qu'il avale. Avec six milligrammes, tout s'améliore : la profondeur des frappes, la précision, le service. Les trente joueurs, sans exception, font mieux qu'avec le placebo. Avec neuf, l'avantage disparaît.\n\nÇa paraît parfait. Sauf que tout le monde a reçu les doses dans le même ordre. Le placebo toujours en premier. Six milligrammes toujours en troisième. Or à la troisième séance, on connaît le test, on frappe mieux, on est peut-être plus en forme. La dose et l'habitude sont collées l'une à l'autre, et aucun calcul ne peut les séparer. L'équipe l'écrit franchement dans son résumé : on ne peut pas attribuer les différences à la caféine.\n\nLa caféine aide sans doute, beaucoup d'autres travaux vont dans ce sens, plutôt entre trois et six milligrammes. Mais ce n'est pas cette étude qui le montre. Verdict : anecdotique, et très bon exercice.\n\nLa seconde est mieux construite, et plus petite. Vingt-sept sportives de haut niveau, en sports collectifs, pendant l'hiver anglais. La moitié prend chaque jour un prébiotique, des fibres qui nourrissent les bactéries de l'intestin. L'autre moitié prend un placebo. Huit semaines, tirage au sort, double aveugle.\n\nElles attrapent autant de rhumes dans les deux groupes. Mais ils durent moins longtemps : environ sept jours au lieu de douze. Le sommeil perçu s'améliore aussi, mais cette fois par rapport au début de l'étude.\n\nCinq jours de moins, c'est énorme. C'est même trop beau pour un groupe de quatorze contre treize. Le résultat passe de justesse le seuil statistique, et quelques rhumes de plus dans un groupe pourraient tout changer. Le produit testé porte une marque, et le résumé que j'ai lu ne dit pas qui a payé. Prometteur, à refaire en plus grand.\n\nVoilà donc deux petites études. L'une a trente joueurs unanimes et ne prouve rien. L'autre a vingt-sept joueuses, un résultat fragile, et pose une vraie question. La différence s'est jouée avant la première gélule, au moment de tirer l'ordre au sort. Un papier plié dans un chapeau, et tout change.",
+     "flag": "Résumés seuls. Financement de l'étude sur le prébiotique (marque Bimuno) non indiqué dans le résumé lu.",
+     "sources": [
+      {
+       "label": "PubMed, European Journal of Sport Science",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43216889/"
+      },
+      {
+       "label": "PubMed, Journal of the ISSN",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43216098/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

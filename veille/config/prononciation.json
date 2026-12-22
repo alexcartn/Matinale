@@ -1146,5 +1146,33 @@
  [
   "\\bBA-Connect\\b",
   "B A Connect"
+ ],
+ [
+  "\\bWHISH\\b",
+  "Ouiche"
+ ],
+ [
+  "\\bIRM\\b",
+  "I R M"
+ ],
+ [
+  "\\bJólakötturinn\\b",
+  "Yola-keutturinn"
+ ],
+ [
+  "\\bGrýla\\b",
+  "Grila"
+ ],
+ [
+  "\\bJóhannes úr Kötlum\\b",
+  "Yohannès our Keutloum"
+ ],
+ [
+  "\\bHorbourg-Wihr\\b",
+  "Orbour-Vir"
+ ],
+ [
+  "\\bInrap\\b",
+  "Inrape"
  ]
 ]
