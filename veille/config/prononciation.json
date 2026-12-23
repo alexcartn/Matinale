@@ -1174,5 +1174,77 @@
  [
   "\\bInrap\\b",
   "Inrape"
+ ],
+ [
+  "\\bGPT-6\\.2\\b",
+  "G P T six point deux"
+ ],
+ [
+  "\\bMiC\\b",
+  "mic"
+ ],
+ [
+  "\\bBUS\\b",
+  "bus"
+ ],
+ [
+  "\\bOEDO\\b",
+  "O-édo"
+ ],
+ [
+  "\\bNEC\\b",
+  "N E C"
+ ],
+ [
+  "\\bLIGO\\b",
+  "Ligo"
+ ],
+ [
+  "\\bSAP\\b",
+  "S A P"
+ ],
+ [
+  "\\bABC\\b",
+  "A B C"
+ ],
+ [
+  "\\bsineLOOM\\b",
+  "saïne loume"
+ ],
+ [
+  "\\bevieve\\b",
+  "éviève"
+ ],
+ [
+  "\\bmzero\\b",
+  "m zéro"
+ ],
+ [
+  "\\bCLOCKstep:MULTI\\b",
+  "Clock step multi"
+ ],
+ [
+  "\\bCalArts\\b",
+  "Cal Arts"
+ ],
+ [
+  "\\bDarkRay\\b",
+  "Dark Ray"
+ ],
+ [
+  "\\bM1\\b",
+  "M un"
+ ],
+ [
+  "\\bM6\\b",
+  "M six"
+ ],
+ [
+  "\\bARP 2500\\b",
+  "Arp deux mille cinq cents"
+ ],
+ [
+  "\\bBisclavret\\b",
+  "Bisclavrè"
  ]
 ]

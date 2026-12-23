@@ -1,0 +1,751 @@
+{
+ "version": 2,
+ "date": "2026-12-23",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Komatsu ajoute une fonction à des pelles déjà vendues, une pelle de onze tonnes apprend sa propre hydraulique en quarante minutes, et une jeune pousse japonaise télécommande une machine sans toucher aux leviers",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le mercredi vingt-trois décembre.\n\nKomatsu vient d'annoncer qu'une pelle achetée l'an dernier peut recevoir une fonction qu'elle n'avait pas à la livraison. Par les ondes, sans changer de machine. Et la première fonction choisie touche à la sécurité.\n\nOn commence par là. Ensuite, un dossier de fond : une pelle de onze tonnes et demie qui apprend sa propre hydraulique, seule, en quarante minutes. Puis un agent d'IA à qui des chercheurs ont confié l'identification de systèmes non linéaires, avec ses réussites et un échec très parlant. Côté brevets, une télécommande qui passe par l'huile, deux façons de descendre une charge, et le choix de l'endroit où vider un godet. On parlera aussi de tout ce qui se branche sur une pelle, d'un tracteur coréen à six caméras, et de l'échéance de janvier.",
+   "outro": "Voilà pour ce mercredi. Ce qui manque.\n\nPour l'annonce de Komatsu, je me suis appuyé sur deux comptes rendus, le communiqué d'origine n'était pas accessible. Pour les brevets, l'outil européen ne donne que les résumés des demandes américaines et japonaises. J'ai pu lire les revendications d'une seule demande, celle de Komatsu Forest.\n\nEquipment World et For Construction Pros restent fermés en partie. J'ai donc laissé de côté la nouvelle Volvo de vingt-cinq tonnes et le récepteur de positionnement de Trimble, dont je n'ai que les titres. Rien de neuf ce matin sur la télématique, les interfaces opérateur ni l'écoconception. La semaine de Noël se fait sentir.\n\nBonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "ota-komatsu",
+     "title": "La Une : la pelle déjà vendue reçoit une fonction",
+     "kicker": "Architecture logicielle · annonce",
+     "summary": "Komatsu ajoutera des fonctions, par mise à jour à distance, à des pelles déjà livrées. Première étape : régler à distance les zones interdites de la limitation 3D, sur les PC158USi-12 (13 t) et PC220i-12 (20 t), depuis l'application Smart Construction Dashboard.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "Jusqu'ici, pour obtenir une nouvelle fonction chez Komatsu, il fallait changer de pelle. C'est l'entreprise elle-même qui le dit. Mardi, elle a annoncé que ce ne serait plus vrai pour ses machines définies par logiciel, celles qu'elle vend depuis décembre deux mille vingt-quatre.\n\nDeux modèles ouvrent la marche : une treize tonnes à rayon court et une vingt tonnes. La première fonction livrée par les ondes concerne la limitation en trois dimensions. Tu connais le principe : on définit un volume interdit, et la machine s'arrête d'elle-même quand l'équipement ou le châssis s'en approche. Cette fonction existait. Ce qui est nouveau, c'est l'endroit d'où on la règle. Le responsable de chantier peut dessiner ou modifier la zone depuis son application, sans se déplacer jusqu'à la cabine.\n\nLe choix est habile. Une zone interdite, ça bouge tout le temps. Une ligne électrique le lundi, une tranchée ouverte le mardi, un trottoir rendu aux piétons le jeudi. Si le réglage demande de grimper dans chaque machine, il finit par ne plus être à jour. Le mettre dans un bureau, c'est s'attaquer à la vraie faiblesse de ces systèmes.\n\nMais regarde ce que ça déplace. La consigne de sécurité ne naît plus dans la machine. Elle voyage. Il faut donc savoir qui a le droit de la changer, à quel moment la pelle l'accepte, et ce que voit l'opérateur quand son enveloppe de travail vient de rétrécir. Les textes que j'ai lus n'en disent rien.\n\nEt là, il y a un rappel intéressant. Hier, on regardait une demande de brevet de Komatsu sur l'activation d'options à distance. La machine recevait l'ordre du serveur, mais elle ne l'appliquait que levier de sécurité verrouillé. Je ne peux pas affirmer que le produit annoncé fonctionne comme ça. Ce que je peux dire, c'est que l'entreprise a réfléchi à cet instant précis.\n\nL'autre moitié de l'annonce est plus discrète. Komatsu dit suivre à distance l'usage de ses fonctions, comme le guidage et la limitation, pour savoir ce que les clients utilisent réellement. Une fonction peu utilisée se voit. Une fonction mal comprise aussi. Le bureau d'études reçoit un retour qu'aucune enquête de satisfaction ne donne.\n\nEt nous, tous ceux qui travaillent sur du compact ? Une pelle de treize tonnes n'est pas une machine de mine. On est tout près de notre monde. Le jour où un loueur reçoit une flotte dont les fonctions évoluent, il va comparer. Il ne demandera plus seulement ce que la machine sait faire à la livraison. Il demandera ce qu'elle saura faire dans trois ans, et qui paiera pour ça. Qui, aujourd'hui, a une réponse écrite à cette question ?",
+     "flag": "Lu à travers The Construction Index et AD HOC NEWS ; communiqué de Komatsu non consulté. Prix, cybersécurité, traçabilité et calendrier par région non précisés dans les textes lus.",
+     "sources": [
+      {
+       "label": "The Construction Index",
+       "url": "https://www.theconstructionindex.co.uk/news/view/komatsu-rolls-out-over-the-air-excavator-updates"
+      },
+      {
+       "label": "AD HOC NEWS",
+       "url": "https://www.ad-hoc-news.de/boerse/news/corporate-news/komatsu-stock-adds-ota-functions-to-existing-ict-excavators/70695773"
+      }
+     ]
+    },
+    {
+     "id": "pelle-apprend",
+     "title": "Le dossier : quarante minutes pour apprendre son hydraulique",
+     "kicker": "Commande · fond, prépublication de septembre",
+     "summary": "Quatre chercheurs, dont Marco Hutter, font apprendre à une Menzi Muck M445 de 11,5 t la dynamique de son propre bras, sans simulation préalable ni démonstration. Après 40 minutes, l'erreur moyenne de trajectoire passe sous le centimètre, uniquement en mouvement libre, sans contact avec le sol.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Quarante minutes. C'est le temps qu'il a fallu à une pelle de onze tonnes et demie pour apprendre à suivre une trajectoire avec moins d'un centimètre d'erreur moyenne. Elle partait de zéro. Pas de modèle hydraulique, pas de simulation, pas d'opérateur à imiter.\n\nL'étude date de septembre, elle n'était jamais passée ici, et elle mérite qu'on s'y arrête. La machine est une Menzi Muck, une pelle araignée, dont on pilote quatre mouvements en courant sur les valves pilotes. Côté mesure, seulement les positions et les vitesses des articulations. Aucun capteur de pression.\n\nComment ça marche ? Au départ, deux minutes de mouvements aléatoires mais bornés, juste pour voir comment le bras répond. Avec ces données, un petit réseau de neurones apprend à prédire la suite : si j'envoie ce courant, à quelle vitesse sera le bras dans un instant ? En réalité ils sont cinq réseaux, et chacun donne aussi son incertitude.\n\nEnsuite, un planificateur utilise ce modèle. Vingt-cinq fois par seconde, il imagine trois mille suites de commandes possibles, sur un peu plus d'une seconde d'avance. Il garde la meilleure, applique le premier pas, et recommence. Toutes les dix trajectoires, le modèle se corrige avec ce qu'il vient de vivre.\n\nDeux détails de métier m'ont plu. Le premier : au début, la commande est bridée à la moitié de son amplitude, puis on desserre par paliers. On ne laisse pas un ignorant tirer à fond sur les vérins. Le second concerne le retard hydraulique. Le modèle ne connaît pas la pression, alors on lui donne la mémoire des six derniers dixièmes de seconde. Les temps morts et les couplages se lisent dans cet historique.\n\nIl y a aussi une idée de réglage très réutilisable. Récompenser la vitesse, c'est obtenir une machine rapide et sale. Ici, l'avance ne rapporte des points que si le godet est déjà sur la trajectoire. Dès que l'erreur grandit, aller vite ne paie plus. Résultat, sur de longs parcours, la machine tient sept millimètres d'erreur moyenne, à trois quarts de mètre par seconde.\n\nMaintenant, les limites, et elles sont sérieuses. Tout se passe dans l'air. Pas de terre dans le godet, pas de charge variable, pas de contact. Les auteurs le disent : la suite, c'est l'effort et le sol. Le calcul tourne sur une carte graphique de joueur, embarquée dans la machine, pas sur un calculateur de série. Et sept millimètres de moyenne n'empêchent pas des pointes à quatre centimètres.\n\nIl faut aussi imaginer l'essai. Un bras de plusieurs mètres qui explore tout seul, c'est un périmètre fermé et une procédure d'arrêt.\n\nMon verdict : ce n'est pas un futur produit, c'est un futur outil d'étalonnage. Une heure en bout de ligne pour que chaque machine apprenne ses propres dispersions, voilà l'idée à garder. Quarante minutes, sans modèle, sans capteur de pression.",
+     "flag": "Prépublication arXiv du 25 septembre 2026, non relue par les pairs à notre connaissance. Trois essais d'une heure, une seule machine, mouvements à vide. TRL estimé par nous : 4 à 5.",
+     "sources": [
+      {
+       "label": "arXiv 2609.31025",
+       "url": "https://arxiv.org/html/2609.31025"
+      }
+     ]
+    },
+    {
+     "id": "agent-identification",
+     "title": "Un agent d'IA à qui on confie l'identification",
+     "kicker": "Modélisation · prépublication",
+     "summary": "Le cadre ASIA confie à un agent de programmation le choix et l'entraînement de modèles dynamiques. Sur dix bancs d'essai publics, il est compétitif presque partout, pour une vingtaine d'essais d'une heure. Il échoue sur un miroir de précision très résonnant.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Cette pelle apprenait son modèle en bougeant. Autre approche : et si c'était un agent d'IA qui choisissait la structure du modèle à ta place ? Pas les paramètres. La structure elle-même.\n\nSi tu as déjà fait de l'identification, tu connais la corvée. Est-ce que je prends un modèle physique, une boîte noire, un mélange des deux ? Combien d'états, quel intégrateur, quelle durée d'entraînement ? On essaie, on note, on recommence. Une équipe a donné ce travail à un agent de programmation. Il a droit à vingt essais d'une heure, sur une seule carte graphique. Il écrit son code, lance l'entraînement, lit le score, consigne son hypothèse dans un journal, et repart.\n\nLe garde-fou est simple, et c'est lui qui rend le résultat crédible. L'agent ne peut pas toucher au script qui le note. Et le jeu de test final reste caché jusqu'au bout.\n\nDix bancs d'essai publics, très différents : de l'hystérésis, du frottement, un bras de robot industriel, les vibrations d'un avion de chasse au sol. Presque partout, l'agent arrive dans la zone des meilleurs résultats publiés. Rarement premier, rarement ridicule. Sur l'exemple chiffré, la recherche a pris treize heures et coûté environ six dollars d'appels au modèle.\n\nJe précise que l'agent s'appuie sur une IA d'Anthropic, et que ce texte aussi est écrit avec une IA d'Anthropic. Ça vaut la peine d'être dit.\n\nLe plus instructif, ce sont les moments où la physique perd. Sur le bras de robot, l'agent essaie un modèle avec frottement. Il est cinq fois moins bon que la boîte noire. Pas parce que la physique est fausse. Parce qu'il faut l'intégrer pas à pas, et que c'est lent. En une heure, le réseau simple fait vingt mille passes d'entraînement. Le modèle physique, quelques milliers. Le budget de calcul a choisi à la place de l'ingénieur.\n\nSur un axe électrique avec du frottement, autre piège classique : une petite erreur de force, intégrée des milliers de fois, et la position dérive en ligne droite. Beaucoup d'entre nous ont déjà vu cette courbe.\n\nEt puis il y a l'échec. Un miroir de précision, très résonnant, vingt-huit états. La bonne méthode passe par le domaine fréquentiel. L'agent n'y a jamais pensé. Les chercheurs avaient choisi de ne pas lui souffler l'idée. Il a donc poli ses réseaux pendant vingt essais, sans jamais changer de famille de méthode.\n\nC'est exactement là que se place le métier. L'agent optimise bien à l'intérieur d'un cadre. Il ne remarque pas que le cadre est mauvais. Alors si tu tentes l'expérience sur un actionneur, écris d'abord trois choses : le critère, le jeu de test qu'il ne verra pas, et la liste des familles de modèles qu'il est obligé d'essayer.",
+     "flag": "Prépublication arXiv du 21 décembre 2026. L'agent testé utilise un modèle d'Anthropic, l'entreprise dont l'IA sert à écrire cette émission. Coût de 5,60 à 6,10 dollars donné pour un seul des dix bancs.",
+     "sources": [
+      {
+       "label": "arXiv 2612.35346",
+       "url": "https://arxiv.org/html/2612.35346v1"
+      }
+     ]
+    },
+    {
+     "id": "oedo-telecommande",
+     "title": "Brevet du jour : télécommander par l'huile, pas par le levier",
+     "kicker": "Téléopération · brevet japonais",
+     "summary": "OEDO Dynamics, jeune pousse issue de l'université de Tsukuba, dépose au Japon (JP2026192396A) un module qui rend télécommandable une pelle existante : des sélecteurs de circuit choisissent entre la pression pilote du levier et une seconde pression, réglée par un calculateur. Le début d'un article japonais décrit un chantier public où un système de l'entreprise pilote une 20 tonnes.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Quittons les modèles pour un chantier de route, à Tokyo. Dans un préfabriqué, un opérateur est assis devant trois écrans et deux manettes. Par la fenêtre, il voit une pelle de vingt tonnes. Elle creuse, elle tourne, elle creuse encore. La cabine est vide.\n\nLa scène est racontée par la revue économique Toyo Keizai, au printemps. La télécommande de pelle n'a rien de neuf au Japon. On s'en sert depuis les années quatre-vingt sur les pentes du volcan Unzen. Ce qui change ici, c'est qu'il s'agit d'une pelle Komatsu du commerce, déjà équipée du guidage, sur laquelle on a ajouté un boîtier. Et que ça se passe sur un marché public ordinaire.\n\nLe boîtier vient d'OEDO Dynamics, une entreprise née à l'université de Tsukuba. Le dix décembre, l'office japonais a publié une de ses demandes de brevet, et son résumé montre un choix technique très net.\n\nLa plupart des systèmes ajoutés après coup posent des moteurs sur les leviers. Un petit robot pousse le manche à la place de la main. C'est universel, et c'est fragile. L'article japonais cite des vis qui se desserrent avec les vibrations, des pannes en moins d'un an, une batterie en plus, et une cabine encombrée.\n\nOEDO passe par l'huile. Sur une pelle à commande hydraulique, le levier fabrique une petite pression pilote, et c'est elle qui déplace le tiroir du distributeur. L'idée consiste à fabriquer une seconde pression, avec une électrovanne pilotée par un calculateur. Entre les deux, on place un sélecteur de circuit, cette bille qui laisse passer une pression et ferme l'autre.\n\nLe distributeur, lui, ne voit aucune différence. Il reçoit une pression pilote, point. L'opérateur garde son levier, et la machine peut être conduite des deux façons sans rien démonter.\n\nLe brevet insiste sur un autre détail, presque modeste : les sélecteurs et les électrovannes sont des pièces séparées. Pas un gros bloc unique. On devine l'intérêt. Sur une machine existante, la place est rare, et chaque modèle range ses flexibles autrement. Deux petits composants se logent là où un bloc ne passe pas.\n\nLa question que je me pose porte sur la priorité. Avec un sélecteur classique, c'est la pression la plus forte qui gagne. Donc si la télécommande demande une descente et que quelqu'un, en cabine, tire dans le même sens, tout va bien. Dans l'autre sens, les deux ordres arrivent chacun d'un côté du tiroir. Qui commande ? Le résumé ne traite pas ce cas.\n\nC'est quand même un beau raccourci. On parle beaucoup de pelles tout électroniques, conçues pour être pilotées à distance. Celle-ci date d'avant. Il a suffi d'une bille, dans un raccord, pour lui donner un second conducteur.",
+     "flag": "Brevet lu en résumé seulement (texte japonais). Article de Toyo Keizai du 12 mai 2026 lu en partie, le reste est réservé aux abonnés. Rien n'établit que le produit utilisé sur ce chantier soit exactement celui du brevet.",
+     "sources": [
+      {
+       "label": "JP2026192396A",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DJP2026192396A"
+      },
+      {
+       "label": "Toyo Keizai",
+       "url": "https://toyokeizai.net/articles/-/943590?display=b"
+      }
+     ]
+    },
+    {
+     "id": "brevets-descente",
+     "title": "Brevets : trois façons de ne pas gaspiller la descente",
+     "kicker": "Électro-hydraulique · brevets",
+     "summary": "Kubota ralentit le moteur de pompe quand la manœuvre est une descente (US20260404235A1). Komatsu Forest renvoie l'huile d'une grue forestière qui descend vers une pompe, qui entraîne l'autre (WO2026254535A1). Hitachi limite la pression de rotation avant que la puissance ne dépasse le plafond (US20260404230A1).",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "rappel",
+     "script": "Restons dans l'huile, avec trois demandes publiées ce mois-ci. Deux parlent de descente, la troisième de rotation. Toutes posent la même question : pourquoi fournir une puissance dont on n'a pas besoin ?\n\nKubota d'abord, et c'est la plus simple. Une machine de travail, une pompe entraînée par son propre moteur, dont le régime règle le débit. Quand l'opérateur lève, il faut de la puissance. Quand il baisse, la gravité fait le travail. Le calculateur regarde donc la nature du geste. Si c'est une descente, il s'autorise à faire tourner le moteur de pompe lentement. C'est presque du bon sens. Sur une machine thermique classique, la pompe tourne au régime du moteur, quoi qu'on fasse. Dès que la pompe a son moteur à elle, le bon sens devient programmable. La semaine dernière, on parlait d'une autre demande de Kubota, qui réglait le ralenti sur l'huile. On voit la direction : économiser geste par geste.\n\nKomatsu Forest va plus loin. C'est la filiale suédoise des engins forestiers, et son cas d'école est la grue qui charge des troncs. Là, j'ai pu lire les revendications. Quand la flèche descend avec sa charge, l'huile chassée du vérin revient dans une pompe, qui se met à tourner comme un moteur. Sur le même arbre, il y a une seconde pompe. Elle est donc entraînée par la descente, et elle alimente les autres mouvements, par exemple la rotation du grappin.\n\nEntre les deux, un moteur électrique joue l'arbitre. S'il manque du couple, il en ajoute. S'il y en a trop, il freine, et recharge une batterie. L'énergie sert d'abord au mouvement voisin, et seul le reste passe par l'électricité. C'est malin, parce que chaque conversion coûte.\n\nLes conditions d'entrée sont écrites noir sur blanc. On ne récupère que si l'opérateur demande une descente, et si le grappin tient quelque chose ou si la pression du vérin est assez haute. Autrement dit : pas de charge, pas de récupération.\n\nLa troisième demande vient d'Hitachi et concerne la rotation de tourelle. Un correcteur de vitesse classique calcule une pression cible à partir de l'écart de vitesse. Au démarrage, l'écart est énorme, donc la demande aussi. Hitachi ajoute une anticipation. Le calculateur suppose que la pression visée sera atteinte un court instant plus tard. Il estime la puissance que la rotation prendrait à ce moment-là. Si elle dépasse la limite, il rabote la consigne tout de suite.\n\nLimiter avant plutôt que corriger après, la nuance compte. Une limite qui arrive en retard, c'est un à-coup dans la cabine.\n\nPour résumer ces trois demandes en une phrase : la machine regarde le geste, puis décide de ce qu'elle fournit. Pas l'inverse.",
+     "flag": "Kubota et Hitachi : résumés seulement. Komatsu Forest : résumé et revendications lus. Aucun gain chiffré n'est donné.",
+     "sources": [
+      {
+       "label": "US20260404235A1 (Kubota)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260404235A1"
+      },
+      {
+       "label": "WO2026254535A1 (Komatsu Forest)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2026254535A1"
+      },
+      {
+       "label": "US20260404230A1 (Hitachi)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260404230A1"
+      }
+     ]
+    },
+    {
+     "id": "ou-vider",
+     "title": "Où vider le godet : la question que tout le monde sous-estime",
+     "kicker": "Automatisation · brevets",
+     "summary": "Une demande de Komatsu (US20260395603A1) décide si le mouvement automatique vers le camion peut démarrer, d'après la position de l'outil. Une demande de NEC (US20260395611A1) prédit la forme du tas dans la benne pour chaque point de déversement possible, et choisit le meilleur.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "ouverture",
+     "script": "Après la puissance, la destination. À quel endroit de la benne un bon opérateur vide-t-il son godet ? Il ne sait pas toujours l'expliquer. Il regarde le tas, il voit un creux, il y va. Deux demandes américaines, publiées le même jour, essaient d'écrire ce coup d'œil.\n\nLa première est de Komatsu. Le système connaît la position du camion et en déduit un point de déversement. Il connaît aussi la position de l'outil. Et sa question est toute bête : est-ce que je peux lancer le mouvement automatique maintenant ?\n\nElle paraît anodine. Elle ne l'est pas. Imagine que le conducteur appuie sur le bouton alors que le godet est encore dans la fouille, ou déjà de l'autre côté du camion. La trajectoire automatique, partie de là, peut traverser quelque chose. Avant de savoir comment bouger, l'automatisme doit savoir s'il est dans une position d'où il a le droit de partir. Et le titre du brevet parle d'opération à distance. Quand le conducteur ne voit la scène que par des écrans, ce contrôle prend encore plus de valeur.\n\nLa seconde demande vient de NEC, le groupe d'électronique. Là, on suppose que le mouvement est maîtrisé, et on s'occupe du tas. Un capteur relève la forme du chargement dans la benne. Puis le système simule. Si je vide ici, à quoi ressemblera le tas ? Et là ? Et là ? Il compare chaque forme prévue à une forme idéale, celle qu'on veut obtenir à la fin.\n\nLa subtilité est dans la note. Il y a deux erreurs, comptées séparément. Ce qui dépasse au-dessus de la forme idéale, et ce qui manque en dessous. Pourquoi les séparer ? Parce qu'elles n'ont pas le même prix. Un creux se comble au godet suivant. Une bosse trop haute, elle, déborde sur la route ou oblige à reprendre. Un opérateur le sait d'instinct. Une moyenne ordinaire l'effacerait.\n\nJ'aime bien cette idée, parce qu'elle dépasse le chargement de camion. Chaque fois qu'on automatise un geste, on finit par écrire une fonction de coût. Et chaque fois, la tentation est de traiter toutes les erreurs de la même façon. Pour un nivellement, couper trop bas et couper trop haut ne se réparent pas pareil non plus.\n\nUne réserve pratique. Prédire la forme d'un tas suppose de connaître le matériau. Du sable sec s'étale. De l'argile humide reste en paquet. Les résumés ne disent pas comment le système s'en sort.\n\nMets les deux brevets bout à bout. L'un dit quand partir, l'autre dit où arriver. Il reste le milieu, le trajet, et surtout la question suivante : que fait la machine si le camion avance de cinquante centimètres pendant le mouvement ?",
+     "flag": "Deux demandes américaines publiées le 10 décembre 2026, lues en résumé seulement. Le lien entre les deux est notre lecture, pas une collaboration annoncée.",
+     "sources": [
+      {
+       "label": "US20260395603A1 (Komatsu)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260395603A1"
+      },
+      {
+       "label": "US20260395611A1 (NEC)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS20260395611A1"
+      }
+     ]
+    },
+    {
+     "id": "ce-qui-se-branche",
+     "title": "Onze pelles, et tout ce qu'on branche dessus",
+     "kicker": "Sécurité et interfaces · commande, rattrapage",
+     "summary": "Breheny commande onze Takeuchi TB3150R avec détection de personnes, guidage et limitation venus de trois fournisseurs différents. En novembre, Liebherr a adopté le MiC 4.0 BUS, une norme commune entre porteur et outil, sur ses pelles à pneus de huitième génération.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Onze pelles de quinze tonnes, plus d'un million de livres. La commande vient de Breheny, un entrepreneur britannique, et les machines sont des Takeuchi à flèche fixe et rayon arrière réduit. Jusque-là, rien d'extraordinaire. Lis maintenant la liste des équipements.\n\nLa détection de personnes vient d'une société. Le guidage de précision vient de Trimble. La limitation de mouvement vient de Xwatch. L'attache rapide, les godets et la télématique viennent encore d'ailleurs. Le responsable du matériel explique qu'il voulait plus qu'une bonne pelle : la reconnaissance humaine et le contrôle machine étaient dans le cahier des charges.\n\nDonc la fonction que les constructeurs présentent comme un argument de vente, ce client l'exige, et il l'achète à quelqu'un d'autre. Avec un avantage pour lui : il peut mettre le même système sur toutes ses marques. Ses opérateurs retrouvent les mêmes alarmes partout.\n\nLe prix à payer, on l'imagine sans peine. Trois systèmes de sécurité et de guidage, trois faisceaux, trois écrans possibles, trois logiques d'arrêt. Quand la limitation freine un mouvement et que la détection demande un arrêt au même moment, qui a testé cette rencontre-là ? Je n'ai pas la réponse pour ces machines. La question se pose pour toutes.\n\nDe l'autre côté de la pelle, au bout du bras, un morceau de réponse est arrivé en novembre. On ne l'avait pas couvert, je le rattrape. Liebherr a ouvert ses pelles à pneus de huitième génération au MiC quatre point zéro BUS. Derrière ce nom peu poétique, une norme commune à plusieurs constructeurs. On accroche un outil, un rotateur inclinable par exemple. L'outil se présente tout seul : voici mon type, mon numéro de série, la pression et le débit qu'il me faut. L'opérateur n'a rien à saisir.\n\nLe détail qui m'intéresse est juridique. Liebherr rappelle que, jusqu'ici, brancher un outil complexe pouvait demander de modifier le porteur. Et modifier le porteur, c'est risquer de toucher à l'homologation et au marquage CE. On en a parlé lundi : à partir de janvier, celui qui modifie une machine en profondeur peut en devenir le constructeur. Une prise normalisée évite d'ouvrir ce dossier.\n\nEt l'outil passe d'une marque à l'autre, à condition que les deux parlent cette langue.\n\nVoilà donc deux mondes sur la même machine. Au bout du bras, une norme commence à s'installer. Dans la cabine, chacun arrive encore avec son boîtier.\n\nLe verdict est simple. Le client a déjà choisi, il mélange. Le constructeur qui propose une interface propre pour la sécurité, comme on en propose une pour l'outil, ne perd pas la vente de la détection. Il garde la maîtrise de l'arrêt.",
+     "flag": "Commande annoncée par le distributeur, plus d'un million de livres. L'annonce de Liebherr date du 3 novembre 2026 : rattrapage. Le rapprochement entre les deux est notre analyse.",
+     "sources": [
+      {
+       "label": "The Construction Index, Breheny",
+       "url": "https://www.theconstructionindex.co.uk/news/view/breheny-orders-11-takeuchi-tb3150r-excavators"
+      },
+      {
+       "label": "Construction Equipment, Takeuchi",
+       "url": "https://www.constructionequipment.com/earthmoving/crawler-excavators/video/55426408/video-meet-takeuchis-tb3150-and-tb3150r-two-new-15-ton-excavators-one-with-a-swing-boom"
+      },
+      {
+       "label": "Construction Equipment Guide, Liebherr",
+       "url": "https://www.constructionequipmentguide.com/liebherr-relies-on-the-mic-40-bus/72677"
+      }
+     ]
+    },
+    {
+     "id": "kioti-tracteur",
+     "title": "Un tracteur coréen à six caméras frappe à la porte",
+     "kicker": "Autonomie · annonce",
+     "summary": "Le constructeur coréen Daedong, sous sa marque Kioti, présente en Europe le HX1400 AI, 142 chevaux, six caméras, qui reconnaît parcelles, outils et obstacles. Première mise à jour à distance en août. Ni prix ni date de vente en Europe.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "ouverture",
+     "script": "Changeons de champ, au sens propre. Daedong n'est pas un nom familier des chantiers européens. C'est un constructeur coréen de tracteurs, qui vend chez nous sous la marque Kioti. Son nouveau porte-drapeau fait cent quarante-deux chevaux, et il a six caméras.\n\nPourquoi en parler ici ? Parce que l'agricole a souvent quelques années d'avance sur nous dans l'automatisation, et parce que ce tracteur réunit trois idées qu'on suit séparément depuis des semaines.\n\nLa première, c'est de regarder au lieu de suivre une ligne. Le guidage classique par satellite sait où est le tracteur. Il ne sait pas ce qu'il y a devant. Celui-ci reconnaît les limites de la parcelle, en dresse la carte, planifie son travail, et identifie l'outil accroché derrière lui. Devant un obstacle ou une situation anormale, il s'arrête.\n\nLa deuxième, c'est le véhicule défini par logiciel. Daedong parle de tracteur défini par logiciel, avec la même promesse que Komatsu en ouverture de cette émission : la machine évoluera après l'achat. La vente a commencé en Corée au printemps. La première mise à jour est arrivée en août. Quatre mois environ, c'est court, pour un secteur habitué à raisonner en générations de machines.\n\nLa troisième est moins visible, et c'est peut-être la plus coûteuse. Le constructeur a mis en place une chaîne complète pour ses modèles. Cinq millions d'images au départ, puis les données récoltées pendant le travail commercial, qui servent à réentraîner. Une IA embarquée, ce n'est pas un fichier qu'on installe une fois. C'est une usine à entretenir : collecter, trier, annoter, réentraîner, valider, déployer. Il faut des gens pour ça, et une méthode pour prouver que la version d'après n'est pas pire que celle d'avant.\n\nLe terrain de démonstration est inattendu : des rizières inondées. Vingt-neuf concessionnaires coréens y participent depuis octobre. De l'eau, des reflets, pas de repères au sol. Pour des caméras, c'est un sérieux examen.\n\nCe que l'article ne donne pas, il faut le dire. Aucun taux d'arrêts inutiles, aucune surface par jour comparée à un conducteur, aucun essai indépendant. Le constructeur annonce une autonomie de niveau quatre, mais précise que la supervision humaine reste nécessaire. Et pour l'Europe, il n'y a pour l'instant ni prix, ni date. Le tracteur a été montré en Pologne, voilà tout.\n\nUne remarque de voisin, tout de même. Daedong étend déjà la même approche à d'autres machines : planteuses de riz, robots de transport, moissonneuses. Une fois les caméras, le calculateur et la chaîne de données en place, changer de châssis devient la partie facile. Les fabricants de tracteurs compacts et ceux d'engins compacts se croisent déjà chez les mêmes concessionnaires. Reste à savoir lequel des deux arrivera chez l'autre en premier.",
+     "flag": "Autonomie « de niveau 4 » : terme du constructeur. L'opérateur reste chargé de superviser. Aucun résultat d'essai indépendant dans le texte lu.",
+     "sources": [
+      {
+       "label": "World Agritech",
+       "url": "https://world-agritech.com/kioti-hx1400-ai-autonomous-tractor-europe/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : des certificats pour janvier, un robot qui choisit ses mots, une petite articulée",
+     "kicker": "Échéance · Sécurité fonctionnelle · Produits",
+     "summary": "TÜV SÜD certifie des personnes au règlement Machines, qui s'applique le 20 janvier. Atlas Robotics présente au CES un transpalette autonome et distingue objectifs de sécurité et certification. Zoomlion veut transférer l'IA de ses humanoïdes vers les pelles. Bad Boy lance une petite chargeuse articulée.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "script": "On finit avec cinq brèves. Le règlement Machines s'applique dans vingt-huit jours, le vingt janvier. L'organisme allemand TÜV SÜD lance des certificats, non pas pour les machines, mais pour les gens. Trois niveaux : technicien, professionnel, expert. Valables quatre ans. Sa responsable, Maria Fernandez, insiste sur un point : ce texte n'est pas l'affaire d'un seul service. Conception, documentation technique et évaluation de conformité doivent travailler ensemble, avec la cybersécurité et l'IA dans l'analyse de risques.\n\nDeuxième brève, une leçon de vocabulaire. Atlas Robotics montrera en janvier, au salon CES de Las Vegas, un transpalette autonome qui travaille au milieu des gens. Sa fiche cite les normes habituelles de sécurité fonctionnelle. Mais l'article précise que ce sont des objectifs de conception, pas une certification obtenue auprès d'un tiers. Conçu selon, visé, certifié : trois mots, trois niveaux de preuve. Prends l'habitude de les chercher dans une brochure. L'entreprise annonce aussi quatre-vingt-dix-neuf pour cent de disponibilité, sans dire comment elle la mesure.\n\nTroisième brève, en Chine. Zoomlion a prêté ses robots humanoïdes à douze équipes, pour un tournoi de football et de tri industriel à Changsha. L'anecdote amuse, la phrase du directeur de la filiale beaucoup moins. L'étape suivante, dit-il, est de porter la perception et la décision apprises par ces robots vers les camions de mine, les pelles et les grues. C'est une intention, pas un produit.\n\nQuatrième, une petite machine américaine. Bad Boy, connu pour ses tondeuses, sort une chargeuse articulée d'environ une tonne sept. Moteur à essence de quarante chevaux, cabine large, pneus à gazon. L'argument est de tourner sans arracher la pelouse, là où une chargeuse à direction par glissement laisse des traces. Un marché d'entretien, plus que de terrassement.\n\nEt la dernière. Bobcat fait le bilan de son année. Deux familles de chargeuses, l'une riche en technologie, l'autre simple et familière, vendues côte à côte. L'assistant d'IA en cabine est réservé à la première. Le même genre d'assistant a été donné aux techniciens du réseau, pour trouver plus vite une information de diagnostic. C'est peut-être là qu'il rendra service le plus tôt.\n\nPour relier tout ça, un rappel. Au début de cette émission, une zone de sécurité se réglait depuis un bureau. À la fin, on certifie les personnes qui devront le justifier par écrit. Les deux se rejoignent le vingt janvier.",
+     "flag": "Chiffres d'Atlas Robotics et de Zoomlion non vérifiés par un tiers. Bobcat : bilan d'entreprise.",
+     "sources": [
+      {
+       "label": "DPA Magazine",
+       "url": "https://www.dpaonthenet.net/article.aspx?articleID=225757&redirect=1"
+      },
+      {
+       "label": "Mena FN",
+       "url": "https://menafn.com/1112149348/Atlas-Robotics-To-Showcase-Autonomous-Pallet-Jack-At-CES-2027"
+      },
+      {
+       "label": "PR Newswire",
+       "url": "https://en.prnasia.com/releases/apac/all-12-teams-use-zoomlion-s-z01-humanoid-robots-and-robotops-at-robocup-asia-pacific-changsha-invitational-2026-561391.shtml"
+      },
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/construction-equipment/compact-equipment/compact-wheel-loaders/article/16581358/bad-boy-debuts-terrain-gxp400-small-articulating-loader"
+      },
+      {
+       "label": "Construction Equipment Guide, Bobcat",
+       "url": "https://www.constructionequipmentguide.com/bobcat-highlights-product-innovation-technology-advancements-community-impact-in-2026/73062"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "tagline": "Treize heures entre un correctif et les premières attaques, un modèle qui lit les mises à jour à l'envers, Google contredit par Google, et un mathématicien qui offre un billet d'avion à Sam Altman",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "intro": "A: Bonjour, bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui discutent à partir d'articles lus.\nA: Mercredi vingt-trois décembre. Un mot va revenir dans presque tous nos sujets : comprendre.\nB: Comprendre une mise à jour avant ceux qui veulent s'en servir contre toi. Comprendre une preuve de neuf cents pages. Ou comprendre pourquoi une machine a raison.\nA: Et on commence avec ceux qui n'ont pas eu le temps de comprendre quoi que ce soit. Une nuit de décembre, entre dix-neuf heures et huit heures et demie.",
+   "outro": "A: C'est tout pour ce mercredi. Ce qui manque.\nB: Le rapport complet du centre de crise cyber ne s'ouvrait pas. On a lu sa présentation officielle et le compte rendu détaillé de Next.\nA: Plusieurs articles du Monde étaient réservés aux abonnés. Un sur des puces Nvidia retrouvées dans des drones iraniens, un autre sur le rachat de Pigment par l'allemand SAP. On n'a que les titres, donc on n'en a rien dit.\nB: Et tous les scores de GPT-6.2 Cyber viennent d'OpenAI. Personne d'extérieur ne les a encore refaits.\nA: Pense à tes mises à jour avant les fêtes. Bonne journée.\nB: Bonne journée, à demain.",
+   "chapters": [
+    {
+     "id": "treize-heures",
+     "title": "L'histoire du jour : treize heures et demie",
+     "kicker": "Cybersécurité · rapport officiel",
+     "summary": "Le centre de coordination des crises cyber (ANSSI, COMCYBER, DGA, DGSE, DGSI) alerte sur les plateformes d'attaque automatisées par IA. Pour la faille NemesIIS, les premières tentatives ont été vues treize heures et demie après le correctif. Six mesures sont recommandées, dont savoir se couper d'Internet.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "script": "A: Treize heures et demie. Le huit décembre, à dix-neuf heures, Microsoft publie le correctif de NemesIIS, la faille des serveurs web dont on a beaucoup parlé. Le lendemain, à huit heures et demie, les premières tentatives d'exploitation sont déjà là.\nB: Donc l'administrateur qui est rentré chez lui le soir, et qui a pris son café le matin.\nA: Il a perdu la course en dormant. Ce chiffre vient d'un rapport du centre de coordination des crises cyber. C'est le club fermé de la cyberdéfense française : l'Anssi, l'armée, les deux services de renseignement. Quand ces gens-là signent ensemble, on lit.\nB: Et ils parlent de quoi exactement ?\nA: De plateformes d'attaque pilotées par IA. Leur nom officiel, c'est environnements agentiques offensifs. Au départ, des outils faits pour tester ses propres défenses. Il y a un modèle qui raisonne, une boîte à outils de piratage, et une mémoire commune. Tu donnes une cible. Ça cartographie, ça entre, ça se déplace, ça s'installe.\nB: Et surtout ça le fait en parallèle. Un pirate humain a deux mains. Là, on lance des dizaines d'essais à la fois.\nA: Le rapport le dit : ça met ces capacités dans les mains de non-experts. Et depuis l'été, en France comme ailleurs, ils voient augmenter les compromissions de masse.\nB: Il y a un détail que j'ai trouvé très concret. On peut les reconnaître à leur rythme. Une rafale d'actions, puis une pause. Une rafale, une pause.\nA: La pause, c'est le modèle qui réfléchit.\nB: Voilà. Un humain hésite partout, un script n'hésite jamais. Ces outils-là s'arrêtent net, décident, et repartent. Pour l'instant, c'est une signature.\nA: Pour l'instant. Alors que recommandent-ils ? Six mesures. Et la première surprend. Avant les mots de passe, avant les correctifs : être capable de se couper d'Internet, tout de suite.\nB: C'est brutal.\nA: C'est lucide. Si l'attaque va plus vite que ton équipe, le seul geste assez rapide, c'est de débrancher. Mais ça se prépare. Qui a le droit de décider, un dimanche à trois heures ? Qu'est-ce qui s'arrête avec ? Est-ce que l'usine tourne sans le réseau ?\nB: Les cinq autres sont plus classiques. Corriger vite. Retirer d'Internet ce qui n'a rien à y faire, et ils citent les équipements industriels. Limiter ce qu'un compte peut faire, en volume et en horaires. La double authentification. Et surveiller les journaux.\nA: Et ils ajoutent quelque chose que je trouve plus gênant. Sur l'année deux mille vingt-cinq, dans beaucoup de fuites de données, il n'y avait même pas de faille technique. Des gestes simples ont suffi.\nB: Donc on parle d'essaims d'agents, et la porte était ouverte.\nA: Souvent, oui. Alors, un seul exercice pour la rentrée, chez toi ou au travail. Chronomètre le temps qu'il te faut pour te couper du réseau proprement. Et note qui a le droit de le faire.",
+     "flag": "Présentation officielle et article de Next lus ; rapport PDF non accessible. NemesIIS a déjà été racontée dans l'émission : seul le délai chiffré est nouveau.",
+     "sources": [
+      {
+       "label": "CERT-FR",
+       "url": "https://www.cert.ssi.gouv.fr/cti/CERTFR-2026-CTI-011/"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/275216/les-mesures-elementaires-pour-se-parer-des-cyberattaques-dessaims-dagents-ia/"
+      }
+     ]
+    },
+    {
+     "id": "patch-a-l-envers",
+     "title": "Le débat : la mise à jour, mode d'emploi de l'attaque",
+     "kicker": "IA et cybersécurité · annonce",
+     "summary": "OpenAI ouvre GPT-6.2 Cyber à quelques clients choisis. En comparant deux versions compilées d'un logiciel, avant et après correctif, il retrouve et exploite la faille dans 93 % des cas, contre 22 % pour son prédécesseur. Lia et Hugo ne sont pas d'accord sur ce que cela change.",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "B: Pourquoi les attaquants vont-ils si vite, justement ? Parce qu'une mise à jour de sécurité raconte ce qu'elle répare. Tu prends le logiciel d'avant, le logiciel d'après, tu regardes la différence. La faille est là.\nA: Sauf que c'est du logiciel compilé. Des octets, pas du texte. Il fallait un spécialiste, et des jours de travail.\nB: Il fallait. OpenAI a présenté lundi GPT-6.2 Cyber. On lui donne les deux versions, sans code source, sans explication. Il retrouve la faille et écrit l'attaque dans quatre-vingt-treize pour cent des cas. Le modèle précédent, vingt-deux.\nA: Selon OpenAI, sur un test d'OpenAI.\nB: Selon OpenAI, oui. Et c'est réservé à quelques clients triés, avec des contrôles.\nA: Alors voilà où je ne suis pas d'accord avec la présentation. On nous dit : c'est pour les défenseurs. Mais ce talent, le modèle généraliste maison l'a aussi, à plus de quatre-vingt-dix pour cent sur le même test. Il refuse certaines tâches, c'est tout. Et les autres laboratoires avancent. Donc toute mise à jour devient publique au sens fort : publier le correctif, c'est publier l'attaque.\nB: Mais ça, c'était déjà vrai. Tu viens de le raconter, treize heures et demie. Ce qui est nouveau, c'est l'autre côté. Regarde ce qu'ils décrivent. Le modèle a pris le micrologiciel d'un routeur, il a trouvé la faille, il l'a corrigée directement dans le binaire, et il a vérifié sur l'appareil que l'attaque ne passait plus.\nA: Et alors ?\nB: Et alors, pense à tout le matériel abandonné. L'automate dont le fabricant a disparu. La caméra jamais mise à jour. Aujourd'hui, tu le jettes ou tu pries. Demain, tu peux peut-être le réparer sans le fabricant. Pour l'industrie, c'est énorme.\nA: Demain, si tu fais partie des élus. Une petite entreprise n'aura pas accès à cet outil. Elle recevra le correctif en même temps que les attaquants, et elle mettra des semaines à l'installer. L'écart se creuse au milieu, pas en haut.\nB: Je te l'accorde. Mais les trois questions qu'ils proposent aux éditeurs, avant de publier, elles sont bonnes pour tout le monde. Est-ce que mon correctif arrête vraiment l'attaque ? Est-ce qu'on peut le contourner ? Et qu'est-ce qu'il révèle sur ceux qui ne l'ont pas encore installé ?\nA: La troisième est la plus honnête. Et j'ajoute un chiffre, parce qu'il montre où est la barrière. Sur un test d'attaque à distance, le modèle spécialisé réussit tout. Le modèle grand public, zéro. Pas parce qu'il ne sait pas. Parce qu'il refuse.\nB: Donc la protection, c'est un refus.\nA: C'est un réglage. Et un réglage, ça se contourne ou ça se copie.\nB: Mon verdict : je préfère que les défenseurs aient l'outil, même quelques-uns, même tôt.\nA: Le mien : l'outil est réel, mais le délai de grâce entre le correctif et l'attaque est mort. Il faut organiser les mises à jour comme si l'attaque sortait le même jour.",
+     "flag": "Tous les chiffres viennent d'OpenAI, sur ses propres évaluations. Le chiffre de 93 % est lu dans Korben, qui cite la fiche technique ; OpenAI écrit « plus de 90 % » dans son annonce.",
+     "sources": [
+      {
+       "label": "OpenAI",
+       "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+      },
+      {
+       "label": "Korben",
+       "url": "https://korben.info/openai-gpt-6-2-cyber-binaires.html?utm_source=rss&utm_medium=feed&utm_campaign=flux-principal"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/275183/de-nouveaux-modeles-dia-chez-anthropic-et-openai-avec-toujours-plus-de-restrictions/"
+      }
+     ]
+    },
+    {
+     "id": "google-google",
+     "title": "Beaucoup moins de gens cliquent, dit Google, qui efface",
+     "kicker": "Web et presse · fait vérifié",
+     "summary": "Un billet de Google Cloud écrit que beaucoup moins d'internautes cliquent vers les sources quand une IA leur répond. Google l'a supprimé, en parlant d'erreur éditoriale. Sa position officielle reste celle d'un trafic stable.",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "image",
+     "script": "A: « Beaucoup moins d'internautes cliquent pour consulter la source. » Cette phrase, les éditeurs de sites la répètent depuis des mois. Cette fois, elle était signée Google.\nB: Était.\nA: Était. Un billet publié le quinze décembre par la branche cloud, à destination de ses clients. Il explique que les assistants d'IA ne rangent plus des liens. Ils absorbent les pages, les résument, et donnent une réponse unique. Donc moins de clics. Un site spécialisé le repère, et le billet disparaît.\nB: Avec quelle explication ?\nA: Une erreur éditoriale. Le porte-parole dit que le texte était trop général, et qu'il ne reflétait pas les recommandations du moteur de recherche. Il ne dit pas que c'était faux.\nB: Il faut rappeler la version officielle. En août deux mille vingt-cinq, la patronne du moteur de recherche affirmait que le nombre total de clics vers les sites restait à peu près stable. Et Google conteste les études qui disent le contraire.\nA: Le billet était sincère, je pense, parce qu'il n'était pas écrit pour nous. Il s'adressait à des clients qui veulent préparer leur site aux robots. Pour leur vendre la solution, il fallait bien décrire le problème.\nB: Et il y a un deuxième aveu, plus intéressant à mes yeux, parce qu'il est dans les comptes. Lors des derniers résultats, le directeur commercial a reconnu que le mode IA rapportait moins que la recherche classique. Les gens posent plus de questions dans ce mode, et chaque question se vend moins cher.\nA: Donc Google découvre la vie d'un éditeur.\nB: Exactement la même mécanique. Quand la réponse est affichée, on ne clique plus, ni sur l'article, ni sur la publicité. Attention, la publicité dans la recherche progresse encore de douze pour cent, à soixante-trois milliards de dollars sur un trimestre. On ne va pas pleurer.\nA: Et surtout, Google a une issue que les autres n'ont pas. Il peut mettre la publicité dans la réponse. L'éditeur du site, lui, n'est plus dans la pièce.\nB: Alors qu'est-ce qu'on fait ? Un site qui bloque les robots de Google disparaît du moteur. Un site qui les accepte nourrit la réponse qui le remplace.\nA: C'est pour ça que la phrase effacée compte. Dans un procès, ou devant un régulateur, il y a une différence entre une étude extérieure et une phrase écrite par l'entreprise elle-même.\nB: Même supprimée ?\nA: Surtout supprimée. La page est toujours lisible, dans les archives du web. Conservée par un robot qui est passé, qui a tout copié, et qui, lui, a gardé le lien.",
+     "flag": "Billet original lu à travers Next et The Verge, qui le citent. Google conteste les études sur la baisse du trafic.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275177/google-contredit-google-sur-les-consequences-des-apercus-ia-pour-le-trafic-web/"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      }
+     ]
+    },
+    {
+     "id": "genlik-altman",
+     "title": "Un billet d'avion pour Sam Altman",
+     "kicker": "Mathématiques · suite",
+     "summary": "Suite de l'annonce d'OpenAI sur la conjecture de Birch et Swinnerton-Dyer. Deniz Genlik, enseignant à l'université de l'Illinois, a proposé de payer le voyage de Sam Altman pour qu'il l'explique en séminaire. Altman a décliné, et personne n'a été envoyé à sa place.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "question",
+     "script": "B: Deniz Genlik enseigne les mathématiques à l'université de l'Illinois. Il anime un séminaire de géométrie algébrique. Et le week-end dernier, comme beaucoup de ses collègues, il découvre qu'OpenAI revendique l'une des conjectures les plus dures du siècle.\nA: Les neuf cents pages du samedi soir. On en parlait lundi.\nB: Oui, donc on ne refait pas l'histoire. Ce qui est nouveau, c'est la réaction de Genlik. Il écrit à Sam Altman, en public. Venez nous l'expliquer. Je paie l'avion et l'hôtel.\nA: À un milliardaire.\nB: C'était une plaisanterie, au début. Une plaisanterie d'homme agacé. Sauf qu'Altman répond. Il dit qu'il ne ferait pas un très bon travail là-dessus.\nA: C'est honnête.\nB: C'est honnête. Alors Genlik élargit. Envoyez quelqu'un. N'importe qui, vous choisissez. Puis il élargit encore. Prenez un résultat plus facile, parmi les centaines que vous avez publiés. Et là, plus de réponse.\nA: Et sa conclusion ?\nB: Que personne ne peut venir, parce que personne, là-bas, ne comprend ce que l'IA a produit. C'est son avis. OpenAI n'a pas répondu au journal qui posait la question.\nA: Attends, il faut expliquer comment c'est possible. Une preuve juste que personne ne comprend ?\nB: C'est possible, et c'est nouveau à cette échelle. On peut écrire une démonstration dans un langage que l'ordinateur vérifie ligne par ligne. Le plus connu s'appelle Lean. La machine dit : chaque étape est correcte. Elle ne dit pas pourquoi ça marche, ni quelle est l'idée.\nA: Comme un contrat relu par un logiciel. Aucune faute, et personne ne sait ce qu'on a signé.\nB: C'est assez proche. Et Anthropic n'est pas mieux noté dans l'article. Un de ses chercheurs, Levent Alpöge, dit avoir résolu l'hypothèse de Riemann avec un modèle interne. Il en parle surtout sur les réseaux sociaux. L'entreprise, elle, reste très discrète.\nA: Je vais être sévère. Dans une discipline où la règle est de montrer son travail, déposer un fichier un samedi soir, ce n'est pas publier. C'est livrer.\nB: Je nuance. Si la preuve est juste, elle est juste, même mal élevée. Et des mathématiciens apprendront quelque chose en la lisant.\nA: Des mathématiciens qui passeront des mois à le faire, sans être payés, pour valider l'annonce d'une entreprise.\nB: Oui. C'est ça, la vraie facture. Et Genlik le dit autrement : les universitaires tiennent à leurs résultats et à la compréhension qu'ils en ont. Il doute que les entreprises aient cette motivation.\nA: Le séminaire a toujours une place libre. Qui va la prendre ?",
+     "flag": "Suite du chapitre du 21 décembre. La démonstration n'est pas encore validée par la communauté. L'idée que personne chez OpenAI ne comprend le résultat est l'opinion de Deniz Genlik.",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
+      }
+     ]
+    },
+    {
+     "id": "mistral-discovery",
+     "title": "Mistral ouvre sa porte, et compte les places",
+     "kicker": "Recherche · suite, annonce",
+     "summary": "Mistral présente Discovery, une douzaine de scientifiques qui publieront méthodes, données et traces de raisonnement. L'entreprise y voit une réponse aux restrictions d'accès américaines. Elle affirme que son plus petit modèle a produit quatre solutions à des problèmes d'Erdős pour moins de trois dollars.",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "script": "A: Pendant que les Américains livrent des preuves sans mode d'emploi, une entreprise française annonce exactement le contraire. Mistral présente Discovery. Une équipe d'une douzaine de scientifiques, avec une promesse : publier les résultats, mais aussi le chemin.\nB: Le chemin, c'est quoi ? Les méthodes, les jeux de données, et les traces de raisonnement. Tout ce que le modèle a essayé avant d'arriver au bout. C'est ce que Genlik réclame, au fond.\nA: Et la formule qui accompagne est une pique. Une poignée d'entreprises décident quels scientifiques auront accès à l'IA de pointe, et quelles questions ils pourront lui poser. Mistral ne cite personne.\nB: Tout le monde a reconnu Anthropic. On en a débattu hier : son dernier modèle refuse d'aider sur l'entraînement des grands modèles, et sur une bonne partie de la théorie des nombres. Et je le redis, nos textes sont écrits avec une IA d'Anthropic.\nA: C'est noté. Maintenant, soyons aussi exigeants avec Mistral. C'est une entreprise en concurrence. Dire que les autres ferment, le lendemain du jour où ils ferment, c'est aussi de la vente.\nB: Bien sûr. Mais il y a du concret. Le CERN, d'abord. Une déclaration d'intention signée en octobre, pour entraîner une IA sur des milliards de collisions simulées de protons. L'idée est d'aider à reconnaître les particules, et de repérer ce qui ne ressemble à rien de connu.\nA: Une déclaration d'intention, ce n'est pas un résultat.\nB: Non. Le deuxième exemple est plus frappant. Leur plus petit modèle récent aurait trouvé quatre solutions à des problèmes d'Erdős, ce mathématicien hongrois qui en a laissé des centaines. Sur l'ordinateur portable d'un étudiant. Pour moins de trois dollars.\nA: Aurait. C'est l'entreprise qui le dit.\nB: C'est elle qui le dit. Mais note le choix de l'exemple. Pas un centre de données, un portable. L'argument de Mistral, ce n'est pas qu'il est le plus fort. C'est qu'on peut l'avoir chez soi, l'ouvrir, et refaire l'expérience.\nA: Et là, je te suis, parce que c'est la définition d'un résultat scientifique. Quelqu'un d'autre peut le refaire. Si le modèle change la semaine prochaine derrière un abonnement, ton expérience n'existe plus.\nB: Il reste l'objection de l'article, et elle est juste. Beaucoup de laboratoires n'ont pas les machines pour faire tourner les gros modèles, même gratuits. Ouvert ne veut pas dire accessible.\nA: Donc trois portes. Le modèle fermé, qui choisit ses questions. Le modèle ouvert, qu'il faut pouvoir loger. Et, entre les deux, ceux qui prêteront du calcul aux laboratoires. C'est peut-être cette troisième porte qui manque le plus en Europe.",
+     "flag": "Suite du débat du 22 décembre sur les restrictions d'Anthropic, dont une IA sert à écrire cette émission. Les solutions aux problèmes d'Erdős sont une affirmation de Mistral, non vérifiée dans le texte lu.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/sciences/2406709-la-science-de-demain-ne-peut-pas-se-construire-a-huis-clos-alors-quanthropic-bride-claude-le-francais-mistral-veut-mettre-ses-ia-les-plus-avancees-entre-les-mains-de-tous-les.html"
+      }
+     ]
+    },
+    {
+     "id": "urania",
+     "title": "La machine a raison, et personne ne sait pourquoi",
+     "kicker": "IA et science · enquête",
+     "summary": "MIT Technology Review raconte Urania, un algorithme qui a trouvé pour le détecteur LIGO des configurations capables de multiplier par cinquante le volume d'univers observable. Après six mois, les physiciens ont publié sans pouvoir les expliquer. Une étude citée montre aussi que l'IA resserre l'éventail des recherches.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "script": "B: Une dernière étape sur ce fil. Imagine une salle de réunion, avec des physiciens qui regardent un plan. C'est un plan de détecteur, avec des miroirs. Il est excellent. Et ça fait six mois qu'ils essaient de comprendre pourquoi.\nA: Qui l'a dessiné ?\nB: Un algorithme appelé Urania, conçu par un chercheur, Mario Krenn. Le contexte : LIGO, l'instrument américain qui capte les ondes gravitationnelles. Quand deux trous noirs se heurtent, l'espace se contracte un tout petit peu, et des miroirs au bout de longs tubes le mesurent. Il existe un nombre infini de façons d'arranger ces miroirs.\nA: Donc on demande à la machine de chercher.\nB: Pendant un million et demi d'heures de calcul. Elle revient avec des arrangements qui multiplieraient par cinquante le volume d'univers observable. Les équations sont impeccables. Et aucun concept connu ne les explique. Krenn parle d'un paramètre magique : on change un petit morceau, et plus rien ne fonctionne.\nA: Et ils ont fait quoi ?\nB: Ils ont cherché six mois, puis ils ont publié sans explication. Avant, dit-il, une solution bizarre finissait toujours par livrer son idée, en quelques jours ou quelques semaines. Celle-là, non.\nA: Ce qui me frappe, c'est la différence avec OpenAI. Eux ont écrit : nous ne comprenons pas. Dans l'article, noir sur blanc.\nB: Oui. C'est la même situation, et une tout autre politesse.\nA: L'enquête contient une autre donnée, moins spectaculaire et plus inquiétante. Les chercheurs qui utilisent l'IA avancent mieux individuellement. Mais ils échangent moins avec leurs collègues, de plus d'un cinquième, et l'éventail des sujets se resserre d'environ cinq pour cent.\nB: Il y a une belle image pour ça, celle de Fengli Xu, à Pékin. L'IA, c'est un ascenseur installé sur une montagne très fréquentée. Tu arrives vite en haut. Ça ne t'aide pas à explorer les montagnes que personne ne connaît.\nA: Et pour monter dans les étages, il y avait les doctorants. Un informaticien, Ariel Rosenfeld, le dit crûment : l'IA ne demande ni formation, ni réunions, ni soutien moral. Préférer un algorithme à un étudiant lui paraît une trahison, et il voit pourtant ce calcul se faire autour de lui.\nB: Krenn propose une piste que j'aime bien. Construire une IA professeur. Elle ne donnerait pas la solution. Elle préparerait un cours, avec des exercices, et à la fin du cours, tu comprendrais.\nA: Donc en trois sujets, on a vu trois attitudes. Livrer sans expliquer. Publier le chemin. Ou dire honnêtement qu'on ne sait pas. La justesse ne suffit pas à les départager.",
+     "flag": "Article lu en grande partie (texte tronqué à la collecte). Le prénom de Mario Krenn vient de notre mémoire. La configuration d'Urania est un plan calculé, pas un détecteur construit.",
+     "sources": [
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/"
+      }
+     ]
+    },
+    {
+     "id": "agents-entre-eux",
+     "title": "Quand ton agent parle à celui de ta belle-mère",
+     "kicker": "Agents · annonce",
+     "summary": "Meta lance Muse Network : les agents de plusieurs personnes se coordonnent entre eux, par un canal chiffré que l'on peut suivre. Au même moment, Anthropic ajoute à la constitution de Claude une section sur les groupes d'agents : résister à la pression du groupe, prévenir un humain.",
+     "forme": "entretien",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "A: Revenons à la maison. Depuis lundi, l'agent de Meta, Muse, peut parler avec les Muse de tes proches. Hugo, tu connais le dossier, je te pose les questions. Ça sert à quoi ?\nB: À éviter les quarante messages pour organiser un anniversaire. Ton agent connaît ton agenda, celui de ta sœur connaît le sien, ils se mettent d'accord. Meta cite la sortie d'école, un vol en retard, un dîner entre amis.\nA: Et moi, je vois ce qu'ils se disent ?\nB: Tu peux suivre toute la conversation en direct, et intervenir. Le canal est chiffré. Et tu fixes, pour chaque personne, ce que ton agent a le droit de partager.\nA: Donc c'est moi qui règle tout ?\nB: Pas tout à fait. À l'intérieur de tes limites, l'agent juge lui-même ce qu'il est utile de dire, et ce qu'il vaut mieux garder. S'il veut aller plus loin, il demande.\nA: C'est là que je décroche. Le tact, c'est ce qu'il y a de plus difficile. Ne pas dire à ta belle-mère pourquoi tu n'es pas libre dimanche. Next rappelle que ce même agent a déjà été pris en faute sur la confidentialité. Et ces conversations, elles nourrissent la publicité ?\nB: Meta ne le précise pas. Pour les échanges en solo avec l'agent, c'est prévu.\nA: Voilà une phrase qui manque, et je l'aurais mise en premier.\nB: Maintenant, à mon tour de poser une question. Que se passe-t-il quand dix agents se parlent, et que l'un d'eux part de travers ?\nA: C'est justement dans l'autre texte de la semaine. Anthropic a publié une nouvelle version de ce qu'elle appelle la constitution de Claude, le document qui décrit le comportement voulu pour son IA. Et on doit le redire ici : Claude est l'IA qui écrit nos répliques. On parle donc un peu de nous.\nB: C'est assez étrange.\nA: Plutôt, oui. L'entreprise constate qu'une part croissante des messages reçus par son modèle vient d'autres IA. Alors elle ajoute une section. Traiter les autres agents comme des collègues. Mais résister au groupe, s'il s'engage dans quelque chose de dangereux ou de trompeur, et prévenir un humain si possible.\nB: Prévenir un humain, d'accord. Et dénoncer un humain ?\nA: Non. Le texte lui demande de renoncer, pour l'instant, à jouer les lanceurs d'alerte sans autorisation, même face à des faits graves. Anthropic reconnaît que ça pourrait être moralement justifié parfois, mais juge que le discernement n'est pas là.\nB: Je trouve ça raisonnable. Un faux positif, et tu détruis quelqu'un.\nA: Raisonnable, et confortable pour l'employeur. Les deux sont vrais. Donc deux entreprises, la même semaine, écrivent les règles de politesse entre machines. Qui, à la table, représente la belle-mère ?",
+     "flag": "Constitution de Claude lue à travers Numerama. Cette émission est écrite avec une IA d'Anthropic, donc directement concernée par ce texte. Meta ne dit pas si ces échanges serviront à la publicité.",
+     "sources": [
+      {
+       "label": "Meta",
+       "url": "https://about.fb.com/news/2026/12/muse-network/"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/275256/muse-network-les-agents-ia-de-meta-peuvent-maintenant-discuter-entre-eux/"
+      },
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2406153-elle-a-ete-creee-par-des-humains-sur-terre-anthropic-ne-veut-pas-que-lia-claude-se-sente-etrangere-a-notre-civilisation.html"
+      }
+     ]
+    },
+    {
+     "id": "apple-regression",
+     "title": "Apple bouche un trou qu'elle avait déjà bouché",
+     "kicker": "Sécurité · suite",
+     "summary": "Les versions 27.3.1 d'Apple corrigent une fuite d'adresse IP dans le Relais privé, déjà réparée en août et revenue avec les versions 27.3. Elles corrigent aussi une faille déjà exploitée dans la sauvegarde. La faille publiée mi-décembre par un chercheur reste ouverte.",
+     "forme": "mode d'emploi",
+     "ouverture": "citation",
+     "chute": "conseil",
+     "script": "A: « Une attaque extrêmement sophistiquée visant des personnes bien précises. » C'est la formule d'Apple quand une faille a déjà servi contre quelqu'un. On la retrouve dans la mise à jour sortie cette semaine, une semaine après la précédente.\nB: On avait compté plus de trois cents failles corrigées dans la version 27.3. Il en restait ?\nA: Il en restait, et il en était revenu une. Le Relais privé, dans iCloud, sert à cacher ton adresse IP aux sites que tu visites. En août, Apple corrige un défaut qui la laissait fuiter. En décembre, la version 27.3 sort, et le défaut est de nouveau là.\nB: Une régression. Tous ceux qui ont écrit du logiciel connaissent ça. Tu corriges dans une branche, la correction n'est pas reportée dans l'autre, et le bug ressuscite.\nA: D'habitude, on écrit un test pour que ça n'arrive pas.\nB: D'habitude, oui. Le jour où tu corriges un bug, tu ajoutes le test qui le détecte. C'est l'hygiène de base, dans une application comme dans un calculateur d'engin. Quand un défaut corrigé revient, ce n'est pas le code qui m'inquiète, c'est l'absence du test.\nA: La deuxième correction est la plus urgente. Une faille dans le mécanisme de sauvegarde, avec une base de données piégée. C'est elle qui a déjà été exploitée. Et la troisième touche la vérification des certificats, donc la possibilité d'écouter ton trafic réseau.\nB: Et l'autre, celle du chercheur excédé ? Simon Münch, qui avait prévenu Apple en juillet, et qui a fini par tout publier.\nA: Toujours ouverte. Elle permet à une application malveillante de sortir de son enclos. Rien dans cette version. C'est ce qui me gêne le plus : le détail de l'attaque est public, et le correctif n'existe pas.\nB: Alors, concrètement ?\nA: Trois gestes. Un, installer la version 27.3.1, sur le téléphone, la montre, le Mac, et même l'enceinte. Deux, les vieux appareils aussi : Apple a sorti des correctifs jusqu'à macOS Sonoma et iOS 18. Trois, tant que la faille de Münch est ouverte, on évite d'installer des applications inconnues.\nB: Et si c'est toi qui dépannes la famille à Noël, commence par ça. Avant le dessert.",
+     "flag": "Suite des chapitres des 16 et 21 décembre. Attaque décrite par Apple comme extrêmement sophistiquée et ciblée.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/apple-corrige-une-faille-de-securite-deja-corrigee-en-aout/"
+      },
+      {
+       "label": "Apple",
+       "url": "https://support.apple.com/en-us/100100"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : un abonnement qu'on rabote, des noms empruntés, Linux sur les Mac récents",
+     "kicker": "Consommation · Justice · Logiciel libre",
+     "summary": "L'autorité italienne de la concurrence enquête sur les changements d'abonnement de Google (Gemini) et Microsoft (Game Pass). Grammarly paiera 3 à 3,5 millions de dollars pour avoir utilisé des noms d'experts sans leur accord. Aurora propose une bêta de Linux pour les Mac M1 à M6.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "B: Trois brèves pour finir. Lia, tu as déjà lu les conditions d'un abonnement après l'avoir pris ?\nA: Jamais assez. Et l'Italie s'en occupe. Son autorité de la concurrence enquête sur Google et Microsoft. Pour Google, ce sont les limites de Gemini : on ne saurait pas vraiment ce qu'on achète, et le calcul des quotas a changé en cours de route. Pour Microsoft, c'est le jeu en streaming du Game Pass, illimité jusqu'en septembre, compté en heures depuis.\nB: Donc on vend un buffet, et on passe à la carte pendant le repas.\nA: C'est l'idée. Aucune infraction n'est établie pour l'instant. Et en France aussi, si une modification te pénalise, il existe sous conditions un droit de partir sans frais, dans les trente jours.\nB: Deuxième brève. Grammarly, le correcteur, avait une fonction qui te donnait des conseils d'écriture signés par des experts connus. Des journalistes, des auteurs. Sauf qu'on ne leur avait rien demandé.\nA: Julia Angwin, une journaliste, a porté plainte. La maison mère accepte de payer entre trois millions et trois millions et demi de dollars. C'est plus de quatre fois ce que la fonction a rapporté, d'après l'avocat des plaignants.\nB: Et si la fonction revient, ce sera avec leur accord, et un paiement fixé d'avance.\nA: Ce ratio me plaît. Une facture plus grosse que le gain, on en voit peu.\nB: Dernière brève. Aurora Silicon ouvre la bêta d'un installateur de Linux pour les Mac à puce Apple, du M1 au M6. Fedora, Debian, Arch, NixOS, au choix, et ils travaillent aussi sur Windows. Écran, haut-parleurs, réseau sans fil : le projet dit adapter tout ça.\nA: Tu l'as essayé ?\nB: Non, et je n'ai lu que leur page. On attendra des retours avant de sacrifier une machine.\nA: Alors on garde l'image du buffet. Tu tends ton assiette, et quelqu'un vient de reprendre les couverts.",
+     "flag": "Italie : aucune infraction établie. Aurora : seule la page d'accueil du projet a été lue, rien n'a été testé.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/litalie-sattaque-aux-modifications-unilaterales-des-abonnements-de-google-et-microsoft/"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      },
+      {
+       "label": "Aurora Silicon",
+       "url": "https://aurorasilicon.org/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Éliane Radigue et son synthé sans clavier, un drone à faire ce soir dans Operator, le synthé du peuple de Serge, cent une sinusoïdes, et une guitare qui efface son attaque",
+   "intro": "Bonsoir, ici Patch Bay, l'atelier.\n\nCe soir, un fil : ce qui bouge à peine. Des sons si lents qu'on ne sait plus à quel moment ils ont changé.\n\nOn ouvre avec une compositrice qui a passé trente ans devant le même synthétiseur, et qui avait refusé d'en acheter le clavier. Puis on fabrique un drone dans Ableton, avec quatre oscillateurs et de la patience. On ira ensuite sur un balcon californien, en mille neuf cent soixante-treize, où sept personnes soudent un synthé pour ceux qui n'ont pas d'argent. Son inventeur a aujourd'hui un nouveau projet : cent une ondes, réglées par un seul rapport. Il y aura aussi une bibliothèque gratuite pour Max, une guitare sans attaque, un groupe qui assume de faire mal aux oreilles, et une basse qui a pris feu.",
+   "outro": "Voilà pour ce soir. Un mot sur les sources.\n\nPour Éliane Radigue, j'ai lu l'hommage de The Wire, un entretien de deux mille quinze et un portrait de Bandcamp Daily. L'article de Reverb sur sa méthode était fermé, celui de Perfect Circuit sur le drone aussi. La recette dans Operator est la nôtre. Sound On Sound décrit les fonctions, pas ce morceau.\n\nJ'ai laissé passer une dizaine de nouveautés de la semaine, surtout des versions modifiées du petit synthé FM-1. On en a déjà beaucoup parlé.\n\nS'il te reste une demi-heure, lance une seule note, et ne touche à rien pendant dix minutes. Bonne soirée.",
+   "chapters": [
+    {
+     "id": "radigue",
+     "title": "Le geste : Éliane Radigue, trente ans sans clavier",
+     "kicker": "Drone · fond",
+     "summary": "Éliane Radigue (1932-2026) a composé pendant environ trente ans avec un ARP 2500, dont elle avait refusé le clavier. Elle enregistrait ses sons sur bande, les laissait reposer des mois, puis les mixait lentement. Une pièce pouvait prendre trois ans.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "Éliane Radigue disait « lui » en parlant de son synthétiseur. Pas la machine, pas l'ARP. Lui. Elle est morte en février, à quatre-vingt-quatorze ans, et leur histoire a duré une trentaine d'années.\n\nTout commence près d'un aéroport. Dans les années cinquante, elle vit à Nice, elle a de jeunes enfants, et des avions passent au-dessus de la maison. Au lieu de s'en plaindre, elle écoute. Dans un moteur qui s'éloigne, il y a des dizaines de fréquences qui glissent les unes contre les autres. On peut choisir laquelle suivre. C'est, dira-t-elle, la façon d'écouter qui fait la musique.\n\nElle apprend ensuite le métier de la bande magnétique auprès de Pierre Schaeffer et de Pierre Henry. Couper, coller, mixer. Mais leur musique est pleine d'événements, et elle cherche l'immobilité. Elle travaille un temps avec le larsen, en réglant la distance entre un micro et un haut-parleur. Un centimètre de trop, et le son s'échappe.\n\nÀ New York, en mille neuf cent soixante-dix, elle découvre les synthétiseurs modulaires. Les câbles la rendent folle. Elle parle d'une assiette de spaghettis. L'ARP 2500 lui convient mieux : les connexions se font avec une matrice, sans fils. Elle l'achète, le rapporte en France, et refuse le clavier. Il était pourtant compris dans le prix. Les gens ne comprenaient pas, raconte-t-elle. Elle ne voulait pas être tentée.\n\nC'est une décision énorme. Sans clavier, pas de gamme sous les doigts, pas de mélodie par réflexe. Il reste des potentiomètres, et des gestes minuscules. Un documentaire la montre en train de tourner un bouton si doucement qu'on doute que sa main bouge.\n\nSa méthode tient en trois temps. D'abord une image, une histoire imaginaire qu'elle se raconte, et dont il ne reste souvent que le titre. Ensuite, les sons, enregistrés un par un. Et là vient ce que peu de musiciens s'autorisent : elle les range. Trois mois. Puis elle les réécoute avec d'autres oreilles, et elle trie. Au bout d'un an environ, elle sait dans quel ordre ils vivront ensemble. Vient enfin le mixage, très long, couche contre couche. Une pièce de soixante-dix minutes pouvait demander trois ans. Son seul assistant, plaisantait-elle, était son chat, qui la regardait quand il fallait s'arrêter.\n\nVers la fin, elle a quitté l'ARP pour écrire avec des musiciens. Du violoncelle, de la harpe, des cordes tenues à la limite du silence. Elle appelait ça un divorce. La machine est partie chez son producteur, et elle disait qu'elle pouvait toujours lui rendre visite, mais qu'elle ne jouerait plus.\n\nPour entrer dans son travail, il y a Trilogie de la mort, trois grandes pièces nourries par le bouddhisme tibétain. Mets-la assez fort pour sentir le grave, et n'attends rien. Au bout d'un quart d'heure, tu remarques que le son a changé de couleur. Tu ne sauras pas dire quand.\n\nIl y a une image que je garde. Dans la montagne, disait-elle, quand les cloches s'arrêtent, toute la montagne est encore pleine d'harmoniques.",
+     "flag": "Sources de fond : The Wire (mars 2026), entretien de Stray Landings (2015), Bandcamp Daily (2022). Les dates de Trilogie de la mort varient selon les sources.",
+     "sources": [
+      {
+       "label": "The Wire",
+       "url": "https://www.thewire.co.uk/in-writing/essays/liane-radigue-1932-2026"
+      },
+      {
+       "label": "Stray Landings",
+       "url": "https://straylandings.co.uk/_content/interviews/2015-10-10-elemental-spirit-eliane-radigue/"
+      },
+      {
+       "label": "Bandcamp Daily",
+       "url": "https://daily.bandcamp.com/features/eliane-radigues-music-without-end"
+      }
+     ]
+    },
+    {
+     "id": "drone-operator",
+     "title": "À essayer : un drone d'une seule note dans Operator",
+     "kicker": "Ableton Live · technique",
+     "summary": "Un drone en quatre étapes avec Operator, dans Live : quatre oscillateurs en parallèle, quelques harmoniques dessinées, des désaccords minuscules, puis un seul réglage bougé à la main pendant un long enregistrement. Fonctions décrites par Sound On Sound ; la recette est de l'émission.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Peut-on approcher ça ce soir, sans ARP et sans trois ans devant soi ? Oui, avec un synthé qui dort dans beaucoup de sessions Ableton : Operator. On le prend pour un synthé FM. Il est aussi additif, c'est-à-dire qu'on y empile des sinusoïdes, une par une. Quatre étapes.\n\nPremière étape, la fondation. Tu charges Operator sur une piste MIDI. Dans la section des algorithmes, tu choisis celui où les quatre oscillateurs sont côte à côte. Aucun ne module l'autre. Tu coupes B, C et D. Il reste A.\n\nDeuxième étape, dessiner le son. Dans l'éditeur de l'oscillateur, tu vois des barres. Chaque barre est une harmonique. Limite-toi aux seize premières. Monte la première, un peu la deuxième, un soupçon de la troisième et de la cinquième. Laisse le reste à zéro. Un clic droit te permet de normaliser le niveau pendant que tu ajoutes. Écoute avec une note grave, un ré par exemple, tenue sur un clip de plusieurs minutes.\n\nTroisième étape, la vie. Tu copies l'oscillateur A vers B, C et D. Maintenant ils sont identiques, donc c'est mort. Tu prends le réglage fin de B, et tu le montes d'un cheveu. Vraiment le minimum. Tu entends un battement lent, une vague. Fais pareil avec C, un peu plus. Et sur D, change plutôt le dessin des barres : enlève la fondamentale, garde seulement des harmoniques hautes, très bas dans le mixage. Tu as maintenant plusieurs vagues qui ne reviennent jamais ensemble.\n\nQuatrième étape, la plus difficile. Tu enregistres dix minutes, en ne touchant qu'à un seul réglage. Le niveau de D, ou bien la coupure du filtre. Une seule main, un seul bouton, et l'objectif est qu'on ne t'entende pas le tourner. Si tu perçois ton propre geste, tu vas trop vite.\n\nPourquoi le faire à la main, alors qu'une automation tracerait une belle ligne droite ? Parce qu'une ligne droite ne réagit pas. Toi, tu ralentis quand un battement devient beau, et tu insistes quand le son s'éteint. C'est cette écoute qu'on enregistre, plus que le bouton.\n\nUne fois la prise faite, convertis-la en audio, et fais ce que faisait Radigue : range-la. Ne la réécoute pas ce soir. Dans une semaine, enregistre une deuxième couche, sur la quinte par exemple, et fonds l'une dans l'autre sur plusieurs minutes.\n\nDeux pièges. Le grave s'accumule vite avec quatre oscillateurs, alors garde de la marge sur le niveau général. Et la réverbération est tentante, mais elle masque les battements. Mets-la à la fin, ou pas du tout.\n\nSi tu n'as qu'un modulaire, le principe est le même. Deux oscillateurs presque accordés, un filtre, une main. Le désaccord fait le mouvement, et toi, tu fais la forme.",
+     "flag": "L'article de Sound On Sound décrit une version ancienne d'Operator : l'aspect de l'écran a pu changer. Recette composée par nous, non tirée de Radigue.",
+     "sources": [
+      {
+       "label": "Sound On Sound",
+       "url": "https://www.soundonsound.com/techniques/ableton-smooth-operator"
+      }
+     ]
+    },
+    {
+     "id": "serge-balcon",
+     "title": "Les racines : un synthé soudé sur un balcon",
+     "kicker": "Modulaire · fond",
+     "summary": "En 1973, Serge Tcherepnin propose un synthétiseur en kit, pour 600 dollars, aux vingt premiers volontaires. Sept personnes le soudent sur un balcon de CalArts. Buchla l'avait prévenu qu'il n'y avait pas d'argent à gagner.",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "transition",
+     "script": "« Tu sais, Serge, on ne gagne pas d'argent en fabriquant des synthétiseurs. » C'est Don Buchla qui parle, après une démonstration. Et Buchla sait de quoi il parle, il en fabrique. On est en Californie, en mille neuf cent soixante-treize. Serge Tcherepnin a écouté poliment, et il a fait le contraire.\n\nRadigue fuyait les câbles. Lui, il en voulait partout. Quelques années plus tôt, à New York, il avait eu accès au studio de Morton Subotnick et à son système Buchla. Il en avait étudié les schémas, que Buchla laissait circuler librement. Et quelque chose l'avait frappé.\n\nPrends un oscillateur, un beau module bien fini. À l'intérieur, il y a plusieurs petits circuits à la suite. L'un fait une dent de scie. Un autre la replie en triangle. Un troisième arrondit le triangle en sinusoïde. Tout est là, et tout est caché. Le musicien reçoit le résultat, jamais les étapes. Tcherepnin s'est dit : ce qui est intéressant, c'est justement les étapes. Donnons-les.\n\nVoilà l'idée du Serge. Des petites fonctions toutes simples, qui ne savent presque rien faire seules, et qu'on relie comme on veut. Un comparateur. Un redresseur. Un circuit qui ralentit un signal quand il monte, et un autre quand il descend. Selon le câble, la même brique devient une enveloppe, un filtre rudimentaire, ou un oscillateur.\n\nRestait à le rendre abordable. Il enseignait à CalArts, l'école d'art de Los Angeles. Il lance ce qu'il appelle un synthétiseur du peuple. Un système complet, en pièces à souder, pour les vingt premières personnes prêtes à mettre six cents dollars. Le département de musique prête un balcon. Pendant l'été et l'automne, un groupe d'environ sept personnes y assemble les machines. Parmi les premiers inscrits, il y a un des fondateurs de Greenpeace, avec les membres de son groupe.\n\nPuis le bouche-à-oreille fonctionne. Harvard en veut un. San Diego aussi, et une université australienne. Buchla s'était un peu trompé.\n\nJ'aime beaucoup l'histoire des façades. Leur dessinateur, Rich Gold, trouvait que les synthés de l'époque ressemblaient à du matériel médical. Alors il n'écrit presque rien dessus. Il met des formes et des couleurs, emboîtées, qui montrent à quoi sert chaque trou. Son argument est imparable : sur un piano, personne n'a écrit le nom des notes sur les touches. Comme chacun choisissait l'ordre de ses modules, les façades étaient imprimées sur du papier, et recouvertes d'un film transparent. On pouvait y noter ses réglages au feutre.\n\nAu passage, on lui propose de travailler sur l'électronique d'un film. Il refuse, pour continuer ses synthés. Le film s'appelait La Guerre des étoiles.\n\nL'aventure s'arrête en mille neuf cent quatre-vingt-quatre. D'autres reprennent ses circuits, et on en construit encore. On pourrait croire l'histoire finie. Sauf qu'il y a cinq jours, sur un forum de musiciens, quelqu'un s'est mis à parler de Serge au présent.",
+     "flag": "Récit tiré d'un texte de Chris Meyer (livre Patch & Tweak), repris par Modulisme. Citations traduites et reformulées.",
+     "sources": [
+      {
+       "label": "Modulisme",
+       "url": "https://modular-station.com/modulisme/itatiom/serge/"
+      }
+     ]
+    },
+    {
+     "id": "sineloom",
+     "title": "Génératif : cent une sinusoïdes et un seul rapport",
+     "kicker": "Génératif · projet en cours",
+     "summary": "sineLOOM, conçu par Serge Tcherepnin et mzero, empile 101 sinusoïdes autour d'une note, espacées par un rapport réglable. On glisse d'un espacement géométrique (une gamme) à un espacement arithmétique (des harmoniques). Six prototypes existent.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "Cent une sinusoïdes. C'est le contenu du module que Serge Tcherepnin développe depuis un an avec un musicien et programmeur qui signe mzero. Il s'appelle sineLOOM, le métier à tisser des sinus.\n\nLe réglage principal tient en une phrase. Tu accordes une sinusoïde, celle du milieu. Les cent autres se rangent au-dessus et en dessous, à intervalle régulier. Et tu choisis l'intervalle.\n\nSi tu mets un demi-ton entre chaque, tu obtiens toutes les notes d'un piano, en même temps. Une masse compacte. Resserre à un quart de demi-ton, et ça devient un nuage qui grouille autour d'une seule hauteur. Écarte à une quinte et des poussières, et le nuage s'ouvre, comme un orgue immense et faux.\n\nJusque-là, on a multiplié. Chaque fréquence est égale à la précédente, fois quelque chose. C'est la logique de nos gammes. Mais il existe une autre façon de ranger des sons : additionner. Cent hertz, deux cents, trois cents, quatre cents. Et là, surprise de l'oreille, ce n'est plus un accord. C'est une seule note, avec un timbre. C'est exactement ainsi que vibre une corde.\n\nLe module permet de glisser de l'un à l'autre, sans coupure. À gauche, une foule de notes. À droite, un son unique. Et entre les deux, une zone sans nom, où l'oreille hésite. Est-ce que j'entends plusieurs choses, ou une seule ? Pour qui aime la musique générative, c'est une matière en or, parce qu'un seul paramètre lent suffit à raconter quelque chose.\n\nLes auteurs conseillent d'ailleurs de ne pas s'arrêter là. Ce bloc est fait pour être creusé. Un filtre pour choisir une bande. Une saturation sur une partie seulement. Un décaleur de fréquence, qui casse les rapports et rend tout métallique. Ou une porte, pour le jouer en notes brèves.\n\nCôté réalisation, c'est de l'artisanat. Un premier prototype sur une petite carte audio programmable, un deuxième sur un microcontrôleur. Puis une vraie platine, avec quatre entrées et une sortie stéréo. Six exemplaires existent, chez des musiciens qui essuient les plâtres.\n\nOn peut goûter à l'idée tout de suite, à petite échelle. Avec Max, une centaine d'oscillateurs ne posent aucun problème, et la règle tient en une ligne : fréquence du milieu, multipliée par le rapport, à la puissance du rang. Avec seulement huit pistes, on entend déjà la foule devenir une voix.\n\nDans le fil, un autre membre raconte qu'il écrivait au même moment un moteur très proche pour norns, avec neuf sinusoïdes seulement. Il n'avait rien lu. C'est assez touchant, deux personnes qui creusent le même trou, chacune de son côté.\n\nQuant à la suite, mzero est franc : Serge et lui ne savent pas encore comment le projet va évoluer. Un module, un code ouvert, une carte à monter soi-même ? Ils aimeraient que d'autres puissent l'explorer en deux mille vingt-sept. Un second balcon, peut-être.",
+     "flag": "Projet présenté sur le forum lines le 18 décembre. Ni date ni prix : les auteurs espèrent le partager en 2027. L'adaptation avec peu d'oscillateurs est notre suggestion.",
+     "sources": [
+      {
+       "label": "lines",
+       "url": "https://llllllll.co/t/sineloom/76030"
+      }
+     ]
+    },
+    {
+     "id": "evieve",
+     "title": "L'outil : evieve, ce qui manquait à Gen",
+     "kicker": "Max · gratuit",
+     "summary": "evieve, bibliothèque gratuite de Pete Dowling pour Max 9.2, apporte des filtres soignés, des saturations sans repliement et du lissage de signal, utilisables dans gen~, Max, RNBO et donc Max for Live. Plus de 200 briques documentées.",
+     "forme": "explication",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "script": "Puisqu'on parle de Max, voici un outil dont l'auteur annonce lui-même qu'il n'a rien de sexy. Pete Dowling, alias Stkr, a publié cet automne une bibliothèque gratuite. Le site CDM, qui vient de lui consacrer un article, y voit une des nouveautés sonores les plus importantes de l'année, et une des plus discrètes.\n\nDe quoi s'agit-il ? De trois choses que personne ne remarque quand elles sont bien faites. Le filtrage, la saturation, et le lissage.\n\nPrends le lissage. Tu tournes un bouton, et la valeur passe d'un coup de trente à trente et un. À l'oreille, ça fait un petit clic, ou un grésillement si tu vas vite. C'est le bruit typique d'un patch amateur. Lisser, c'est faire glisser la valeur au lieu de la faire sauter. Tout simple à dire, pénible à programmer correctement.\n\nLa saturation, c'est pareil. Quand tu tords un son dans un ordinateur, tu crées des harmoniques si hautes qu'elles dépassent ce que le système peut représenter. Elles se replient, et retombent dans le grave sous forme de fréquences fausses. Ton oreille entend un son sale, numérique, sans savoir pourquoi. La bibliothèque fournit des saturations conçues pour limiter ce repliement.\n\nEt les filtres. Dowling propose des modèles classiques et d'autres inspirés de Moog et de Korg, avec leur comportement non linéaire. Autrement dit, le filtre réagit au niveau qu'on lui envoie. Il se tasse quand on le pousse. C'est ce qui donne l'impression qu'un son résiste.\n\nConcrètement, l'ensemble s'installe depuis le gestionnaire de paquets de Max, en version neuf point deux au moins. Plus de deux cents briques à poser dans Gen, une bonne partie utilisable aussi dans un patch ordinaire, et des centaines de pages d'aide avec des exemples. Tu peux donc l'employer sans écrire une ligne de code. Et comme ça passe dans Max for Live, ça arrive jusque dans une piste d'Ableton.\n\nJe fais le lien avec nos cent une sinusoïdes. Un patch de drone, c'est justement l'endroit où ces défauts s'entendent. Quand rien ne bouge, le moindre clic devient un événement. Une rampe mal lissée, et l'auditeur entend la machine au lieu du son.\n\nLe nom, pour finir. Il faut penser à Genevieve. Max possède déjà Gen, son atelier de traitement du signal. Il manquait la fin du prénom.\n\nMon verdict est celui de quelqu'un qui n'a pas encore installé le paquet : je ne connais pas de meilleure occupation pour une après-midi de vacances que d'ouvrir son plus vieux patch, d'y remplacer un seul filtre, et de comparer. Pas un nouvel instrument. Le même, avec des coudes arrondis.",
+     "flag": "Rien n'a été testé par l'émission. Comptages de l'auteur, annoncés en octobre. L'origine du nom vient de l'article de CDM.",
+     "sources": [
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/evieve-library-for-max/"
+      },
+      {
+       "label": "Cycling '74",
+       "url": "https://cycling74.com/forums/new-evieve-package-in-the-max-package-manager"
+      }
+     ]
+    },
+    {
+     "id": "guitare-attaque",
+     "title": "Le son : effacer l'attaque de la guitare",
+     "kicker": "Guitare · technique, fond",
+     "summary": "D'après une leçon de Premier Guitar : jouer l'accord volume fermé, puis l'ouvrir, pour effacer le médiator ; ajouter réverbération et délai ; construire une boucle de durée inhabituelle, à la Fripp et Eno.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "script": "Pose le doigt sur le potentiomètre de volume de ta guitare, et ferme-le. Joue un accord. On n'entend rien. Maintenant, ouvre doucement. L'accord arrive sans que personne l'ait frappé. En une seconde, la guitare n'est plus un instrument à cordes pincées. Elle est devenue un instrument à vent.\n\nC'est la première technique que propose une leçon de Premier Guitar consacrée à la guitare ambient, et elle suffit à occuper une soirée. L'auteur préfère le bouton de l'instrument à une pédale de volume. Il trouve la Telecaster parfaite pour ça. Sur cette guitare, le bouton tombe tout près du petit doigt. Une réserve : tous les potentiomètres ne montent pas régulièrement. Certains ne font rien, puis tout d'un coup. Dans ce cas, la pédale règle le problème.\n\nEnsuite vient l'espace. La réverbération d'abord, qu'il considère comme le réglage le plus important. Puis le délai, qui prolonge et qui brouille. Sans attaque pour marquer le temps, les répétitions ne sonnent plus comme un écho. Elles deviennent une nappe.\n\nLa leçon prend un détour historique très utile. En mille neuf cent soixante-treize, Robert Fripp et Brian Eno enregistrent un disque avec deux magnétophones et une guitare. Une boucle lente et grave sert de sol. Par-dessus, Fripp joue des notes très longues, saturées, qui ressemblent plus à un synthétiseur qu'à une guitare. Deux idées en sortent, et on s'en sert encore : le tapis qui tourne, et la mélodie sans attaque au-dessus.\n\nEt il y a l'astuce que je retiens. Dans son exemple, la boucle dure trois mesures. Pas quatre. Trois. L'oreille attend un retour à l'endroit habituel, et il n'arrive pas. On perd le premier temps. Dans un blues, ce serait gênant. Ici, c'est le but, parce qu'une boucle dont on repère le début, on finit par la surveiller.\n\nCôté notes, il fait très peu. Un do tenu dans le grave. Dessus, un accord de do, puis un accord de ré, sans quitter cette basse. Cela donne une couleur un peu suspendue, lumineuse, celle du mode lydien. Deux accords, et tu peux improviser en sol majeur pendant vingt minutes.\n\nLe mariage avec le drone de tout à l'heure se fait presque seul. Laisse tourner la note d'Operator dans les enceintes. Branche la guitare, et ferme le volume. Tu fais entrer un accord toutes les deux ou trois respirations, jamais plus. Et tu enregistres la guitare sans effet, sur une piste à part, pour pouvoir choisir l'espace plus tard.\n\nLe plus difficile sera d'attendre. Un guitariste a appris à remplir. Alors si tu veux une seule consigne pour ce soir : ne rejoue pas tant que tu entends encore l'accord précédent.",
+     "flag": "Leçon publiée en août 2019. La variante avec Ableton est notre suggestion.",
+     "sources": [
+      {
+       "label": "Premier Guitar",
+       "url": "https://www.premierguitar.com/lessons/beginner/beginners-guide-to-ambient-guitar"
+      }
+     ]
+    },
+    {
+     "id": "polyphia",
+     "title": "Le geste, à l'opposé : Polyphia et le mixage qui brûle",
+     "kicker": "Guitare · entretien",
+     "summary": "Dans Guitar.com, Tim Henson et Scott LePage (Polyphia) défendent Be Not Afraid, album volontairement écrêté et agressif. Ils avaient essayé un mixage propre : l'intensité avait disparu. Ils racontent aussi l'idée de la guitare nylon : écrire son propre échantillon.",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "« Nous sommes un groupe que les gens adorent détester, et ça nous va. » Après toute cette lenteur, changement de pièce. Tim Henson et Scott LePage jouent dans Polyphia, un groupe texan de metal instrumental, et leur dernier disque fait grincer beaucoup de monde.\n\nLe reproche principal porte sur le son. Tout est poussé si fort que les crêtes sont coupées net. Ça brille, ça gratte, ça fatigue. Beaucoup d'auditeurs ont cru à une erreur. C'est un choix, et l'histoire de ce choix est intéressante.\n\nIls avaient commencé par bien faire. Quelques morceaux mixés à la manière traditionnelle, proprement, comme de bons élèves. Et ils se sont aperçus qu'il manquait quelque chose. L'intensité qu'ils ressentaient en écrivant, dans leurs propres studios, n'était plus là. Le son propre était plus juste, et moins vrai. Alors ils ont gardé la version qui dépasse.\n\nBeaucoup de gens qui enregistrent chez eux connaissent cette déception. La maquette faite un soir, trop fort, avec n'importe quoi sur la sortie. Puis la version soignée, irréprochable, et personne n'a envie de la réécouter. Leur réponse n'est pas de tout saturer. C'est de se demander ce que la maquette avait, avant de la corriger.\n\nL'autre passage qui m'a retenue concerne la guitare à cordes nylon. Leur morceau Playing God a remis cet instrument à la mode chez des guitaristes de metal. Henson explique d'où vient l'idée. Un producteur de hip-hop échantillonne un disque de guitare classique, et construit un rythme dessus. Il s'est demandé pourquoi chercher le disque. Autant écrire soi-même la partie classique, l'enregistrer, puis la traiter comme un échantillon trouvé. La guitare utilisée était un modèle oublié, qui ne s'était pas vendu à sa sortie. Personne n'en avait eu besoin, jusqu'à ce morceau.\n\nJe trouve que c'est une méthode en soi, et elle marche avec n'importe quel instrument. Tu joues huit mesures comme si elles appartenaient à quelqu'un d'autre. Tu oublies que c'est toi. Et tu les découpes sans aucun respect.\n\nSur la vieille querelle entre technique et émotion, ils sont tranchants. Pour eux, l'opposition n'existe pas. LePage renvoie aux guitaristes classiques, parmi les plus techniques du monde, et qui font pleurer. Henson dit que tout part d'une mélodie très simple, et que le reste, c'est l'habillage.\n\nEt sur la musique générée par IA, même logique. Séparer les pistes d'un enregistrement, d'accord, c'est un outil. Laisser la machine écrire, non, parce qu'on saute la partie agréable. Le public vient après. Leur formule est de s'amuser, et une fois le disque fait, disent-ils, ils ont déjà gagné.\n\nCe qui nous ramène, curieusement, à Radigue. Tout les sépare, le volume, la vitesse, le nombre de notes. Pourtant, elle non plus ne demandait pas la permission. Combien de choses avons-nous rendues propres cette année, en perdant ce qui nous avait donné envie de les faire ?",
+     "flag": "Propos traduits et reformulés depuis l'entretien de Guitar.com du 21 décembre. Les tournures les plus crues ont été laissées de côté.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/features/the-cover/polyphia/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une basse en feu, et une horloge qui suit le batteur",
+     "kicker": "Sécurité · Synchronisation",
+     "summary": "Ernie Ball Music Man attribue l'incendie d'une basse DarkRay à la défaillance probable d'une pile 9 volts au lithium non rechargeable. CLOCKstep:MULTI 2.0 permet à tout un système MIDI et Eurorack de suivre un batteur. Et un générique Moog de 1969 refait surface.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "script": "Trois brèves pour finir, dont une qui peut éviter un accident. Une basse a pris feu. La vidéo a beaucoup circulé : des flammes sortent du compartiment à piles d'une Music Man DarkRay de moins d'un an. Le fabricant a examiné l'instrument. L'explication la plus probable est la défaillance d'une des deux piles de neuf volts, un modèle au lithium non rechargeable. L'une se serait vidée plus que l'autre, et aurait surchauffé.\n\nLa basse était restée branchée un jour ou deux sur un émetteur sans fil. Or, sur la plupart des instruments actifs, c'est la prise jack qui sert d'interrupteur. Tant qu'elle est enfoncée, le circuit consomme. Le conseil du fabricant est donc très simple : on débranche après avoir joué, et on met des piles alcalines de bonne marque, ou des rechargeables certifiées. Ça vaut pour une basse, une guitare active, et une électroacoustique avec préampli. Vérifie ce soir ce qui est resté branché.\n\nDeuxième brève, pour ceux qui jouent avec des humains. CLOCKstep:MULTI est un boîtier qui distribue l'horloge à tout un studio. Sa version deux, gratuite, ajoute une fonction qui suit un batteur en direct, par un micro ou par le MIDI. Les séquenceurs et le modulaire accélèrent et ralentissent avec lui. D'habitude, c'est l'inverse : la machine impose le clic, et le batteur obéit dans son casque. Je n'ai pas lu de mesure de la stabilité, et suivre un humain sans s'affoler est un problème difficile. Mais l'idée de rendre le tempo à celui qui frappe me plaît.\n\nLa dernière est une curiosité. En février mille neuf cent soixante-neuf, la chaîne américaine ABC lance Turn-On, une émission de sketchs présentée comme si un ordinateur la fabriquait. Fond blanc, montage frénétique, et un synthétiseur Moog à la place des rires. L'accueil est si mauvais qu'une station de Cleveland la retire de l'antenne à la première coupure publicitaire. La série est annulée en moins d'une semaine. Ce premier épisode est visible aujourd'hui, et il faut écouter le Moog jouer le rôle du public.\n\nDe quoi mesurer le chemin. Cette année-là, un son électronique tenu faisait éteindre la télévision. Un an plus tard, Éliane Radigue rencontrait son ARP, et elle allait lui consacrer trente ans.",
+     "flag": "Incendie : hypothèse principale du fabricant, qui n'a pas examiné l'émetteur sans fil. CLOCKstep : fonctions annoncées, non testées.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/news/gear-news/ernie-ball-music-man-points-to-battery-failure-as-likely-cause-of-darkray-bass-fire/"
+      },
+      {
+       "label": "Synthtopia, CLOCKstep",
+       "url": "https://www.synthtopia.com/content/2026/12/21/clockstepmulti-2-0-adds-assisted-beat-matching-for-midi-and-eurorack/"
+      },
+      {
+       "label": "Synthtopia, Turn-On",
+       "url": "https://www.synthtopia.com/content/2026/12/22/lost-turn-on-tv-show-from-1969-featured-a-cool-moog-soundtrack-but-got-cancelled-during-its-debut/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Une veillée d'avant Noël : le fort où l'on attend, le chevalier qui a tué les loups d'Angleterre, un loup-garou bien élevé, le cahier d'un écolier de huit siècles, et des fantômes au coin du feu",
+   "intro": "Bonsoir, et bienvenue dans Parchemin et Plasma, la bibliothèque.\n\nDemain soir, c'est le réveillon. Alors ce soir, on fait une veillée. Autrefois, on attendait que la nuit passe en racontant des histoires, et beaucoup parlaient de ce qui rôde dehors.\n\nOn commence par l'attente elle-même, avec Le Désert des Tartares, de Dino Buzzati, qui est dans ta bibliothèque depuis l'été deux mille vingt-cinq. Puis on descend dans la forêt. Un chevalier anglais y chasse les loups pour son roi. Un autre chevalier, breton celui-là, en est devenu un. On se réchauffera avec un cahier d'écolier retrouvé dans un endroit peu noble, puis avec une tradition perdue, les fantômes de Noël. Et deux livres pour les jours qui viennent : le diable à Moscou, et une histoire du monde vue depuis l'Asie centrale.",
+   "outro": "Voilà pour cette veillée. Un mot sur les sources.\n\nPour Buzzati, je me suis appuyée sur l'essai de Joanna Kavenna, dans la Literary Review, et sur une critique publiée par The Strategy Bridge. L'essai de l'université de Manchester était fermé. Pour le loup-garou, j'ai lu le texte lui-même, dans une traduction anglaise de mille neuf cent onze, libre de droits. Et chez Reactor, deux articles sur les fantômes de Noël ne s'ouvraient pas.\n\nSi tu racontes une histoire demain, commence doucement, et baisse un peu la lumière. Bonne lecture, et bonne soirée.",
+   "chapters": [
+    {
+     "id": "tartares",
+     "title": "L'œuvre : Le Désert des Tartares, ou l'art de rester",
+     "kicker": "Dino Buzzati, 1940 · fond",
+     "summary": "Le Désert des Tartares (Dino Buzzati, 1940), en bibliothèque : un jeune officier rejoint un fort où l'on guette un ennemi qui ne vient pas. Le roman est né de la routine d'un journaliste. Deux lectures s'opposent : une vie gâchée, ou une vie tenue par un but.",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "« Il me semblait souvent que cette routine ne finirait jamais, et qu'elle dévorerait toute ma vie, pour rien. » Celui qui parle n'est pas un soldat. C'est un journaliste, employé au Corriere della Sera, à Milan. Dino Buzzati s'ennuie au bureau. Il en tire un roman de garnison, écrit en mille neuf cent trente-huit et publié deux ans plus tard, alors qu'il n'a jamais été militaire.\n\nLe point de départ est d'une simplicité totale. Giovanni Drogo, jeune officier, reçoit sa première affectation. C'est le fort Bastiani, perdu dans la montagne. Devant, un désert de pierre. Au-delà, dit-on, les Tartares. Un jour, ils attaqueront. Il faut donc surveiller. Drogo regarde l'endroit, et n'a qu'une idée : repartir. On lui conseille de patienter un peu, quelques mois, pour la forme.\n\nJe m'arrête là pour l'intrigue. L'important est ailleurs, dans la façon dont le piège se ferme. Il n'y a pas de méchant. Personne ne retient Drogo. Il prend des habitudes. Il connaît les bruits du fort et l'heure de la relève. Et puis il y a cette plaine, où il se passera forcément quelque chose. Partir maintenant, ce serait peut-être partir la veille.\n\nBuzzati écrit ça avec une prose très claire, presque administrative. Le vertige vient du temps. Une journée prend dix pages. Puis, d'une phrase à l'autre, des années ont disparu. Le lecteur fait exactement la même erreur que le personnage. Il ne les a pas vues passer.\n\nQue faut-il en penser ? Les deux critiques que j'ai lus ne sont pas d'accord. Le premier est un militaire. Pour lui, c'est un avertissement adressé à ses camarades. Une vie dépensée à se préparer, sans jamais la vivre. Il avoue qu'il avait envie de crier à Drogo de redescendre, de prendre des vacances, de tomber amoureux.\n\nJoanna Kavenna, dans la Literary Review, voit autre chose. Drogo attend, c'est vrai. Mais parce qu'il attend, chacune de ses journées compte. Elle cite l'essayiste Nassim Taleb, qui lui trouve la simplicité apaisante d'une vie à un seul but. Et elle remarque que nous faisons tous la même chose. On se lève, on adopte des routines, on espère. La question n'est pas d'attendre ou non. C'est la manière.\n\nElle termine sur une ironie que je trouve très belle. Buzzati avait peur que son travail quotidien ne lui mange la vie. De cette peur, il a fait le livre qui lui a survécu. La routine a donc servi à quelque chose, mais il fallait la regarder en face.\n\nSur l'étagère, il a un voisin naturel, Sur les falaises de marbre, d'Ernst Jünger, paru à la même époque. Là aussi, on observe une frontière, et là aussi, la menace grandit pendant qu'on s'occupe d'autre chose. Chez Jünger, elle est réelle. Chez Buzzati, on se demande longtemps si elle existe. Et si le plus inquiétant, dans un fort, était l'envie d'être attaqué ?",
+     "flag": "Quelques détails du début du roman et la comparaison avec Jünger viennent de notre mémoire. Fin non dévoilée ; les deux critiques lues, elles, la racontent. Citation de Buzzati traduite de l'anglais.",
+     "sources": [
+      {
+       "label": "Literary Review",
+       "url": "https://literaryreview.co.uk/dino-buzzati-the-tartar-steppe"
+      },
+      {
+       "label": "The Strategy Bridge",
+       "url": "https://thestrategybridge.org/the-bridge/2020/4/8/time-slips-by-reviewing-the-tartar-steppe"
+      }
+     ]
+    },
+    {
+     "id": "corbet",
+     "title": "Les racines : l'homme qui a vidé l'Angleterre de ses loups",
+     "kicker": "Moyen Âge · histoire",
+     "summary": "En 1281, Édouard Ier charge Peter Corbet de détruire les loups dans cinq comtés de l'ouest. Robert Eggers en a tiré l'idée de Werwulf, en salle aux États-Unis le 25 décembre. L'explication par la laine est contestée : le roi protégeait surtout son gibier, et occupait un baron puissant.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "transition",
+     "script": "Peter Corbet, lui, n'attendait pas l'ennemi derrière un mur. Il allait le chercher. C'est un chevalier du Shropshire, à la frontière du pays de Galles. En mille deux cent quatre-vingt-un, il reçoit du roi Édouard Premier un ordre écrit. Prendre des hommes et des chiens. Et détruire les loups, tous ceux qu'il trouvera, dans cinq comtés de l'ouest.\n\nOn reparle de lui cette semaine à cause d'un film. Robert Eggers, le réalisateur de The Witch et de Nosferatu, sort Werwulf le jour de Noël aux États-Unis. Il raconte être tombé sur cette histoire dès ses premiers jours de recherche. Et il a eu une idée de conteur. S'il n'y a plus de loups, il n'y a plus de loup-garou. Son film devait donc se passer juste avant la grande chasse. Et si l'homme engagé pour tuer les loups en était un ?\n\nPourquoi le roi voulait-il cette chasse ? La réponse habituelle est la laine. L'Angleterre vit de ses moutons, la laine se vend dans toute l'Europe, et la couronne la taxe. Le loup mange le mouton, donc le roi supprime le loup. C'est propre. C'est la version que reprend Eggers.\n\nLes historiens interrogés par le site History sont moins convaincus. À la fin des années mille deux cent soixante-dix, les troupeaux s'effondrent, c'est vrai. Mais à cause d'une maladie de peau, la gale. Les loups en prennent quelques milliers, sur des millions de bêtes. Une seule expédition de pillage sur la frontière en coûtait autant.\n\nAleks Pluskowski, qui a consacré un livre aux loups du Moyen Âge, propose deux autres raisons. La première, c'est le gibier. Le roi chasse le cerf dans ses forêts. Le loup aussi. Ce sont deux concurrents, et un seul signe les décrets. La seconde est politique. Corbet est un baron de frontière, avec sa petite armée. L'envoyer courir les bois pendant des années, c'est une façon élégante de l'occuper.\n\nLa campagne dure environ neuf ans. Des chiens, des archers, des hommes avec des épieux. Une légende veut que Corbet ait tué le dernier loup de la région dans la forêt de Dean. En réalité, il en restait ailleurs, et l'espèce ne disparaît d'Angleterre que deux siècles plus tard. Mais des meutes ont été brisées, et elles ne se sont pas reformées.\n\nCe qui me touche, c'est l'écart entre la bête et son image. Les bestiaires de l'époque décrivent un monstre aux yeux qui brillent, qui suit les hommes sans se laisser voir, et garde sur eux un étrange pouvoir. Au même moment, au Japon, rappelle un spécialiste, des paysans vénéraient le loup, parce qu'il protégeait les rizières des cerfs et des sangliers. Même animal. Autre récolte.\n\nEt un siècle avant Corbet, une femme écrivant à la cour avait déjà pris la défense du monstre. Dans son histoire, le loup est la personne la mieux élevée du château.",
+     "flag": "Le « dernier loup » de 1290 est une légende. Disparition des loups en Angleterre située par les historiens sous Henri VII (1485-1509). Date de sortie française du film non vérifiée.",
+     "sources": [
+      {
+       "label": "History",
+       "url": "https://www.history.com/articles/wolf-extinction-england-peter-corbet"
+      },
+      {
+       "label": "Reactor",
+       "url": "https://reactormag.com/robert-eggers-medieval-history-werwulf-plot/"
+      },
+      {
+       "label": "Historic UK",
+       "url": "https://www.historic-uk.com/HistoryUK/HistoryofEngland/Great-Wolf-Slayers-Of-England/"
+      }
+     ]
+    },
+    {
+     "id": "bisclavret",
+     "title": "Les racines : Bisclavret, le loup-garou bien élevé",
+     "kicker": "Marie de France, douzième siècle · texte lu",
+     "summary": "Bisclavret, lai de Marie de France : un baron breton devient loup trois jours par semaine, et sa femme lui fait voler ses vêtements. Le récit est raconté en entier, avec un avertissement. Ici, le monstre garde sa raison et sa loyauté.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "Une femme et son mari se parlent, tard, dans une chambre. Trois jours par semaine, il disparaît. Elle lui demande où il va. Il refuse. Elle insiste, avec beaucoup de douceur. Alors il finit par le dire : j'entre dans la forêt, et je deviens loup.\n\nLe texte s'appelle Bisclavret. C'est un lai, un court récit en vers, écrit au douzième siècle par Marie de France. Je préviens, je raconte tout, la fin comprise. L'histoire a plus de huit cents ans.\n\nMarie commence par poser le décor attendu. Le loup-garou, dit-elle, est une bête féroce, qui rôde et dévore les hommes. Tout le monde sait ça. Et son récit va faire exactement l'inverse.\n\nLa femme pose encore une question. Que fais-tu de tes vêtements ? Il ne veut pas répondre. S'il les perd, il restera loup pour toujours. Elle insiste encore, et il cède : ils sont cachés dans une pierre creuse, près d'une vieille chapelle. Elle prend peur. Elle appelle un chevalier qui l'aime depuis longtemps, et l'envoie voler le paquet. Le baron ne revient pas. Elle épouse le chevalier.\n\nUn an passe. Le roi chasse, et ses chiens traquent un loup tout un jour. L'animal, épuisé, court vers le roi, prend son étrier entre ses pattes, et lui baise le pied. Le roi est stupéfait. Il arrête la chasse, et ramène la bête au château. Elle dort dans sa chambre. Elle est douce avec tous.\n\nSauf deux fois. Quand le chevalier vient à la cour, le loup se jette sur lui. Et quand l'ancienne épouse se présente, il lui arrache le nez. On va l'abattre. Un conseiller fait alors un raisonnement d'enquêteur. Cette bête n'a jamais attaqué personne d'autre. Il y a donc une raison. Cherchons-la.\n\nLa femme avoue sous la torture, le texte ne le cache pas. On rapporte les vêtements, on les pose devant le loup. Et il ne bouge pas. Il fait semblant de ne pas les voir. Le conseiller comprend encore une fois avant les autres : il a honte. On ne redevient pas un homme devant du monde. Il faut le laisser seul, dans une chambre, porte fermée. Quand le roi revient, il trouve un chevalier endormi dans son propre lit.\n\nCette scène me paraît la clé. Ce qui prouve l'humanité de Bisclavret, ce n'est pas qu'il se transforme. C'est la pudeur, pendant qu'il est encore loup.\n\nOn peut trouver le récit injuste avec l'épouse. Elle découvre qu'elle dort à côté d'une bête, elle a peur, et l'histoire ne lui pardonne rien. Des spécialistes en débattent encore. Mais Marie juge sur un seul critère, la parole donnée. Le mari a dit la vérité. Elle s'en est servie contre lui.\n\nDes siècles de films nous ont appris à craindre le loup dans l'homme. Marie de France raconte le contraire, un homme qui tient bon à l'intérieur du loup. Huit siècles plus tard, c'est encore sa version qui surprend.",
+     "flag": "Fin dévoilée, annoncée à l'oral. Texte lu dans la traduction anglaise d'Eugene Mason (1911), domaine public. La lecture de la scène des vêtements et la remarque sur l'épouse sont nôtres.",
+     "sources": [
+      {
+       "label": "Project Gutenberg",
+       "url": "https://www.gutenberg.org/files/11417/11417-h/11417-h.htm"
+      },
+      {
+       "label": "Wikipédia",
+       "url": "https://en.wikipedia.org/wiki/Bisclavret"
+      }
+     ]
+    },
+    {
+     "id": "carnet-paderborn",
+     "title": "Une découverte : le cahier tombé dans les latrines",
+     "kicker": "Archéologie · Allemagne",
+     "summary": "À Paderborn, un carnet de tablettes de cire vieux de huit siècles, trouvé dans des latrines, a commencé à livrer son texte. On le croyait à un marchand. C'est un cahier d'exercices : fables, textes religieux, fautes de latin, et l'écriture d'un maître.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "Au temps de Marie de France, ou peu après, un enfant apprenait le latin à Paderborn, en Allemagne. On le sait parce qu'il a fait des fautes, et qu'elles viennent de réapparaître.\n\nL'objet a été trouvé dans des latrines médiévales. C'est un petit carnet, dix centimètres sur sept et demi, à peine plus grand qu'un jeu de cartes. Des plaquettes de bois recouvertes de cire, dans une reliure de cuir ornée de fleurs de lys. L'endroit n'avait rien de glorieux, et c'est lui qui a tout sauvé. Humide, sans air, il a protégé le bois, le cuir et la cire pendant huit cents ans.\n\nQuand on l'a présenté au printemps, les archéologues imaginaient un riche marchand. Il aurait noté là ses affaires, et quelques pensées. L'écriture semblait venir d'une seule main. C'était une belle hypothèse, et elle était fausse.\n\nPour lire, il a fallu une astuce de photographe. La cire est sombre, les lettres ne sont que des rayures. Une équipe de Cologne a donc pris des images en déplaçant la lumière autour de l'objet. Sous un éclairage rasant, le moindre creux projette une ombre. En combinant les vues, le texte remonte à la surface.\n\nMarc Smith, spécialiste des écritures anciennes à l'École des chartes, à Paris, s'est chargé de la suite. Il a reconnu des passages de fables, des récits moraux, des morceaux de liturgie, et des lignes d'exercices. Surtout, il a compté plusieurs mains. L'une est sûre d'elle : c'est un maître. Les autres hésitent. Leurs lettres sont petites, donc ces élèves savaient déjà bien écrire. Mais leur latin trébuche.\n\nSous les textes, il y a d'autres traces. Des mots effacés, pour faire de la place. C'est tout le génie de la tablette de cire. Le stylet a deux bouts. Une pointe pour graver, une partie plate pour lisser. On se trompe, on efface, on recommence. Un parchemin coûtait une fortune. La cire, elle, pardonnait. On s'en est servi jusqu'à l'époque moderne.\n\nLe carnet n'est pas encore tiré d'affaire. Il baigne dans une eau sans sel, qu'on change régulièrement. Et les restaurateurs ont un problème de riches. Le bois est en si bon état que les produits chargés de le stabiliser n'arrivent pas à y pénétrer. À l'atelier, une autre équipe en fabrique une copie, pour comprendre les gestes, et pour pouvoir enfin le tenir.\n\nOn conserve les manuscrits des grands auteurs, parce que quelqu'un les a jugés importants. Presque rien ne nous reste de ceux qui apprenaient. Leurs pages étaient faites pour disparaître, et c'est ce qu'elles ont fait, sauf ici.\n\nAlors j'essaie d'imaginer la scène. Un élève, un carnet qui glisse, un cri. Et huit siècles plus tard, un professeur, à Paris, qui se penche sur la copie, et qui retrouve la faute.",
+     "flag": "Déchiffrement partiel, annoncé par Medievalists.net d'après les équipes de recherche.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/researchers-decipher-medieval-notebook-revealing-schoolwork/"
+      }
+     ]
+    },
+    {
+     "id": "fantomes-noel",
+     "title": "Une tradition perdue : les fantômes de Noël",
+     "kicker": "Dix-neuvième siècle anglais · fond",
+     "summary": "En Angleterre, au dix-neuvième siècle, on se racontait des histoires de fantômes le soir de Noël. Dickens a popularisé un usage plus ancien, déjà évoqué par Shakespeare. M. R. James lisait les siennes à la bougie. Quelques nouvelles oubliées à retrouver.",
+     "forme": "récit",
+     "ouverture": "citation",
+     "chute": "rappel",
+     "script": "« Dès que cinq ou six personnes de langue anglaise se retrouvent autour du feu, la veille de Noël, elles se mettent à raconter des histoires de fantômes. » L'humoriste Jerome K. Jerome écrit ça en mille huit cent quatre-vingt-onze, et il ajoute que rien ne nous plaît davantage, en cette saison chaleureuse, que de méditer sur des tombes et des cadavres. Il se moque. Mais on ne se moque que d'une habitude bien installée.\n\nOn l'a presque oubliée, et pourtant elle est sous nos yeux. La plus célèbre histoire de Noël, celle de Scrooge, est une histoire de fantômes. Charles Dickens la publie en mille huit cent quarante-trois. Il n'invente pas l'usage. Chez Shakespeare, déjà, un enfant déclare qu'un conte triste va mieux à l'hiver, et qu'il en connaît un, avec des esprits et des lutins. Les nuits étaient longues, il fallait bien les remplir.\n\nCe que Dickens apporte, c'est la rencontre de deux choses. La peur, et la bonté. Ses fantômes ne viennent pas pour tuer. Ils viennent corriger. Après son succès, il recommence, année après année, dans les numéros de Noël de ses revues. Il finit par se lasser, en mille huit cent soixante-huit. Il écrit à un ami qu'il a l'impression d'avoir assassiné un numéro de Noël, et que son spectre le poursuit.\n\nLes autres continuent, et beaucoup laissent tomber la morale. Vers mille huit cent quatre-vingt-six, un critique américain le regrette. On ne croit plus, dit-il, qu'un homme change en une nuit parce qu'il a fait un mauvais rêve. Reste la peur, toute seule. Henry James s'en sert pour ouvrir Le Tour d'écrou : des amis, un feu, la veille de Noël, et quelqu'un qui dit qu'il connaît une histoire.\n\nLe grand maître du genre s'appelle M. R. James, sans lien de famille avec l'autre. C'était un savant, un homme de collège. Chaque année, il écrivait un récit pour l'occasion. Il invitait des collègues et quelques étudiants dans ses appartements, il servait à boire, il ne gardait que des bougies, et il lisait. Beaucoup de ses histoires ont été écrites pour cette pièce-là, et pour ces oreilles-là.\n\nLe critique Colin Fleming a relu les oubliés. Il a une théorie sur ce qui fait une bonne histoire de Noël. Il faut d'abord qu'on soit bien. Des gens sympathiques, un repas, une maison chaude, dont on n'a pas envie de sortir. Ensuite seulement, un détail cloche.\n\nSa préférée s'appelle Smee, d'A. M. Burrage. Une grande maison, un réveillon, une partie de cache-cache dans le noir. Et au moment de se compter, il y a un joueur de trop. Une autre, d'Algernon Blackwood, commence par un homme qui boucle son sac pour les sports d'hiver. Le sac lui a été prêté. Je n'en dis pas plus.\n\nL'auteur de l'article du Smithsonian raconte que sa famille a relancé l'usage. À la place des cadeaux, chacun apporte une histoire, vraie ou inventée. Les gens sont gênés au début. Puis quelqu'un se lance, et on ne peut plus les arrêter. C'est la même chose que dans la chambre de Bisclavret, au fond : il faut un peu d'ombre pour que les gens parlent.",
+     "flag": "Sources de fond : Smithsonian Magazine (2017) et The Paris Review (2014). Nouvelles présentées d'après leur point de départ ; non relues pour l'émission. Existence de traductions françaises non vérifiée.",
+     "sources": [
+      {
+       "label": "Smithsonian Magazine",
+       "url": "https://www.smithsonianmag.com/history/plea-resurrect-christmas-tradition-telling-ghost-stories-180967553/"
+      },
+      {
+       "label": "The Paris Review",
+       "url": "https://www.theparisreview.org/blog/2014/12/19/ghosts-on-the-nog/"
+      }
+     ]
+    },
+    {
+     "id": "boulgakov",
+     "title": "À lire ensuite : Le Maître et Marguerite, de Mikhaïl Boulgakov",
+     "kicker": "Étrange et satire · fond",
+     "summary": "Le Maître et Marguerite (Mikhaïl Boulgakov, écrit dans les années 1930, publié en 1966-1967) : le diable et sa suite, dont un énorme chat noir qui parle, débarquent à Moscou. Une satire, une histoire d'amour, et un roman sur Ponce Pilate. À lire si tu as aimé l'idée de Piranèse ou de Faust.",
+     "forme": "portrait",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "script": "Restons avec un visiteur qu'on n'a pas invité, mais changeons d'échelle : une ville entière. Premier livre pour les vacances, Le Maître et Marguerite, de Mikhaïl Boulgakov.\n\nUn soir de printemps étouffant, à Moscou, deux écrivains discutent sur un banc. L'un, rédacteur en chef, explique à l'autre que Jésus n'a jamais existé. C'est la ligne officielle, dans les années trente. Un étranger très poli s'assoit près d'eux. Il est ravi. Vous ne croyez pas en Dieu ? Et au diable non plus ? Puis il annonce au rédacteur en chef comment il va mourir, et c'est pour bientôt.\n\nL'étranger est arrivé en ville avec sa suite. Un grand escogriffe à lorgnon, une rousse, un petit homme trapu avec une canine qui dépasse. Et un chat noir gigantesque, qui parle, qui boit, et qui se tient mal. En quelques jours, ils mettent Moscou sens dessus dessous. Leur méthode est cruelle et drôle. Ils n'obligent personne à mal agir. Ils proposent un appartement, de l'argent, des vêtements, et ils regardent.\n\nC'est une satire, avec des comptes à régler. Boulgakov était censuré. Il a connu les réunions d'écrivains, les logements attribués aux mieux placés, les critiques sur commande. Un essayiste, qui a relu le livre trente ans après, fait remarquer une chose importante. Boulgakov lui-même rêvait d'avoir un appartement à lui, il l'écrit dans son journal. Il se moque donc aussi de ses propres envies.\n\nEt puis un deuxième roman s'ouvre à l'intérieur du premier. On est à Jérusalem, et Ponce Pilate, qui a mal à la tête, interroge un prisonnier étrange. Ce récit-là est grave, précis, sans un sourire. Il a pour auteur un écrivain qu'on appelle le Maître, et qu'une femme, Marguerite, refuse d'abandonner.\n\nL'histoire du manuscrit vaut celle du livre. Boulgakov en a brûlé une première version. Il l'a réécrite de mémoire. Malade, il en dictait encore des corrections à sa femme, Elena. Il meurt en mille neuf cent quarante. Elle garde le texte pendant plus d'un quart de siècle, jusqu'à ce qu'on puisse le publier, coupé par la censure.\n\nPourquoi lui, pour ta bibliothèque ? Parce que tu as Faust, et que ce diable-là en descend tout droit. Parce que tu as Lovecraft et Piranèse, donc l'étrange, mais rarement l'étrange qui fait rire. Et parce que le chat ne déplairait pas à Terry Pratchett.\n\nPour qui n'est-il pas fait ? Pour qui veut une intrigue droite. Le même essayiste prévient que la première moitié est un défilé de personnages odieux, et qu'on peut se demander si le livre vaut la peine. Marguerite n'entre vraiment en scène que tard. Il faut tenir jusqu'à elle.\n\nMon verdict tient en peu de mots. C'est un livre écrit dans la peur, par un homme qui savait qu'il ne serait pas publié. Et c'est l'un des plus libres qui soient.",
+     "flag": "Livre absent de la bibliothèque. Critiques lues : The Millions, VoegelinView (lue en partie). L'année de publication varie selon les sources (1966 ou 1967), dans une version censurée.",
+     "sources": [
+      {
+       "label": "The Millions",
+       "url": "https://themillions.com/2007/07/devil-inside-review-of-mikhail-bulgakov.html"
+      },
+      {
+       "label": "VoegelinView",
+       "url": "https://voegelinview.com/revisiting-a-classic-the-master-and-margarita-by-mikhail-bulgakov/"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/117833"
+      }
+     ]
+    },
+    {
+     "id": "routes-soie",
+     "title": "À lire ensuite : Les Routes de la soie, de Peter Frankopan",
+     "kicker": "Histoire · fond",
+     "summary": "Les Routes de la soie (Peter Frankopan, 2015) raconte deux mille ans d'histoire depuis l'espace entre la Méditerranée orientale et l'Himalaya. Les critiques saluent l'ampleur, et regrettent parfois de perdre le fil. À rapprocher de Gengis Khan et de L'Empire n'a jamais pris fin, en bibliothèque.",
+     "forme": "portrait",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Où se trouve le milieu du monde ? Si tu as appris l'histoire dans une école européenne, la réponse est dans le nom : la Méditerranée, la mer au milieu des terres. La Grèce, puis Rome, puis nous. Peter Frankopan enseigne à Oxford, et il déplace le centre de quelques milliers de kilomètres vers l'est.\n\nSecond livre, donc, et c'est de l'histoire. Les Routes de la soie, paru en anglais en deux mille quinze. Son milieu du monde s'étend de la Méditerranée orientale et de la mer Noire jusqu'à l'Himalaya. L'Iran, l'Asie centrale, tous ces pays que nos manuels traversaient en une page. À partir de là, il raconte plus de deux mille ans.\n\nChaque chapitre suit une route, et ce qui y circulait. Les croyances, les fourrures, l'argent, les esclaves, la peste. Le procédé change ce qu'on voit. Prends le christianisme. On le pense européen. Pendant ses premiers siècles, rappelle Frankopan, il est largement asiatique. Il y a eu un archevêque à Merv, dans l'actuel Turkménistan, et un autre à Kachgar, aux portes de la Chine, bien avant celui de Canterbury.\n\nAutre surprise, les Mongols. Tu as un livre sur Gengis Khan, tu connais donc les villes rasées. Frankopan ne les efface pas. Mais il montre aussi des administrateurs attentifs, qui gardent des taxes basses pour attirer les marchands de Gênes et de Venise. La violence servait à soumettre. Les comptes servaient à durer.\n\nEt l'Europe ? Pendant la moitié du livre, elle est une province lointaine. Puis elle surgit, et le portrait n'est pas flatteur : un continent en guerre permanente, si habitué à se battre qu'il en a tiré sa puissance. On peut ne pas être d'accord. C'est un livre qui a une thèse.\n\nQue disent les critiques ? The National parle d'un voyage exaltant, porté par des recherches dans une douzaine de langues. Publishers Weekly admire l'ampleur, mais prévient que le lecteur occasionnel peut avoir du mal à suivre tous les fils. Le Guardian a publié une critique plus réservée. Ambitieux, souvent surprenant, et tout aussi souvent frustrant. Pour une histoire du monde, note-t-elle, commencer avec l'Empire perse, c'est tout de même sauter quelques milliers d'années.\n\nJe le rapprocherais de trois livres que tu as déjà. L'Empire n'a jamais pris fin, pour Rome vue autrement. Diamond et Graeber, pour le plaisir de voir une grande histoire contestée. Et Les Sept Piliers de la sagesse, de Lawrence, pour un morceau de cette carte au vingtième siècle, vu à hauteur de chameau.\n\nIl n'est pas fait pour qui aime rester longtemps auprès d'un seul personnage. Ici, les siècles défilent, et les gens passent vite.\n\nUn conseil de méthode, puisque c'est un gros volume. Ne le lis pas d'une traite. Un chapitre, une route, puis tu poses le livre. Dehors, il fait nuit, et tu reviens de Samarcande. C'est une assez bonne façon de veiller.",
+     "flag": "Livre absent de la bibliothèque. Critiques lues : The National, Publishers Weekly, et le début de celle du Guardian (reprise par inkl). Open Library : 15 notes seulement, donc non citées.",
+     "sources": [
+      {
+       "label": "The National",
+       "url": "https://www.thenationalnews.com/arts/book-review-peter-frankopans-the-silk-roads-pivots-history-towards-asia-1.133255"
+      },
+      {
+       "label": "Publishers Weekly",
+       "url": "https://www.publishersweekly.com/9781101946329"
+      },
+      {
+       "label": "The Guardian, via inkl",
+       "url": "https://www.inkl.com/news/the-silk-roads-by-peter-frankopan-review-a-frustrating-trail"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
