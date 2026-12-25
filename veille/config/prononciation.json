@@ -1246,5 +1246,29 @@
  [
   "\\bBisclavret\\b",
   "Bisclavrè"
+ ],
+ [
+  "\\bSkiErg\\b",
+  "ski erg"
+ ],
+ [
+  "\\bLDL\\b",
+  "L D L"
+ ],
+ [
+  "\\bW3C\\b",
+  "W trois C"
+ ],
+ [
+  "\\bHTML\\b",
+  "H T M L"
+ ],
+ [
+  "\\bMETR\\b",
+  "Méteur"
+ ],
+ [
+  "\\bDGSI\\b",
+  "D G S I"
  ]
 ]
