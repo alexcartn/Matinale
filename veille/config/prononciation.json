@@ -1270,5 +1270,29 @@
  [
   "\\bDGSI\\b",
   "D G S I"
+ ],
+ [
+  "\\bKFC\\b",
+  "K F C"
+ ],
+ [
+  "\\bXZ\\b",
+  "X Z"
+ ],
+ [
+  "\\bSHA-512\\b",
+  "cha cinq cent douze"
+ ],
+ [
+  "\\bSK hynix\\b",
+  "S K haïnix"
+ ],
+ [
+  "\\bgyurareru\\b",
+  "guiouraréru"
+ ],
+ [
+  "\\bGyurareru\\b",
+  "Guiouraréru"
  ]
 ]

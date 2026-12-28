@@ -1,0 +1,707 @@
+{
+ "version": 2,
+ "date": "2026-12-28",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Une chargeuse qui imagine cinq coups de godet avant d'en donner un, un simulateur calé sans les plans de la machine, une alarme qui apprend à se taire, et trois brevets sur l'huile qu'on fait attendre",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Nous sommes le lundi vingt-huit décembre, et l'usine à communiqués est fermée jusqu'à janvier.\n\nL'information la plus utile du jour vient d'un tas de minerai, dans un port. Une chargeuse électrique y compare cinq coups de godet dans sa tête, en moins d'un dixième de seconde, et ne donne que le meilleur. Ce n'est pas une vidéo de salon, c'est une étude, avec ses limites écrites noir sur blanc.\n\nÇa donne le fil de ce matin : qu'est-ce qu'une machine peut prévoir, et avec quoi ? Avec un modèle appris. Avec un simulateur calé sur des données de terrain. Avec une alarme qui sait ce qui est dangereux et ce qui est seulement bizarre. Ensuite, des brevets de Bosch, Deere et Kubota, où l'on parle d'huile froide et de ralenti. Puis la télématique qui devient ordinaire, des robots dans les vignes, et des brèves.",
+   "outro": "Voilà pour ce lundi. Ce qui manque.\n\nLa semaine de Noël a été vide côté constructeurs, et plusieurs articles ne donnaient que leur titre. Les cinq études sont des prépublications. Trois datent de septembre, je les reprends en rattrapage parce qu'on ne les avait jamais ouvertes. Pour Bosch et Deere, la base européenne ne m'a donné que les résumés. Les revendications de Kubota et du dépôt autrichien, je les ai lues.\n\nRien de solide sur les interfaces, les outils ni l'écoconception.\n\nCette semaine, une date à garder : le trente et un décembre, jour annoncé pour la publication officielle des normes du règlement Machines. Bonne journée.",
+   "chapters": [
+    {
+     "id": "wam",
+     "title": "La Une : cinq coups de godet imaginés, un seul donné",
+     "kicker": "Autonomie · rattrapage, étude de septembre",
+     "summary": "Une équipe a embarqué sur une chargeuse électrique XCMG un modèle qui prédit, pour cinq trajectoires de godet, la forme du tas après le passage et le volume chargé, en 72 millisecondes. En simulation, choisir ainsi réduit de 17 % le nombre de coups de godet pour vider un tas. Sur la vraie machine, les essais montrent la faisabilité, pas un gain mesuré.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Soixante-douze millisecondes. C'est le temps qu'il faut à une chargeuse pour imaginer cinq coups de godet, les comparer, et jeter les quatre moins bons.\n\nLa machine existe. C'est une XCMG électrique, avec cinq tonnes et demie de charge utile, qui déplace du minerai de fer en poudre dans un port. On lui a posé trois lidars et trois caméras autour de la cabine, un GPS précis sur le toit, et deux capteurs d'angle, un sur le bras, un sur le godet. À bord, un calculateur Nvidia du commerce.\n\nLe problème de départ, tu le connais si tu as déjà regardé un tas se vider. Chaque coup de godet change le tas. Un bon passage aujourd'hui peut laisser une face trop raide, ou un creux où le suivant ne prendra rien. Le meilleur geste dépend donc de ce que le geste d'avant a laissé.\n\nL'équipe découpe la décision en trois. D'abord, un premier modèle propose plusieurs trajectoires, apprises sur des exemples. Ensuite, une vérification géométrique, toute bête, élimine celles qui sont impossibles. Enfin, un second modèle prédit pour chacune deux choses : la nouvelle forme du terrain, et le volume dans le godet. La machine prend celle qui charge le plus, l'exécute, regarde le tas, et recommence.\n\nCe second modèle, c'est ce que les chercheurs appellent un modèle de monde. Le nom est grand, l'objet est modeste. Il reçoit une carte de hauteurs de dix mètres sur dix, la trace que va balayer le godet et la profondeur de coupe. Il rend la carte d'après. Il ne sait rien d'autre du monde, et c'est sans doute pour ça qu'il tient dans un calculateur embarqué.\n\nEst-ce que ça sert ? En simulation, oui. Sur trente-deux tas jamais vus, choisir avec le modèle demande environ dix-sept pour cent de coups de godet en moins que prendre la première proposition venue. Et l'amélioration se retrouve sur chacun des trente-deux.\n\nLes auteurs ont aussi essayé l'autre école, celle où un réseau apprend tout seul par essais et erreurs. Il vide vingt-neuf tas sur trente-deux, et reste coincé sur les trois autres. Le système en trois étages les vide tous.\n\nSur la vraie machine, le ton change, et c'est à leur honneur. Le modèle a été entraîné sur un bon millier de coups de godet, relevés pendant l'exploitation normale du port, sans l'arrêter. Il tourne à bord et la chargeuse creuse seule. Mais les essais sont trop peu nombreux pour dire qu'elle creuse mieux. Ils l'écrivent : c'est une preuve de faisabilité, pas un gain de productivité.\n\nIl y a une autre limite, plus profonde. Le système choisit le coup qui charge le plus maintenant. Il prédit bien la forme du tas après, mais il ne s'en sert pas encore pour choisir. C'est un joueur d'échecs qui voit le coup suivant et ne le regarde pas.\n\nJe retiens l'architecture. L'apprentissage propose, la géométrie interdit, la prédiction classe. Trois modules qu'on peut tester séparément, avec un filtre au milieu qui n'a rien d'appris. Pour une machine qu'il faudra un jour certifier, c'est une forme bien plus défendable qu'un réseau unique qui va de l'image au levier.",
+     "flag": "Prépublication arXiv de septembre 2026, non relue par des pairs. Le gain de 17 % vient d'un simulateur à champ de hauteurs simplifié ; les auteurs écrivent que leurs essais réels ne prouvent pas statistiquement un gain.",
+     "sources": [
+      {
+       "label": "arXiv 2609.15382",
+       "url": "https://arxiv.org/abs/2609.15382"
+      }
+     ]
+    },
+    {
+     "id": "forwarder",
+     "title": "Le dossier : caler un simulateur quand le constructeur garde les plans",
+     "kicker": "Simulation · étude du 23 décembre",
+     "summary": "Une équipe suédoise a construit un modèle multicorps d'un porteur forestier Komatsu 895 à partir de données de bord ordinaires, sans connaître les masses ni la commande de la transmission. En calant les paramètres en trois étapes, elle prédit la vitesse à 9 % près et la consommation à 12 % près, sur 51 minutes d'essais gardés à part.",
+     "forme": "analyse",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "Changeons de tas et de pays. Martin Servin et ses collègues, dans le nord de la Suède, avaient un porteur forestier de trente-cinq tonnes à simuler, et presque aucun de ses secrets.\n\nLa machine est une Komatsu à huit roues, articulée, avec une transmission hydrostatique. Le constructeur a donné la géométrie. Il n'a pas donné les masses des pièces, ni la façon dont la transmission est pilotée. La consommation, elle, est estimée par le calculateur de la machine, avec une formule que les chercheurs n'ont pas pu voir. C'est une situation très ordinaire. On l'a chaque fois qu'on veut simuler la machine d'un autre, ou un composant acheté.\n\nLeur première décision, c'est de ne pas faire semblant. Puisqu'on ne connaît ni la pompe, ni le moteur hydraulique, ni la loi de commande, on ne les modélise pas. On remplace l'ensemble, diesel compris, par un moteur équivalent avec une limite de couple et une limite de puissance. Le reste de la mécanique est détaillé : vingt-huit corps rigides, les bogies, les chenilles, l'articulation.\n\nLa seconde décision est celle qui m'intéresse. Ils ne calent pas tous les paramètres d'un coup. Ils se demandent dans quel régime chaque paramètre se voit.\n\nPremière étape, la vitesse. Quand la machine roule sur le plat, sans forcer, sa vitesse ne dépend presque que du rayon effectif des roues et des rapports. Donc on cale les rayons, et rien d'autre. Deuxième étape, l'énergie. À vitesse tenue, une pente ou un sol mou ne ralentit pas la machine, ça la fait boire davantage. On cale alors la résistance au roulement et le rendement. Troisième étape, les limites. On ne garde que les essais où la machine est à bout, plein gaz ou en forte montée, et on cale la puissance et le couple maximum.\n\nÀ budget de calcul égal, cette méthode fait un tiers de mieux que l'optimiseur qui attaque tout en même temps. Le gain ne vient pas d'un algorithme plus fin. Il vient de quelqu'un qui a réfléchi à la physique avant de lancer le calcul.\n\nLe résultat tient. Sur cinquante et une minutes d'essais gardés à part, la vitesse est prédite à neuf pour cent près, la consommation à douze. Sur le total, les erreurs se compensent en partie, et l'écart sur le carburant tombe sous trois pour cent.\n\nIl y a une surprise dans l'étude, et elle est instructive. L'équipe a voulu vérifier que son modèle de chenille servait à quelque chose. Elle l'a retiré, et le score s'est amélioré. Sur les moyennes, la chenille ne change rien. En revanche, au passage d'un fagot de rondins, le modèle sans chenille fait tomber la machine entre ses roues et lui fait grimper l'obstacle deux fois. Le vrai porteur ne le grimpe qu'une fois.\n\nAlors, faut-il garder la chenille ? Ça dépend de la question posée au modèle. Pour une consommation à la journée, non. Pour le choc dans la cabine, oui.\n\nLes auteurs ajoutent une mise en garde que je trouve précieuse. Bien prédire ne veut pas dire avoir trouvé les vraies valeurs. La masse, le roulement et le rendement peuvent se compenser. Les paramètres calés sont des paramètres utiles, pas des mesures.\n\nEn deux phrases : cale chaque paramètre là où il se voit, et choisis la finesse du modèle d'après la question. C'est vieux comme l'ingénierie. Ici, c'est chiffré.",
+     "flag": "Prépublication du 23 décembre 2026. Cinq auteurs sont liés à Algoryx, l'éditeur du moteur de simulation utilisé, et un à Komatsu Forest. Une partie des terrains de validation est commune avec ceux du calage.",
+     "sources": [
+      {
+       "label": "arXiv 2612.38806",
+       "url": "https://arxiv.org/abs/2612.38806"
+      }
+     ]
+    },
+    {
+     "id": "hrod",
+     "title": "L'alarme qui ne sonne pas quand c'est seulement bizarre",
+     "kicker": "Sécurité · étude de décembre",
+     "summary": "Des chercheurs séparent l'inhabituel du dangereux : un modèle vision-langage choisit, hors ligne, quelles variables surveiller pour chaque danger ; les données d'opérateurs sûrs fixent le seuil. Sur bouteur, pelle et chargeuse simulés, chaque danger testé est détecté, avec moins de fausses alarmes.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "Un modèle calé sait à quoi ressemble une journée normale. Mais quand la machine sort de cette normale, faut-il l'arrêter ?\n\nC'est le piège des détecteurs d'anomalie. On enregistre des heures de conduite sans accident, on apprend ce qui est habituel, et on sonne dès que ça s'en écarte. Sauf que l'inhabituel est partout. Un régime moteur un peu bruyant, une benne rouge au lieu de jaune, une vitesse plus lente que d'habitude : le détecteur sonne. Au bout de deux jours, l'opérateur le débranche.\n\nDes chercheurs proposent de couper le problème en deux questions, et de les confier à deux outils différents.\n\nPremière question : qu'est-ce qui pourrait mal tourner, et où ça se verrait ? Là, ils demandent à un modèle vision-langage. On lui montre une vidéo de la tâche, on lui décrit les signaux disponibles. Il répond par une liste de dangers et, pour chacun, par les deux ou trois signaux à regarder. Il ne travaille qu'une fois, avant, au bureau. Il n'est pas dans la machine.\n\nDeuxième question : à partir de quelle valeur est-ce anormal ? Là, on ne demande surtout pas au modèle de langage. On prend les données d'opérateurs sûrs, et on calcule le seuil.\n\nPourquoi cette séparation ? Parce qu'ils ont essayé l'autre version, où le modèle fixe aussi les seuils. Sur le bouteur, il a proposé d'alerter à soixante degrés de pente. Or les chenilles décrochent autour de cinquante et un. Il avait trouvé le bon danger, et inventé un chiffre raisonnable. Raisonnable, et trop tard de neuf degrés.\n\nMême histoire sur la chargeuse. Il demandait de garder plus d'un mètre entre l'essieu avant et la benne du camion. L'opérateur expert s'approche à moins de quatre-vingts centimètres, parce qu'il faut bien vider. La règle était donc violée à chaque cycle normal.\n\nLe cas le plus intéressant est celui du toit. La chargeuse passe sous un abri, puis lève le godet devant la benne. Lever le godet est normal. Être sous le toit est normal. Les deux ensemble, c'est l'accident. Un seuil sur la hauteur ne voit rien, un seuil sur la position non plus. Il faut surveiller les deux signaux comme un couple, et c'est ce que le modèle a choisi de lui-même.\n\nLe bilan, en simulation, sur trois machines : tous les dangers testés sont détectés. Et face à une nouveauté sans conséquence, le système sonne moins qu'un détecteur qui regarde tout. Moins, pas jamais.\n\nIl reste une question que l'étude ne ferme pas, et ses auteurs le reconnaissent. Si le modèle oublie un danger, personne ne le surveille. Sur le bouteur, il avait pensé au retournement, pas au glissement. Il s'est trouvé que la même mesure couvrait les deux. C'était de la chance, pas de la méthode.\n\nEt nous ? Toute la profession ajoute des alertes en cabine. La valeur d'une alerte se mesure à ceci : est-ce que l'opérateur lève encore la tête quand elle sonne ? Un klaxon qu'on n'entend plus, c'est une machine sans klaxon.",
+     "flag": "Prépublication de décembre 2026, essais uniquement en simulation. Le taux de fausses alarmes baisse mais ne tombe pas à zéro.",
+     "sources": [
+      {
+       "label": "arXiv 2612.24829",
+       "url": "https://arxiv.org/abs/2612.24829"
+      },
+      {
+       "label": "Site du projet",
+       "url": "https://hazard-relevant-ood-detection.github.io/"
+      }
+     ]
+    },
+    {
+     "id": "hydrostat",
+     "title": "Brevets : freiner, chauffer, choisir sa plage",
+     "kicker": "Électro-hydraulique · brevets",
+     "summary": "Trois publications de décembre sur la transmission hydrostatique. Bosch (DE102025122101A1) ajoute une double régulation, vitesse et position, au moment du freinage et de l'arrêt sous charge. Deere obtient deux brevets américains : une mise en chauffe à distance en étapes (US12830035B1) et deux plages de vitesse obtenues par la seule pompe sur chargeuse compacte (US12830033B1).",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "script": "Après les machines qui prévoient, retour à l'huile. Trois documents publiés mi-décembre parlent de la même chose, la transmission hydrostatique, et de ses trois moments ingrats : l'arrêt, le démarrage à froid et le choix de la vitesse.\n\nLe premier est de Bosch, publié en Allemagne le dix décembre. Son titre est honnête : une fonction logicielle pour réguler la vitesse et la position, en circuit fermé, sous l'effet d'une charge extérieure. Voilà la situation. Une machine est dans une pente, tu relâches la commande. La pompe revient au neutre, mais la charge pousse, l'huile fuit un peu, et la machine descend doucement. Elle est arrêtée pour le logiciel, pas pour la gravité.\n\nL'idée du dépôt, c'est de surveiller la demande de freinage. Dès qu'un arrêt est demandé, le logiciel active une régulation supplémentaire, faite de deux boucles. Toutes les deux reçoivent leur consigne de la vitesse voulue. D'après le titre, l'une tient la vitesse, l'autre la position. La sortie, c'est la commande de la pompe. Autrement dit, la machine freine, puis elle tient sa place, avec la même pompe et sans composant de plus. Le texte est aussi classé dans les entraînements de tourelle, et ça se comprend : une tourelle en dévers pose exactement la même question.\n\nLe deuxième est de Deere, délivré aux États-Unis le quinze décembre. Un seul inventeur, Bradley Dauderman. C'est la mise en chauffe à distance, écrite comme une recette. On vérifie que le frein est serré. On démarre, plateau de pompe au neutre, le temps que la pompe de gavage remplisse le circuit. On monte le ralenti, puis on le redescend, au bout d'un certain temps ou à une certaine température.\n\nJusque-là, c'est un démarreur à distance. La suite est plus fine. On incline un tout petit peu le plateau, et on décale le tiroir de balayage pour faire passer l'huile dans les carters des moteurs de roue. On chauffe donc les moteurs de translation, au bout des flexibles, là où l'huile reste froide le plus longtemps. À la fin, la machine envoie une notification : prête.\n\nLe troisième est encore de Deere, délivré le même jour. Il parle des chargeuses compactes à direction par glissement, et de leurs deux vitesses. L'habitude, c'est d'aller chercher la deuxième vitesse dans le moteur hydraulique, qui change de cylindrée. Ici, le moteur est à cylindrée fixe. Tout se passe dans la pompe. En première plage, le contrôleur limite sa course. En seconde, il l'ouvre en grand.\n\nQu'est-ce qu'on y perd ? Du couple à haute vitesse, on n'échappe pas à la physique. Qu'est-ce qu'on y gagne ? Un moteur plus simple, et un changement de plage qui n'est plus un choc mais une ligne de code. Toute la course du levier sert alors à la petite vitesse, donc le dosage devient plus fin. Le résumé ne chiffre rien de tout cela.\n\nMis côte à côte, ces trois textes racontent un même déplacement. Le matériel ne bouge pas, ou il se simplifie. Ce qui s'ajoute, c'est une séquence, une boucle, une limite. La prochaine bataille de l'hydrostatique pourrait se jouer dans la qualité de l'arrêt, et ça, aucune fiche technique ne l'affiche encore.",
+     "flag": "Seuls les résumés étaient accessibles pour ces trois documents. L'interprétation des boucles de Bosch s'appuie sur le titre et le résumé. La comparaison avec les moteurs à deux cylindrées vient de connaissances générales.",
+     "sources": [
+      {
+       "label": "Espacenet, DE102025122101A1 (Bosch)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE102025122101A1"
+      },
+      {
+       "label": "Espacenet, US12830035B1 (Deere)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS12830035B1"
+      },
+      {
+       "label": "Espacenet, US12830033B1 (Deere)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DUS12830033B1"
+      }
+     ]
+    },
+    {
+     "id": "ralenti",
+     "title": "Brevets : le ralenti qui s'écoute, le godet qui rend la pression",
+     "kicker": "Électro-hydraulique · brevets, suite",
+     "summary": "Suite du brevet Kubota du 14 décembre : une demande jumelle (EP4854958A2) explique pourquoi le ralenti d'une mini-pelle électrique ne peut pas descendre trop bas, et comment la machine apprend le bon régime. Et un inventeur autrichien (EP4858516A1) relie les vérins de levage et de bennage d'un chargeur frontal pour évacuer une surpression.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Pourquoi une mini-pelle électrique aurait-elle besoin d'un ralenti, alors que son moteur peut s'arrêter net ? On se posait la question le quatorze décembre, devant une demande de Kubota. Je proposais une hypothèse sur la viscosité de l'huile. Une demande jumelle, publiée deux jours plus tard en Europe, donne une meilleure réponse. Et cette fois, les revendications sont lisibles.\n\nSur cette machine, les leviers sont hydrauliques. Une petite pompe, entraînée par le même moteur électrique, fournit la pression de pilotage. Quand l'opérateur touche un levier, cette pression arrive sur le distributeur, et un capteur la voit monter. C'est comme ça que la machine sait qu'on lui parle.\n\nTu vois le piège. Si le ralenti est trop bas, la petite pompe n'a plus assez de pression. L'opérateur pousse le levier, et rien ne monte assez haut pour réveiller la machine. Elle dort trop profondément pour entendre qu'on l'appelle.\n\nLe ralenti idéal tient donc entre deux seuils. Au-dessus de la pression qui signale un geste. En dessous de celle qui ouvre les distributeurs en grand, parce que ça ne sert à rien quand personne ne travaille. Et avec un plancher, le régime minimal toléré par les deux pompes.\n\nLa suite est maligne. La machine cherche ce point elle-même. Au premier ralenti de la journée, elle essaie la valeur gardée en mémoire, mesure la pression, corrige, et enregistre. Les fois suivantes, elle y va directement. Et si la valeur avait changé la dernière fois, elle repart un cran plus bas, pour voir si elle peut encore économiser.\n\nL'intérêt dépasse le ralenti. Une usure de pompe, une huile différente, un froid inhabituel : tout cela déplace le bon régime, et l'algorithme le suit sans qu'on lui dise pourquoi. En prime, une valeur qui dérive de semaine en semaine raconterait quelque chose sur l'état de la pompe. Ça, le brevet ne le revendique pas dans ce que j'ai lu.\n\nLe second document n'a pas de grande entreprise derrière lui. Le déposant et l'inventeur sont la même personne, Raffael Hauer-Balogh, en Autriche. L'objet : un chargeur frontal, comme ceux des tracteurs.\n\nL'idée tient en deux tuyaux. On relie le fond du vérin de bennage au fond du vérin de levage, avec un limiteur de pression entre les deux. Puis on fait pareil côté tige. Quand quelque chose force sur l'outil et que la pression monte trop dans le vérin de bennage, l'huile ne part pas au réservoir. Elle passe dans le vérin de levage, et l'autre côté se remplit en échange.\n\nSi je lis bien, l'outil peut donc céder sous l'effort en transmettant cet effort au bras, au lieu de le gaspiller en chaleur dans un limiteur. Une variante remplace la mécanique par un capteur et une vanne électrique. Une autre ajoute un accumulateur.\n\nDeux dépôts, deux échelles, et une même élégance : ils n'ajoutent presque rien. Kubota utilise un capteur qui était déjà là. L'Autrichien utilise un vérin qui était déjà là. Ce sont souvent les idées les plus difficiles à contourner.",
+     "flag": "Suite du sujet du 14 décembre 2026, autre document de la même famille technique. Revendications lues pour les deux textes. L'usage visé par le dépôt autrichien est ma lecture des revendications, le texte complet n'a pas été lu.",
+     "sources": [
+      {
+       "label": "Espacenet, EP4854958A2 (Kubota)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4854958A2"
+      },
+      {
+       "label": "Espacenet, EP4858516A1 (Hauer-Balogh)",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4858516A1"
+      }
+     ]
+    },
+    {
+     "id": "vcycle",
+     "title": "Le V de la chargeuse : calculer le chemin ou l'imiter",
+     "kicker": "Autonomie · rattrapage, deux études de septembre",
+     "summary": "Deux façons d'automatiser le cycle en V. La première planifie puis poursuit la trajectoire avec un modèle appris et une commande prédictive en 25 millisecondes, mais finit à plus d'un mètre de sa cible intermédiaire. La seconde imite l'opérateur à partir de caméras, de lidar et de langage, et résiste mieux à la perte des caméras.",
+     "forme": "débat",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "script": "Vingt-cinq millisecondes par décision, et un mètre seize d'écart au point de rebroussement. Ces deux chiffres viennent de la même étude, et ils résument assez bien où en est l'automatisation du cycle le plus banal du chantier.\n\nLe cycle en V, c'est tas, marche arrière, camion. Une chargeuse le fait des centaines de fois par jour. Deux équipes l'ont attaqué en septembre, par deux bouts opposés.\n\nLa première calcule. Elle planifie d'abord la marche arrière et l'approche du camion d'un seul tenant, pour que le point de rebroussement serve aux deux. Puis elle suit ce chemin avec une commande prédictive. Le sel de l'affaire, c'est le modèle. Une chargeuse articulée est une horreur à mettre en équations. L'équipe apprend, sur des données simulées, une représentation où la dynamique devient presque linéaire. Et sur du presque linéaire, l'optimisation va très vite. Pas une seule décision n'a dépassé le temps imparti, sur plus de six cents.\n\nMais regarde l'arrivée. Devant le tas, un demi-mètre d'erreur. Au point de rebroussement, plus d'un mètre, et onze degrés de travers. Devant le camion, vingt centimètres. La méthode rattrape au dernier moment ce qu'elle a laissé filer au milieu. Le tout en simulation, sur une manœuvre.\n\nLa seconde équipe imite. Elle prend des enregistrements d'une vraie chargeuse, avec les images avant et arrière, les lidars, une consigne en langage, et elle entraîne un réseau à prédire ce que l'opérateur a fait. Il sort la vitesse, la direction, la levée et le bennage.\n\nLe résultat le plus parlant est une panne provoquée. On coupe les caméras. Le modèle qui n'a que des images s'effondre : son erreur est multipliée par plus de deux. Celui qui dispose aussi du lidar se dégrade nettement moins. Son erreur de vitesse, par exemple, triple au lieu d'être multipliée par huit. Il continue de voir la distance, même quand il ne voit plus la scène.\n\nAlors, calculer ou imiter ? Les défenseurs du calcul ont un argument lourd : quand ça rate, on sait pourquoi. L'écart au rebroussement a une cause, on peut la chercher dans le modèle ou dans les poids du correcteur. Les défenseurs de l'imitation en ont un autre : le vrai chantier contient de la poussière, des ornières et un camion mal garé, et personne ne l'écrira en équations.\n\nJe note quand même une asymétrie. La première équipe a fermé la boucle : sa machine virtuelle subit ses propres erreurs. La seconde compare des prédictions à un enregistrement, sans jamais toucher au volant. Or une petite erreur qui se répète, dans un film, ça reste petit. Sur une machine, ça l'envoie dans le camion.\n\nCe qui manque aux deux est donc la même chose, des kilomètres réels. Le système du port, au début de l'émission, avait mis une barrière géométrique entre l'appris et l'exécuté. Est-ce que ce ne serait pas là, plutôt que dans le choix d'une école, que se trouve la réponse ?",
+     "flag": "Prépublications arXiv de septembre 2026. La première n'est évaluée qu'en simulation, sur une manœuvre complète. La seconde est évaluée sur des enregistrements réels, pas en conduisant la machine.",
+     "sources": [
+      {
+       "label": "arXiv 2609.26580",
+       "url": "https://arxiv.org/abs/2609.26580"
+      },
+      {
+       "label": "arXiv 2609.17021",
+       "url": "https://arxiv.org/abs/2609.17021"
+      }
+     ]
+    },
+    {
+     "id": "telematique",
+     "title": "Huit millions de machines connectées, et ta mini-pelle bientôt",
+     "kicker": "Télématique · marché",
+     "summary": "Berg Insight compte 8,4 millions de systèmes télématiques de constructeurs en service fin 2025, et en prévoit 13,9 millions en 2030. Caterpillar mène avec plus d'un million de machines, devant Komatsu et Sany. L'équipement d'usine, standard sur les grosses machines, gagne les compactes.",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "rappel",
+     "script": "Toutes ces études ont besoin de données de machines. Justement, un cabinet suédois, Berg Insight, vient de compter les machines qui en envoient. Un peu plus de huit millions fin deux mille vingt-cinq, pour les seuls systèmes vendus par les constructeurs. Il en prévoit près de quatorze millions en deux mille trente.\n\nLe total compte moins que l'endroit où ça grandit. L'analyste Rickard Andersson le dit ainsi : le boîtier est désormais monté d'usine, de série, au moins sur les grosses machines, et de plus en plus sur les compactes. La mini-pelle était la dernière à passer sans être vue. C'est en train de finir.\n\nRegarde aussi la géographie. L'Europe ne pèse qu'un peu plus d'un million de machines connectées. Plus de la moitié du parc mondial est ailleurs, ni en Europe, ni en Amérique du Nord. Et dans le trio de tête, derrière Caterpillar et Komatsu, il y a Sany. JCB, XCMG, Zoomlion et Hitachi suivent, avec plusieurs centaines de milliers de machines chacun.\n\nLe classement dit donc quelque chose sur l'apprentissage. Un modèle comme celui de la chargeuse du port se nourrit de coups de godet enregistrés. Celui qui possède le plus de machines qui parlent possède aussi le plus grand cahier d'exemples. À condition de l'avoir demandé, et d'avoir enregistré autre chose qu'une position et un compteur d'heures. Le chiffre de Berg ne dit rien de cette qualité-là.\n\nIl ne dit rien non plus de l'usage. Une machine connectée dont personne n'ouvre le portail est une machine connectée quand même, dans les statistiques.\n\nIl y a un revers, et il tombe bien dans le calendrier. Un boîtier d'usine, c'est une porte. Le règlement Machines, qui s'applique dans trois semaines, demande qu'une connexion ne puisse pas altérer une fonction de sécurité. On l'a vu vendredi, c'est justement un des points que la norme des engins de terrassement ne couvre pas encore. Et le règlement européen sur la cybersécurité des produits arrive derrière, à la fin de l'année prochaine.\n\nDonc le mouvement est double. D'un côté, la télématique devient un équipement banal, comme le siège ou le rétroviseur. De l'autre, elle devient un organe qu'il faut défendre, tenir à jour et documenter pendant toute la vie de la machine. Le boîtier coûte de moins en moins cher. Le garder en bonne santé pendant quinze ans, c'est une autre ligne du budget.",
+     "flag": "Estimations et prévisions d'un cabinet d'études, lues dans la reprise d'IoT Insider ; le rapport complet est payant.",
+     "sources": [
+      {
+       "label": "IoT Insider",
+       "url": "https://www.iotinsider.com/industries/transport/construction-equipment-telematics-market-to-reach-14m-connected-machines-by-2030"
+      }
+     ]
+    },
+    {
+     "id": "vignes",
+     "title": "Des vignes plantées pour les robots",
+     "kicker": "Machines autonomes · agriculture",
+     "summary": "En Angleterre, où la vigne s'étend, Farmers Guardian passe en revue les robots de vignoble : le Bakus de VitiBot travaille déjà sur plus de 60 hectares à Silverhand Estate ; New Holland, Merlo, Yanmar et Free Green Nature suivent. L'atout d'un vignoble neuf : on peut le dessiner pour la machine.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Dans le sud-est de l'Angleterre, un engin électrique haut sur pattes passe au-dessus des rangs de vigne, tond, désherbe, et tourne au bout sans personne à bord. Il s'appelle Bakus, il est fabriqué par VitiBot, une entreprise française, et il travaille déjà sur plus de soixante hectares dans un domaine nommé Silverhand.\n\nPourquoi l'Angleterre ? Parce que le climat change, que la vigne y avance, et surtout parce qu'on y plante aujourd'hui. Le magazine Farmers Guardian fait une remarque simple, et je la trouve forte. Dans un vieux vignoble, le robot doit s'adapter à des rangs tracés pour des tracteurs étroits. Dans un vignoble neuf, on peut décider de l'écartement et de la largeur du demi-tour en pensant au robot. Le Bakus, par exemple, demande cinq mètres en bout de rang. Mieux vaut le savoir avant de planter.\n\nEt il y a déjà du monde pour ce marché. New Holland a montré un prototype à chenilles large de soixante-dix centimètres. Il pèse une tonne, et ses outils sont entraînés à l'électricité, sans circuit hydraulique classique. L'italien Merlo a présenté un petit porteur électrique, avec un laser à trois cent soixante degrés pour les obstacles et un retour automatique à sa base.\n\nYanmar est de la partie avec son robot enjambeur, né pour pulvériser dans les pentes de Champagne. La nouveauté est intéressante d'un point de vue de machine. On remplace la cuve de pulvérisation par une centrale hydraulique, et le même porteur se met à travailler le sol et à tondre. Une version plus haute est en développement.\n\nLe plus étrange est italien aussi, il s'appelle Icaro. Il avance avec un petit diesel et une transmission électrique aux quatre roues, et il éclaire les feuilles avec des ultraviolets. L'idée est de neutraliser les champignons et de stimuler les défenses de la plante, donc de moins traiter. C'est ce que promet le fabricant, et l'article ne rapporte pas d'essai pour le confirmer.\n\nQuel rapport avec un chantier ? Le contraste. La vigne offre des rangs droits, des tâches répétées, une carte faite une fois pour toutes, et presque personne sur le passage. Un chantier de ville n'offre rien de tout cela. C'est pour cette raison que l'autonomie arrive d'abord dans les mines, les ports et les champs, et que la pelle au milieu de la rue passera après.\n\nMais l'idée de planter pour le robot, elle, voyage très bien. Un dépôt, une carrière, une plateforme de recyclage, ça se dessine aussi. Quelque part en Angleterre, un viticulteur est peut-être en train de poser ses piquets un peu plus loin que son père ne l'aurait fait. Il laisse la place à quelqu'un qui n'a pas d'épaules.",
+     "flag": "Caractéristiques données par les constructeurs et reprises par le magazine, sans essai indépendant.",
+     "sources": [
+      {
+       "label": "Farmers Guardian",
+       "url": "https://www.farmersguardian.com/content-hub/4539840/uk-expanding-vineyard-diversifications-provide-fertile-ground-adoption-autonomy"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une médaille pour deux opérateurs, un soudeur qui voit l'arc, un cap pour bauma",
+     "kicker": "Concurrence · faits et annonces",
+     "summary": "HD Construction Equipment remet des médailles d'or à deux opérateurs coréens qui ont dégagé des glissements de terrain avec leur pelle. Sany fait souder ses flèches de grue par sept robots qui corrigent seuls. Wacker Neuson précise ses plans : dumpers électriques en 2027, applications autonomes en vue de bauma 2028.",
+     "forme": "brèves",
+     "ouverture": "personnage",
+     "chute": "ouverture",
+     "script": "On termine avec des humains, pour changer. Choi Han-il et Shim Young-seop sont opérateurs en Corée du Sud, et ils vont recevoir une médaille en or pur. En août, le premier a refait gratuitement des fossés et des routes de son comté avant les pluies. Le second a sorti sa propre pelle pour dégager la boue après des glissements de terrain. Le prix vient de HD Construction Equipment, et il s'appelle, en toute simplicité, la bonne pelle.\n\nHuit personnes l'ont reçu depuis l'an dernier. Dans la liste, il y a un opérateur qui a sorti des habitants bloqués dans une vallée inondée, et un autre qui a arrêté une voiture folle avec sa machine. Les lauréats y gagnent deux inspections gratuites par an. C'est de la communication, évidemment. C'est aussi la seule de la semaine où quelqu'un a fait quelque chose d'utile avec une pelle.\n\nEn Chine, Sany parle de soudure. Dans une usine du Hunan, sept robots assemblent des flèches de grue. Jusqu'ici, un soudeur surveillait chaque robot, télécommande en main, et corrigeait en regardant le cordon. Désormais, le robot voit le joint malgré la lumière de l'arc, et ajuste lui-même sa torche et sa vitesse. L'entreprise annonce cent kilomètres de soudure cumulés à la fin de l'année. C'est un communiqué, sans un mot sur le taux de reprise. C'est pourtant le seul chiffre qu'un responsable de soudure demanderait.\n\nEnfin, Wacker Neuson. On avait parlé de ses ambitions pour deux mille vingt-sept. Deux précisions sont arrivées depuis. L'année prochaine verra des dumpers électriques de plusieurs tailles. Et le directeur commercial, Alexander Greschner, dit préparer déjà bauma deux mille vingt-huit, avec des solutions pour des applications autonomes. Il ne dit pas lesquelles.\n\nRetiens quand même le signal. Un spécialiste européen du compact, pas un géant de la mine, met le mot autonome dans son calendrier de salon. Il reste un peu plus d'un an pour savoir ce qu'il recouvre : un dumper qui suit son chef, ou une vraie machine seule.",
+     "flag": "Les chiffres de Sany viennent d'un communiqué. Wacker Neuson : suite du sujet du 18 décembre, seul l'élément bauma 2028 et les dumpers électriques sont repris.",
+     "sources": [
+      {
+       "label": "Chosun Biz",
+       "url": "https://biz.chosun.com/en/en-industry/2026/12/27/HFCA4ISSLZD4ZA6ZA6ORZCHYO4/"
+      },
+      {
+       "label": "Yahoo Finance, communiqué Xinhua Silk Road",
+       "url": "https://finance.yahoo.com/technology/ai/articles/xinhua-silk-road-ai-powered-005700361.html"
+      },
+      {
+       "label": "Heavy Quip Magazine",
+       "url": "https://www.heavyquipmag.com/2026/12/26/wacker-neuson-2027-plans-mini-excavators-wheel-loaders/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "Une porte dérobée restée un an dans Linux, des amendes qu'on ne peut plus payer en ligne, trois labos qui ferment la porte aux casseurs de codes, et un homme qui a passé quatre jours à imiter une souris",
+   "intro": "A: Bonjour, et bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui discutent à partir d'articles lus.\nA: Lundi vingt-huit décembre. Pendant que tu mangeais de la bûche, Google a trouvé une porte dérobée dans un petit programme que presque personne ne regarde. Elle y était depuis un an.\nB: On parlera aussi de codes secrets, de caméras à Londres, et de la part du monde que Nvidia mange dans les usines de puces.\nA: Et d'une question toute simple. Comment un site sait-il que c'est bien une main qui tient la souris ?",
+   "outro": "A: Voilà pour ce lundi. Ce qui manque.\nB: Sur la porte dérobée, on a lu trois articles et l'analyse d'un développeur, pas le message d'origine de Google. Pour les notes de cryptographie d'Anthropic, le dépôt ne s'ouvrait pas, on s'appuie sur ceux qui l'ont lu.\nA: OpenAI a aussi mis en ligne, le vingt-cinq décembre, un nouveau manuscrit sur la conjecture de Birch et Swinnerton-Dyer, qui prétend aller jusqu'à la formule complète. On n'a pas pu l'ouvrir. On en reparlera quand quelqu'un l'aura relu.\nB: Et à Hambourg, le grand congrès du Chaos Computer Club a commencé hier. Il dure jusqu'à mercredi, donc la semaine ne sera pas si calme.\nA: Bonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "anacron",
+     "title": "L'histoire du jour : la ligne d'erreur qui cachait une clé",
+     "kicker": "Cybersécurité · logiciel libre",
+     "summary": "Des chercheurs de Google ont trouvé une porte dérobée dans anacron, l'outil Linux qui rattrape les tâches programmées. Ajoutée en décembre 2025 par un contributeur nommé « Henri P », elle est passée dans Debian en test, Ubuntu 26.10 et Kali. Elle permet à qui possède un fichier précis de devenir administrateur. Correctifs publiés, aucune attaque confirmée.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "A: Décembre deux mille vingt-cinq. Quelqu'un qui signe Henri P signale un problème dans un petit outil de Linux. Et comme il est serviable, il envoie aussi la solution.\nB: L'outil s'appelle anacron. Il fait un travail de concierge. Ton ordinateur devait lancer une sauvegarde à trois heures du matin, mais il était éteint. Anacron s'en aperçoit au réveil, et la lance.\nA: La correction d'Henri P ajoute une vérification. Avant d'exécuter une tâche, on contrôle son empreinte, pour être sûr que personne n'a modifié le fichier. Donc une amélioration de sécurité.\nB: Quelqu'un la relit, elle est acceptée, et elle part dans Debian.\nA: Et pendant un an, il ne se passe rien. Le vingt-trois décembre dernier, des chercheurs de Google préviennent Debian. Ils passaient des paquets en revue, et la vérification d'Henri P faisait autre chose que vérifier.\nB: C'est là que ça devient beau, au mauvais sens du terme. Le code surveille un dossier où n'importe quel programme peut écrire. Il attend un fichier d'une taille précise, avec un nom calculé d'après l'heure.\nA: S'il le trouve, il en calcule l'empreinte et la compare à une valeur secrète. Où est rangée cette valeur ? Dans un message d'erreur. Une chaîne de caractères sans allure, au milieu du code, comme il y en a des centaines.\nB: Et si l'empreinte correspond, anacron exécute le contenu du fichier, avec tous les droits. En passant par sa fonction d'envoi de courriels, pour que ça se voie moins.\nA: Conséquence amusante, si on veut. Google ne sait pas ce que le fichier contenait. On a la serrure, on a l'empreinte de la clé, on n'a pas la clé. Seul l'auteur l'a.\nB: Attends, soyons précis sur la portée. Ce n'est pas une porte ouverte sur Internet. Il faut déjà être entré dans la machine, avec un petit compte, et ça te fait passer administrateur.\nA: Exact. Et la version stable de Debian n'a jamais reçu ce code. Ubuntu en version longue durée non plus. Sont touchés Debian en test, Kali, et Ubuntu vingt-six dix, qui est installée sur de vraies machines.\nB: Les correctifs sont sortis pendant les fêtes. Aucune attaque confirmée à ce jour.\nA: Tout le monde a pensé à la même chose. L'affaire XZ, en deux mille vingt-quatre. Un inconnu avait gagné la confiance d'un mainteneur épuisé pendant des années, puis glissé son piège.\nB: Et justement, Matthew Garrett, un développeur très connu dans ce monde-là, dit que ce n'est pas pareil. Pas de manipulation, pas de prise de pouvoir. Une correction, une relecture, et c'est passé. Les remèdes proposés après XZ n'auraient rien arrêté.\nA: Il écarte aussi les solutions faciles. Blâmer le mainteneur ? Non, le code avait l'air compliqué, pas louche. Exiger deux relecteurs pour chaque modification ? Il n'y a pas assez de bras.\nB: Et ensuite il fait une expérience. Il donne la modification à un modèle de langage de milieu de gamme. Le modèle la signale tout de suite. Puis il donne le programme déjà compilé, sans le code source, au plus petit modèle de la même maison. Il trouve aussi.\nA: Garrett prévient lui-même qu'il a un employeur qui rend cette remarque intéressée. Il ne dit pas lequel. On le signale, et on garde l'expérience, parce que n'importe qui peut la refaire.\nB: Moi, elle me convainc. Un relecteur humain regarde ce que le code prétend faire. La machine, elle, ne se laisse pas endormir par une bonne description.\nA: Elle se laisse endormir autrement. Celui qui écrira la prochaine porte la passera d'abord dans les mêmes modèles, jusqu'à ce qu'ils ne disent plus rien.\nB: C'est vrai. Mais ça lui coûtera plus cher qu'un message d'erreur.\nA: Reste ce que Garrett appelle une question hérétique. Pour protéger du logiciel libre, faut-il dépendre d'un outil qui ne l'est pas ?",
+     "flag": "L'identité et le but de l'auteur du code sont inconnus. Les versions stables de Debian et les versions longue durée d'Ubuntu ne sont pas touchées, d'après les articles lus.",
+     "sources": [
+      {
+       "label": "BleepingComputer",
+       "url": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
+      },
+      {
+       "label": "Security Online",
+       "url": "https://securityonline.info/anacron-backdoor-debian-ubuntu/"
+      },
+      {
+       "label": "Matthew Garrett",
+       "url": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/"
+      }
+     ]
+    },
+    {
+     "id": "amendes",
+     "title": "Le site des amendes est fermé, pas le compteur",
+     "kicker": "Fuite de données · France",
+     "summary": "Amendes.gouv.fr est hors ligne depuis le 24 décembre, après la publication par un pirate de 2,7 millions de références d'amendes. Aucun délai supplémentaire n'était annoncé dimanche soir. On peut payer par téléphone, chez un buraliste agréé ou par chèque. L'Intérieur évoque un prestataire de paiement.",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "script": "B: Plus près de chez nous, une fuite avec un effet très concret. Le site officiel pour payer ses amendes est fermé depuis le vingt-quatre décembre.\nA: Et les amendes continuent de grossir. C'est ça, l'information. Dimanche soir, le ministère de l'Intérieur n'avait accordé aucun délai de plus.\nB: Raconte ce qui a fui.\nA: Un pirate a publié deux millions sept cent mille références d'amendes. Avec des montants, des dates, des historiques de paiement. Et dans un bon million de dossiers, des numéros de carte bancaire incomplets.\nB: Il prétend en avoir des milliards de lignes.\nA: Le site FrenchBreaches a analysé ses fichiers et n'en a trouvé aucune preuve. Le ministère assure qu'aucune donnée personnelle n'est touchée, et que l'agence des amendes n'a pas été piratée. Ce serait un prestataire, chargé du paiement en ligne. Il ne le nomme pas.\nB: Ce qui, pour toi, n'est pas une excuse.\nA: Non, c'est une description. L'État sous-traite, le sous-traitant fuit, et on répond que l'État n'a pas fui. Pendant ce temps, le parquet de Paris enquête, et l'agence nationale de cybersécurité a confirmé la compromission.\nB: Bon, le pratique. On a une amende sur le frigo, on fait quoi ?\nA: Trois chemins. Le téléphone, d'abord, au numéro inscrit sur l'avis, avec la carte bancaire. Il répond jour et nuit. Ensuite, le buraliste agréé, si le courrier porte le petit code carré. Enfin, le chèque.\nB: Et là, il y a un piège de calendrier.\nA: Oui. Par téléphone ou chez le buraliste, on a les mêmes quinze jours de plus que par Internet. Donc soixante jours en tout. Par chèque, on les perd, on revient à quarante-cinq. Au-delà, un procès-verbal courant passe de cent trente-cinq à trois cent soixante-quinze euros.\nB: Donc le téléphone gagne.\nA: Il gagne aussi contre l'arnaque. Parce que la suite est écrite d'avance. Quelqu'un va recevoir un SMS avec le bon montant, la bonne date, et quelques chiffres de sa carte.\nB: Et il va le croire, parce que tout sera vrai sauf le lien.\nA: Un numéro de carte incomplet ne permet pas de payer à ta place. Il permet de te convaincre. Alors une règle, une seule, pour les semaines qui viennent. Le vrai site est fermé. Si tu reçois un lien pour payer une amende, c'est faux. Tu reprends le papier, et tu appelles le numéro qui est dessus.",
+     "flag": "Situation lue au 27 décembre au soir. Le volume revendiqué par le pirate (des milliards de lignes) n'a pas été confirmé. Vérifier délais et moyens de paiement sur l'avis reçu.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2408395-pas-de-repit-pour-les-pv-malgre-le-piratage-du-site-des-amendes-et-limpossibilite-de-payer-en-ligne-la-majoration-court-toujours.html"
+      },
+      {
+       "label": "Geekslands",
+       "url": "https://geekslands.fr/amendes-gouv-panne-piratage-payer-pv/"
+      }
+     ]
+    },
+    {
+     "id": "crypto-verrou",
+     "title": "Le débat : trois labos ferment la porte aux casseurs de codes",
+     "kicker": "IA et cryptographie · suite",
+     "summary": "Suite : après Anthropic et OpenAI, Google limite à son tour l'usage de ses modèles Gemini pour casser la cryptographie courante. La même semaine, une équipe de Tsinghua produit des collisions pratiques sur 38 étapes de SHA-512, et Anthropic publie 222 notes de cryptographie signées par Claude, dont l'interprétation est contestée.",
+     "forme": "débat",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "B: Trente-huit étapes sur quatre-vingts. C'est jusqu'où une équipe de l'université Tsinghua, à Pékin, vient de pousser une attaque réelle contre SHA-512.\nA: Traduis, avant que quelqu'un change de mot de passe pour rien.\nB: SHA-512, c'est une machine à fabriquer des empreintes. Tu lui donnes un fichier, elle rend une empreinte unique. Enfin, qu'on espère unique. Une collision, c'est deux fichiers différents avec la même empreinte. La vraie fonction brasse les données quatre-vingts fois. Les chercheurs attaquent des versions raccourcies, pour mesurer la marge.\nA: Et la marge ?\nB: Avant, on savait faire trente-six étapes en pratique. Sitong Yuan et Hongbo Yu en font trente-huit, avec les fichiers à l'appui. La vraie fonction tient toujours. Il reste plus de la moitié du chemin.\nA: Voilà le travail normal d'un cryptographe. On attaque, on publie, tout le monde sait où en est le mur. Et c'est exactement ce que trois labos d'IA ne veulent plus que leurs modèles fassent pour le public.\nB: Google s'y est mis hier. Il ajoute des garde-fous à ses derniers modèles Gemini. Interdit de s'en servir pour casser la cryptographie courante. Anthropic l'avait décidé début décembre, on en avait parlé. Et OpenAI disait avec lui avoir trouvé des faiblesses, sans dire lesquelles.\nA: Moi, je trouve ça dangereux. La sécurité d'un code vient du fait qu'on a tous le droit de le frapper. Si trois entreprises savent où ça craque et que le reste du monde n'a pas l'outil pour vérifier, on a remplacé une science par une confidence.\nB: Prends l'autre côté. Le deux décembre, l'agence de sécurité américaine a demandé d'accélérer le passage aux codes qui résistent aux ordinateurs quantiques. Ça prend des années. Pendant ce temps, tes banques, tes mises à jour, tes messages reposent sur les anciens. Tu veux qu'un modèle public trouve la faille un mardi, pour vingt euros par mois ?\nA: Je veux que le défenseur puisse la trouver le même mardi. Un groupe bien payé, lui, trouvera un modèle sans garde-fou.\nB: Le blocage de Google est étroit. Il dit que l'enseignement reste permis, que la vérification de preuves aussi, et que porter son code vers les nouveaux algorithmes aussi. Il admet qu'il y aura des refus injustifiés.\nA: C'est lui qui juge ce qui est étroit. Et la frontière est floue, regarde les maths. Google veut aussi empêcher de réduire l'écart entre certaines classes de complexité. Ça, ce n'est pas une attaque, c'est un pan entier de l'informatique théorique.\nB: D'accord, ça, c'est large. Mais le même mois, Anthropic a fait l'inverse d'une confidence. Deux cent vingt-deux notes de cryptographie signées par Claude, publiées d'un bloc, libres de droits. Certaines aident à protéger Bitcoin contre le quantique.\nA: Publiées sans annonce, et sans accepter de corrections. Une société spécialisée, Symbolic Software, a tout relu. Elle juge que plusieurs résultats prouvent moins que leur titre. Dans un cas, la plus petite clé possible serait plus grande que l'univers observable.\nB: Elle dit aussi que d'autres notes tiennent très bien. Et un professeur de Los Angeles, Amit Sahai, y voit une ère nouvelle pour l'exploration de nouveaux codes.\nA: Donc le labo choisit ce qu'on a le droit de voir, dans un sens comme dans l'autre. Il verrouille l'attaque, et il inonde la défense.\nB: Tu préférerais le contraire ?\nA: Je préférerais un tiers. Un organisme public qui reçoive les faiblesses, avec une date limite pour les publier. On fait ça pour les failles de logiciels depuis vingt ans.\nB: Là, je te suis. Je garde le verrou, je te donne la date limite.\nA: Et moi je garde mon inquiétude. Un secret qui n'a pas de date de fin, en cryptographie, ça porte un nom. Ça s'appelle une faiblesse.",
+     "flag": "Suite du sujet du 9 décembre (Anthropic). Le nombre total d'étapes de SHA-512, 80, vient de connaissances générales. SHA-512 complet n'est pas cassé. Le dépôt d'Anthropic n'a pas été lu directement.",
+     "sources": [
+      {
+       "label": "Google DeepMind",
+       "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+       "label": "Cryptology ePrint 2026/3595",
+       "url": "https://eprint.iacr.org/2026/3595"
+      },
+      {
+       "label": "AI Brief",
+       "url": "https://dailyaibrief.com/news/anthropic-222-claude-cryptography-notes-open-problems-WfqAG7kE"
+      },
+      {
+       "label": "Bitcoin Magazine",
+       "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes"
+      }
+     ]
+    },
+    {
+     "id": "londres",
+     "title": "Londres visse les caméras au lampadaire",
+     "kicker": "Vie privée · Royaume-Uni",
+     "summary": "La police de Londres va activer début 2027 des caméras fixes de reconnaissance faciale en direct autour de Leicester Square. Elle revendique 173 arrestations lors d'un essai de six mois. Aucune loi dédiée n'encadre encore la technologie ; l'Union européenne, elle, exige un juge et des crimes graves.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "A: Changement de décor. Quelques jours avant Noël, à Londres, devant le grand magasin de bonbons de Leicester Square. Un homme est menotté. Quelques minutes plus tôt, une caméra l'a reconnu.\nB: Reconnu comment ? Il était dans un fichier ?\nA: Oui, une liste de personnes recherchées. Une camionnette de police est garée à côté, et des agents regardent défiler les visages analysés des passants. Une alerte, et ils sortent.\nB: Ça, ils le font depuis des années, avec la camionnette.\nA: La nouveauté, c'est le lampadaire. Trois caméras sont déjà fixées à un carrefour de la place. Trois autres arrivent près du quartier chinois. Elles seront allumées au début de l'année. On passe de l'opération au mobilier urbain.\nB: La police a des résultats à montrer. Un essai de six mois dans le sud de la ville, un peu plus de cent soixante-dix arrestations. Dont une femme en fuite depuis plus de vingt ans.\nA: Je ne conteste pas. Un quart des arrestations faites avec cet outil, sur un an, concernaient des violences contre des femmes et des filles. Ce n'est pas rien, et il faut le dire.\nB: Mais ?\nA: Mais il n'y a pas de loi. Le gouvernement a promis en novembre un texte spécifique et un contrôleur indépendant. Les caméras, elles, n'ont pas attendu. C'est ce que Daragh Murray, un juriste qui avait évalué les premiers essais, appelle une expérience massive sur le public, sans débat.\nB: Et chez nous, dans l'Union européenne ?\nA: Interdit par principe, avec des exceptions. Il faut chercher quelqu'un pour un crime grave, au moins quatre ans de prison encourus, et un juge doit signer. À Londres, la signature d'un policier gradé suffit.\nB: Voilà une différence nette. Même outil, même visage, deux façons de dire oui.\nA: Et puis il y a les magasins. C'est la partie qui m'inquiète le plus. Plus d'une supérette britannique sur cinq dit s'en servir. Matt Arnold, un organisateur de spectacles, s'est fait refouler à la caisse d'un supermarché parce qu'on l'avait pris pour un voleur.\nB: Erreur du logiciel ?\nA: Erreur humaine, dit l'enseigne. La machine signale, quelqu'un confirme trop vite. Et là, il n'y a ni juge, ni policier, ni avocat. Il y a un vigile, et toi avec tes courses.\nB: L'enseigne répond que huit personnes fichées sur dix ne reviennent pas voler.\nA: Ou ne reviennent pas du tout. Le chiffre ne fait pas la différence.\nB: Je te donne le point. Il me reste une hésitation. Le chef de la police dit qu'un agent qui se fie à sa mémoire se trompe davantage, et contrôle des gens pour rien. Si c'est vrai, la caméra peut réduire l'arbitraire.\nA: Si c'est vrai, ça se mesure. Par quelqu'un d'autre que lui, quartier par quartier, population par population. Alors pourquoi visser d'abord, et mesurer ensuite ?",
+     "flag": "Les chiffres d'arrestations viennent de la police. Les comparaisons de densité de caméras viennent de Comparitech, cité par CNN.",
+     "sources": [
+      {
+       "label": "CNN",
+       "url": "https://www.cnn.com/2026/12/24/europe/london-facial-recognition-cameras-surveillance-intl-gbr"
+      }
+     ]
+    },
+    {
+     "id": "euv",
+     "title": "Combien de lumière mange Nvidia",
+     "kicker": "Puces · estimation",
+     "summary": "Epoch AI estime que les puces d'IA de Nvidia ont utilisé entre 6 et 9 % de la capacité mondiale de lithographie extrême ultraviolet en 2026, contre environ 1 % en 2023. Plus de la moitié de ces expositions servent à la mémoire, pas au processeur.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "script": "B: De la lumière qui scrute à la lumière qui grave. Entre six et neuf pour cent. C'est la part de la lithographie la plus avancée du monde que les puces d'IA de Nvidia ont avalée cette année.\nA: Explique la lithographie sans sortir le tableau noir.\nB: Pour graver les plus petits motifs d'une puce, on projette une lumière extrême, dans l'ultraviolet. Une seule entreprise fabrique ces machines, ASML, aux Pays-Bas. Elles sont rares, énormes, et tout le monde fait la queue. Donc compter les passages sous cette lumière, c'est compter la vraie ressource rare.\nA: Et c'est ce qu'a fait l'institut Epoch.\nB: Oui, puce par puce. En deux mille vingt-trois, Nvidia en utilisait environ un pour cent. Trois ans plus tard, entre six et neuf. Et ça monte encore l'année prochaine.\nA: Neuf pour cent, ça reste une petite part. On nous parle d'une entreprise qui dévore tout.\nB: C'est le piège du chiffre. Il compare Nvidia à toutes les machines du monde. Or seuls trois fabricants gravent pour elle : TSMC, Samsung et SK hynix. Sur les machines qui lui sont vraiment accessibles, sa part est plus forte. Epoch dit ne pas savoir de combien.\nA: Honnête. Et la surprise ?\nB: La mémoire. On imagine que la lumière sert à graver le gros cerveau au milieu. En fait, plus de la moitié des passages servent à la mémoire posée autour. En deux mille vingt-trois, c'était deux pour cent.\nA: Qu'est-ce qui a changé ?\nB: Deux choses. Il y a beaucoup plus de mémoire par puce. Et deux des trois fabricants de mémoire sont passés à cette lumière extrême. Le troisième, Micron, s'en passe encore.\nA: Donc selon le fournisseur de mémoire, la même puce consomme plus ou moins de cette ressource.\nB: Dans un rapport de un à trois et demi, d'après leur exemple. C'est énorme. Ça veut dire que le goulet d'étranglement ne se trouve pas forcément où on le cherche.\nA: Moi, ça me fait penser aux contrôles d'exportation. On surveille le processeur, sa puissance, sa destination. Et on parle peu de la barrette d'à côté.\nB: Alors que sans elle, le processeur attend. Une puce d'IA, vue par la lumière qui la fabrique, c'est surtout un entrepôt, avec un petit bureau au milieu.",
+     "flag": "Estimation d'Epoch AI, avec de larges incertitudes sur les rendements, que les fabricants ne publient pas.",
+     "sources": [
+      {
+       "label": "Epoch AI",
+       "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share"
+      }
+     ]
+    },
+    {
+     "id": "portable",
+     "title": "Le modèle qui tient dans un sac à dos, onze mois plus tard",
+     "kicker": "IA ouverte · mesure",
+     "summary": "Selon Epoch AI, les modèles ouverts assez petits pour tourner sur un portable avec 48 Go de mémoire rejoignent le niveau des meilleurs modèles environ onze mois après. L'écart est de cinq à sept mois en code, mais de plus de deux ans pour les connaissances factuelles sans Internet.",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "rappel",
+     "script": "A: Le même institut a publié un second chiffre, et celui-là se mesure sur ton bureau.\nB: Il compare les meilleurs modèles du moment à ceux qu'on peut télécharger et faire tourner sur un ordinateur portable. Un portable cher, avec quarante-huit gigaoctets de mémoire. Résultat : onze mois de retard en moyenne.\nA: Un portable à plus de trois mille dollars, on est d'accord. Ce n'est pas l'ordinateur du salon.\nB: On est d'accord. Mais le modèle ne coûte rien après, il ne se ferme pas, et rien ne sort de la machine. Pour toi qui défends la vie privée, c'est un argument.\nA: C'en est un. Et je regarde quand même le détail. Onze mois, c'est la moyenne depuis début deux mille vingt-quatre. L'écart, lui, s'élargit. Il était de six mois au départ, il est plutôt de seize aujourd'hui.\nB: Exact. Les petits progressent régulièrement, les gros progressent plus vite.\nA: Donc ton sac à dos s'éloigne.\nB: Ça dépend de ce que tu lui demandes. En programmation et en raisonnement scientifique, le retard n'est que de cinq à sept mois. En revanche, si tu lui poses une question de culture générale sans connexion, il a plus de deux ans de retard.\nA: Logique. Raisonner, ça se compresse. Savoir la date d'une bataille, non. Il faut bien la ranger quelque part.\nB: Et ça donne un usage. Le petit modèle local pour travailler sur tes documents, avec la réponse sous les yeux. Pas pour lui demander un fait de mémoire.\nA: Il l'inventera avec beaucoup d'aplomb.\nB: L'institut a quand même codé avec les trois meilleurs sur un vrai portable, pour vérifier que c'était utilisable. Ça l'était.\nA: Ce qui me ramène à notre débat de tout à l'heure. Google, Anthropic et OpenAI mettent des verrous sur leurs modèles. Avec un an de retard, l'équivalent se télécharge, sans verrou.\nB: Un développeur, Josh Strange, a écrit hier que les labos retiraient l'échelle derrière eux. Il craint que l'étape suivante soit d'interdire les modèles ouverts.\nA: Il s'emporte un peu. Mais la question du calendrier est bonne. Si le verrou protège quelque chose, il ne le protège que onze mois. Seize, si on est optimiste.",
+     "flag": "Mesure fondée sur l'indice composite d'Epoch au 21 décembre 2026. L'écart s'élargit avec le temps ; la moyenne de onze mois cache un écart plus récent estimé à seize mois.",
+     "sources": [
+      {
+       "label": "Epoch AI",
+       "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap"
+      }
+     ]
+    },
+    {
+     "id": "souris",
+     "title": "Quatre jours pour imiter une main",
+     "kicker": "Web et robots · récit technique",
+     "summary": "Un développeur, Sylvestre, voulait automatiser un clic sur un site qui le bloquait. Il a passé quatre jours à imiter le mouvement d'une souris, courbe, vitesse et hésitations. Ce n'était pas le problème : son robot appuyait et relâchait le bouton au même instant, pile au centre.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "script": "B: Une histoire plus légère. Un développeur, Sylvestre, automatise un site. Ouvrir une page, aller sur un bouton, cliquer. Le site le bloque.\nA: Le site a raison, c'est un robot.\nB: Sauf qu'il fait un test. Même navigateur, même page, mais c'est lui qui clique à la main. Ça passe. Le programme clique, ça bloque. Donc il se dit : c'est ma souris.\nA: Et il se met en tête de l'humaniser.\nB: Pendant quatre jours. Au début, sa souris va tout droit, à vitesse constante. Personne ne bouge comme ça. Il ajoute une courbe, puis une accélération et un freinage. Il retrouve un article de mille neuf cent quatre-vingt-cinq sur le mouvement du bras, qui dit que le corps cherche le geste le moins saccadé possible.\nA: J'aime bien qu'on ressorte la biomécanique pour cliquer sur un bouton.\nB: Attends, il y a mieux. Quand on vise un bouton, on fait en réalité deux gestes. Un grand, rapide, qui tombe à côté. Et un petit, plus lent, qui corrige. Il programme les deux, il compare à plus de deux mille vrais mouvements, et ça ressemble enfin à quelqu'un.\nA: Et ça passe ?\nB: Bloqué.\nA: Ah.\nB: Il change encore la courbe. Bloqué. Alors il fait ce qu'il aurait dû faire le premier jour. Il fabrique une page vide qui enregistre tout ce que le navigateur envoie. Et il regarde.\nA: Et là ?\nB: Son robot enfonce le bouton et le relâche au même instant. Zéro milliseconde. Un doigt met plusieurs dizaines de millisecondes. Et il clique au centre exact du bouton, au pixel près, à chaque fois.\nA: Donc il avait appris à sa machine à hésiter comme un humain, pour ensuite appuyer comme un dieu.\nB: Voilà. Il corrige le clic et ce que le navigateur envoie autour, et le site le laisse entrer. La courbe n'y était pour rien.\nA: Je vais quand même dire l'évidence. Si le site ne veut pas de robots, il a peut-être ses raisons. Billetterie, vote, création de comptes en série.\nB: Bien sûr. Et le texte sert autant à celui qui défend un site. Il apprend où regarder. Pas la trajectoire, qui varie énormément d'une personne à l'autre. Plutôt la durée du clic, et les petites incohérences du navigateur.\nA: Pour un ingénieur, je retiens la morale. Il a passé quatre jours sur la partie qui se voyait.\nB: C'est sa conclusion, presque mot pour mot. Il a travaillé la courbe parce que c'était ce qu'il savait regarder. L'enregistreur de données aurait dû venir en premier. Avant de corriger un signal, on le mesure en entier.",
+     "flag": "Récit d'un seul développeur, sur un site qu'il ne nomme pas. Les techniques de détection varient d'un site à l'autre.",
+     "sources": [
+      {
+       "label": "Sylvestre.dev",
+       "url": "https://sylvestre.dev/blog/human-mouse-movement"
+      }
+     ]
+    },
+    {
+     "id": "win31",
+     "title": "Brèves : l'intérieur de Windows 3.1, un bug à Coinbase, un mot japonais",
+     "kicker": "En bref · quatre infos",
+     "summary": "Le code source de Windows 3.1 est apparu sur l'Internet Archive, dans la copie d'un CD d'IBM. Coinbase confirme un vol dans sa propre trésorerie. KFC Japon annonce une fuite qui pourrait toucher jusqu'à 17,45 millions de comptes. Et « gyurareru », se faire dépasser par l'IA, est le mot de l'année d'un dictionnaire japonais.",
+     "forme": "brèves",
+     "ouverture": "citation",
+     "chute": "image",
+     "script": "A: Et on finit en brèves. « Un utilisateur aussi sournois que gaben. » C'est un commentaire dans le code de Windows trois point un, et gaben, c'est Gabe Newell, qui travaillait alors chez Microsoft avant de fonder Valve.\nB: Comment on connaît ce commentaire ? Parce que le code source complet est apparu à Noël sur l'Internet Archive. Dans la copie d'un vieux CD d'IBM.\nA: IBM avait le droit de faire tourner Windows dans son propre système, OS deux. Il fallait bien lui donner le code. Et quelqu'un avait gardé un disque.\nB: Des passionnés l'ont déjà compilé. Sur un ordinateur d'époque émulé, ça prend jusqu'à cinq heures. À l'intérieur, il y a le démineur, des jurons, et même des courriels de stagiaires sur le déjeuner, recyclés en fichier de test.\nA: Je rappelle que ça reste la propriété de Microsoft. On peut trouver ça drôle sans le télécharger.\nB: Deuxième brève. Coinbase, la plateforme de cryptomonnaies, s'est fait voler de l'argent. Le sien, pas celui des clients, dit-elle. Un bug permettait de retirer des fonds de l'entreprise.\nA: Des observateurs parlent de quatre-vingts millions de dollars. Coinbase parle d'une petite part de sa trésorerie. Les deux peuvent être vrais, elle a plus de huit milliards en caisse.\nB: Troisième, au Japon. Le poulet frité de Noël est une institution là-bas, et KFC annonce une fuite deux jours avant le réveillon.\nA: Jusqu'à dix-sept millions de comptes, au maximum. Noms, téléphones, dates de naissance. Et pour les cartes prépayées, le numéro avec son code secret. L'attaque est passée par le service d'analyse de données d'un prestataire.\nB: Encore un prestataire.\nA: C'est le deuxième de l'émission, je compte.\nB: Et la dernière. Un éditeur de dictionnaires japonais a choisi son mot de l'année. Gyurareru. Un verbe, tiré du mot singularité, mis à une forme qui veut dire qu'on subit.\nA: Donc : se faire singulariser. Se faire doubler par une IA.\nB: Leur exemple dit à peu près : continue comme ça, et tu vas encore te faire gyurareru.\nA: Le comité s'est même demandé si les auteurs de dictionnaires étaient les prochains sur la liste. L'un d'eux a raconté qu'un jour, jeune rédacteur, il avait dû définir le vieux mot pour dire ma vieille épouse.\nB: Et il avait écrit quoi ?\nA: Une épouse qui a vieilli avec moi. Il se demande si une machine aurait trouvé.",
+     "flag": "Le code de Windows 3.1 reste protégé par le droit d'auteur. Pour Coinbase, le montant de 80 millions de dollars vient d'observateurs, pas de l'entreprise. Pour KFC Japon, le chiffre est un maximum.",
+     "sources": [
+      {
+       "label": "Tom's Hardware",
+       "url": "https://www.tomshardware.com/software/windows/34-year-old-windows-3-1-source-code-leaks-includes-jokes-about-donald-trumps-old-sex-scandals-bill-gates-and-gabe-newell-at-least-two-coders-have-already-shared-os-build-and-booting-guides"
+      },
+      {
+       "label": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/Windows-3-1-source-code-leaks-on-the-Internet-Archive-via-an-old-IBM-OS-2-disc.1488345.0.html"
+      },
+      {
+       "label": "crypto.news",
+       "url": "https://crypto.news/coinbase-confirms-corporate-funds-theft/"
+      },
+      {
+       "label": "KFC Japon",
+       "url": "https://japan.kfc.co.jp/news_release/8208"
+      },
+      {
+       "label": "Nippon.com",
+       "url": "https://www.nippon.com/en/articles/-/58275"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Deux courses en vingt heures, un vaccin contre les courbatures qui expire au bout de trois mois, ce que Cindy prend vraiment, et la semaine d'un athlète qui coupe presque tout avant de performer",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nEntre Noël et le jour de l'an, il y a deux sortes de gens. Ceux qui reprennent doucement, et ceux qui veulent rattraper en une séance. Ce soir, on parle aux deux. Le fil de l'épisode, c'est la dose. Combien de temps une séance te protège. Combien elle te coûte. Et combien il faut en retirer avant le jour qui compte.\n\nOn part des Vosges, avec un coureur qui a enchaîné deux podiums en vingt heures. Ensuite, une étude sur la mémoire du muscle face aux courbatures. Puis Cindy, mesurée avec un masque sur le visage. Puis neuf semaines dans le carnet d'un athlète de CrossFit. On finira avec les répétitions en réserve, les blessures en HYROX, trois petites études en bref et les tractions des Marines.",
+   "outro": "Voilà pour ce soir.\n\nPour Cindy, pour la préparation de l'athlète et pour les blessures en HYROX, j'ai lu les articles en entier. Pour les autres études, seulement les résumés. J'ai laissé de côté beaucoup d'articles de fin d'année sur les tendances et les ventres plats. Il n'y avait rien à mesurer dedans.\n\nSi tu reprends demain, fais simple. Une descente courte, ou quelques fentes, à moitié de ce que tu voudrais faire. Ton muscle s'en souviendra. Bonne séance, et bonne soirée.",
+   "chapters": [
+    {
+     "id": "polin",
+     "title": "Le week-end : deux podiums en vingt heures",
+     "kicker": "Course à pied · ce que le week-end apprend",
+     "summary": "Benjamin Polin gagne un trail de nuit samedi à Remiremont, puis finit troisième d'une course sur route dimanche après-midi. Une étude espagnole sur 36 traileurs éclaire la question : après 5 km de descente soutenue, l'économie en montée ne bouge pas, mais la force baisse un peu. À Houilles, Anaïs Quemener part dernière et double plus de mille coureurs.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "transition",
+     "script": "Samedi, vingt heures, Remiremont, dans les Vosges. Mille cinq cents lampes frontales partent vers le fort du Parmont. Dix kilomètres, trois cents mètres de montée, des descentes techniques dans le noir. Benjamin Polin gagne, pour la quatrième année de suite.\n\nDimanche, seize heures vingt-cinq, même ville. Le voilà sur une autre ligne de départ, pour un peu plus de sept kilomètres sur route, avec les relances d'un circuit en ville. Il finit troisième.\n\nEst-ce que c'était optimal ? Il répond lui-même : sans doute pas, et peut-être qu'il aurait fait mieux sans le trail. Il l'a fait par plaisir. Mais la question vaut d'être posée, parce que tout le monde se la pose après une descente. Qu'est-ce qu'elle abîme ?\n\nUne étude de l'université de Valence donne un morceau de réponse. Trente-six traileurs expérimentés, quarante-cinq ans en moyenne. On mesure ce que leur coûte une montée à vingt pour cent. Puis ils descendent cinq kilomètres, à quinze pour cent de pente, à un effort modéré. Et on remesure tout de suite après.\n\nRésultat : la montée ne leur coûte pas plus cher. Le moteur va bien. En revanche, la force baisse, un peu au mollet, un peu moins au demi-squat. Et la respiration devient légèrement plus rapide et moins profonde.\n\nC'est une bonne description de ce qu'on ressent en bas d'une longue descente. Le cœur est prêt, les jambes discutent. Sur une montée lente, ça ne se voit pas. Sur une course courte avec des relances, ça peut coûter les quelques secondes qui séparent la première place de la troisième. Je dis bien peut. L'étude s'arrête après la descente, elle ne mesure pas le lendemain.\n\nUn mot sur l'autre course du dimanche, à Houilles, en région parisienne. Anaïs Quemener, championne de France de marathon, est partie volontairement dernière d'un dix kilomètres populaire, pour récolter un euro par coureur doublé. Elle en a dépassé plus de mille, et elle a gagné chez les femmes en moins de trente-cinq minutes. Le détail qui apprend quelque chose, c'est qu'elle a perdu du temps sur les deux ou trois premiers kilomètres, à se frayer un chemin. Un départ trop loin derrière, ça se paie en changements d'allure, même pour elle.\n\nReste la vraie question de Remiremont. Si la descente laisse des traces dans le muscle, est-ce que le muscle apprend à s'en protéger, et pour combien de temps ? Quelqu'un vient de le mesurer.",
+     "flag": "L'étude n'est lue qu'en résumé et mesure l'effet immédiat, pas celui du lendemain. Rien ne permet de dire ce que Benjamin Polin aurait fait sans le trail de la veille.",
+     "sources": [
+      {
+       "label": "u-Trail, Remiremont",
+       "url": "https://www2.u-trail.com/resultat-corrida-des-abbesses-vainqueur-du-trail-la-14-18-la-veille-benjamin-polin-termine-troisieme-sur-route-moins-de-24-heures-apres/"
+      },
+      {
+       "label": "u-Trail, Houilles",
+       "url": "https://www2.u-trail.com/corrida-de-houilles-partie-derniere-anais-quemener-depasse-plus-de-1-000-coureurs-et-remporte-le-10-km-feminin/"
+      },
+      {
+       "label": "PubMed 42596082",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42596082/"
+      }
+     ]
+    },
+    {
+     "id": "repeated-bout",
+     "title": "L'étude : le vaccin contre les courbatures expire en trois mois",
+     "kicker": "Récupération · étude, résumé",
+     "summary": "Quarante-huit jeunes hommes répètent la même séance excentrique du quadriceps après 3, 6, 9 ou 12 semaines. La protection contre les dégâts musculaires est nette à 3 et 6 semaines, partielle à 9, et n'est plus détectable à 12.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Pourquoi la première séance de fentes de l'année te met-elle au tapis, alors que la même, trois semaines plus tard, passe presque inaperçue ? Ce n'est pas que tu es devenu plus fort en vingt jours. C'est un phénomène connu, l'effet de la séance répétée. Une première exposition au travail excentrique, celui où le muscle freine en s'allongeant, protège de la suivante.\n\nTout le monde connaît l'effet. Personne ne savait bien combien de temps il dure sur la cuisse. Une équipe chypriote a posé la question proprement.\n\nQuarante-huit jeunes hommes. Tous font la même séance, cinq séries de quinze freinages maximaux du quadriceps, sur une machine. C'est brutal, c'est fait pour. Ensuite, on les sépare en quatre groupes. Le premier refait exactement la même chose trois semaines après. Les autres attendent six, neuf ou douze semaines.\n\nÀ chaque fois, on mesure deux jours et quatre jours après : la force, l'amplitude, les courbatures, le gonflement du muscle, et des marqueurs dans le sang.\n\nÀ trois et six semaines, la protection est là, sur presque toutes les mesures. À neuf semaines, il en reste des traces, sur certaines seulement. À douze semaines, plus rien. La deuxième séance fait autant de dégâts que la première. Les auteurs ont même fait le test statistique qui permet de dire, pour la force et les courbatures, que l'effet a disparu. C'est plus solide que de dire qu'on ne l'a pas vu.\n\nTraduis ça en calendrier. Si ta dernière vraie descente en trail date de fin septembre, ton muscle a tout oublié. Même chose pour les fentes lourdes, le squat avec une descente très lente, ou les box jumps où tu redescends en sautant. En revanche, si tu as fait une séance de ce genre à la mi-novembre, tu es encore couvert.\n\nEt ça donne une idée du rappel. Une exposition toutes les six semaines environ suffirait à rester dans la zone protégée. Je le mets au conditionnel, l'étude n'a pas testé un rappel, seulement l'attente.\n\nIl y a deux limites. D'abord, ce sont des hommes jeunes, une douzaine par groupe. Ensuite, un freinage maximal sur machine n'est pas une descente en sous-bois. Le mécanisme est le même, la durée pourrait bouger.\n\nVerdict : solide pour le principe, prometteur pour les dates. Trois semaines, c'est protégé. Trois mois, c'est oublié. Entre les deux, ça s'efface doucement.",
+     "flag": "Lu en résumé seulement. Jeunes hommes, exercice excentrique maximal isolé sur machine, environ douze par groupe : la durée exacte peut différer pour la course en descente ou le CrossFit.",
+     "sources": [
+      {
+       "label": "PubMed 42886157",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42886157/"
+      }
+     ]
+    },
+    {
+     "id": "cindy",
+     "title": "L'étude : Cindy, avec un masque sur le visage",
+     "kicker": "CrossFit · étude, lue dans le texte",
+     "summary": "À Porto, 39 pratiquants font une classe d'une heure dont le WOD Cindy, avec un analyseur de gaz sur le dos. Les athlètes font presque deux fois plus de répétitions que les pratiquants de loisir, mais le cœur monte aussi haut chez tous. L'échauffement tourne déjà à plus de 75 % de la fréquence maximale.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "script": "Vingt-quatre tours contre treize. C'est, en gros, ce qui sépare les hommes athlètes des hommes qui s'entraînent pour le plaisir, sur Cindy. Vingt minutes, cinq tractions, dix pompes, quinze squats, et on recommence.\n\nUne équipe de Porto a voulu voir ce qui se passe à l'intérieur. Trente-neuf personnes, dont dix-neuf qui ont déjà fait une finale nationale ou internationale. On leur a mis un analyseur de gaz sur le dos et un masque sur le visage. Et on a mesuré non pas un WOD isolé, mais une classe entière : vingt-cinq minutes d'échauffement, Cindy, un quart d'heure de retour au calme.\n\nLe résultat que tout le monde attend, c'est que les athlètes consomment plus d'oxygène. Oui. Ils font plus de travail, ils brûlent plus.\n\nLe résultat que je trouve plus intéressant, c'est le cœur. Il monte aussi haut dans les deux groupes. Chez tous, pendant Cindy, il frôle le maximum mesuré au laboratoire. Pour faire treize tours ou vingt-quatre, tu paies le même prix cardiaque. Ce qui change, c'est ce que tu achètes avec.\n\nIl faut une précaution. Le maximum a été mesuré sur un vélo. Quand on ne pédale pas souvent, on n'atteint pas son vrai plafond sur un vélo, ce sont les cuisses qui lâchent d'abord. Donc ce presque cent pour cent est sans doute un peu flatteur.\n\nLe deuxième chiffre à garder concerne l'échauffement. Il contenait du rameur et des séries progressives. Le cœur y tournait déjà au-dessus de soixante-quinze pour cent du maximum. Pour un athlète, c'est une mise en route. Pour quelqu'un qui débute, c'est déjà une séance. Il arrive au départ de Cindy avec une partie du budget dépensée.\n\nQue faire de ça quand on programme ? D'abord, le même WOD au tableau n'est pas le même entraînement pour tout le monde, même quand les montres affichent le même chiffre. La montre dit que c'est dur, elle ne dit pas ce qui a été produit. Pour suivre un progrès sur Cindy, on compte les tours. Le cœur, lui, sera toujours au plafond.\n\nEnsuite, l'adaptation a un rôle. Six pratiquants ont utilisé un élastique aux tractions ou les genoux au sol pour les pompes. La consigne était claire : adapter dès qu'on ne peut plus enchaîner la série, pour ne pas passer son temps à attendre. C'est une bonne définition de l'adaptation. On ne baisse pas la difficulté, on supprime les pauses.\n\nGarde cette image. Deux personnes côte à côte, le même rouge aux joues, le même souffle court. L'une a fait vingt-quatre tours, l'autre treize. À la fin, elles s'allongent au même endroit sur le même tapis.",
+     "flag": "Fréquence maximale mesurée sur vélo, ce qui peut la sous-estimer chez des pratiquants de CrossFit. Six pratiquants de loisir ont fait une version adaptée : les volumes ne sont pas strictement comparables.",
+     "sources": [
+      {
+       "label": "PMC13808665 (Sports)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808665/"
+      }
+     ]
+    },
+    {
+     "id": "semifinale",
+     "title": "La perf : neuf semaines dans le carnet d'un athlète",
+     "kicker": "CrossFit · étude de cas, lue dans le texte",
+     "summary": "Un athlète de 31 ans, 200 kg au squat, suivi pendant la préparation de la demi-finale sud-américaine 2023. Neuf séances par semaine pendant quatre semaines, une coupure, un travail spécifique, puis une dernière semaine à 4 séances et 60 % de charge en moins. Le HSPU, lui, augmente.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "Il a trente et un ans, neuf ans de CrossFit, deux cents kilos au squat et cent soixante à l'épaulé-jeté. Deux mille mètres au rameur en six minutes quarante-huit. On ne connaît pas son nom, mais on a son carnet, jour par jour, pendant neuf semaines. Au bout, la demi-finale d'Amérique du Sud de deux mille vingt-trois. Il y finira quatorzième.\n\nCe genre de document est rare. On voit beaucoup de séances d'athlètes sur Internet, presque jamais la suite complète, avec les jours où ça ne va pas.\n\nLes quatre premières semaines, il accumule. Neuf séances par semaine, une douzaine d'heures en tout. La cinquième semaine, il coupe : six séances au lieu de neuf. Les sixième et septième, il redevient spécifique, c'est là que reviennent l'arraché et le squat barre au-dessus de la tête. Et la huitième, il range presque tout. Quatre séances, cinq heures. Soixante pour cent de charge en moins par rapport au début.\n\nCe qui m'intéresse, c'est ce qu'il coupe et ce qu'il garde. Les wall balls, les box jumps, les fentes aux haltères : zéro, la dernière semaine. Les doubles sauts à la corde, réduits des deux tiers. Le rameur, plus de la moitié en moins. En revanche, la course baisse à peine. Les épaulés et les soulevés de terre restent au programme.\n\nEt une chose augmente. Les pompes en équilibre contre le mur. Il en fait plus la dernière semaine qu'au début. L'affûtage n'est pas un robinet qu'on ferme. C'est un tri. On retire ce qui fatigue sans rien apprendre de plus, et on garde le contact avec les gestes qu'on ne veut pas perdre.\n\nEst-ce que ça a marché ? L'étude ne le dit pas, et les auteurs insistent. Une seule personne, aucun témoin. Son bien-être noté chaque jour monte et descend sans tendance claire. Il n'a pas l'air soudain plus frais la dernière semaine. Ou plutôt, il ne le déclare pas.\n\nSur neuf semaines, les volumes donnent le vertige. Presque cent kilomètres de rameur, plus de deux cents de vélo, près de soixante en courant. Des centaines de tractions. À côté, seulement soixante-sept arrachés comptés dans les circuits. Le moteur d'abord, la technique en doses mesurées.\n\nOn parlait de Cindy et du prix cardiaque identique pour tous. Le carnet montre l'autre moitié de l'histoire. L'athlète ne se distingue pas par une semaine héroïque. Il se distingue par une semaine cinq où il en fait moins, exprès, et une semaine huit où il s'arrête presque. C'est écrit dans le plan depuis le premier jour. La plupart d'entre nous découvrent leur semaine légère quand le corps l'impose.",
+     "flag": "Un seul athlète, sans groupe de comparaison : l'étude décrit, elle ne prouve pas que cette méthode marche. Charges soulevées non enregistrées.",
+     "sources": [
+      {
+       "label": "PMC13808219 (Sports)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808219/"
+      }
+     ]
+    },
+    {
+     "id": "rir",
+     "title": "À tester : il t'en reste combien ?",
+     "kicker": "Force · étude croisée, résumé",
+     "summary": "Trente-deux personnes, entraînées ou non, annoncent quand il leur reste deux répétitions, puis vont à l'échec. Compter les répétitions en réserve ou noter l'effort sur une échelle donne la même précision. Le niveau n'y change rien.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Tu poses la barre après huit répétitions. Il t'en restait combien ? Deux ? Quatre ? Toute une partie des programmes modernes repose sur ta réponse. Garder deux répétitions en réserve, c'est travailler assez dur pour progresser, sans se vider à chaque série.\n\nUne équipe australienne a comparé deux façons de le dire. La première, compter : il m'en reste deux. La seconde, noter l'effort : je suis à huit sur dix. Trente-deux personnes, dont treize qui ne s'entraînaient pas. Du développé à la machine et de l'extension de jambes, à trois quarts de leur maximum. Au milieu de la série, elles annoncent le moment où elles pensent être à deux répétitions de la fin. Et ensuite, elles continuent jusqu'à ne plus pouvoir.\n\nAucune différence entre les deux méthodes. Et le fait d'être entraîné ou non ne change rien à la comparaison. Le résumé ne dit pas de combien les gens se trompent en moyenne. Il dit seulement qu'ils se trompent autant d'une façon que de l'autre.\n\nDonc, le choix de l'échelle est une affaire de goût. Prends celle que tu comprends sans réfléchir. Et si tu programmes pour un groupe, inutile de batailler pour imposer l'une ou l'autre.\n\nEn revanche, l'idée du protocole est excellente, et tu peux la voler. Une fois par mois, sur un exercice sans danger. Une machine, un curl, une pompe. Pas un squat lourd, pas un soulevé de terre.\n\nTrois étapes. Un : à la dernière série, dis à voix haute le moment où tu penses qu'il t'en reste deux. À voix haute, sinon tu négocieras après. Deux : continue jusqu'à la vraie limite, en gardant une technique propre. Trois : note l'écart. Tu avais dit deux, tu en as fait cinq ? Alors toutes tes séries du mois étaient plus faciles que prévu. Tu avais dit deux, et tu en as fait une ? Tu forces plus que tu ne le crois.\n\nC'est un étalonnage, rien d'autre. On fait ça avec n'importe quel capteur. Celui-là est dans ta tête, il dérive avec la fatigue, la musique et la personne d'à côté.\n\nL'étude a testé des machines, à une charge moyenne. Sur un mouvement complexe, la technique lâche souvent avant le muscle, et la réserve se compte autrement. Si tu essaies le mois prochain, commence par la presse ou les pompes, et écris ton écart dans le carnet, à côté du poids.",
+     "flag": "Lu en résumé, qui ne donne pas l'erreur absolue de chaque méthode, seulement l'absence de différence entre elles. Testé sur machines, à 75 % du maximum, pas sur squat ni soulevé de terre.",
+     "sources": [
+      {
+       "label": "PubMed 43034269",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43034269/"
+      }
+     ]
+    },
+    {
+     "id": "hyrox-blessures",
+     "title": "L'étude : en HYROX, ce sont les jambes qui paient",
+     "kicker": "HYROX · revue, lue dans le texte",
+     "summary": "Une revue allemande rassemble ce qu'on sait des blessures en HYROX. L'unique suivi prospectif cité, 89 athlètes pendant 12 semaines, compte 14 blessures pour 1 000 heures, aux trois quarts de surcharge, surtout au genou et à la jambe. L'épaule est presque absente, au contraire du CrossFit.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Mal étalonner son effort, ça finit parfois en blessure. En HYROX, on commence tout juste à savoir où. Des chirurgiens de la Sarre ont rassemblé ce qui existe, et la première chose qu'ils disent, c'est qu'il n'existe presque rien.\n\nUn seul travail a suivi des athlètes dans le temps. Quatre-vingt-neuf personnes, douze semaines, un questionnaire régulier. Il trouve environ quatorze blessures pour mille heures de pratique. Mais moins de la moitié a obligé à s'arrêter. Pour te représenter, à six heures par semaine, ça fait quatre ou cinq petites misères par an, dont deux qui t'arrêtent vraiment.\n\nLe plus parlant, c'est la carte du corps. Les trois quarts sont des blessures de surcharge, celles qui s'installent, pas celles qui claquent. Le genou arrive en tête, avec la jambe. Et l'épaule, elle, est presque absente.\n\nMets ça à côté du CrossFit. Une revue sur douze mille pratiquants y place l'épaule en premier, puis le dos, puis le genou. L'ordre est renversé. Et ça se comprend sans microscope. Le CrossFit suspend, jette et pousse au-dessus de la tête. L'HYROX, c'est huit kilomètres de course, avec entre chaque kilomètre quelque chose qui charge les jambes. Un traîneau, des burpees sautés, cent mètres de fentes avec un sac. Ses blessures ressemblent à celles des coureurs.\n\nLa revue donne un exemple que j'aime bien. Quelqu'un peut courir huit kilomètres sans douleur, et ne pas supporter des fentes chargées. Quelqu'un d'autre passe tous les tests de force en salle, et souffre dès qu'il court juste après une station. Ce n'est ni la course ni la force qui coince. C'est l'enchaînement. Et tant qu'on teste les deux séparément, on ne le voit pas.\n\nAutre point, le facteur le plus lié à la gravité des blessures, dans ce suivi, c'est d'avoir déjà été blessé. Ce n'est pas propre à l'HYROX, on le retrouve partout. Mais ça renverse une priorité. La prévention la plus utile n'est peut-être pas un nouvel exercice de hanche. C'est de finir de soigner l'ancienne blessure.\n\nEt la prévention, justement ? Les auteurs sont clairs : aucun programme n'a été validé pour cette discipline. Pas un. Ceux qu'on te vend viennent d'autres sports.\n\nVerdict : prometteur, et fragile. Une seule étude, moins de cent personnes, des blessures déclarées par les athlètes eux-mêmes. La direction paraît logique, les chiffres bougeront. Quand on vient du CrossFit, on se prépare à l'HYROX en pensant au moteur. La carte des blessures suggère de penser d'abord aux kilomètres qu'on ajoute, et à la vitesse à laquelle on les ajoute.",
+     "flag": "Revue narrative, niveau de preuve faible. Le chiffre de blessures repose sur une seule étude de 89 athlètes, avec déclaration par questionnaire. Ne remplace pas un avis médical.",
+     "sources": [
+      {
+       "label": "PMC13808228 (Sports)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13808228/"
+      }
+     ]
+    },
+    {
+     "id": "trois-breves",
+     "title": "En bref : quarante-huit heures, un demi-mouvement et un café",
+     "kicker": "Récupération et force · trois études, résumés",
+     "summary": "Après une série de séances de CrossFit axées sur la force, 14 pratiquants retrouvent leur niveau en 48 heures, et une simple poignée suffit à le voir. Chez 16 hommes entraînés, travailler seulement en position étirée ne fait pas mieux que l'amplitude complète. La caféine accélère la barre lourde chez 13 hommes.",
+     "forme": "brèves",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "Quarante-huit heures. C'est le premier de trois petits résultats qui complètent bien cette soirée. Quatorze pratiquants de CrossFit, au Brésil, enchaînent leur bloc habituel de séances orientées force et puissance. Puis on les teste pendant trois jours, avec un saut, une poignée à serrer, et une note de récupération ressentie.\n\nLe lendemain, tout est en baisse. Au bout de deux jours, tout est revenu. Le détail utile, c'est que les trois mesures racontent la même histoire en même temps. Le saut demande un tapis de mesure. La note ne demande rien. Une poignée dynamométrique coûte le prix d'un repas. Pour savoir si on est remis, la mesure la plus simple dit donc à peu près la même chose que la plus savante. Quatorze personnes, pas de groupe témoin signalé dans le résumé : c'est un ordre de grandeur, pas une loi.\n\nDeuxième résultat, une mode qui prend un coup. Depuis quelques années, on conseille de travailler seulement la moitié basse du mouvement, là où le muscle est étiré, pour grossir davantage. Une université de l'Alabama a testé ça sur seize hommes, entraînés depuis huit ans en moyenne. Une jambe fait le mouvement complet, l'autre seulement la partie étirée. Même personne, même semaine, même sommeil. Presse, extension, flexion, deux fois par semaine pendant deux mois.\n\nOn passe tout le monde à l'IRM. Les deux cuisses ont grossi, et autant l'une que l'autre. On a même prélevé un peu de muscle pour regarder les fibres, et là non plus, aucune différence. L'étude est petite, et les auteurs la disent exploratoire. Mais comparer deux jambes de la même personne, c'est une manière propre de poser la question. La partie étirée n'est pas une erreur. Elle n'est pas un raccourci non plus. Pour la cuisse, dans cette étude, les deux façons se valent.\n\nTroisième résultat, le café. Treize hommes entraînés, une dose de trois milligrammes de caféine par kilo, une heure avant, ou un placebo. Personne ne sait qui a reçu quoi, pas même celui qui analyse. Au développé couché, à trois quarts du maximum et au-delà, la barre monte environ dix pour cent plus vite. L'effet se voit surtout quand c'est lourd.\n\nDix pour cent de vitesse, ce n'est pas dix pour cent de charge en plus. C'est une barre un peu plus nerveuse. Trois milligrammes par kilo, pour quelqu'un de quatre-vingts kilos, ça fait deux ou trois expressos. Et une heure avant une séance du soir, ça fait aussi une nuit plus courte, que l'étude n'a pas mesurée.\n\nTrois petites études, trois petits effets, ou une absence d'effet. C'est le régime normal de la science de l'entraînement. Les grands nombres, eux, viennent d'endroits où l'on ne choisit pas sa séance. L'armée, par exemple.",
+     "flag": "Trois études lues en résumé, toutes sur de petits groupes d'hommes. La caféine n'est pas adaptée à tout le monde.",
+     "sources": [
+      {
+       "label": "PubMed 42506843",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42506843/"
+      },
+      {
+       "label": "PubMed 42841600",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42841600/"
+      },
+      {
+       "label": "PubMed 43238664",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43238664/"
+      }
+     ]
+    },
+    {
+     "id": "marines",
+     "title": "L'étude : quand les Marines ont relevé la barre des tractions",
+     "kicker": "Force · étude de population, résumé",
+     "summary": "En 2017, le corps des Marines a durci son test de tractions. Sur plusieurs centaines de milliers d'hommes suivis entre 2014 et 2023, les blessures du haut du corps, qui baissaient, ont cessé de baisser. Pas de bond immédiat, mais une hausse chez les moins de vingt ans.",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "question",
+     "script": "Après les treize et les seize volontaires, une expérience grandeur nature que personne n'aurait osé proposer. En deux mille dix-sept, le corps des Marines américains a relevé le nombre de tractions exigé à son test physique. Pour tout le monde, d'un coup.\n\nDes médecins militaires ont regardé les dossiers. D'un côté, les trois années d'avant, de l'autre, les sept années d'après. Plusieurs centaines de milliers d'hommes. La question : est-ce que les blessures du haut du corps ont augmenté ?\n\nLa réponse tient en une nuance. Il n'y a pas eu d'explosion. L'année du changement, rien de visible. Mais avant deux mille dix-sept, ces blessures reculaient régulièrement. Après, elles ont cessé de reculer. La pente s'est aplatie.\n\nEt derrière cette moyenne calme, les groupes ne racontent pas la même chose. Chez les moins de vingt ans, les blessures montent, et elles continuent de monter. Chez les quadragénaires et les sous-officiers expérimentés, elles baissent.\n\nOn peut imaginer pourquoi. Un jeune qui arrive a quelques mois pour passer un test, et il s'entraîne pour le chiffre. Un ancien a dix ans de tractions dans les tendons, et il sait s'arrêter. C'est mon hypothèse, l'étude ne mesure ni l'entraînement ni le délai. Elle ne prouve pas non plus que la règle est la cause. Beaucoup d'autres choses ont pu changer dans une armée en dix ans.\n\nMais regarde le parallèle avec une salle. En janvier, il y aura des défis partout. Trente jours de tractions, cent pompes par jour, un premier muscle-up pour la fin février. Un nombre fixe, une date fixe, et un groupe où tout le monde n'a pas les mêmes tendons. C'est exactement la recette de deux mille dix-sept.\n\nLe muscle s'adapte en quelques semaines. Le tendon prend son temps, et il ne prévient pas toujours. Les Marines n'ont pas vu de catastrophe, ils ont vu une petite dérive, chez les plus jeunes, pendant des années.\n\nC'est le bon mot pour finir cet épisode sur la dose. Une norme, c'est utile, ça pousse. Mais quand on fixe un nombre pour tout le monde, qui surveille ceux pour qui il arrive trop tôt ?",
+     "flag": "Lu en résumé. Étude observationnelle : la coïncidence dans le temps ne prouve pas que la nouvelle norme est la cause. La part cumulée de blessés passe de 9,0 à 9,4 %.",
+     "sources": [
+      {
+       "label": "PubMed 42843890",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42843890/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Une bande qui meurt pendant qu'on l'enregistre, deux mélodies qui se perdent et se retrouvent au bout d'un quart d'heure, quarante mètres de piano par terre, et l'endroit où ton médiator touche la corde",
+   "intro": "Bonsoir, et bienvenue dans Patch Bay, l'atelier.\n\nCe soir, on tourne en rond. Volontairement. Le fil de l'épisode, c'est la boucle, et ce qui lui arrive quand on la laisse vivre.\n\nWilliam Basinski a voulu sauver ses vieilles bandes, et il a enregistré leur mort. Brian Eno a pris deux petites mélodies de longueur différente, et il est allé s'asseoir. Chris Walla, le guitariste de Death Cab for Cutie, a laissé quarante mètres de bande en tas sur le sol de son studio. On en tirera un exercice à faire dans Live, avec deux clips et un écho.\n\nEnsuite, on prend la guitare. Pourquoi la même corde change de voix selon l'endroit où tu l'attaques, et ce qu'un morceau d'érable d'un quart de degré peut faire à ton manche. On finira avec un gong électronique et une serinette.",
+   "outro": "Voilà pour ce soir.\n\nJ'ai lu en entier les articles sur Eno, sur Chris Walla et sur le manche. Celui de Sound On Sound sur Basinski, presque jusqu'au bout. Pour la corde pincée, j'ai lu la partie qui parle de la corde, le reste de l'article s'occupe de la caisse. Plusieurs entretiens du week-end ne donnaient que leur titre.\n\nS'il te reste une heure avant de dormir, lance deux boucles de longueur différente, baisse le volume, et fais autre chose. C'est comme ça que ça s'écoute. Bonne soirée.",
+   "chapters": [
+    {
+     "id": "basinski",
+     "title": "Le geste : la mélodie qui meurt pendant l'enregistrement",
+     "kicker": "William Basinski, 2001 · fond",
+     "summary": "En juillet 2001, William Basinski numérise de vieilles boucles de bande dans son loft de Brooklyn. L'oxyde se détache à chaque passage, et la mélodie s'efface en une heure. Il laisse tourner. The Disintegration Loops deviendra, après le 11 septembre, une élégie.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Juillet deux mille un, un loft à Brooklyn. William Basinski a une quarantaine d'années, des dettes, et une menace d'expulsion. Il lit un livre sur le zen, et il se dit : profites-en pour travailler. Il vient d'acheter un graveur de CD à crédit. Il va numériser ses vieilles boucles.\n\nLes boucles sont pendues à une branche d'arbre mort, attachées par des épingles à nourrice. Elles datent des années quatre-vingt. Chacune fait une trentaine de centimètres. Dessus, quelques secondes de musique d'ambiance captées à la radio, puis ralenties. Il en prend une au hasard, la pose sur un magnétophone Revox, et la tend avec une grosse pile en guise de poids.\n\nLa mélodie est superbe. Il lui ajoute un contrechant, un arpège de synthé qui sonne un peu comme un cor, joué au hasard, sans synchronisation. Il lance l'enregistrement, et il va se faire un café.\n\nQuand il revient, quelque chose a changé. Il regarde la bande tourner. L'oxyde de fer, la couche qui porte le son, se détache du plastique. À chaque passage devant la tête, un peu de musique tombe en poussière.\n\nQue ferais-tu ? Tout le monde arrêterait la machine. Lui vérifie ses niveaux, parce que ça n'arrivera qu'une fois, et il laisse tourner. Une heure. La mélodie se troue, d'abord à la fin des notes, là où le son était déjà faible. Une réverbération Lexicon, branchée derrière, remplit les vides avec le souvenir de ce qui manque. Les notes les plus fortes tiennent le plus longtemps. Il compare ça à la mémoire des gens qui la perdent.\n\nIl passe à la deuxième boucle, qui s'effrite plus vite. Là, il prend une décision que je trouve plus belle que l'accident. Il renonce au contrechant. Il se dit : reste en dehors, ce n'est pas ton affaire, fais ton travail d'ingénieur. Six boucles en deux jours. À partir de la troisième, il n'ajoute plus rien.\n\nEnsuite, il doute. Est-ce qu'on peut faire tourner ça une heure et l'appeler son œuvre ? Ce sont ses amis, allongés dans le loft, qui lui disent oui.\n\nLe onze septembre, il doit passer un entretien d'embauche, à onze heures, dans une des tours. À onze heures, il n'y a plus de tours. Il voit tout depuis son toit. Le soir, il filme la dernière heure de lumière sur la fumée. Le lendemain, il pose la première boucle sur ces images. La musique, dit-il, a changé de sens ce jour-là. C'était devenu une élégie.\n\nDix ans plus tard, un orchestre la joue au Metropolitan Museum. Les musiciens froissent du film alimentaire pour imiter la bande qui craque. Peu à peu, ils cessent de jouer. À la fin, il y a plusieurs minutes de silence complet. Puis un avion passe au-dessus du musée, presque sur la note.",
+     "flag": "Récit de Basinski à Sound On Sound, plus de vingt ans après les faits.",
+     "sources": [
+      {
+       "label": "Sound On Sound",
+       "url": "https://www.soundonsound.com/techniques/classic-tracks-william-basinski-disintegration-loops"
+      }
+     ]
+    },
+    {
+     "id": "discreet",
+     "title": "Génératif : deux mélodies qui se perdent de vue",
+     "kicker": "Brian Eno, Discreet Music, 1975 · fond",
+     "summary": "Discreet Music repose sur deux séquences d'EMS Synthi de longueurs différentes, environ 64 et 69 secondes, passées dans un écho à deux magnétophones. Elles se décalent, produisent sans cesse de nouvelles rencontres, et se réalignent presque au bout d'un quart d'heure.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Cinq secondes. C'est toute la différence entre les deux mélodies de Discreet Music, et c'est avec ces cinq secondes que Brian Eno fabrique une demi-heure de musique.\n\nChez Basinski, une boucle change parce qu'elle s'use. Chez Eno, rien ne s'use, rien n'est tiré au sort, et pourtant on n'entend presque jamais deux fois la même chose. On parlait de Music for Airports il y a un mois. Discreet Music, c'est trois ans plus tôt, et c'est plus simple. Presque une démonstration.\n\nPrends une mélodie courte, avec beaucoup de silence. Elle dure soixante-quatre secondes et tourne à gauche. Prends-en une autre. Elle dure soixante-neuf secondes et tourne à droite. Lance-les ensemble. Au premier tour, la seconde a cinq secondes de retard. Au deuxième, dix. Les notes qui se répondaient se croisent, puis se superposent, puis s'ignorent. Au bout d'un quart d'heure environ, la première a fait quatorze tours, la seconde treize, et elles se retrouvent presque comme au départ.\n\nL'instrument est un Synthi, le petit synthé anglais dans sa valise, avec son tableau à broches et un séquenceur rudimentaire. Le son est doux, entre la flûte et le verre. Une attaque lente, un filtre bien fermé, un peu de réverbération à ressort.\n\nEt derrière, il y a la seconde boucle, celle qu'on ne voit pas. Deux magnétophones, une seule bande. Le premier enregistre, le second relit un peu plus loin, et renvoie au premier. Ce qui est joué revient presque six secondes plus tard, un peu plus faible, un peu plus sourd. Puis encore. Ce système, Eno l'avait mis au point avec le guitariste Robert Fripp. La pièce devait d'ailleurs servir de fond pour la guitare de Fripp.\n\nLe choix des notes compte autant que les machines. La mélodie de droite dessine un accord majeur, avec une sixte. Celle de gauche contient une seule note qui frotte, la quarte. Quand elle tombe en même temps que la tierce de l'autre, il y a une tension d'un demi-ton. Le reste du temps, non. Une note un peu dangereuse, au milieu d'autres qui ne le sont pas : c'est elle qui fait que l'oreille reste.\n\nEt il y a un accident, là aussi. Eno raconte qu'il a passé la bande à demi-vitesse sans le vouloir, et que c'était très, très bien. Ce qu'on entend sur le disque est une octave plus bas que ce qui a été joué, et deux fois plus lent.\n\nCe qui rend cette pièce si solide, c'est qu'elle tient dans une phrase. Deux durées qui ne tombent pas juste, une seule note qui frotte, un écho long. Le compositeur a pris toutes ses décisions avant la première seconde.",
+     "flag": "Reconstitution de Reverb Machine, d'après le disque et des entretiens d'Eno. Music for Airports, œuvre voisine, a été traitée le 28 novembre.",
+     "sources": [
+      {
+       "label": "Reverb Machine",
+       "url": "https://reverbmachine.com/blog/deconstructing-brian-enos-discreet-music"
+      }
+     ]
+    },
+    {
+     "id": "deux-clips",
+     "title": "À essayer : ton Discreet Music en deux clips",
+     "kicker": "Ableton Live · exercice, fond",
+     "summary": "Une version simple dans Live, à la guitare ou au synthé : deux clips courts et lacunaires de longueurs différentes, sans grille, un écho long en retour, puis tout transposer une octave plus bas à demi-vitesse.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Est-ce qu'on peut refaire ça ce soir, sans valise anglaise et sans magnétophone ? Oui, et l'exercice est meilleur avec ta guitare qu'avec un synthé, parce que tu entendras tout de suite si tes notes laissent assez de place.\n\nQuatre étapes.\n\nUn, les notes. Choisis une tonalité. Première phrase : quatre notes de l'accord majeur, plus la sixte. Joue-les très espacées, une toutes les cinq ou six secondes. Deuxième phrase : trois ou quatre notes, dont la quarte, une seule fois. Si tu joues tout avec le volume de la guitare qu'on ouvre après l'attaque, comme on le faisait la semaine dernière, tu y es presque.\n\nDeux, les longueurs. Enregistre chaque phrase dans un clip audio, sur deux pistes. Coupe la grille. Fais boucler le premier autour de trente-deux secondes, le second autour de trente-quatre. Ne cherche pas un rapport propre. S'il est propre, les boucles se retrouveront trop vite, et tu entendras la couture. Désactive l'étirement temporel, sinon Live essaiera gentiment de tout remettre au tempo.\n\nTrois, l'écho. Mets-le sur une piste de retour, pas sur chaque piste. Un temps long, trois secondes ou plus, si ton effet le permet. Une réinjection autour de la moitié. Et à l'intérieur de l'écho, un filtre qui retire un peu d'aigu à chaque tour. C'est ce détail qui fait la bande. Sans lui, les répétitions s'empilent devant. Avec lui, elles reculent.\n\nEnvoie les deux pistes dans ce même écho. Panoramique à gauche pour l'une, à droite pour l'autre. Et laisse tourner cinq minutes, sans toucher à rien. C'est l'étape la plus difficile.\n\nQuatre, la demi-vitesse. Exporte ces cinq minutes, remets le fichier dans une piste, et baisse-le d'une octave, toujours sans étirement. Tu obtiens dix minutes. Les attaques de médiator deviennent des soupirs, les défauts deviennent du grain. C'est l'accident d'Eno, fait exprès.\n\nUne seule règle pour juger le résultat. Si tu as envie d'ajouter une troisième mélodie, c'est qu'il y a trop de notes dans les deux premières. Reviens à l'étape un, et enlèves-en une. Tu peux le vérifier en baissant le volume, jusqu'à ce que la musique se mélange aux bruits de la maison. À ce niveau-là, si ça tient encore, c'est bon.",
+     "flag": "Exercice adapté par Patch Bay à partir de l'analyse de Reverb Machine. Les réglages sont des points de départ, et le temps maximum d'écho dépend de la version de Live et de l'effet choisi.",
+     "sources": [
+      {
+       "label": "Reverb Machine",
+       "url": "https://reverbmachine.com/blog/deconstructing-brian-enos-discreet-music"
+      }
+     ]
+    },
+    {
+     "id": "walla",
+     "title": "Le geste : quarante mètres de piano sur le plancher",
+     "kicker": "Chris Walla, Tape Loops · fond",
+     "summary": "Pour son disque Tape Loops, Chris Walla coupe de vraies boucles de bande, jusqu'à une quarantaine de mètres, tenues par des pieds de micro. Il les écoute des heures avant de décider, et trouve la musique dans l'instabilité de la machine.",
+     "forme": "entretien",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "Chris Walla a produit et joué dans Death Cab for Cutie, des disques très construits. Et un jour, seul dans son studio de Seattle, il essaie de comprendre comment Eno a fait Music for Airports. Pas en lisant, en le refaisant. L'exercice devient un morceau, puis un album entier, Tape Loops.\n\nIl raconte tout ça au magazine Tape Op, et c'est d'abord une histoire de menuiserie. La plus longue boucle du disque est une phrase de piano d'un peu moins de deux minutes. En bande, ça fait une quarantaine de mètres. Le magnétophone est posé en hauteur, à la verticale. Trois pieds de micro guident la bande à l'aller et au retour. Trois mètres sont en l'air. Le reste est en tas, par terre.\n\nParfois, tout se déroule bien. Parfois, un pli accroche, et un nœud monte vers la machine. Il compare la surveillance à celle d'un chaton qu'il faut empêcher de grimper aux rideaux.\n\nPourquoi s'infliger ça, alors qu'un clip fait la même chose ? Parce que justement, il ne fait pas la même chose. La vitesse de la bande flotte un peu. Quand il envoie une piste vers des effets et la réenregistre à côté, sur la même boucle, le flottement est capté deux fois. Il est entendu, puis gravé. Le brouillard du disque vient de là. Il lui arrive même d'appuyer du doigt sur la bande pour la faire fléchir.\n\nMais ce que je lui prends, c'est sa façon de décider. Il laisse tourner une boucle plusieurs heures avant de la garder. Les gros défauts sautent aux oreilles tout de suite. Les petits tics, dit-il, n'apparaissent pas avant la troisième heure. Et le soir, il fait un mixage, il s'en va, et il n'y revient qu'une ou deux semaines après.\n\nPour le dernier morceau, il a essayé pendant des mois de faire mieux que le premier mixage. Il n'y est jamais arrivé. Le premier était plus triste. C'est le mixage brouillon qui est sur le disque, avec son souffle.\n\nIl a aussi une belle réponse à ceux qui trouvent la répétition pauvre. Le jour et la nuit se répètent, la respiration aussi, les baleines qui migrent aussi. Quand une boucle tourne longtemps, elle change à peine. C'est celui qui écoute qui se déplace.\n\nOn retrouve les trois mêmes idées depuis le début de la soirée. Basinski se retire, Eno s'assoit, Walla attend la troisième heure. Trois façons de dire que dans cette musique, le geste principal, c'est de ne pas intervenir tout de suite.",
+     "flag": "Entretien de Tape Op, mis en ligne sur le nouveau site du magazine ; l'album date des années 2010. Longueur de boucle donnée de mémoire par le musicien.",
+     "sources": [
+      {
+       "label": "Tape Op",
+       "url": "https://new.tapeop.com/interviews/111/chris-walla"
+      }
+     ]
+    },
+    {
+     "id": "corde",
+     "title": "Le son : la corde sait où tu la touches",
+     "kicker": "Guitare et synthèse · fond",
+     "summary": "Selon l'endroit où l'on attaque une corde, certaines harmoniques disparaissent. Au milieu, toutes les paires manquent ; au quart, une sur quatre. Gordon Reid l'explique dans Synth Secrets, et ça sert autant à la guitare qu'au synthé.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "script": "Quittons les bandes pour une seule corde. Il y a une chose que ta main droite fait depuis toujours, et que Gordon Reid a expliquée dans sa série Synth Secrets, dans Sound On Sound. Quand tu attaques une corde en son milieu exact, tu lui interdis la moitié de ses harmoniques.\n\nVoilà pourquoi. Une corde vibre en entier, c'est la note. Elle vibre aussi en deux moitiés, en trois tiers, en quatre quarts, et ainsi de suite. Ce sont les harmoniques, et leur dosage fait le timbre. Mais pour vibrer en deux moitiés, elle doit rester immobile en son centre. Or tu viens de la tirer par le centre. Elle ne peut pas être immobile là où tu l'as saisie. Donc cette harmonique n'existe pas. Ni la quatrième, ni la sixième, ni aucune paire.\n\nCe qui reste, les impaires, c'est la recette de l'onde triangulaire d'un synthé. Au moment de l'attaque, une corde pincée au milieu est un triangle. Au sens propre : regarde la forme qu'elle prend sous ton doigt. Voilà pourquoi une guitare attaquée vers la douzième case a cette voix creuse, un peu boisée, presque une clarinette.\n\nMaintenant, déplace la main. Attaque au tiers de la corde : une harmonique sur trois disparaît. Au quart : une sur quatre. Plus tu vas vers le chevalet, plus les trous sont loin dans l'aigu, et plus le son est plein, brillant, nerveux.\n\nEssaie en continu. Garde la même note, joue des doubles croches, et fais glisser ta main droite du manche au chevalet. Tu entends une sorte de balayage, comme un flanger très lent. Ce n'est pas une impression. Tu promènes les trous dans le spectre, et c'est exactement ce que fait un flanger. Tu en as un dans le poignet, gratuit, depuis ta première guitare.\n\nDeuxième réglage, la dureté de ce qui touche la corde. Le raisonnement du triangle suppose une pointe infiniment fine. Un pouce est large et mou, il arrondit l'angle. Et un angle arrondi, ce sont des aigus en moins. Le pouce est un filtre passe-bas, l'ongle un filtre plus ouvert, le médiator dur encore plus.\n\nSur un synthé, on peut refaire le chemin à l'envers. Une onde triangulaire pour la corde prise au milieu. Une impulsion plus ou moins étroite pour les autres positions, parce que la largeur d'une impulsion creuse elle aussi des trous réguliers. Alors, module lentement cette largeur, avec une vague très lente. L'oreille n'entendra pas un effet. Elle entendra une main qui se promène.",
+     "flag": "Explication idéalisée d'une corde parfaite ; le doigt ou le médiator arrondissent le résultat. Les équivalences avec les ondes de synthé sont des approximations.",
+     "sources": [
+      {
+       "label": "Sound On Sound, Synth Secrets",
+       "url": "https://www.soundonsound.com/techniques/synthesizing-plucked-strings"
+      }
+     ]
+    },
+    {
+     "id": "cale",
+     "title": "Le son : un quart de degré sous le manche",
+     "kicker": "Guitare · lutherie",
+     "summary": "Quand les pontets sont au plus bas et que les cordes restent trop hautes, une cale sous le talon du manche change l'angle. Fender le faisait dès les années 1950. Guitar.com recommande une cale pleine en biseau, d'un quart de degré le plus souvent.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Et si la main est au bon endroit, mais que les cordes sont trop hautes pour elle ? Il y a un cas précis, sur les guitares à manche vissé. Les pontets du chevalet sont descendus à fond, et l'action reste trop haute. Il n'y a plus rien à régler. Le problème n'est pas au chevalet, il est dans l'angle du manche.\n\nLa solution est un des plus vieux secrets de l'atelier. Une cale. Une fine lame glissée dans la poche où le manche est vissé, du côté du corps. Elle le fait basculer en arrière d'une fraction de degré. Comme le manche est long, une épaisseur de carte à jouer suffit pour gagner un bon millimètre aux pontets.\n\nEt ce n'est pas du bricolage honteux. Fender le faisait en usine dans les années cinquante. Quand on démonte ces guitares, on trouve parfois un bout de carton d'époque, posé par la personne qui l'a assemblée.\n\nLa cale sert aussi dans l'autre sens. Sur une Jazzmaster ou une Jaguar, les cordes appuient peu sur le chevalet, elles vibrent et sautent de leur logement. On incline le manche, on remonte le chevalet, et l'angle des cordes devient plus franc. L'instrument se calme.\n\nIl y a une dispute, et elle est bonne à connaître. La cale traditionnelle n'occupe qu'un bout de la poche. En dessous, il y a du vide. Certains réparateurs disent qu'en serrant les vis, on finit par plier le talon, et qu'une bosse apparaît dans les dernières cases au bout de quelques années. D'autres répondent que des milliers de Fender vivent très bien comme ça. L'auteur de l'article, qui répare des guitares, ne tranche pas l'histoire. Il propose de ne pas avoir à la trancher. Une cale en érable, en biseau, qui remplit toute la poche. Un quart de degré, dans la plupart des cas. Un degré entier seulement quand on change de type de chevalet.\n\nLa procédure tient en peu de choses. On détend les cordes, avec un capodastre pour les garder en place. On dévisse, on soulève, et surtout, on nettoie. Parfois, un copeau ou une bavure de vernis dans la poche était tout le problème, et il n'y a plus besoin de cale. Sinon, on pose, on revisse sans forcer, on s'accorde, on règle la hauteur, puis la justesse. Et on attend une semaine avant de juger, parce que le bois se tasse.\n\nTrois choses que la cale ne réparera pas : un manche tordu, des frettes usées, une tige mal réglée. On commence toujours par là. La cale est le dernier réglage, pas le premier. Et c'est probablement le seul, sur une guitare, où un demi-millimètre de bois compte davantage qu'un micro neuf.",
+     "flag": "Avis d'un réparateur, concerne les manches vissés. Le risque de déformation avec une cale partielle est discuté. En cas de doute, confier l'instrument à un luthier.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/features/do-you-need-to-shim-your-guitar-neck/"
+      }
+     ]
+    },
+    {
+     "id": "mena",
+     "title": "L'instrument : une serinette, un gong et l'orage de Jupiter",
+     "kicker": "Mateo Mena, lutherie électronique",
+     "summary": "Le créateur espagnol Mateo Mena fabrique des instruments électroniques en bois et laiton : une serinette avec séquenceur, un gong fait de trois sinusoïdes désaccordées, un appareil qui écoute les orages de Jupiter. L'idée du gong se refait avec trois oscillateurs.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "image",
+     "script": "« Serinette. » Le mot est français, il date du dix-huitième siècle. C'était une petite boîte à musique à manivelle, faite pour apprendre des airs aux oiseaux en cage. On tournait, le serin écoutait, et il finissait par chanter la mélodie du salon.\n\nL'artiste espagnol Mateo Mena en a fait une nouvelle version. Il a remplacé la manivelle par un séquenceur, dans une boîte en bois incrustée de laiton. On règle la hauteur des notes, la vitesse, l'enveloppe. Il n'y a plus d'oiseau.\n\nToute son œuvre est de ce côté-là, à mi-chemin entre la lutherie et l'oscillateur. Il y a eu des cubes transparents qu'on emboîte pour construire un synthé modulaire, chaque cube contenant un bout de circuit. Un instrument inspiré des méduses, qui joue du son et de la lumière sous les doigts. Un autre qu'on touche à travers des minéraux.\n\nLe plus fou écoute une planète. Une antenne de radioastronomie capte les émissions liées aux orages magnétiques de Jupiter, et l'instrument les transforme en son, en direct. On ne compose pas, on attend que Jupiter s'énerve.\n\nMais celui qui donne envie de brancher quelque chose s'appelle Ombak. C'est un gong électronique, inspiré des gamelans de Bali. Et sa recette tient en une ligne : trois sinusoïdes, presque accordées.\n\nTu te souviens du drone de la semaine dernière, avec ses désaccords minuscules. Ici, c'est le même phénomène, mais au premier plan. À Bali, on fabrique les instruments par paires, l'un un peu plus haut que l'autre. Joués ensemble, ils battent. Le son respire, plusieurs fois par seconde. Les Balinais appellent ce battement ombak, la vague.\n\nAvec trois oscillateurs, ça donne ceci. Le premier sur la note. Le deuxième quelques hertz au-dessus. Le troisième à un autre écart, qui ne soit pas le double du premier. Une enveloppe avec une attaque nette et une chute très longue. Les deux battements se croisent, et le son se met à onduler de façon irrégulière, comme de l'eau contre une coque. C'est encore une histoire de boucles qui ne tombent pas juste. Simplement, elles durent une fraction de seconde au lieu d'une minute.\n\nJ'aime imaginer les deux objets sur la même étagère. Le gong qui respire tout seul, et à côté la petite boîte qui répète son air, patiemment, à un oiseau parti depuis deux siècles.",
+     "flag": "Présentation de Synthtopia, à partir du portfolio de l'artiste ; instruments non entendus en direct. Le sens du mot ombak et l'accord par paires des gamelans viennent de connaissances générales.",
+     "sources": [
+      {
+       "label": "Synthtopia",
+       "url": "https://www.synthtopia.com/content/2026/12/26/mateo-mena-builds-handmade-electronic-instruments-that-blend-synthesis-and-craft/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : cent pas dans Max, un modulaire libre, l'orgue de Noël",
+     "kicker": "En bref · trois infos",
+     "summary": "Chronologies, un appareil Max for Live à huit dollars, superpose huit rythmes d'Euclide jusqu'à cent pas. Bespoke 1.3, modulaire libre et gratuit, gagne des séquenceurs et des préréglages de modules. CDM salue l'Electone, l'orgue Yamaha qui joue l'orchestre à deux mains et deux pieds.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "question",
+     "script": "Pour finir, deux outils et un orgue. Le premier s'appelle Chronologies, c'est un appareil Max for Live à huit dollars. Il répartit des coups le plus régulièrement possible sur un nombre de pas donné, ce qu'on appelle un rythme d'Euclide. On en a déjà parlé. La différence, c'est l'échelle. Huit motifs à la fois, et jusqu'à cent pas chacun. Donne-leur des longueurs différentes, et le cycle complet peut durer des heures. C'est Discreet Music, avec des percussions.\n\nLe deuxième est Bespoke, un modulaire logiciel gratuit et libre, pour Mac, Windows et Linux. Il existe depuis longtemps, sa version un point trois vient d'ajouter plusieurs séquenceurs. On relie des modules à l'écran, on peut les déplacer et les rebrancher pendant que le son tourne. Il n'y a pas de ligne de temps obligatoire, donc il est fait pour improviser, pas pour finir un morceau. Il se synchronise avec Live par le réseau, et il enregistre les pistes séparées. On joue d'un côté, on range de l'autre.\n\nEt l'orgue. Le site CDM consacre son billet de Noël à l'Electone, l'orgue électronique de Yamaha. En Occident, on l'a un peu oublié. Au Japon, c'est un monde entier. Une seule personne y joue un orchestre, avec deux claviers pour les mains et un pour les pieds, sans séquence, tout en direct. L'auteur remarque que les lignes de basse au pédalier feraient une bonne séance de jambes.\n\nIl signale surtout un enregistrement de mille neuf cent cinquante-huit, des chants de Noël joués par Shiro Michi sur le tout premier prototype. Un son fragile, un peu strident, qui ne ressemble à rien d'autre. Et il rappelle que les synthés Yamaha descendent de cet orgue de salon.\n\nÇa remet une idée à l'endroit. On raconte souvent l'histoire du synthé comme celle de laboratoires et de rebelles. Une partie s'est écrite dans des salons, avec des partitions, des pantoufles et Jingle Bells. Et si l'instrument le plus aventureux de la maison était celui que les grands-parents avaient sous une housse ?",
+     "flag": "Outils non essayés, d'après leurs présentations. Synthtopia présente Bespoke comme une nouveauté, mais le projet existe depuis 2011.",
+     "sources": [
+      {
+       "label": "Synthtopia, Chronologies",
+       "url": "https://www.synthtopia.com/content/2026/12/26/chronologies-is-a-max-for-live-euclidean-sequencer-with-eight-long-form-patterns/"
+      },
+      {
+       "label": "Synthtopia, Bespoke",
+       "url": "https://www.synthtopia.com/content/2026/12/27/free-bespoke-virtual-modular-synthesizer-for-linux-mac-windows/"
+      },
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/a-very-electone-xmas/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
