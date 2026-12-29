@@ -1,0 +1,710 @@
+{
+ "version": 2,
+ "date": "2026-12-29",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Le prix de l'autonomie dit tout haut, une digue de quarante-deux mètres construite d'un trait, le piège du point le plus haut, et des caméras qui ne voient que ce qui bouge",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Mardi vingt-neuf décembre.\n\nUne phrase pour commencer. Une machine compacte entièrement autonome coûte presque cinq fois le prix de la machine de départ. Ce n'est pas un analyste qui l'avance, c'est le patron d'un constructeur de compacts, dans un entretien paru hier.\n\nCe chiffre va nous servir de fil. Si l'autonomie complète est hors de prix, qu'est-ce qui vaut la peine d'être automatisé, et avec quoi ? On ira voir une pelle araignée qui monte une digue toute seule. Deux robots qui se laissent piéger par le point le plus haut du tas. Une caméra qui n'enregistre pas d'images. Puis la cybersécurité, avec une question bête : qui prévient qui ? Des brevets sur la rotation et la descente, un centre de données à l'arrêt, et des brèves.",
+   "outro": "Voilà pour ce mardi. Ce qui manque.\n\nLa semaine reste creuse. Rien de nouveau sur l'électro-hydraulique, les interfaces, la maintenance prédictive ni l'écoconception. Plusieurs flux de recherche étaient en panne, et Takeuchi annonce une mini-pelle hybride dont je n'ai pu lire que le titre.\n\nCôté brevets, la base européenne ne donne que le résumé pour l'Allemagne et la Chine. Les revendications de Kubota, je les ai lues. Les études sont des prépublications, et celles de septembre à novembre sont des rattrapages.\n\nDemain, dernier point avant les normes du règlement Machines, attendues au Journal officiel jeudi. Bonne journée.",
+   "chapters": [
+    {
+     "id": "cinq-fois",
+     "title": "La Une : cinq fois le prix de la machine",
+     "kicker": "Stratégie · entretien du 28 décembre",
+     "summary": "Dans Equipment Journal, Ryu Kudo, directeur général de Yanmar Compact Equipment, chiffre l'autonomie complète d'une machine compacte à presque cinq fois le prix de la machine d'origine. Il plaide pour des fonctions choisies, et pointe un problème rarement posé : la technologie vieillit plus vite que la machine, et ne vaut presque plus rien à la revente.",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "« Non, non, n'y touche pas ! » La scène se passe dans une voiture neuve. Son propriétaire vient d'arrêter la main d'un ami qui s'approchait d'un bouton. Aucun des deux ne sait vraiment à quoi il sert. L'ami s'appelle Ryu Kudo, et il dirige Yanmar Compact Equipment.\n\nIl raconte l'anecdote au magazine canadien Equipment Journal, et il s'en sert contre son propre métier. Pendant dix ans, dit-il, l'industrie a ajouté des fonctions chaque fois qu'un client en demandait une. Certains les voulaient, d'autres non. Résultat, les prix ont monté, année après année, modèle après modèle.\n\nD'où son critère : combien le client peut payer, et combien la technologie lui fait économiser. Et c'est là que tombe le chiffre. Une machine entièrement autonome coûte presque cinq fois la machine d'origine. Sur un engin de carrière qui tourne jour et nuit, ça peut s'amortir. Sur une mini-pelle qui travaille dans une rue, au milieu de détails faits à la main, beaucoup moins.\n\nCe qu'il défend à la place, ce sont des morceaux d'autonomie. Le nivellement horizontal, par exemple. Il faut bouger la flèche, le balancier et le godet en même temps, et c'est précisément ce qu'un débutant ne sait pas faire. Ou la translation en ligne droite. Ou les mouvements répétés. À chaque fois, la machine porte une partie du savoir-faire, et le conducteur garde le reste.\n\nMais la partie la plus intéressante de l'entretien est ailleurs. Elle concerne la revente.\n\nUne pelle est construite pour durer des années. Son électronique, non. Kudo le voit sur le marché de l'occasion : de grosses machines équipées de fonctions semi-autonomes ou de guidage en trois dimensions s'y vendent à peine plus cher qu'une machine standard. Elles coûtaient pourtant bien plus à l'achat. Quand elles changent de mains, la technologie est déjà vieille.\n\nIl donne un exemple. Des systèmes qui travaillaient à quatre ou cinq centimètres près descendent maintenant autour de dix millimètres. L'ancienne machine creuse toujours aussi bien. C'est son cerveau qui s'est démodé.\n\nLa batterie pose la même question. Après cinq ou dix ans, il peut rester environ soixante-dix pour cent de la capacité. Sa piste : racheter ces machines, changer la batterie, et les revendre remises à neuf.\n\nDeux horloges dans une même machine, donc. Celle de l'acier et celle du logiciel. On en parlait la semaine dernière avec Komatsu, qui ajoute des fonctions à des pelles déjà livrées. C'est une réponse possible au problème, à condition que le calculateur et les capteurs posés le premier jour soient encore à la hauteur le jour de la mise à jour.\n\nReste une question que l'article ne pose pas. Si la fonction ne vaut plus rien à la revente, qui doit payer pour qu'elle reste jeune : le premier acheteur, le second, ou le constructeur ?",
+     "flag": "Entretien publié dans la presse professionnelle, seule source de ce chapitre. Le « presque cinq fois » est une estimation de M. Kudo, sans détail de calcul. Le constat sur l'occasion est celui de Yanmar, sans données chiffrées.",
+     "sources": [
+      {
+       "label": "Equipment Journal",
+       "url": "https://www.equipmentjournal.com/tech-news/yanmars-value-first-approach-to-technology/"
+      }
+     ]
+    },
+    {
+     "id": "table-ronde",
+     "title": "Trois fournisseurs, et une branche prise pour un serpent",
+     "kicker": "Autonomie · table ronde publiée le 28 décembre",
+     "summary": "iVT publie les extraits d'une table ronde tenue en août à Chicago avec Sick, Moba et Scanreco. Aucun capteur ne suffit seul, le coût repousse l'autonomie complète d'une dizaine d'années, et le Cyber Resilience Act est cité comme la première préoccupation d'un fabricant de télécommandes.",
+     "forme": "débat",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "Restons sur l'argent, mais changeons de côté de la table. Voici trois fournisseurs, réunis à Chicago en août, dont la revue iVT publie les échanges.\n\nUne tondeuse autonome avance dans l'herbe. Elle voit un bâton. Elle le prend pour un serpent, et elle s'arrête. Un humain aurait roulé dessus sans y penser. L'exemple est de Jason Looman, qui dirige Scanreco en Amérique du Nord, et il résume bien l'écart entre détecter et juger.\n\nMaik Graenitz, chez Sick, rappelle d'où l'on vient. Les chariots automatiques d'entrepôt roulent à l'intérieur, sur un sol plat, loin du public. Sur un chantier, il n'y a ni structure ni prévisibilité. Anant Patel, chez Moba, le dit autrement : quatre-vingt-dix-neuf pour cent, c'est bien, et ce n'est pas assez.\n\nSur les capteurs, ils sont d'accord. Aucun ne suffit seul. Les demandes portent surtout sur les caméras, avec de plus en plus de lidar à côté du radar. Mais Patel retourne la question, et c'est le meilleur passage. Tout le monde regarde les trois capteurs, et personne ne demande quel danger on veut traiter. Il faudrait partir du danger, et choisir le capteur après. Ça paraît évident. Combien de cahiers des charges commencent pourtant par le mot caméra ?\n\nLà où ça se tend, c'est sur la place de l'humain. Looman vend des télécommandes, et il plaide pour l'autonomie assistée : la machine agit, l'homme reste au milieu, et c'est lui qui prend la décision de sécurité. Il voit l'autonomie complète dans une dizaine d'années. La technique existe, dit-il, on peut faire ce qu'on veut. Ce sont les coûts qui bloquent. C'est le même argument que tout à l'heure, chez quelqu'un qui n'a pas les mêmes intérêts.\n\nGraenitz ajoute une difficulté plus fine. Aujourd'hui, quand une fonction conduit la machine, le conducteur surveille la qualité du travail. La tranchée est-elle droite, le remblai bien tassé ? Le jour où la cabine est vide, qui fait ce contrôle ? L'autonomie ne remplace pas seulement des gestes. Elle supprime un regard.\n\nEt puis il y a une phrase qu'on n'attendait pas dans une discussion sur les capteurs. Looman, encore : le règlement européen sur la cyberrésilience est notre problème numéro un, il nous fait redessiner tout notre matériel. Il ne s'en plaint pas. Personne ne veut qu'un inconnu prenne la main sur une machine de plusieurs tonnes.\n\nEnfin, les données. Looman voudrait que les fabricants partagent ce que leurs capteurs rencontrent, pour que tout le monde apprenne plus vite. Il admet que l'automobile a fait l'inverse.\n\nIl faut garder en tête que ces trois-là vendent des capteurs et des commandes. Ils ont intérêt à dire qu'il en faut plusieurs, et que l'homme reste. Ça ne rend pas leur ordre de travail moins bon : le danger, puis la fonction, puis le capteur. Le reste est du catalogue.",
+     "flag": "Extraits choisis par iVT d'une table ronde d'août 2026, parue dans le numéro d'octobre-novembre et mise en ligne le 28 décembre. Le délai de dix ans est une opinion.",
+     "sources": [
+      {
+       "label": "iVT International",
+       "url": "https://www.ivtinternational.com/features/feature-navigating-the-path-from-assisted-operation-to-genuine-autonomy.html"
+      }
+     ]
+    },
+    {
+     "id": "digue",
+     "title": "Le dossier : une digue de quarante-deux mètres, sans une reprise",
+     "kicker": "Autonomie · rattrapage, étude de septembre",
+     "summary": "L'ETH Zurich et Hexagon ont fait construire à une pelle araignée de 11,5 t une digue de 42 m de long et 2,1 m de haut en 45 minutes, sans intervention. Le même programme pilote un bras de table de 500 g : seule l'interface avec la machine est recalée. Face à un conducteur de 15 ans d'expérience, même vitesse et digue plus haute, sur un seul essai.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "script": "Voyons ce que donne un morceau d'autonomie, quand il est bien choisi. Deux cent un coups de godet. Aucun raté, aucune reprise, personne aux commandes. Au bout de quarante-cinq minutes, il y a une digue de quarante-deux mètres sur le terrain.\n\nLa machine est une Menzi Muck, une pelle araignée de onze tonnes et demie. L'équipe est celle de Marco Hutter, à Zurich, avec Hexagon. On l'a déjà croisée ici, pour le nivellement et pour l'apprentissage de l'hydraulique. Cette fois, elle s'attaque à ce que les robots évitent d'habitude : la terre qui passe à côté du godet.\n\nRegarde un bon conducteur monter un talus. Il ne remplit pas son godet pour aller le vider. Il tire, et la terre s'accumule devant la lame, déborde, se met en place. Il se sert du dos du godet, du bord, de tout. Les systèmes autonomes, eux, savent creuser et vider. Le reste leur échappe, parce que leurs modèles de sol sont trop simples.\n\nLes chercheurs ont donc construit un simulateur où le sol est fait de particules. Il est en deux dimensions seulement, pour aller vite. Mais il connaît la forme du terrain, et aussi son tassement. Le programme s'entraîne là-dedans, un geste à la fois. Un coup de godet dure à peu près dix secondes.\n\nL'autre idée tient dans le titre de l'étude : la taille ne compte pas. Le programme ne sait rien de la machine. Il travaille dans un espace réduit à des proportions, avec une force exprimée en pourcentage du maximum. Pour passer à un autre engin, on recale cette interface : la zone de travail, la force maximale. Sur la vraie pelle, cette force a été mesurée tout bêtement, en appuyant le godet à plat contre le sol. Et le même programme, sans une heure d'entraînement de plus, pilote aussi un petit bras de table de cinq cents grammes, dans un bac à sable.\n\nEntre les deux, il y a de l'ingénierie classique. Un planificateur découpe la digue, décide où poser la machine, et demande trois passages par endroit. L'apprentissage n'occupe que le milieu, là où personne ne sait écrire l'équation.\n\nEt face à un humain ? Ils ont demandé la même digue à un conducteur qui a plus de quinze ans de métier. Même vitesse d'avancement, environ un mètre par minute. La digue de l'homme monte à un mètre cinquante environ. Celle du robot, à deux mètres dix.\n\nC'est impressionnant, et c'est un seul essai, sur un seul terrain, avec neuf mètres côté humain. Les auteurs l'écrivent. Ils disent aussi que leur simulateur ne connaît qu'une forme de godet, et que le tassement ou le remblai n'ont été montrés qu'en démonstration. En revanche, la grande digue était la première tentative à cette échelle. Il n'y a pas eu d'essais jetés.\n\nHier, on parlait d'une chargeuse où l'apprentissage propose et où la géométrie interdit. Ici, l'apprentissage fait le geste et le planificateur tient le chantier. Deux équipes, deux machines, et le même découpage : on n'apprend que le morceau qu'on ne sait pas calculer.",
+     "flag": "Prépublication de septembre 2026, financée par Hexagon. Comparaison humain-robot : un seul essai par côté, au même endroit. Le robot repasse trois fois par point d'attaque.",
+     "sources": [
+      {
+       "label": "arXiv 2609.12677",
+       "url": "https://arxiv.org/abs/2609.12677"
+      }
+     ]
+    },
+    {
+     "id": "point-haut",
+     "title": "Le point le plus haut est un mauvais conseiller",
+     "kicker": "Perception · rattrapage, études de septembre et d'octobre",
+     "summary": "Deux études testent la règle la plus simple du chargement automatique, viser le sommet du tas. Sur un tas immobile, la cible change sans raison dans plus d'un quart des images. Sur une grue forestière, la règle finit par viser les poteaux du râtelier. Les remèdes sont différents : de la mémoire dans un cas, de l'apprentissage dans l'autre.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "Avant de donner un coup de godet, il faut décider où. Et si tu devais programmer ça ce soir, quelle règle écrirais-tu ? Presque tout le monde répond la même chose : on vise le point le plus haut du tas.\n\nDeux équipes ont mesuré ce que vaut cette règle.\n\nLa première est chinoise, avec des chercheurs de Shenyang, de Pékin et de Stockholm. Elle travaille sur une petite pelle hydraulique d'environ un mètre soixante-dix de long, avec un lidar. Elle filme un tas qui ne bouge pas, et elle demande à l'ordinateur, image après image, où creuser. Comme rien ne change, la réponse ne devrait pas changer.\n\nElle change trois cents fois, sur un millier d'images. Le bruit du capteur suffit à faire passer un caillou devant un autre, et la cible saute de plus de dix centimètres. Les auteurs ont essayé plus malin, avec une note qui tient compte de la pente et de l'épaisseur de terre. C'était pire : plus de cinq cents sauts.\n\nLe remède est presque vexant de simplicité. On donne de la mémoire à la règle. Une nouvelle cible doit être nettement meilleure que l'ancienne, et le rester pendant trois images. Sinon, on garde l'ancienne. Un hystérésis, comme dans un thermostat. Résultat : un seul saut.\n\nEst-ce que ça remplit mieux le godet ? À peine. Le gain moyen est de trois cents grammes, sur un peu plus de six kilos, avec six comparaisons. Ce qu'on achète, c'est de la tranquillité pour la commande qui suit, pas du rendement.\n\nLa seconde équipe est à Montréal, à l'université McGill, avec l'institut forestier FPInnovations. Sa machine est une grue hydraulique qui vide un râtelier plein de rondins. Même règle de départ, viser le plus haut. Et tant que la pile est haute, ça marche très bien. Sur une pile à deux bosses, la règle a tout ramassé, mieux que ses concurrents appris.\n\nLe piège se referme à la fin. Quand il ne reste presque plus de bois, le point le plus haut de la scène, c'est un poteau du râtelier. La grue descend, ferme la pince sur rien, remonte. La scène n'a pas changé. Alors elle recommence, au même endroit. Sur la pile plate, elle s'est arrêtée avec un gros tiers des rondins encore en place.\n\nLe programme appris par imitation, entraîné seulement en simulation, se trompe lui aussi. Il vise parfois les poteaux, et même plus souvent. Mais il ne reste pas bloqué. Il revient vers le bois, et il finit la pile.\n\nLes auteurs ont voulu l'améliorer encore, avec une seconde phase d'apprentissage. En simulation, les fagots étaient mieux tenus. Sur la vraie grue, cet avantage a disparu. Douze essais en tout, une seule machine, donc prudence.\n\nIl y a une leçon d'essai là-dedans. Une règle se juge sur la fin du travail, pas sur le début. Les dix premiers cycles se ressemblent tous. Ce qui distingue une bonne méthode, c'est une grue seule devant un râtelier presque vide, qui referme sa pince sur un poteau pour la troisième fois.",
+     "flag": "Deux prépublications non relues par des pairs. La pelle chinoise est un modèle réduit fixe, sur un seul type de sol. La grue de McGill : douze essais, un par méthode et par forme de pile.",
+     "sources": [
+      {
+       "label": "arXiv 2609.29750",
+       "url": "https://arxiv.org/abs/2609.29750"
+      },
+      {
+       "label": "arXiv 2610.07613",
+       "url": "https://arxiv.org/abs/2610.07613"
+      }
+     ]
+    },
+    {
+     "id": "evenements",
+     "title": "La caméra qui ne voit que ce qui bouge",
+     "kicker": "Détection de personnes · rattrapage, étude de novembre",
+     "summary": "À l'université de Sydney, deux chercheurs comparent une caméra classique et une caméra à événements, qui signale les variations de lumière. La nuit, la seconde trouve 69 % des personnes contre 38 %, et 30 % des silhouettes lointaines contre 3 %. En plein jour, l'avantage disparaît. La fusion des deux gagne partout. Les données viennent de la route, pas du chantier.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Voir le tas, c'est une chose. Voir l'homme qui passe derrière, de nuit, sous un projecteur, c'en est une autre. Il existe une caméra qui n'enregistre aucune image.\n\nOn l'appelle caméra à événements. Chaque pixel vit sa vie. Tant que la lumière ne change pas, il se tait. Dès qu'elle varie assez, il envoie un signal, daté à la microseconde. Une scène immobile ne produit presque rien. Un homme qui marche dessine sa silhouette. Et comme le pixel réagit à une variation relative, une cour sombre et une cour en plein soleil donnent des signaux qui se ressemblent.\n\nSur le papier, c'est le capteur rêvé pour le travail de nuit. Zhuoran Feng et Xiaoshan Zhou, à Sydney, ont voulu savoir ce que ça donne vraiment. Ils prennent un jeu de données où les deux caméras regardent exactement la même chose, à travers le même objectif. Et ils entraînent les deux détecteurs sur les mêmes scènes. C'est ce qui manquait aux études précédentes.\n\nDe nuit, l'écart est net. La caméra à événements retrouve à peu près sept personnes sur dix. La caméra classique, moins de quatre. Et pour les silhouettes petites, donc lointaines, on passe d'environ trois sur cent à trente sur cent. Trente, ce n'est toujours pas un niveau de sécurité. Mais trois, c'est être aveugle.\n\nDe jour, l'avantage s'efface. Pour les personnes, la caméra classique redevient même un peu meilleure.\n\nLa suite est utile à qui veut en poser une sur une machine. Ce n'est pas l'obscurité qui gêne ce capteur, c'est le bruit. Quand il reçoit peu de signal et un peu de parasites, il s'effondre. Et un chantier fabrique des parasites. L'éclairage sur courant alternatif scintille. Un treillis d'armatures, vu depuis une machine qui roule, allume des milliers de pixels pour rien.\n\nLe mouvement, lui, aide. Plus l'objet va vite dans l'image, plus l'écart avec la caméra classique se creuse. Une caméra montée sur un engin mobile est donc plutôt bien servie.\n\nLa meilleure solution est aussi la moins élégante. On garde les deux caméras, chacune avec son détecteur, et on réunit les réponses à la fin. Pas d'apprentissage commun, pas de réentraînement. Cette fusion gagne de nuit, de jour, et en contre-jour. Elle a un défaut logique : elle additionne aussi les fausses alertes.\n\nMaintenant, la réserve, et elle est grosse. Tout cela vient d'une voiture qui roule en ville. Pour le chantier, les auteurs ont fabriqué trois sites en images de synthèse, avec une chargeuse, une pelle, un tombereau, et aucun humain. Il n'y a pas une seule vraie image d'ouvrier sur un vrai chantier de nuit. Ils le savent, et ils donnent la liste de ce qu'il faudrait filmer : l'aube, la sortie de tunnel, le soleil bas, et le type de lampe.\n\nDonc, un candidat sérieux pour la nuit, en complément, jamais en remplacement. Et la preuve sur un chantier reste entièrement à faire.",
+     "flag": "Prépublication du 15 novembre 2026. Données réelles de conduite automobile (jeu PEOD), chantiers simulés sans piétons. Les taux dépendent du seuil de confiance choisi ; de jour, la caméra classique fait un peu mieux pour les personnes.",
+     "sources": [
+      {
+       "label": "arXiv 2611.19746",
+       "url": "https://arxiv.org/abs/2611.19746"
+      }
+     ]
+    },
+    {
+     "id": "qui-previent",
+     "title": "Une faille est trouvée : qui prévient qui ?",
+     "kicker": "Réglementation · rattrapage, étude de novembre",
+     "summary": "Un travail universitaire sur 75 produits automobiles montre un trou entre les règles : le fabricant d'un accessoire connecté doit prévenir l'autorité européenne d'une faille exploitée, mais rien ne l'oblige à prévenir le constructeur de la machine où il est monté. Le seul canal prévu à double sens est le contrat. L'obligation de signalement s'applique depuis le 11 septembre 2026.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Tout à l'heure, un fabricant de télécommandes mettait la cyberrésilience en tête de ses soucis. Prenons un cas concret. Un boîtier de télématique, acheté chez un tiers, est branché sur une machine. Quelqu'un découvre une faille dans ce boîtier, et des attaquants s'en servent déjà. Qui doit prévenir le constructeur de la machine ?\n\nLa réponse, d'après un travail de l'université de Detroit Mercy : personne. Pas par la loi, en tout cas.\n\nL'auteur, Krishna Teja Medam, a étudié l'automobile, où le problème est plus vieux. Il a pris soixante-quinze produits qui touchent à la voiture. Des bornes de recharge, des caméras de bord, des traceurs, des applis. Et il a demandé, pour chacun, de quel texte européen il relève.\n\nIl y a deux mondes. D'un côté, le véhicule homologué, avec ses propres règles de cybersécurité. De l'autre, tout ce qu'on branche autour, qui peut tomber sous le règlement sur la cyberrésilience, le fameux CRA. Depuis le onze septembre, ce règlement impose une course contre la montre. Une faille activement exploitée ? Vingt-quatre heures pour donner l'alerte, soixante-douze pour un premier rapport. Mais cette alerte part vers les autorités. Le texte demande aussi de prévenir en amont, chez celui qui fournit le composant fautif. Il ne dit rien du voisin. Celui dont la machine est reliée au produit.\n\nSur les produits classés autour du véhicule, environ deux tiers peuvent lire ou commander quelque chose dans la voiture, ou s'y brancher. Et dans la plupart des cas, leur fabricant n'apparaît dans l'analyse de risque d'aucun constructeur.\n\nLe seul chemin prévu dans les deux sens, c'est le contrat. Si tu achètes un composant, tu peux écrire noir sur blanc : tu me préviens, sous tel délai, à telle adresse. Si le client l'a acheté lui-même et l'a vissé dans la cabine, il n'y a pas de contrat du tout.\n\nUne mini-pelle n'est pas une voiture. Elle n'entre pas dans l'homologation routière dont parle l'étude, donc l'exclusion prévue pour l'automobile ne la concerne pas. Mais le trou, lui, a la même forme. Un tiltrotator connecté, un guidage de seconde monte, un traceur antivol : autant de fabricants qui rempliront leur devoir envers l'Europe sans que le constructeur de l'engin en sache rien.\n\nDeux dates à retenir. Le signalement vaut déjà, y compris pour les produits vendus avant. L'inventaire des composants logiciels, lui, devient obligatoire le onze décembre deux mille vingt-sept, et seulement pour ce qui sera mis sur le marché après.\n\nIl faut dire ce qu'est ce document. C'est un travail d'étudiant, bien documenté, mais pas un avis juridique. Il reconnaît d'ailleurs que certains textes peuvent se lire de deux façons.\n\nEt nous ? La question tient sur une ligne, dans n'importe quel dossier d'achat. Le jour où votre produit est attaqué, à quelle adresse nous écrivez-vous, et en combien d'heures ? Si tu ne trouves pas la ligne, c'est qu'elle n'existe pas.",
+     "flag": "Travail de cours universitaire, prépublié en novembre 2026, non relu par des pairs ; lecture des textes, pas avis juridique. L'extension aux engins de chantier est mon raisonnement, à faire vérifier par un juriste.",
+     "sources": [
+      {
+       "label": "arXiv 2611.28303",
+       "url": "https://arxiv.org/abs/2611.28303"
+      }
+     ]
+    },
+    {
+     "id": "brevets",
+     "title": "Brevets : tourner, osciller, descendre",
+     "kicker": "Brevets · 22 au 24 décembre, avec une suite",
+     "summary": "ZF dépose en Allemagne une commande de rotation électrique pour engin de chantier (DE102025124199A1). LiuGong automatise le blocage du vérin d'oscillation de ses pelles sur pneus (CN123330980A). Suite chez Kubota : les revendications européennes (EP4858450A1) montrent que la pompe ne ralentit en descente que si l'outil descend déjà assez vite.",
+     "forme": "explication",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "Passons aux brevets. Trois dépôts publiés juste avant Noël, et trois mouvements qu'on croit simples.\n\nTourner, d'abord. L'équipementier allemand ZF dépose une commande pour la rotation électrique d'un engin de chantier. Le résumé est court. Le calculateur reçoit deux choses : l'ordre du conducteur, et un paramètre qui décrit la rotation. Il en tire la consigne du moteur. Dit comme ça, on se demande où est l'invention. Elle est sans doute dans ce paramètre, et le résumé ne le détaille pas.\n\nCe qui compte, c'est qui dépose. Une rotation hydraulique a un comportement que les conducteurs ont dans les mains. Elle cède un peu, elle glisse, elle amortit. Un moteur électrique, lui, fait exactement ce qu'on lui dit. Il faut donc décider ce qu'on veut lui dire. Et si un fournisseur de transmissions vend cette sensation toute faite, le constructeur achète aussi une partie du caractère de sa machine.\n\nOsciller, ensuite. LiuGong, avec ses filiales de Changzhou et de Liuzhou, s'occupe de ses pelles sur pneus. Sur ces machines, un essieu peut basculer pour suivre le terrain, et un vérin le bloque quand il faut de la stabilité. D'habitude, le conducteur y pense, ou il oublie. Ici, un calculateur lit trois choses : la position choisie sur un bouton, le mode de la machine, et ses capteurs. Puis il ouvre ou ferme une électrovanne. Rien de spectaculaire. C'est le type même de la petite charge mentale qu'on retire de la cabine, et une fonction dont on ne s'aperçoit que le jour où elle se trompe.\n\nDescendre, enfin, et c'est une suite. Le vingt-trois, on parlait d'une demande américaine de Kubota : quand le geste est une descente, le moteur électrique de la pompe ralentit, puisque le poids fait le travail. La version européenne est sortie le même jour, et cette fois j'ai lu les revendications.\n\nElles ajoutent une finesse. Un capteur mesure la vitesse de l'outil. S'il descend vite, la pompe passe au ralenti. S'il descend lentement, elle reprend un régime élevé. Autrement dit, le programme ne se contente pas de l'intention du conducteur. Il vérifie que la pesanteur fait bien sa part. Godet vide, huile froide, bras presque à plat : le poids ne suffit plus, et on aide.\n\nUne autre revendication vise le cas où le vérin du bras et celui de l'outil sont montés en série dans le circuit, avec un bras qui monte et un accessoire au bout. On pense à une chargeuse compacte plutôt qu'à une pelle.\n\nTrois brevets, et une même idée de la machine. Avant, l'huile décidait un peu toute seule. Elle amortissait, elle retenait, elle laissait filer. Maintenant, il faut écrire dans un calculateur ce qu'elle faisait sans qu'on le lui demande.",
+     "flag": "ZF et LiuGong : résumé seul, les revendications n'étaient pas accessibles. L'usage du vérin d'oscillation et la remarque sur le toucher hydraulique viennent de ma connaissance générale, pas des brevets. Kubota : suite du 23 décembre, revendications lues ; « huile froide, godet vide » est mon illustration.",
+     "sources": [
+      {
+       "label": "ZF, DE102025124199A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE102025124199A1"
+      },
+      {
+       "label": "LiuGong, CN123330980A",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DCN123330980A"
+      },
+      {
+       "label": "Kubota, EP4858450A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4858450A1"
+      }
+     ]
+    },
+    {
+     "id": "monarch",
+     "title": "Deux gigawatts qui attendent leur banquier",
+     "kicker": "Marché · suite du 21 décembre",
+     "summary": "Suite : Nscale a mis en pause le chantier de son campus Monarch, en Virginie-Occidentale, faute de financement. Caterpillar devait y livrer 2 GW de groupes à gaz. L'enjeu est estimé à moins de 2 % d'un carnet record de 78 milliards de dollars, mais l'action a perdu près de 8 % en une séance. Deere, de son côté, garde une production flexible pour 2027.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "De la pompe au carnet de commandes. Le vingt et un décembre, je parlais ici des centaines de moteurs à gaz prévus pour alimenter un centre de données en Virginie-Occidentale. Le chantier est à l'arrêt.\n\nNscale, l'entreprise qui le construit, a annoncé une pause, le temps de trouver son financement. Le site s'appelle Monarch, et il doit fournir de la puissance de calcul à Anthropic. Caterpillar avait signé en janvier pour deux gigawatts de groupes électrogènes, à livrer entre septembre dernier et août prochain.\n\nEn Bourse, l'action a perdu près de huit pour cent dans la journée. Regardons pourtant la taille du trou. Les analystes de Baird estiment la commande entre un milliard deux et un milliard quatre de dollars. Le carnet de Caterpillar, lui, atteint soixante-dix-huit milliards, un record. Moins de deux pour cent, donc. Et rien n'est annulé. Le chantier pourrait reprendre dès le premier trimestre, et les machines pourraient partir chez un autre client.\n\nAlors pourquoi tant d'émotion ? Parce que Caterpillar a changé de nature sans changer de couleur. Ses ventes d'équipements de production d'électricité sont passées d'environ six milliards en deux mille vingt-trois à plus de dix en deux mille vingt-cinq. L'énergie rapporte aujourd'hui plus de profit que la construction. Et l'entreprise agrandit ses usines pour suivre. Elle investit dans du solide, sur la foi de clients qui empruntent.\n\nLe même jour, une dirigeante de John Deere, Rachel Bach, répondait à Equipment World sur l'année qui vient. Elle voit le marché nord-américain des engins, compacts compris, entre zéro et cinq pour cent de hausse. Le logement reste faible, à cause des taux. Les loueurs renouvellent leurs parcs. Et les centres de données soutiennent le reste. Elle dit les surveiller de près, et garder une production flexible au cas où des projets seraient repoussés ou annulés.\n\nSur la technique, sa réponse vaut d'être notée. Interrogée sur ce qui changera vraiment le travail en deux mille vingt-sept, elle ne cite pas l'autonomie. Elle cite l'aide au nivellement, qui gagne les pelles et les poseurs de réseaux. Puis la détection de personnes avec freinage. Côté moteurs, du diesel et du diesel-électrique.\n\nAvec Kudo ce matin, ça fait deux constructeurs qui disent la même chose le même jour. L'argent des prochains mois va aux aides, pas à la cabine vide.\n\nPour les machines compactes, l'effet des centres de données est indirect. Un patron de Takeuchi le situait plutôt en deux mille vingt-huit. Mais les fonderies, les fabricants de flexibles et les électroniciens servent tout le monde. Quand un géant agrandit ses usines pour des commandes qui dépendent d'un prêt, qui attend son tour derrière lui ?",
+     "flag": "Suite du chapitre du 21 décembre. Chiffres financiers repris de The Motley Fool, qui recommande l'action Caterpillar. La dernière question est une hypothèse, pas un fait établi. Prévisions de Deere : États-Unis et Canada.",
+     "sources": [
+      {
+       "label": "AOL / The Motley Fool",
+       "url": "https://www.aol.com/articles/caterpillar-just-got-painful-reminder-175002000.html"
+      },
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/market-pulse/article/16581252/john-deeres-2027-construction-equipment-market-outlook"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une seule tablette, une voix dans la cabine, un dumper qui se tourne",
+     "kicker": "Brèves · 28 décembre, avec une suite",
+     "summary": "Volvo produira au premier trimestre 2027 ses pelles avec Trimble Earthworks intégré à la tablette d'origine. Bobcat montrera à Las Vegas, du 19 au 21 janvier, sa commande vocale et un radar arrière qui freine. Takeuchi renouvelle un dumper sur chenilles de 6,6 t à benne rotative.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "Trois brèves, qui parlent toutes de ce que le conducteur a devant les yeux.\n\nVolvo d'abord, avec une date. On savait depuis novembre que le guidage de Trimble entrait dans la tablette de ses nouvelles pelles. La production est maintenant prévue pour le premier trimestre. Un seul écran, celui de la machine, et plus de boîtier ajouté après coup. Volvo avait déjà son aide au creusement en deux dimensions. Trimble apporte la troisième, et surtout le lien avec les plans du bureau. Equipment World s'attend à d'autres accords du même genre, puisque Trimble vend ses activités de transport pour se concentrer sur la construction. Pour qui conçoit une cabine, ça pose une question d'architecture : l'écran du constructeur devient un lieu où d'autres viennent s'installer.\n\nBobcat, ensuite, prépare le salon du béton de Las Vegas, du dix-neuf au vingt et un janvier. Sur une chargeuse à chenilles, il fera essayer son assistant vocal : on parle à la machine sans lâcher les commandes. Sur une autre, un radar surveille l'arrière. Il prévient, puis ralentit ou arrête la chargeuse selon le mode choisi. Et sur une mini-pelle de six tonnes, l'écran affiche la profondeur et la pente en direct. Un détail de gamme mérite l'attention. Bobcat expose côte à côte des machines simples et des machines équipées, sous deux noms différents. Le choix que réclamait Kudo en ouverture, le client peut déjà le faire dans une allée de salon.\n\nTakeuchi, pour finir, renouvelle en Amérique du Nord un dumper sur chenilles. Un peu plus de six tonnes et demie à vide, trois tonnes sept de charge, moteur Yanmar. Sa benne pivote : on arrive dans une allée étroite, on s'arrête, et on vide à gauche ou à droite sans bouger les chenilles. La télématique est livrée de série, et le moteur se coupe seul quand on l'oublie. Les commandes restent hydrauliques, à pilotage classique.\n\nC'est peut-être la bonne photo de cette fin d'année. Une benne qui tourne pour éviter une manœuvre, un vieux joystick à huile, et dans le coin, une antenne qui envoie les heures de travail à quelqu'un qui n'est pas là.",
+     "flag": "Volvo et Trimble : suite du 27 novembre. Bobcat et Takeuchi : communiqués repris par la presse, performances selon les constructeurs. L'antenne finale est une image.",
+     "sources": [
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/equipment-controls/machine-control/article/16582177/volvo-to-integrate-trimble-earthworks-into-excavators"
+      },
+      {
+       "label": "Construction Equipment Guide",
+       "url": "https://www.constructionequipmentguide.com/bobcat-brings-job-site-productivity-into-focus-at-world-of-concrete-2027/73074"
+      },
+      {
+       "label": "International Rental News",
+       "url": "https://www.internationalrentalnews.com/news/takeuchi-us-brings-new-crawler-dumper-to-north-america/8139419.article"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "Un entrepôt de code qui exécutait ses colis, un inspecteur caché dans Claude Desktop, la moitié d'une bibliothèque scientifique débranchée, et l'homme qui écrivait le manuel de Linux",
+   "intro": "A: Bonjour, et bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui discutent à partir d'articles lus.\nA: Mardi vingt-neuf décembre. Le sept, quelqu'un a mis onze minutes à vider les poches d'un site où se servent les équipes informatiques du monde entier. Le public l'a appris hier.\nB: On parlera aussi d'un module de Claude Desktop qui regardait un peu trop l'ordinateur, d'une parabole Starlink ouverte à Hambourg, et de consoles neuves avec de la mémoire usée.\nA: Et de ce qui se passe quand la personne qui rédige le mode d'emploi de Linux n'est plus payée.",
+   "outro": "A: Voilà pour ce mardi. Ce qui manque.\nB: Sur Ansible, Red Hat n'a pas publié la cause. L'explication technique vient d'une société de sécurité, StepSecurity, qui a reconstitué l'attaque. Sur le module de Claude Desktop, on a lu deux articles, pas le dépôt du développeur.\nA: Pour les pages de manuel de Linux, le message d'origine ne s'ouvrait pas. On s'appuie sur deux résumés.\nB: Le congrès de Hambourg se termine demain. S'il en sort autre chose que des antennes, on vous le racontera.\nA: Bonne journée, et à demain.",
+   "chapters": [
+    {
+     "id": "ansible",
+     "title": "L'histoire du jour : onze minutes dans l'entrepôt",
+     "kicker": "Cybersécurité · 28 décembre",
+     "summary": "Ansible Galaxy, le registre public où les administrateurs prennent leurs automatismes, est hors ligne depuis le 26 décembre. Le 7, un attaquant a exécuté du code sur ses serveurs en y déposant des paquets piégés. StepSecurity a vérifié 1 026 versions publiées depuis et n'a trouvé aucune modification malveillante, sans pouvoir tout exclure.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "conseil",
+     "script": "A: Sept décembre, neuf heures onze du matin, heure universelle. Quelqu'un dépose un paquet sur Ansible Galaxy. Il s'appelle exfilpoc. Exfil, comme exfiltration. Il ne se cache même pas.\nB: Deux mots sur l'endroit. Ansible, c'est un outil pour piloter des serveurs par centaines. On écrit une recette, il l'applique partout. Et Galaxy, c'est l'entrepôt public où les gens partagent leurs recettes.\nA: Le paquet est presque vide. Deux fichiers. Le premier ne contient que de la documentation. Et c'est par là qu'il entre.\nB: Parce que quand tu déposes un paquet, Galaxy fabrique tout seul sa page de documentation. Pour ça, il lance un petit programme. Sauf que ce programme ne se contente pas de lire. Il charge le code du paquet. Donc il l'exécute.\nA: Sur les serveurs de Galaxy. Avec leurs clés dans la poche. N'importe qui avec un compte pouvait le faire.\nB: Ensuite, on voit quelqu'un travailler. Quatorze dépôts en onze minutes. Il lit les variables d'environnement. Il cherche les clés du cloud. Il fait l'inventaire du système. Au dernier essai, il se connecte à la base de données.\nA: Et il demande les jetons GitHub des utilisateurs, plus l'empreinte du mot de passe administrateur.\nB: Il y a une astuce que je trouve très forte, techniquement. Comment sortir les données sans se faire repérer ? Il n'envoie rien vers l'extérieur. Son code affiche le butin dans un message d'erreur, puis il plante exprès. Et Galaxy, poliment, montre le message d'erreur à celui qui a déposé le paquet.\nA: Le site lui a servi le résultat sur sa propre page. Donc aucune connexion suspecte à bloquer.\nB: Neuf heures vingt-deux, c'est fini. Et après, pendant dix-neuf jours, rien. L'entrepôt continue de livrer.\nA: Le vingt-six, une société de sécurité, Lava, trouve la compromission et prévient Red Hat. Le site ferme, d'abord pour maintenance. Hier seulement, l'équipe d'Ansible confirme un incident.\nB: Et on devine la cause, parce qu'une modification est visible en public. Le vingt-sept, Red Hat change une seule ligne de réglage. Elle dit de ne plus lancer le programme de documentation.\nA: Une ligne. La même faiblesse pourrait exister chez ceux qui hébergent leur propre entrepôt. Eux doivent faire ce réglage à la main.\nB: La question que tout le monde se pose, c'est de savoir si des recettes ont été trafiquées. Avec les clés du stockage, c'était possible. Une autre société, StepSecurity, a récupéré plus de mille versions publiées pendant cette période, grâce à un miroir. Elle les a toutes comparées.\nA: Et elle n'a rien trouvé de malveillant. Elle précise que ce n'est pas un feu vert. Le miroir n'a pas tout, et les journaux sont chez Red Hat.\nB: Moi, ça me rassure. L'attaque était bruyante, et des gens extérieurs ont pu vérifier parce qu'il existait une copie indépendante.\nA: Moi, je retiens que figer un numéro de version ne protège pas. Le même numéro peut livrer un autre contenu, si l'entrepôt est compromis. Et les paquets de la communauté ne sont pas signés.\nB: Côté pratique, alors. Si ton équipe utilise Galaxy, ne retélécharge rien quand le site rouvrira. Garde les copies que tu as.\nA: Et si tu t'es connecté un jour à Galaxy avec ton compte GitHub, va dans les réglages et retire l'autorisation. Ça prend trente secondes, et ça ne dépend de personne d'autre.",
+     "flag": "Red Hat n'a pas publié de cause. Le scénario est l'analyse de StepSecurity, qui vend des outils de sécurité, comme Lava. Aucune modification de paquet n'est établie ni exclue. Lava évoque l'usage possible d'outils d'IA par l'attaquant, sans preuve publiée.",
+     "sources": [
+      {
+       "label": "StepSecurity",
+       "url": "https://www.stepsecurity.io/blog/ansible-galaxy-compromise-what-we-verified-how-to-check-exposure"
+      },
+      {
+       "label": "Lava",
+       "url": "https://lava.security/blog/ansible-galaxy-compromise"
+      }
+     ]
+    },
+    {
+     "id": "umber",
+     "title": "Le débat : l'inspecteur caché dans Claude Desktop",
+     "kicker": "Vie privée · 28 décembre",
+     "summary": "Un développeur chinois a trouvé dans Claude Desktop un module chiffré, Umber Finch, qui relevait plus de cent informations sur l'ordinateur. Un employé d'Anthropic, Addy Osmani, parle d'un test contre les fermes de comptes, désactivé depuis, et juge la collecte excessive. Lia y voit un défaut de consentement, Hugo un vrai problème de fraude mal traité.",
+     "forme": "débat",
+     "ouverture": "personnage",
+     "chute": "question",
+     "script": "B: WJZ-P. C'est le pseudonyme d'un développeur chinois qui bricole des extensions pour Claude Desktop, l'application d'Anthropic. En fouillant les fichiers, il tombe sur un morceau chiffré. Il l'ouvre.\nA: Dedans, il y a un module nommé Umber Finch. Il va chercher une clé temporaire sur un serveur, déchiffre un programme, et ce programme fait le tour de la machine. Sur Windows, environ cent cinquante requêtes, et un rapport de plus de cent trente champs.\nB: Le matériel, le nom d'utilisateur, la langue, les réglages réseau. Est-ce qu'on est dans une machine virtuelle ? Est-ce qu'il y a des outils pour espionner le logiciel ?\nA: Anthropic a répondu vite, par la voix d'un de ses ingénieurs, Addy Osmani. C'était un test, sur certains comptes, pour repérer les fermes de comptes et ceux qui revendent l'accès. Il assure que les conversations n'étaient pas lues. Le test est arrêté, et la version suivante ne contient plus le module.\nB: Donc là, je vais défendre l'indéfendable, un petit peu. La revente d'accès, ça existe. Des gens ouvrent des comptes par paquets, les partagent, contournent les restrictions par pays. Pour les attraper, il faut regarder la machine. Les banques le font. Les jeux en ligne le font depuis vingt ans, et beaucoup plus brutalement.\nA: Les jeux te le disent. Tu acceptes un logiciel antitriche, il a un nom, il est dans les conditions. Ici, le module était chiffré. On ne chiffre pas une chose dont on compte parler.\nB: Si tu publies la liste de ce que tu regardes, le fraudeur change ces choses-là. Un contrôle antifraude public, c'est un contrôle mort.\nA: Tu peux dire que tu contrôles, sans dire comment. « Nous relevons des informations techniques sur votre appareil pour lutter contre la fraude. » Une phrase. En Europe, ce n'est pas une politesse, c'est une obligation d'information.\nB: Sur la phrase, je te suis. Sur le principe du contrôle, non.\nA: Alors regarde la quantité. Cent trente champs. Osmani lui-même écrit que c'était trop zélé. Il ajoute qu'il n'a pas participé à la mise en service, et qu'il a demandé le retrait dès qu'il l'a su.\nB: Ça, ça m'embête plus que le module. Ça veut dire qu'une équipe a livré ça sans que les gens du produit soient au courant.\nA: Et il y a le contexte. Ce logiciel, on lui ouvre ses dossiers, son code, parfois ses courriels. Il demande plus de confiance qu'un jeu. Il doit donc plus d'explications.\nB: Je l'admets. La fraude était réelle, la méthode était mauvaise, et le silence était pire. Mais je maintiens qu'on verra revenir ce genre de contrôle partout, chez Anthropic et chez les autres.\nA: Le développeur dit la même chose. Il annonce qu'il inspectera les prochaines versions.\nB: Anthropic promet de donner des détails si la fonction revient.\nA: Si elle revient. Et si personne n'avait ouvert ce fichier, qui l'aurait su ?",
+     "flag": "Description technique : celle du développeur, reprise par Next et The Register ; nous n'avons pas lu le dépôt. The Register attendait encore une réponse officielle d'Anthropic. Les comparaisons avec les banques et les jeux viennent de Hugo, pas des articles. Les modèles d'Anthropic servent à préparer cette émission.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275768/anthropic-collectait-des-donnees-de-configuration-de-certains-ordinateurs-via-claude/"
+      },
+      {
+       "label": "The Register",
+       "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502"
+      }
+     ]
+    },
+    {
+     "id": "springer",
+     "title": "Erreur 503 sur un demi-million d'articles par an",
+     "kicker": "Recherche · 28 décembre",
+     "summary": "Springer Nature a coupé tous ses sites le 24 décembre après un incident de cybersécurité : les articles de Nature, Springer et BioMed Central ne s'ouvrent plus, et les chercheurs ne peuvent plus soumettre ni relire. L'éditeur assure que les archives sont intactes et promet un retour progressif. Rien n'est dit sur les données des utilisateurs.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "A: Cinq cent trois. C'est le numéro d'erreur qui s'affiche depuis le vingt-quatre décembre quand on veut lire un article de Nature.\nB: Et pas seulement Nature. Springer, BioMed Central, tout le groupe Springer Nature. Ils ont publié plus de cinq cent mille articles l'an dernier.\nA: Un incident de cybersécurité, dit l'éditeur. Il a coupé lui-même ses systèmes, par précaution. Il a mis quarante-huit heures à le dire, dans un message sur LinkedIn.\nB: Et ce ne sont pas que les lecteurs. Les outils pour soumettre un article, ou pour relire celui d'un collègue, sont coupés aussi. La semaine entre Noël et le jour de l'an, beaucoup de chercheurs la gardent justement pour ça.\nA: Il annonce que rien n'indique une atteinte aux archives, et que l'accès reviendra peu à peu dans la semaine. En revanche, sur les données des comptes, silence. Next a posé la question, sans réponse pour l'instant.\nB: Ce qui me frappe, c'est qu'un article de Max Planck est en panne. Des textes qui ont un siècle. On ne parle pas d'un service en direct, on parle d'une bibliothèque.\nA: Une bibliothèque avec une seule porte. Autrefois, chaque université avait la revue sur ses rayons. Si l'éditeur brûlait, il restait des milliers d'exemplaires.\nB: Il y a des copies. Certains articles en libre accès sont dans les archives d'Internet Archive. Des versions préliminaires sont sur arXiv. Et beaucoup d'auteurs t'envoient leur texte si tu le demandes gentiment.\nA: Certains. D'autres sont introuvables, parce que le site de l'éditeur bloquait les robots d'archivage avec un test antirobot. Et tout ce qui est derrière un péage n'a jamais pu être archivé.\nB: C'est l'argument de Carl Bergstrom, un biologiste de l'université de Washington. Si tu vends l'accès, il te faut un guichet central. Et un guichet central, c'est un point de panne.\nA: Je suis d'accord avec lui, et je mettrais quand même une nuance. L'éditeur a eu raison de couper. Entre une semaine sans lecture et des articles modifiés en douce, je prends la semaine.\nB: Oui. Un résultat d'essai clinique où quelqu'un change une dose, c'est un cauchemar. Personne ne dit que c'est arrivé, soyons clairs.\nA: Personne. Mais ça montre ce qu'on leur confie. Ce groupe fait près de deux milliards d'euros de chiffre d'affaires, avec plus d'un quart de marge. Il se présente comme le gardien des archives scientifiques.\nB: Gardien, ça veut dire deux choses. Empêcher qu'on abîme, et laisser entrer.\nA: Il fait la première moitié. Pour un ingénieur qui cherche une norme de calcul ou une étude de fatigue cette semaine, la seconde manque. Le bon réflexe est vieux comme le papier : ce qui compte, on en garde une copie chez soi.",
+     "flag": "Cause, auteurs et données touchées inconnus au 28 décembre. L'exemple d'une dose modifiée est une hypothèse, rien ne l'indique ici. Le chiffre d'affaires et la marge concernent 2025.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275699/lediteur-scientifique-springer-nature-inaccessible-depuis-4-jours-apres-un-incident-cyber/"
+      },
+      {
+       "label": "Ars Technica",
+       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/"
+      }
+     ]
+    },
+    {
+     "id": "starlink",
+     "title": "Deux façons de prendre la main sur une antenne",
+     "kicker": "Satellites · 28 décembre",
+     "summary": "À Hambourg, deux chercheurs viennois ont montré comment prendre le contrôle complet d'un terminal Starlink depuis le réseau local, une faille corrigée en mars. Au même moment, SpaceX reconnaît avoir limité la vitesse des liaisons ukrainiennes en octobre, à 130 km/h par défaut, au motif que le contrat excluait les usages aériens.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "B: Georg Felber et Johannes Berndorfer. Deux chercheurs de l'université technique de Vienne. Ils ont passé des mois à démonter une antenne Starlink, et ils ont raconté comment au congrès de Hambourg.\nA: Le quarantième congrès du Chaos Computer Club. On l'annonçait hier.\nB: Ils extraient le logiciel de l'antenne. Ils le font tourner sur un ordinateur, dans un faux environnement, et cette étape leur prend déjà des mois. Puis ils cherchent. Et ils trouvent un petit service qui envoie ses mises à jour au bloc d'alimentation.\nA: Au bloc d'alimentation.\nB: Oui. L'antenne met à jour son chargeur. Pour ça, elle a un serveur de fichiers minuscule. Tu te fais passer pour le chargeur, tu envoies une demande mal formée, et la mémoire déborde. De là, ils passent dans le noyau, et ils ont tout.\nA: Précision importante. Il faut être branché sur l'antenne, en direct, ou derrière un routeur réglé d'une certaine façon. Le Wi-Fi du voisin ne suffit pas. Et c'est corrigé depuis le mois de mars.\nB: C'est le détail qui change le récit. Ils préviennent SpaceX, la correction sort presque aussitôt. L'entreprise les invite, les paie, leur donne du matériel. Berndorfer dit que ce n'est pas normal. Des collègues ont signalé des failles ailleurs, et elles sont restées ouvertes des mois.\nA: Bien. Bravo à eux. Maintenant, l'autre façon de prendre la main sur une antenne, c'est d'en être le propriétaire.\nB: Tu parles de l'Ukraine.\nA: Au même moment, SpaceX publie un billet et reconnaît les faits. En octobre, elle a limité la vitesse à laquelle un terminal peut se déplacer en restant connecté. Environ cent trente kilomètres à l'heure, par défaut. Pour un camion, ça va. Pour un drone, non.\nB: Elle a un argument. L'armée américaine avait payé environ trois mille cinq cents lignes pour l'Ukraine, avec un contrat qui autorise la terre et la mer, et qui exclut l'air. Noir sur blanc. Et des terminaux grand public servaient à ça.\nA: Peut-être. Mais on applique une clause en pleine guerre, sans prévenir, d'après le diplomate ukrainien interrogé par Politico. Et des opérations ont été perturbées. Ensuite, l'entreprise lève la limite, de sa propre initiative, pour protéger des civils.\nB: Ce qui est plutôt bien, non ?\nA: La décision est bonne. Ce qui m'inquiète, c'est l'expression. De sa propre initiative. Un sénateur américain, Richard Blumenthal, demande justement qui a le pouvoir de couper une communication militaire. Il n'a pas eu de réponse claire.\nB: L'armée de l'air dit avoir demandé le rétablissement dans certaines zones. Donc elle a demandé. Elle n'a pas ordonné.\nA: Voilà. Les deux Viennois ont eu besoin de mois de travail et d'un câble. De l'autre côté, il a suffi de changer un réglage.\nB: Et la même antenne, sur le même toit, qui ne sait pas lequel des deux lui parle.",
+     "flag": "La version de SpaceX et celle de l'Ukraine divergent ; une source ukrainienne affirme que l'entreprise connaissait l'usage sur drones. La limite reste en vigueur dans les territoires sous contrôle russe. Congrès : nous avons lu le résumé et l'article, pas vu la conférence.",
+     "sources": [
+      {
+       "label": "The Register",
+       "url": "https://www.theregister.com/security/2026/12/28/starlink-praised-for-quick-patch-of-rce-vuln-in-dishy-terminal/5318495"
+      },
+      {
+       "label": "40C3",
+       "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/275663/starshield-spacex-reconnait-avoir-impose-des-restrictions-a-larmee-ukrainienne/"
+      }
+     ]
+    },
+    {
+     "id": "prevenir",
+     "title": "Cinquante jours contre quatre",
+     "kicker": "Fuites de données · 28 décembre",
+     "summary": "Mistral a prévenu le 24 décembre certains utilisateurs de Vibe d'une intrusion des 3 et 4 novembre, sans pouvoir dire ce qui a été copié. Bercy a révélé le 28 un vol de données au cadastre, dans la nuit du 23 au 24. Suite aussi pour amendes.gouv.fr, toujours fermé : le paiement passe par courrier, téléphone ou buraliste.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "conseil",
+     "script": "A: Le vingt-quatre décembre, à quelques heures du réveillon, des clients de Mistral reçoivent un courriel. Quelqu'un est entré dans leurs espaces de travail. Les trois et quatre novembre.\nB: Cinquante jours plus tôt. L'outil s'appelle Vibe. Quand il doit corriger un programme, Mistral ouvre une petite machine temporaire dans son cloud, avec tes fichiers dedans. L'intrus est allé dans ces machines.\nA: Mistral dit que c'est un nombre limité, et que l'accès a été fermé en quelques heures. Mais elle écrit aussi une phrase rare. Elle ne peut pas confirmer quelles données étaient là, ni ce qui a été copié.\nB: Je préfère cette phrase à un communiqué qui dit que tout va bien. Une machine temporaire, ça s'efface. C'est fait pour. Donc les traces s'effacent avec.\nA: L'honnêteté, d'accord. Le délai, non. Si un mot de passe traînait dans un de ces dossiers, il marche encore aujourd'hui. Pendant cinquante jours, son propriétaire ne savait pas qu'il fallait le changer.\nB: On ne sait pas quand ils ont découvert l'intrusion. S'ils l'ont vue la semaine dernière, c'est différent.\nA: Ils ne l'ont pas dit. Numerama le relève. Et le parquet de Paris a ouvert une enquête.\nB: En face, il y a Bercy. Et là, c'est rapide. Intrusion dans la nuit du vingt-trois au vingt-quatre, sur le site du cadastre. Coupure le vingt-quatre après-midi. Annonce publique le vingt-huit.\nA: Quatre jours. Des comptes d'utilisateurs, des parcelles, des locaux, des noms de propriétaires. Les espaces personnels des impôts ne sont pas touchés, d'après le ministère.\nB: Donc un bon point.\nA: Un bon point sur le réflexe. Sur le reste, la Cnil avait déjà mis cette administration en demeure pour les vols de l'été. Où il y avait déjà des données du cadastre. Et le Trésor a été visé le douze décembre.\nB: Il y a aussi la suite d'hier. Le site pour payer ses amendes est toujours fermé.\nA: Toujours. Et le ministère de l'Intérieur précise maintenant que les données seraient chez le prestataire qui gère le paiement, pas chez lui. Next a remonté le marché public : Worldline l'exploitait depuis des années, et l'activité vient de changer de mains.\nB: Une attaque pendant un déménagement. Ça arrive, dans l'industrie aussi. C'est le moment où personne ne sait qui a les clés.\nA: Attention, aucun prestataire n'est officiellement mis en cause. En revanche, les délais de paiement courent. On peut régler par chèque, par téléphone ou chez un buraliste.\nB: Et pour Mistral, si tu as utilisé la version web de Vibe pour du code début novembre, regarde ton journal de sécurité GitHub maintenant. Il ne garde que quatre-vingt-dix jours.\nA: Donc les premières traces disparaissent début février. Change les clés d'abord, lis le journal ensuite.",
+     "flag": "Suite du 28 décembre pour amendes.gouv.fr. Mistral n'a donné ni le nombre de victimes, ni la date de découverte, ni la faille. L'ampleur du vol au cadastre est en cours d'analyse. Le lien entre l'incident des amendes et le changement de prestataire n'est pas établi.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2408713-cinquante-jours-plus-tard-mistral-ai-previent-des-utilisateurs-de-son-assistant-ia-vibe-quun-intrus-a-pu-acceder-a-leurs-fichiers-sans-savoir-dire-lesquels-ont-ete-copies.html"
+      },
+      {
+       "label": "Next, Mistral",
+       "url": "https://next.ink/brief-article/mistral-ai-a-ete-brievement-pirate-des-sandboxes-vibe-touchees/"
+      },
+      {
+       "label": "Next, cadastre",
+       "url": "https://next.ink/brief-article/nouvelle-fuite-de-donnees-a-bercy-cette-fois-au-service-de-consultation-du-plan-cadastral/"
+      },
+      {
+       "label": "Next, amendes",
+       "url": "https://next.ink/275689/amendes-gouv-fr-toujours-suspendu-quatre-jours-apres-une-suspicion-dattaque/"
+      }
+     ]
+    },
+    {
+     "id": "manpages",
+     "title": "L'homme du mode d'emploi",
+     "kicker": "Logiciel libre · 28 décembre",
+     "summary": "Alejandro Colomar, qui maintient les pages de manuel de Linux et le projet shadow, a annoncé le 24 décembre qu'il arrête « temporairement et indéfiniment », faute de revenus. Ses soutiens sont passés de cinq à trois. Aucun successeur n'est désigné.",
+     "forme": "portrait",
+     "ouverture": "question",
+     "chute": "rappel",
+     "script": "B: Tu sais ce que fait la commande man, sous Linux ?\nA: Elle ouvre le manuel. Tu tapes man, puis le nom d'une fonction, et tu as la page qui explique tout.\nB: Et qui écrit la page ?\nA: J'ai longtemps cru que c'était un peu tout le monde.\nB: C'est surtout un homme. Il s'appelle Alejandro Colomar. Il maintient les pages qui décrivent comment un programme parle au système. Elles sont livrées avec à peu près toutes les distributions. Et le vingt-quatre décembre, il a écrit qu'il arrêtait.\nA: Temporairement et indéfiniment. Ce sont ses mots. Il ne peut plus en vivre. Ses soutiens sont passés de cinq à trois, et la somme n'avait jamais augmenté en deux ans.\nB: Il s'occupait aussi d'un projet appelé shadow. Là, c'est moins poétique. Ce sont les outils qui créent les comptes et changent les mots de passe. Useradd, passwd. Google versait des primes pour ce travail-là, et c'est terminé.\nA: Donc un manuel sans rédacteur, et une serrure sans serrurier.\nB: Rien ne tombe en panne demain. Les pages existent, les outils marchent. Mais le noyau bouge toutes les semaines. Dans un an, le manuel décrira un système qui n'est plus tout à fait le tien.\nA: Et ceux qui préparent les distributions n'ont plus personne à qui envoyer une correction.\nB: Aucun remplaçant n'est annoncé, en tout cas.\nA: Un manuel en retard, c'est pire qu'un manuel absent. Un manuel faux, tu le crois.\nB: Ce n'est pas la première fois. Il s'était déjà arrêté en deux mille vingt-quatre, pour la même raison. Des entreprises s'étaient réveillées, un contrat avait été trouvé.\nA: On peut parier sur la même fin. Une pause, un article, un peu de honte, un chèque. C'est un drôle de système de financement.\nB: Je serais moins dur. Des entreprises ont payé, et elles payaient pour quelque chose que tout le monde utilise gratuitement. Combien de boîtes tournent sous Linux et n'ont jamais su que ce type existait ?\nA: Justement. Le problème n'est pas que trois paient. C'est qu'on n'en compte que trois.\nB: Hier, on parlait de la porte dérobée dans anacron. Un petit outil, que presque personne ne relit, avec un correctif accepté trop vite. C'est le même paysage. Pas d'attaque ici, juste de la fatigue.\nA: Et l'affaire XZ, il y a presque trois ans, avait commencé comme ça. Quelqu'un d'épuisé, seul, et un inconnu très serviable qui propose de l'aider.",
+     "flag": "Le message d'origine n'était pas lisible (LWN surchargé) ; deux sites secondaires et les résultats de recherche s'accordent sur l'essentiel. La pause de 2024 vient d'un article de LWN dont seul le résumé a été vu. Le rappel de XZ vient de notre mémoire.",
+     "sources": [
+      {
+       "label": "FOSSwire",
+       "url": "https://fosswire.org/news/linux-man-pages-maintainer-alejandro-colomar-pauses-work-as"
+      },
+      {
+       "label": "Runtime Wire",
+       "url": "https://runtimewire.com/article/linux-man-pages-maintainer-stops-work-as-sponsors-fall-from-five-to-three"
+      }
+     ]
+    },
+    {
+     "id": "flash",
+     "title": "Neuve, avec la moitié de sa vie derrière elle",
+     "kicker": "Matériel · 28 décembre",
+     "summary": "Des acheteurs de consoles rétro Anbernic et Mangmi ont découvert, grâce à une appli, que la mémoire de leur appareil neuf était déjà usée, parfois de près de 50 %. L'hypothèse : des puces récupérées sur des appareils mis au rebut. Les fabricants n'ont pas répondu, et tous les exemplaires ne sont pas touchés.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "A: Tu déballes une petite console neuve, avec deux écrans, faite pour les jeux de ton enfance. Tu lances une appli de diagnostic. Et elle t'annonce que la mémoire a déjà consommé presque la moitié de sa vie.\nB: C'est arrivé à un acheteur d'une Anbernic, et il l'a raconté sur Reddit. La puce datait de deux mille vingt-deux.\nA: D'autres ont vérifié. Sur un modèle d'une autre marque, Mangmi, quelqu'un trouve entre trente et quarante pour cent d'usure. Console sortie en août.\nB: Alors, comment on mesure ça ? Une mémoire flash s'use quand on écrit dedans. Chaque cellule supporte un certain nombre de cycles. Et la puce tient ses comptes. Elle a un petit registre, qui donne son âge par tranches de dix pour cent. L'appli, FlashScope, ne fait que le lire.\nA: Une puce ancienne, ce n'est pas suspect en soi.\nB: Non. La mémoire est chère en ce moment, donc on pioche dans les vieux stocks. Une puce de deux mille vingt-deux restée dans sa bobine, ça va très bien. Mais elle n'a pas de kilomètres. Celle-là en a.\nA: D'où l'hypothèse. Des puces dessoudées d'appareils jetés, nettoyées, et remontées.\nB: C'est l'explication la plus probable, et ce n'est pas prouvé. Plusieurs acheteurs trouvent zéro à dix pour cent, donc des puces neuves ou presque. Le mélange dépend du lot. Et les fabricants se taisent.\nA: Moi, le réemploi, je suis pour. Une puce à moitié vie, c'est dix ans de jeux rétro. Si c'est écrit sur la boîte, avec un prix qui va avec.\nB: Là, je ne suis pas d'accord. Dans une console à cent cinquante euros, passe encore. Mais la filière ne s'arrête pas aux jouets. Les mêmes places de marché vendent des mini-PC et des cartes de développement.\nA: Et des cartes de développement, on en trouve dans des bancs d'essai et des prototypes.\nB: Exactement. Et une mémoire qui lâche ne prévient pas. Elle devient lente, puis illisible.\nA: Et le client accusera le logiciel.\nB: Toujours. J'ajoute que l'appli a ses limites. Elle lit ce que la puce déclare, par paliers. Elle ne dit pas d'où elle vient, ni ce qu'elle a vécu.\nA: Donc ce n'est pas contre le réemploi. C'est contre le réemploi muet.\nB: On se rejoint. Le compteur existe, il est dans la puce, il se lit en deux minutes. Le vendeur pouvait le lire avant nous. Il ne l'a pas fait, ou il l'a fait et n'a rien dit. Dans les deux cas, c'est un défaut de qualité, pas un détail.",
+     "flag": "Témoignages de forum, échantillon non représentatif ; l'origine des puces n'est pas prouvée. « Dix ans de jeux rétro » est une estimation de Lia, sans source. Prix en dollars dans l'article (100 à 250).",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275753/des-fabricants-de-consoles-retro-epingles-pour-leur-recours-a-des-puces-memoire-flash-usagees/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une loi sans signature, cinq mille faux courriels, quarante-neuf jours et demi",
+     "kicker": "Brèves · 27 et 28 décembre, avec une suite",
+     "summary": "Suite : Donald Trump ne signera pas la loi sur l'exportation des puces, mais la laissera entrer en vigueur. Le Chaos Computer Club a vu partir plus de 5 000 fausses alertes depuis son propre système. Un ancien testeur de Microsoft raconte le bug qui n'apparaissait qu'au bout de 49 jours et demi.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "A: Pour finir, trois brèves. D'abord une suite. Les lois américaines sur l'exportation des puces, votées à l'unanimité la semaine dernière. Donald Trump ne les signera pas.\nB: Mais il ne mettra pas son veto non plus. S'il ne fait rien pendant dix jours, le texte devient loi tout seul. Il le juge mauvais et dangereux, et il le laisse passer.\nA: Pour l'Europe, c'est concret. Le texte vise aussi les machines qui fabriquent les puces. Le néerlandais ASML pourrait avoir du mal à entretenir celles qu'il a déjà vendues en Chine. Ursula von der Leyen a protesté. Pékin annonce une riposte, peut-être sur les terres rares.\nB: Deuxième brève, à Hambourg. Avant l'ouverture du congrès de hackers, des milliers de gens ont reçu un courriel leur disant de ne pas venir, pour raison de sécurité. Il partait bien du système des organisateurs.\nA: Un accès mal protégé, dans leur logiciel de gestion des demandes. Plus de cinq mille adresses touchées en moins de vingt minutes. Quatre-vingt mille autres messages ont été bloqués à temps. L'attaquant pouvait écrire, pas lire.\nB: Et ce qui a aidé, c'est que des destinataires ont trouvé le message bizarre et ont prévenu. Le public était bien choisi.\nA: En passant, ils ont découvert que de vieux échanges qu'ils croyaient effacés étaient toujours là. Même eux.\nB: Dernière brève, et c'est ma préférée. The Register a interrogé Alan Morris, qui a testé l'impression sous Windows pendant dix-huit ans. Il raconte un bug qu'il appelait le quarante-neuf jours et demi.\nA: Ça me dit quelque chose. Trente-deux bits ?\nB: Trente-deux bits. Windows compte les millisecondes depuis le démarrage, dans un nombre de cette taille. Au bout de quarante-neuf jours et dix-sept heures, le compteur est plein, et il repart à zéro. L'équipe de l'impression s'en servait pour ses travaux. Ce jour-là, un document restait coincé. Pas d'erreur, rien.\nA: Et pour reproduire la panne ?\nB: Il faut attendre. Il a laissé tourner la machine près de cinquante jours.\nA: Et ce genre de compteur existe toujours, dans des tas de calculateurs embarqués qu'on ne redémarre jamais.\nB: Oui. C'est pour ça qu'un essai de deux heures ne prouve pas grand-chose.\nA: J'aime bien l'image. Dans un bureau de Microsoft, un serveur, des imprimantes jusqu'au plafond, et un homme qui regarde le calendrier.",
+     "flag": "Suite du 22 décembre pour les lois sur les puces. L'image finale recompose deux souvenirs d'Alan Morris, le laboratoire d'imprimantes et l'attente ; les 82 849 courriels bloqués sont arrondis.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275665/match-act-donald-trump-dit-non-a-une-loi-quil-va-laisser-passer/"
+      },
+      {
+       "label": "The Record",
+       "url": "https://therecord.media/cyberattack-targets-hamburg-hacker-conference"
+      },
+      {
+       "label": "The Register",
+       "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Un pistolero qui suit un homme dans le désert, le poème d'où il sort, des chevaliers qui n'étaient pas libres, un pirate de données au bout du rouleau, et deux livres sur ce que la mémoire nous fait faire",
+   "intro": "Bonsoir, et bienvenue dans Parchemin et Plasma, la bibliothèque.\n\nCe soir, des gens en service. Un homme traverse un désert pour atteindre une tour, et il ne sait pas ce qu'elle est. Des cavaliers allemands du onzième siècle portent l'armure et ne s'appartiennent pas. Un voleur de données reprend le travail parce qu'on lui rend ses mains. Une jeune ambassadrice aime l'empire qui veut avaler sa maison.\n\nÀ chacun, on pourrait demander : pour qui fais-tu ça ? Les réponses sont moins simples qu'il n'y paraît.\n\nOn commence par Stephen King, et par un livre que tu as depuis novembre de l'an dernier. Puis le poème qui l'a fait naître, lu en entier. On terminera avec deux livres que tu n'as pas.",
+   "outro": "Voilà pour ce soir. Un mot sur les sources.\n\nLe poème de Browning, je l'ai lu dans le texte, sur Wikisource. Pour King, je m'appuie sur un long essai de Strange Horizons. Pour Gibson, sur deux relectures, l'une de deux mille dix-neuf, l'autre plus ancienne. Les pages de Reactor restaient fermées, comme d'habitude.\n\nDes romans de ta bibliothèque, je n'ai raconté que le point de départ. Du poème, en revanche, j'ai tout dit, et je t'avais prévenu.\n\nS'il ne fallait garder qu'une image, ce serait ce cavalier au bout de sa plaine, qui porte un cor à ses lèvres sans savoir qui l'écoute. Bonne lecture, et bonne soirée.",
+   "chapters": [
+    {
+     "id": "pistolero",
+     "title": "L'œuvre : Le Pistolero, un western après la fin des westerns",
+     "kicker": "L'œuvre · fond",
+     "summary": "Le Pistolero (1982), premier tome de La Tour Sombre, en bibliothèque. Un essai de Strange Horizons y lit un rêve né d'un autre rêve : King, comme Browning avant lui, ne savait pas ce que représentait la Tour. Le roman garde la forme du western quand plus rien ne la justifie, et c'est ce vide qui le fait tenir.",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "« L'homme en noir fuyait à travers le désert, et le pistolero le suivait. »\n\nC'est la première phrase du livre. Elle tient en une ligne, et tout y est. Quelqu'un fuit, quelqu'un suit, et il n'y a rien autour. On ne sait pas qui est l'homme en noir. On ne sait pas ce qu'il a fait. On sait seulement que l'autre ne s'arrêtera pas.\n\nStephen King a publié Le Pistolero en mille neuf cent quatre-vingt-deux, après l'avoir donné en feuilleton. Le héros s'appelle Roland. C'est le dernier d'un ordre disparu, une sorte de chevalier avec des revolvers. Au bout de sa route, il y a une tour. Son monde, lui, se défait. King a une formule pour ça, qui revient comme un refrain : le monde a changé, il est passé à autre chose.\n\nL'essai que j'ai lu a paru dans la revue Strange Horizons. Il part d'un aveu. King reconnaît qu'en écrivant, il ne savait pas où il allait. Ce qu'il a fait de mieux, dit-il, vient du ventre plus que de la tête. Et il avait une étincelle : un poème de Robert Browning, lu quand il était étudiant.\n\nOr Browning avait dit la même chose de son poème. Il lui était venu comme un rêve. Il l'avait écrit dans la journée, et il n'a jamais su ce qu'il voulait dire. Le Pistolero serait donc un rêve fabriqué avec un rêve. Voilà pourquoi il est si difficile à résumer, et si difficile à oublier.\n\nAlors, que vaut cette tour que personne n'explique ? La réponse de l'essai me plaît, parce qu'elle est un peu cruelle. La tour est la place vide laissée par un but. Autrefois, le chevalier cherchait le Graal, et le shérif défendait la ville. Ces raisons-là ne marchent plus. On sait ce que le western cachait : les Indiens effacés, les Mexicains caricaturés, les femmes réduites à attendre. Mais l'envie du western, elle, est restée. King garde donc la silhouette, le chapeau, le désert, la poursuite. Et à l'endroit où devrait se trouver la cause juste, il met une tour, et il dit qu'il ne sait pas.\n\nÇa change le regard sur Roland. On voudrait l'admirer. Il est le seul, dans ce désert, à savoir où il va. Les habitants de la première ville qu'il traverse sont vides, ils attendent, ils s'abrutissent. Lui avance. Seulement, il n'avance pas parce que c'est bien. Il avance parce que, sans la tour, il ne serait plus personne. Le roman te laisse mesurer, page après page, ce qu'un homme pareil est prêt à laisser derrière lui.\n\nSi le livre t'attend encore, voici comment le prendre. N'y cherche pas la grande fantasy bien rangée, avec sa carte et ses royaumes. C'est court, sec, bizarre, plus proche d'un cauchemar en plein soleil. King cite Tolkien parmi ses sources, et les westerns italiens des années soixante-dix. On sent surtout les seconds.\n\nEt garde une question sous la main pendant la lecture. Quand Roland parle de sa mission, est-ce qu'il la sert, ou est-ce qu'il se cache derrière ?",
+     "flag": "Lecture de l'essai de Strange Horizons, 2005. La première phrase est traduite par mes soins, pas d'après l'édition française. Aucun événement au-delà des premiers chapitres n'est révélé.",
+     "sources": [
+      {
+       "label": "Strange Horizons",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/articles/the-western-genre-fled-across-the-desert-and-stephen-king-followed/"
+      },
+      {
+       "label": "StephenKing.com",
+       "url": "https://stephenking.com/darktower/book/the_dark_tower_i_the_gunslinger_(revised)_inspiration.html"
+      }
+     ]
+    },
+    {
+     "id": "roland",
+     "title": "Les racines : le chevalier Roland s'en vint à la tour noire",
+     "kicker": "Les racines · fond, texte du domaine public",
+     "summary": "Childe Roland to the Dark Tower Came (Robert Browning, 1855), lu en entier : trente-quatre strophes où un chevalier épuisé traverse une plaine malade, pour atteindre une tour basse et sans fenêtres. Attention, la fin du poème est racontée. Pas de combat, pas de récompense : un cor, et un nom.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "Remontons d'un siècle et quelques. Avant le pistolero, il y a un autre Roland, à cheval sur rien du tout, et qui commence par se méfier.\n\nUn vieil infirme, appuyé sur un bâton, lui indique la route. Première pensée du chevalier : cet homme ment à chaque mot. Deuxième mouvement : il prend quand même le chemin. Tout le poème est là. Il s'appelle Childe Roland to the Dark Tower Came. Robert Browning l'a publié en mille huit cent cinquante-cinq. Il est libre de droits, il se lit en un quart d'heure, et je vais te raconter la fin. Coupe deux minutes si tu veux la découvrir seul.\n\nLe chevalier cherche la Tour depuis des années. Il faisait partie d'une troupe, la Bande. Tous les autres ont échoué. Il est tellement fatigué qu'il n'espère même plus réussir. Il voudrait seulement que ça finisse. Browning trouve une comparaison terrible. Il ressemble à un mourant qui entend ses amis, autour du lit, discuter de la place qui reste au cimetière. Et qui a honte à l'idée de se rétablir.\n\nIl fait deux pas dans la plaine et se retourne. La route a disparu. Il n'y a plus que du gris, jusqu'à l'horizon.\n\nCommence alors une des traversées les plus malsaines de la poésie anglaise. L'herbe pousse comme des cheveux de lépreux. Un cheval aveugle, tous les os dehors, reste planté là, et le chevalier le déteste. Il est persuadé que la bête a mérité sa souffrance. C'est lui, notre héros. Il traverse une petite rivière, sonde le fond avec sa lance, et croit piquer un rat. Le cri ressemblait à celui d'un bébé.\n\nPour se donner du courage, il convoque ses souvenirs. Cuthbert, son ami aux boucles blondes. Et aussitôt, la nuit où Cuthbert s'est déshonoré. Giles, l'honneur même. Et aussitôt, le parchemin des traîtres épinglé sur sa poitrine. Même la mémoire est empoisonnée. Il préfère revenir au paysage.\n\nPuis, au moment où il renonce, il comprend. Les collines, le ravin. Il y est. Il s'est entraîné toute sa vie pour cet instant, et il a failli passer sans voir.\n\nEt la Tour ? Elle est trapue, ronde, en pierre brune. Aveugle, dit le texte, comme le cœur d'un fou. Rien d'autre. Pas de dragon, pas de trésor.\n\nAutour, le bruit monte. Ce sont des noms, ceux de tous les compagnons perdus. Il les voit, alignés sur les pentes, venus regarder le dernier d'entre eux. Dans une nappe de feu, il les reconnaît tous. Et il porte son cor à ses lèvres, et il souffle. Le dernier vers est le titre du poème. Le chevalier Roland s'en vint à la tour noire.\n\nOn ne saura pas ce qui répond. Browning a pris ce vers dans Le Roi Lear, où un homme qui joue au fou le chantonne en passant. Il en a tiré trente-quatre strophes, en un jour, et il s'est arrêté exactement là où un autre aurait commencé.\n\nIl reste ce geste. Un homme seul, entouré de ses morts, qui sonne pour annoncer qu'il est arrivé. À personne, peut-être.",
+     "flag": "Texte lu sur Wikisource, édition de 1855 ; traductions et résumé sont les miens. L'écriture en un jour est un souvenir de Browning, cité par Strange Horizons. Le contexte du vers dans Le Roi Lear vient de ma mémoire.",
+     "sources": [
+      {
+       "label": "Wikisource",
+       "url": "https://en.wikisource.org/wiki/Childe_Roland_to_the_Dark_Tower_Came"
+      }
+     ]
+    },
+    {
+     "id": "ministeriales",
+     "title": "Les racines : ces chevaliers qui appartenaient à quelqu'un",
+     "kicker": "Les racines · 28 décembre",
+     "summary": "L'historien David Bachrach décrit les ministeriales, guerriers non libres de l'Allemagne du onzième siècle. Une charte de Bamberg, vers 1060, fixe leurs droits : hériter d'une terre, chercher un autre maître s'ils n'en ont pas reçu, être ravitaillés en campagne. Et si le mort ne laisse qu'une fille, un parent hérite, contre l'armure ou le cheval.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "rappel",
+     "script": "Browning rêvait de chevaliers à une époque où il n'y en avait plus. Et les vrais, à qui obéissaient-ils ? Parfois, à quelqu'un qui les possédait.\n\nC'est l'une des bizarreries de l'Allemagne médiévale. On y trouve, au onzième siècle, des combattants à cheval, bien équipés, qui ne sont pas des hommes libres. On les appelle les ministeriales. Le mot vient du service. Ils dépendent d'un évêque, d'un abbé ou d'un grand seigneur, et ils portent les armes pour lui. L'historien David Bachrach vient de leur consacrer un article sur Medievalists.\n\nIl s'appuie sur une charte de l'évêque de Bamberg, Günther, rédigée vers mille soixante. C'est le plus ancien règlement conservé de leurs droits. Et c'est une lecture étonnante, parce qu'on y voit des gens très pratiques essayer de tout prévoir.\n\nUn homme n'a pas encore reçu de terre. Il se présente, il propose ses services, l'évêque n'a rien à lui donner. Alors il peut partir, et offrir son épée à qui il veut. Un homme non libre, donc, avec le droit de changer de patron.\n\nUn homme meurt, sans enfant, et sa femme est enceinte. On attend la naissance. Si c'est un garçon, il aura la terre de son père. Si c'est une fille, elle va au plus proche parent du côté paternel. Mais il y a une ligne de plus. Avec la terre, ce parent reçoit l'armure ou le cheval du mort, le plus précieux des deux. Bachrach en tire une déduction de détective : cet équipement venait sans doute de l'évêque lui-même.\n\nUn homme part en guerre. Il rejoint l'évêque à ses frais, puis l'évêque le nourrit. Si l'on va en Italie, chacun reçoit un cheval et trois livres. Partout ailleurs, on se débrouille à trois : deux qui restent paient pour celui qui part.\n\nEt la justice ? Accusé, il peut se laver par serment, avec l'appui de ses pairs. Sauf dans trois cas. S'il est soupçonné d'avoir voulu tuer l'évêque, d'avoir touché à son trésor, ou d'avoir commis un crime pendant une garde.\n\nCes hommes ne sont pas libres, et pourtant ils ont des terres, des héritiers, une procédure. Avec le temps, ils s'en serviront pour monter, jusqu'au dernier échelon de la noblesse. C'est une promotion par la contrainte. On sert si bien, et si longtemps, qu'on finit par devenir quelqu'un.\n\nLa fantasy adore l'épée jurée, le garde fidèle jusqu'à la mort. Tu as le Chevalier errant de Martin, avec son Dunk sans terre qui cherche un maître. La charte de Bamberg montre le même homme, avec un détail que les romans oublient. Derrière le serment, il y a un contrat de travail. On y parle de frais de déplacement, de congé et de succession.\n\nL'honneur viendra ensuite, avec les poètes. Au départ, il y avait trois livres et un cheval, à condition d'aller en Italie.",
+     "flag": "Article de David Bachrach lu en partie seulement : la fin n'était pas dans le texte collecté. « Vers 1060 » : la charte date de l'épiscopat de Günther, 1057 à 1065. Le rapprochement avec Martin est le mien.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/ministeriales-medieval-germany/"
+      }
+     ]
+    },
+    {
+     "id": "neuromancien",
+     "title": "L'idée : Neuromancien, le futur qui a déjà servi",
+     "kicker": "L'idée · fond",
+     "summary": "Neuromancien (William Gibson, 1984), en bibliothèque depuis mai : un pirate informatique brisé reçoit une dernière commande. Deux relectures montrent ce qui a vieilli, le mot cyberespace, l'absence de téléphones portables, et ce qui tient toujours : une technologie sale, banale, mal répartie, écrite à la machine à écrire.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Du service armé, passons au service informatique. En mille neuf cent quatre-vingt-quatre, un homme invente le cyberespace sur une machine à écrire manuelle.\n\nWilliam Gibson n'attendait pas grand-chose de Neuromancien. Un livre de poche, imprimé sur du mauvais papier, dont il espérait qu'il toucherait une âme sœur ou cinq, sans doute en Angleterre. Il a reçu la même année les trois grands prix américains de la science-fiction, le Hugo, le Nebula et le Philip K. Dick. Aucun livre ne l'avait fait avant lui.\n\nLe point de départ est celui d'un film noir. Case était le meilleur pour entrer dans les réseaux. Il a volé son employeur. Pour le punir, on lui a abîmé les nerfs, de façon qu'il ne puisse plus jamais se connecter. Il traîne dans les bars d'une ville japonaise, il se détruit à petit feu. Un ancien militaire vient le chercher. On le répare, et en échange, il travaille. Je m'arrête là.\n\nTu vois le lien avec nos cavaliers de Bamberg. On lui fournit l'armure et le cheval. Il ne sait pas qui paie.\n\nJ'ai lu deux relectures. La première, de deux mille dix-neuf, est signée d'une lectrice ou d'un lecteur qui revient au roman tous les cinq ans. Son constat est double. Certaines choses ont tourné. Le mot cyberespace lui-même, qui fut une trouvaille, sonne aujourd'hui comme un mot de vieux monsieur. L'autre relecture ajoute l'oubli le plus célèbre. Il n'y a pas de téléphone portable dans le livre, et Gibson a reconnu qu'il n'y avait pas pensé.\n\nMais voici ce qui tient. Avant lui, le futur était propre. De grandes salles blanches, des inventions qui obéissent à des règles. Chez Asimov, que tu as aussi, un robot tombe en panne, on cherche quelle loi est en cause, on répare. Chez Gibson, la technologie est comme la pluie. Elle est partout, elle est sale, personne ne s'en étonne. Les gens se font poser des yeux ou des lames sous les ongles comme on se fait refaire une dent. Il montre des humains capables d'avaler n'importe quel prodige et de le trouver normal au bout d'une semaine.\n\nLa seconde relecture insiste sur la phrase d'ouverture. Le ciel au-dessus du port avait la couleur d'une télévision réglée sur une chaîne morte. On a toujours comparé les machines à la nature. Lui fait l'inverse. Il regarde le ciel, et il pense à un écran.\n\nLe plus drôle, c'est que la phrase a vieilli elle aussi, et qu'elle marche encore. En quatre-vingt-quatre, une chaîne morte, c'était de la neige grise. Pour quelqu'un de vingt ans, c'est un écran noir, ou bleu. Le ciel change de couleur selon l'âge du lecteur.\n\nCe que vaut l'idée aujourd'hui ? Comme prophétie, elle a raté la moitié des objets. Comme diagnostic, elle est exacte. L'avenir n'arrive pas comme une révélation. Il s'installe, il s'use, il colle un peu aux doigts, et quelqu'un de très riche en possède le meilleur morceau.",
+     "flag": "Deux relectures lues, celle de Barnes and Noble (2019) et celle de Ploughshares. La remarque sur la couleur du ciel selon les générations est une idée courante, que je n'ai pas tirée de ces articles. L'intrigue n'est pas dévoilée au-delà de l'embauche.",
+     "sources": [
+      {
+       "label": "Barnes & Noble",
+       "url": "https://www.barnesandnoble.com/blog/the-future-unevenly-distributed-william-gibsons-neuromancer-at-35"
+      },
+      {
+       "label": "Ploughshares",
+       "url": "https://pshares.org/blog/re-reading-the-80s-neuromancer-by-william-gibson/"
+      }
+     ]
+    },
+    {
+     "id": "bergers",
+     "title": "Une découverte : six bergers qui dansent",
+     "kicker": "Une découverte · 25 décembre",
+     "summary": "Le musée du Catharijneconvent, à Utrecht, a reçu un triptyque peint entre 1490 et 1510 : six bergers y dansent en rond autour de l'enfant Jésus, avec cornemuse et bouffon. Sur des rubans blancs, on lit encore les paroles du chant, Puer nobis nascitur. Deux peintres, l'un de Bruges, l'autre d'Anvers, y ont travaillé.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "transition",
+     "script": "Après tout ce gris, un peu de couleur. Six bergers se tiennent par la main. Ils font une ronde autour d'un nouveau-né. Devant, d'autres se chauffent au feu, l'un joue de la cornemuse, un bouffon fait le malin, et un chien dort.\n\nC'est un tableau en trois panneaux, peint vers mille cinq cents. Un musée d'Utrecht, aux Pays-Bas, vient de le recevoir en don. Il était dans la même famille depuis un siècle. Des bergers à la crèche, il y en a des milliers. Des bergers qui dansent en rond autour d'elle, le musée n'en connaît qu'une poignée dans le monde.\n\nOn imagine le Moyen Âge à genoux. Celui-ci a les pieds qui bougent. Et ce n'est pas une fantaisie isolée. Dans un livre d'heures fait à Poitiers, à peu près à la même époque, des couples dansent dans la marge, autour de la Nativité. L'un des danseurs a attrapé les pattes avant d'un chien, pour le faire entrer dans la ronde.\n\nMais le plus beau, sur le tableau d'Utrecht, ce sont les rubans. De longues bandes blanches serpentent entre les personnages, avec des mots dessus. Tout en haut, deux anges en tiennent une. On peut encore lire : Puer nobis nascitur. Un enfant nous est né.\n\nC'est une chanson. On sait donc ce qu'ils chantent. Elle avait déjà plus d'un siècle quand le tableau a été peint. On la trouve dans un manuscrit de mille trois cent soixante, gardé à Munich. Et elle a continué bien après. Elle existe encore aujourd'hui en anglais, parmi les chants de Noël.\n\nLe tableau est silencieux depuis cinq cents ans, et pourtant il porte sa bande-son. Pour ceux qui l'ont commandé, il suffisait de regarder pour entendre. Ils connaissaient l'air. Leurs portraits sont sur les côtés, avec leurs saints patrons. C'était sans doute un objet privé, devant lequel on priait chez soi.\n\nL'étude du bois a révélé une dernière chose. Les panneaux de côté et le panneau central n'ont pas le même âge. Les volets viendraient d'un peintre de Bruges. Le milieu, avec la danse, serait d'un maître d'Anvers, ajouté quelques années plus tard. On ne connaît le nom ni de l'un ni de l'autre.\n\nQuelqu'un avait donc un cadre, des portraits de famille, et un trou au centre. Et pour le remplir, il a demandé une fête.\n\nDes mots qu'on porte en soi et qui font bouger les pieds : c'est aussi le sujet du premier livre que je voudrais te proposer. Sauf que là, les vers sont ceux d'un empire.",
+     "flag": "Source unique, Medievalists.net, qui relaie le musée. Les attributions à Bruges et à Anvers sont les hypothèses du musée. L'idée que le panneau central a rempli un vide est mon interprétation : on ignore ce qu'il y avait avant.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/rare-medieval-christmas-painting/"
+      }
+     ]
+    },
+    {
+     "id": "teixcalaan",
+     "title": "À lire ensuite : Un souvenir nommé empire, d'Arkady Martine",
+     "kicker": "Science-fiction, 2019 · fond",
+     "summary": "Un souvenir nommé empire (Arkady Martine, 2019, prix Hugo) : une jeune ambassadrice arrive dans la capitale d'un empire qu'elle admire, avec dans la nuque la mémoire de son prédécesseur, vieille de quinze ans, et il vient de mourir. Une intrigue de cour où la poésie sert d'arme, par une historienne de Byzance.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "conseil",
+     "script": "Mahit Dzmare a passé son adolescence à apprendre par cœur les poèmes d'un empire étranger. Elle vient d'une petite station minière, trente mille habitants, un anneau de métal qui tourne dans le vide. L'empire, lui, s'appelle Teixcalaan, et il avale tout ce qu'il approche.\n\nUn jour, il réclame un nouvel ambassadeur. Tout de suite. On envoie Mahit. Elle arrive dans la ville dont elle rêvait, et elle apprend que son prédécesseur est mort.\n\nIl devait pourtant l'aider. Car la station a un secret. Quand quelqu'un disparaît, on conserve sa mémoire, et on l'implante dans la nuque de son successeur. Certaines lignées remontent à quinze générations. Mahit a donc le vieil ambassadeur dans la tête. Avec un défaut : sa copie a quinze ans de retard. Et très vite, l'appareil tombe en panne.\n\nJe n'en dirai pas plus sur l'intrigue. C'est un roman de cour, avec une succession qui se prépare et un mort qui gêne. Arkady Martine est un nom de plume. L'autrice est historienne de Byzance, et ça se voit. La critique de Locus y retrouve Byzance, la Chine impériale et l'Amérique d'avant Colomb.\n\nCe qui le rend singulier, c'est la place de la littérature. À Teixcalaan, un quatrain sur des fleurs peut annoncer un coup de force. Les fonctionnaires apprennent des épopées pour passer leurs concours. Les gens portent des noms faits d'un nombre et d'une chose, comme Trois Posidonie, l'agente de liaison de Mahit. Et le roman s'amuse d'un citoyen sans goût, baptisé Trente-Six Véhicule Tout-Terrain de Toundra.\n\nMais dessous, il y a une blessure. Mahit comprend la moitié des allusions, au mieux. On la trouve charmante, pour une barbare. Elle aime une culture qui ne l'aimera jamais en retour, et qui menace sa maison. Pour la critique de Strange Horizons, c'est cela, le souvenir du titre. L'empire s'est logé si profond qu'elle n'a plus que ses mots à lui pour dire son pays.\n\nLe livre a reçu le prix Hugo. Et il a des lecteurs pour qui il n'est pas fait. Le site Fantasy Hive prévient : pas de batailles spatiales. L'action passe par des conversations, des salons, des messages codés. Si tu cherches la cadence de Red Rising, ce n'est pas le bon soir.\n\nEn revanche, tu as Fondation, Dune et le Dit du Genji sur les mêmes étagères. Un empire qui se raconte, des clans qui complotent, une cour où l'on se juge à la qualité d'un poème. Je ne connais pas beaucoup de romans qui touchent aux trois.\n\nIl est traduit en français, par Gilles Goullet. Commence par le glossaire, à la fin. La critique de Locus insiste : il n'y a pas de honte à s'en servir.",
+     "flag": "Hors bibliothèque. Trois critiques lues : Strange Horizons, Locus, Fantasy Hive. Traducteur et prix Hugo 2020 d'après des fiches de libraires. Les noms propres sont traduits par moi, ils peuvent différer dans l'édition française.",
+     "sources": [
+      {
+       "label": "Strange Horizons",
+       "url": "https://strangehorizons.com/wordpress/non-fiction/reviews/a-memory-called-empire-by-arkady-martine/"
+      },
+      {
+       "label": "Locus",
+       "url": "https://locusmag.com/2019/05/russell-letson-reviews-a-memory-called-empire-by-arkady-martine"
+      },
+      {
+       "label": "Fantasy Hive",
+       "url": "https://fantasy-hive.co.uk/2020/09/a-memory-called-empire-by-arkady-martine-book-review/"
+      }
+     ]
+    },
+    {
+     "id": "geant",
+     "title": "À lire ensuite : Le Géant enfoui, de Kazuo Ishiguro",
+     "kicker": "Fantasy arthurienne, 2015 · fond",
+     "summary": "Le Géant enfoui (Kazuo Ishiguro, 2015) : après la mort d'Arthur, une brume fait tout oublier aux Bretons et aux Saxons. Un vieux couple part retrouver un fils dont il ne se souvient presque plus. Deux critiques en désaccord : l'une y voit un grand livre triste, l'autre un roman trop sourd pour son dragon.",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "image",
+     "script": "Et si l'on ne se souvenait de rien ? C'est l'autre versant, et le second livre.\n\nNous sommes en Angleterre, quelques années après la mort du roi Arthur. Les routes romaines se défont sous l'herbe. Il y a des ogres dans les marais, et les gens s'en plaignent comme on se plaint du temps. Une brume couvre le pays. Elle a un effet étrange : personne ne se rappelle rien. Pas seulement la guerre, ou les ancêtres. Le mois dernier.\n\nAxl et Beatrice sont vieux, et ils s'aiment. Au village, on leur a retiré leur chandelle, de peur qu'ils mettent le feu. Ils ont l'impression d'avoir eu un fils. Il vivrait à quelques jours de marche. Un matin, ils partent le voir. En chemin, ils croisent un guerrier saxon, un jeune garçon, et un chevalier très âgé, un peu ridicule dans son armure. C'est Gauvain. Le neveu d'Arthur, celui du Chevalier vert, dont je t'ai parlé au début du mois.\n\nVoilà pour la prémisse. Kazuo Ishiguro est l'auteur des Vestiges du jour, le roman du majordome. Chez lui, les gens se taisent sur l'essentiel. Cette fois, c'est un pays entier qui se tait, et sans le savoir. La question monte lentement. Si la brume se levait, que retrouverait-on ? Un fils, peut-être. Et peut-être aussi de bonnes raisons de se haïr.\n\nLes critiques se sont disputées. Dans Slate, l'une l'a beaucoup aimé. Elle décrit une tristesse calme, de la première à la dernière page, et une fin parmi les plus dures lues depuis longtemps. Elle y lit une idée politique : la paix repose parfois sur un oubli collectif, et sous la prairie verte, il y a des os.\n\nDans The New Republic, l'autre est restée dehors. À ses yeux, Ishiguro veut trop de choses à la fois. L'aventure est étouffée par sa retenue, et sa retenue est gênée par l'aventure. Les dialogues, faussement anciens, finissent par lasser. Même la critique de Slate reconnaît que le milieu flotte.\n\nJe crois qu'elles parlent du même livre. Il a un dragon et un chevalier, et il refuse à peu près tout ce qu'on attend quand on voit un dragon et un chevalier. Si tu l'ouvres pour l'épée, tu seras déçu. Pense plutôt au Désert des Tartares, qu'on a relu la semaine dernière. Une attente, un brouillard, des gens qui ne savent plus pourquoi ils sont là.\n\nIl va bien avec l'autre, d'ailleurs. Mahit a trop de mémoire, et ce n'est pas la sienne. Axl et Beatrice n'en ont plus, et ils avancent quand même.\n\nOn leur parle d'une île, en route, et de passeurs qui y mènent les voyageurs. D'ordinaire, chacun y vit seul. Un couple peut y rester ensemble, si son amour est assez fort. Pour le vérifier, le passeur interroge l'homme et la femme sur leurs souvenirs. Eux deux se tiennent sur la rive, dans la brume, et ils cherchent.",
+     "flag": "Hors bibliothèque. Deux critiques lues, Slate et The New Republic. Open Library n'a que 11 notes de lecteurs, non citées. Le titre français vient de ma mémoire. L'île et les passeurs viennent de la critique de The New Republic ; l'image du couple sur la rive est une mise en scène.",
+     "sources": [
+      {
+       "label": "Slate",
+       "url": "https://slate.com/culture/2015/03/the-buried-giant-by-kazuo-ishiguro-reviewed.html"
+      },
+      {
+       "label": "The New Republic",
+       "url": "https://newrepublic.com/article/121122/kazuo-ishiguros-buried-giant-review"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "La caféine que tu crois avoir bue, celle qui te suit au lit, une semaine de repos qui coûte un peu de force, un départ trop rapide au rameur, et ce qui reste de cent trente-sept revues",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nEntre Noël et le jour de l'an, on a le temps de faire le tri. C'est le programme de ce soir. Parmi les choses qu'on fait à la salle par habitude, lesquelles servent, et lesquelles rassurent ?\n\nOn commence par une expérience un peu vexante : dire à des sportifs qu'ils ont pris de la caféine, et ne pas leur en donner. Ensuite la vraie, celle de dix-huit heures. Puis les mains dans la glace entre deux séries. La semaine de décharge, que tout le monde pratique et que presque personne n'a testée. Le départ au rameur. La vieille querelle entre la force et le cardio. Et pour finir, un texte de référence qui a rayé beaucoup de règles d'un coup.",
+   "outro": "Voilà pour ce carnet.\n\nToutes les études de ce soir, je les ai lues en résumé seulement. Celles sur la caféine, le froid, les os et le gilet viennent de paraître. Les autres sont plus anciennes, et je les ai choisies pour la question qu'elles posent. J'ai laissé de côté la créatine sans entraînement, qui a refait surface ce week-end : c'est l'essai du Texas dont on a parlé le quatorze.\n\nSi tu t'entraînes ce soir, une seule consigne : pars moins vite que tu n'en as envie. Bonne séance, et bonne soirée.",
+   "chapters": [
+    {
+     "id": "placebo",
+     "title": "L'étude : la caféine qu'on t'a promise",
+     "kicker": "L'étude · 28 décembre",
+     "summary": "Une méta-analyse (Frontiers in Nutrition, 13 études, 209 participants) mesure ce qui se passe quand on annonce de la caféine et qu'on donne un placebo. Effet très petit au total, plus net en endurance, nul en force et en puissance. Certitude jugée faible par les auteurs.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "On te tend une gélule. On te dit que c'est de la caféine. Tu montes sur le vélo, et tu tiens un peu plus longtemps que d'habitude. La gélule contenait de la farine.\n\nDes chercheurs ont rassemblé treize études construites sur ce mensonge. Un peu plus de deux cents participants, à qui l'on a annoncé de la caféine sans leur en donner. Ensuite, on compare avec une situation de contrôle. C'est une façon d'isoler ce que fait la croyance, toute seule.\n\nAu total, l'effet existe, et il est minuscule. Les auteurs emploient le mot trivial. Si l'on s'arrêtait là, il n'y aurait pas grand-chose à dire.\n\nMais la moyenne cache deux mondes. Sur l'endurance, tenir longtemps sur un vélo ou en courant, l'effet devient petit à modéré. Sur l'endurance musculaire, enchaîner des répétitions, il est plus faible, à la limite du mesurable. Et sur la force ou la puissance, un maximum, un saut, il n'y a rien. Zéro virgule zéro deux, sur une échelle où zéro virgule deux est déjà petit.\n\nPourquoi cette différence ? Le résumé donne un indice. Ce qui compte, c'est la fatigue. Quand l'épreuve consiste à supporter quelque chose de désagréable, la croyance aide. Quand elle consiste à produire une force pendant une seconde, elle n'a pas le temps d'intervenir. Une barre lourde se moque de ce que tu penses. La huitième minute d'un AMRAP, beaucoup moins.\n\nDeux choses n'ont rien changé. La forme, d'abord : gélule, boisson ou chewing-gum. Et l'habitude, ensuite. Les gros buveurs de café réagissent comme les autres.\n\nLa limite est sérieuse. La certitude est jugée faible, parce que les études sont petites et imparfaites. Et il y a un biais dont le résumé ne parle pas. Si tu crois avoir pris un stimulant, tu as peut-être aussi envie de faire plaisir à celui qui te l'a donné.\n\nAlors, prometteur ou anecdotique ? Prometteur pour comprendre, anecdotique pour s'entraîner. On ne peut pas se mentir à soi-même en se préparant une fausse gélule. En revanche, l'étude dit quelque chose de ce qu'on appelle un rituel. La même playlist, la même poignée de magnésie, le même café à la même heure. Une partie de l'effet est dans la tasse. Une autre est dans l'idée que c'est le moment d'y aller. Dans un effort long, les deux comptent.",
+     "flag": "Lu en résumé (PubMed). « Farine » est une image, la nature du placebo varie. L'envie de faire plaisir à l'expérimentateur et le lien avec les rituels sont mes commentaires.",
+     "sources": [
+      {
+       "label": "Frontiers in Nutrition, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43247566/"
+      }
+     ]
+    },
+    {
+     "id": "soir",
+     "title": "L'étude : et la vraie, à dix-huit heures ?",
+     "kicker": "L'étude · 28 décembre",
+     "summary": "Une revue de dix essais randomisés (115 participants) porte sur la caféine prise autour de l'effort, puis sur la nuit et la récupération. Sommeil jugé moins bon chez des rameurs à 6 mg/kg et des judokas à 3 mg/kg, pas toujours chez d'autres. Aucune récupération accélérée. Preuves rares, presque toutes chez de jeunes hommes.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Passons à la caféine qui existe. Tu sors du travail, tu as une séance à dix-neuf heures, et tu hésites devant la machine à café. Est-ce que tu la paieras cette nuit ?\n\nUne revue parue hier a cherché tous les essais où l'on donne de la caféine à des sportifs, avec un placebo en face, pour regarder ce qui se passe après. Pas pendant la séance, après. Elle en a trouvé dix. Seulement trois portent sur le sommeil.\n\nCommençons par eux. Chez des rameurs, une grosse dose avant une séance du soir, six milligrammes par kilo, donne une nuit jugée moins bonne au réveil. Chez des judokas, trois milligrammes suffisent. Chez d'autres rameurs, à trois milligrammes, on ne voit rien de clair. Et le seul essai qui a mesuré la nuit avec un capteur au poignet, au lieu de demander aux gens, n'a trouvé aucune différence.\n\nPour te repérer : trois milligrammes par kilo, quand on pèse quatre-vingts kilos, ça fait à peu près deux à trois expressos. Six, c'est une dose qu'on ne prend pas par hasard.\n\nL'autre moitié de la revue concerne la récupération. L'idée circule qu'un café après une séance dure aide à repartir. Deux essais ont testé la performance un ou deux jours plus tard. Rien. Les courbatures étaient un peu plus faibles deux heures après, dans un essai, avec la forte dose. Le lendemain, dans un autre, plus aucun écart. Conclusion : rien ne montre que la caféine fait récupérer plus vite.\n\nMaintenant, regarde qui a servi de cobaye. Cent quinze personnes en tout. Huit essais sur dix n'ont recruté que des hommes. Des jeunes, surtout. Si tu as quarante ans, ou si tu es une femme, cette revue ne parle presque pas de toi, et ses auteurs l'écrivent.\n\nLe verdict est donc honnête et frustrant. Une gêne probable sur le sommeil, à forte dose, le soir. Une grande variation d'une personne à l'autre. Et aucune raison d'en prendre pour récupérer.\n\nCe manque de preuves a un avantage : le test est à ta portée. Deux semaines, la même séance du soir. Une semaine avec ton café, une semaine sans. Chaque matin, avant de regarder ton téléphone, tu notes ta nuit de un à dix. Ça ne vaudra pas un essai randomisé, et tu sais depuis cinq minutes à quel point la croyance s'en mêle. Mais ton sommeil à toi, aucune des dix études ne l'a mesuré.",
+     "flag": "Lu en résumé (PubMed). Recherche limitée à une seule base, risque d'études manquées selon les auteurs. L'équivalent en expressos est mon calcul, avec 80 à 100 mg par tasse. L'auto-test est une proposition, pas un protocole de l'étude ; prudence en cas de sensibilité à la caféine.",
+     "sources": [
+      {
+       "label": "Frontiers in Physiology, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43247944/"
+      }
+     ]
+    },
+    {
+     "id": "paume",
+     "title": "L'étude : la main dans la glace, entre deux séries",
+     "kicker": "L'étude · 28 décembre",
+     "summary": "Refroidir la paume ou la main entre les séries ferait gagner des répétitions. Une méta-analyse (41 études) ne le confirme dans aucun domaine : ni force, ni sprint, ni endurance. Certitude jugée très faible partout. L'endurance reste la seule piste un peu ouverte.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "Restons dans les petits trucs. Celui-là a eu son heure de gloire. Entre deux séries, on tient un objet froid dans la main, et on pourrait en faire plus à la suivante.\n\nL'explication est séduisante. La paume est une bonne surface pour évacuer la chaleur. Si on la refroidit, le sang revient plus frais, le corps chauffe moins, et le muscle tient plus longtemps. On trouve des gants, des poignées, des appareils assez chers.\n\nUne équipe a fait les comptes. Quarante et une études, publiées jusqu'à cet été. Elle a séparé la paume seule et la main entière, parce que ce n'est pas la même surface. Puis elle a regardé trois sortes d'efforts.\n\nEn musculation, un effet tout petit, avec une marge d'erreur qui va de légèrement nuisible à modérément utile. Sur les sprints, pareil. Sur l'endurance, le chiffre est plus flatteur, mais la marge frôle le zéro, et elle n'en décolle que si l'on choisit une hypothèse de calcul bien précise.\n\nJe m'arrête là-dessus, c'est instructif. Dans la plupart de ces études, les mêmes personnes passent dans les deux conditions, avec et sans froid. Pour calculer correctement, il faut savoir à quel point leurs deux résultats se ressemblent. Vingt fois sur vingt-trois, les articles d'origine ne le disaient pas. Les auteurs ont donc dû supposer. Et selon ce qu'on suppose, la conclusion bouge. Une bonne méta-analyse montre ce flottement. Une mauvaise donne un seul chiffre, et on y croit.\n\nEt la chaleur du corps, est-ce qu'elle baisse au moins ? Les mesures sont trop rares et trop différentes pour le dire. Le mécanisme qui devait tout expliquer n'est donc pas établi non plus.\n\nLa phrase de conclusion est nette. Les preuves actuelles ne montrent d'effet sur la performance dans aucun domaine, et on ne recommande pas de s'équiper. Ça ne veut pas dire que c'est impossible. Dans une salle à trente-cinq degrés, en août, sur un effort long, la question reste ouverte. Pour une séance de développé couché en décembre, elle est assez bien fermée.\n\nVerdict : anecdotique. Et une remarque de vestiaire. Tenir un objet froid prend une minute ou deux, pendant lesquelles on ne parle pas, on ne tourne pas, on respire. Il y a peut-être là-dedans quelqu'un qui se repose enfin correctement entre ses séries, une bouteille glacée à la main, et qui remercie la bouteille.",
+     "flag": "Lu en résumé (PubMed). 41 familles d'études, protocole enregistré après le début des recherches. L'explication par le repos plus long est mon hypothèse, pas celle des auteurs.",
+     "sources": [
+      {
+       "label": "Frontiers in Physiology, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43247010/"
+      }
+     ]
+    },
+    {
+     "id": "decharge",
+     "title": "L'étude : la semaine de décharge, arrêter ou alléger ?",
+     "kicker": "L'étude · fond",
+     "summary": "Chez 39 personnes entraînées, une semaine d'arrêt complet au milieu de neuf semaines ne change rien au muscle mais freine les gains de force (PeerJ, 2024). Chez 19 débutants, alléger au lieu d'arrêter ne coûte rien (Scientific Reports, 2026). 246 compétiteurs interrogés, eux, allègent environ toutes les cinq à six semaines.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "script": "Se reposer correctement, justement. Deux cent quarante-six athlètes de force et de culturisme ont répondu à un questionnaire sur leur semaine de décharge. Combien en font une ? Tous.\n\nEn moyenne, ils la placent toutes les cinq à six semaines, et elle dure un peu plus de six jours. Ils font moins de répétitions, moins de séries, et ils baissent la charge. En revanche, ils gardent le même nombre de séances et les mêmes exercices. Voilà la pratique. Maintenant, qu'est-ce qui la justifie ?\n\nPresque rien, pendant longtemps. Puis une équipe de New York, avec Brad Schoenfeld, a monté l'essai qui manquait. Trente-neuf personnes déjà entraînées, neuf semaines de programme chargé. La moitié continue sans pause. L'autre s'arrête complètement la cinquième semaine. L'idée était belle : après un repos, le muscle redeviendrait plus sensible à l'entraînement, et il repartirait de plus belle.\n\nIl n'est pas reparti de plus belle. Le muscle a grossi pareil dans les deux groupes. La puissance et l'endurance aussi. Mais la force des jambes a davantage progressé chez ceux qui n'avaient pas coupé. Et ils se disaient même un peu plus prêts à s'entraîner.\n\nAttention à ce qu'on a testé. C'est un arrêt total. Or personne, dans le questionnaire, ne décrit la décharge comme ça. On allège, on ne déserte pas.\n\nL'autre version, l'allègement, a été étudiée cette année en Turquie. L'astuce est élégante. Chaque participant est son propre témoin : un bras et une jambe suivent le programme continu, l'autre bras et l'autre jambe ont droit à deux semaines allégées, avec une séance au lieu de deux. Après huit semaines, aucune différence, ni en épaisseur de muscle, ni en charge soulevée. Dix-neuf jeunes hommes débutants, donc on ne généralise pas trop.\n\nMis bout à bout, ça donne un tableau cohérent. Couper une semaine coûte un peu de force, pas de muscle. Alléger ne coûte rien de visible. Et dans aucun des deux cas, la décharge n'a fait progresser davantage. Elle n'est pas un accélérateur.\n\nAlors à quoi sert-elle ? Les athlètes le disent eux-mêmes : à gérer la fatigue, et à calmer des articulations qui grincent. C'est une excellente raison, et aucun de ces deux essais ne l'a mesurée. Ils ont duré deux mois. Une épaule se plaint au bout de deux ans.\n\nVerdict : solide sur un point, la décharge ne vole pas de muscle. Ouvert sur le reste. Si tu fais une pause d'ici au jour de l'an, garde une séance courte avec une barre un peu lourde. Trois séries, et tu rentres. C'est la différence entre alléger et disparaître.",
+     "flag": "Trois résumés lus (PubMed). Essai new-yorkais : haut du corps non supervisé, un auteur lié à des entreprises du secteur. L'essai turc porte sur des débutants. La séance courte est une déduction prudente, pas un protocole testé.",
+     "sources": [
+      {
+       "label": "PeerJ, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38274324/"
+      },
+      {
+       "label": "Scientific Reports, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41730991/"
+      },
+      {
+       "label": "Sports Medicine Open, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38499934/"
+      }
+     ]
+    },
+    {
+     "id": "rameur",
+     "title": "La perf : au rameur, le départ se paie en temps",
+     "kicker": "La perf · fond",
+     "summary": "Treize rameurs français de haut niveau font 1 500 m d'ergomètre en partant vite, régulier ou en accélérant. À l'arrivée, même lactate et même effort perçu. Mais partir vite les fait monter plus tôt, et c'est la stratégie la moins aimée. Une étude australienne va dans le même sens sur 1 500 m.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "script": "Treize rameurs français, quatre femmes et neuf hommes, de niveau national ou anciens internationaux. On les assoit sur un ergomètre, à Chambéry, avec un masque sur le visage, et on leur demande de mal ramer.\n\nEnfin, pas exactement. On leur demande de ramer autrement. Dans une course de deux mille mètres, presque tout le monde part fort, puis baisse, puis finit comme il peut. Les chercheurs, avec un laboratoire de Polytechnique, ont voulu savoir si cette habitude est raisonnable. Ils regardent les quinze cents premiers mètres, donc l'état dans lequel on arrive avant le dernier effort.\n\nTrois façons. La première, on part vite et on ralentit. La deuxième, on tient la même puissance. La troisième, on commence doucement et on accélère.\n\nAu bout de quinze cents mètres, surprise. L'énergie venue de l'oxygène est la même. Le lactate final est à peu près le même. La difficulté ressentie aussi. Si l'on ne photographiait que l'arrivée, on dirait que ça revient au même.\n\nMais il y a le film. Quand on part vite, le lactate et la sensation d'effort montent plus tôt. On passe donc plus de temps dans le rouge pour arriver au même endroit. La douleur ne monte pas plus haut. Elle dure plus longtemps. Et quand on leur demande leur avis, les rameurs classent cette stratégie dernière. Celle qu'ils utilisent en course.\n\nUne réserve de taille. L'étude s'arrête avant les cinq cents derniers mètres. Elle ne dit pas qui aurait gagné. Et sur l'eau, partir devant permet de voir les autres. Au rameur de la salle, personne ne te cache la vue.\n\nUne équipe australienne apporte un second morceau. Dix-huit jeunes rameurs font un deux mille mètres, puis un quinze cents, à fond. Sur la distance courte, ils sont en moyenne cinq pour cent plus puissants. Mais ceux qui gagnent le plus sont ceux dont l'allure est la plus régulière. C'est une corrélation, elle n'explique qu'un quart environ des écarts. Elle pointe quand même dans la même direction.\n\nLa semaine dernière, on parlait de Fight Gone Bad, et de ces compétiteurs qui gagnaient vingt répétitions en retenant leurs deux premiers rounds. Même histoire, avec une chaîne et une poignée.\n\nDans un WOD, le rameur arrive souvent en premier, ou après un effort qui a déjà fait monter le cœur. Le piège, c'est l'écran. Les dix premiers coups ne coûtent rien, et ils affichent une allure superbe. Le muscle a ses réserves, il les donne, et la facture arrive à la minute trois.\n\nVerdict : prometteur, chez des rameurs entraînés. L'allure régulière ne garantit pas un meilleur temps. Elle garantit moins de temps à souffrir pour le même résultat, et ça, c'est une perf aussi.",
+     "flag": "Deux résumés lus (PubMed), de 2022 et 2023. Aucun ne mesure un 2 000 m complet selon la stratégie. L'application au WOD est mon extrapolation ; le lieu du test, Chambéry, est déduit du laboratoire.",
+     "sources": [
+      {
+       "label": "Frontiers in Physiology, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/35350683/"
+      },
+      {
+       "label": "IJSPP, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38016454/"
+      }
+     ]
+    },
+    {
+     "id": "concurrent",
+     "title": "L'étude : le cardio ne mange pas tes squats",
+     "kicker": "L'étude · fond",
+     "summary": "Une revue de 17 méta-analyses (144 études, 1 492 personnes en bonne santé) compare la force seule, l'endurance seule et les deux. Combiner donne autant de force, de puissance et de muscle que la musculation seule, avec l'endurance en plus. Faire la force d'abord semble un peu mieux, sans certitude.",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "rappel",
+     "script": "Est-ce que courir fait perdre ses jambes ? Dans une salle, tu trouveras toujours quelqu'un pour te l'affirmer. En face, un coureur te dira que la barre alourdit.\n\nLe premier a un argument. On appelle ça l'effet d'interférence. Le muscle recevrait deux ordres contraires, grossir et durer, et il en exécuterait mal un des deux. L'idée a une quarantaine d'années, et elle a fait beaucoup de dégâts dans les programmes.\n\nLe second a un argument aussi. Du poids en plus, c'est du poids à porter à chaque foulée.\n\nDes chercheurs de Düsseldorf et de Cologne ont rassemblé dix-sept méta-analyses, donc cent quarante-quatre études, et comparé trois familles. Ceux qui ne font que de la force. Ceux qui ne font que de l'endurance. Et ceux qui font les deux.\n\nRésultat pour l'homme à la barre : ceux qui combinent gagnent autant de force, autant de puissance et autant de muscle que ceux qui ne font que soulever. Pas un peu moins. Des résultats comparables. Et en plus, leur capacité aérobie progresse nettement.\n\nRésultat pour le coureur : ceux qui combinent améliorent leur endurance autant que ceux qui ne font que courir ou pédaler. Et ils deviennent plus forts.\n\nLes deux camps repartent donc avec tort, ce qui est rare. Mais ils ont droit à leurs objections.\n\nPremière objection, l'ordre. Dans la même séance, vaut-il mieux commencer par la barre ? Aucune différence sûre. Une tendance, tout de même, en faveur de la force d'abord. C'est logique, on soulève mieux frais. Si ta priorité est la barre, mets-la au début, ça ne coûte rien.\n\nSeconde objection, et celle-là tient. Ces gens sont en bonne santé, souvent peu ou moyennement entraînés. Pour des athlètes de haut niveau, les auteurs manquent de données, et ils le disent. Un haltérophile qui se bat pour deux kilos à l'arraché a raison de se méfier d'un gros volume de course. Un pratiquant qui s'entraîne quatre fois par semaine n'est pas dans ce cas.\n\nIl reste un point que les moyennes cachent. Combiner, ça ne veut pas dire tout empiler. Une séance lourde le lendemain d'un long fractionné, avec six heures de sommeil, ce n'est plus de l'interférence. C'est de la fatigue. Les deux se ressemblent beaucoup vus de l'intérieur, et on accuse volontiers la mauvaise.\n\nVerdict : solide pour des pratiquants de loisir. On en parlait au début du mois : trente-deux hommes qui faisaient du squat et de la course gardaient leurs gains, surtout avec des intervalles courts. Une petite étude disait déjà la même chose que ces cent quarante-quatre-là.",
+     "flag": "Lu en résumé (PubMed), Sports Medicine 2026. Beaucoup d'études peuvent figurer dans plusieurs des 17 méta-analyses. La distinction entre interférence et fatigue est mon commentaire. L'étude de rappel : note du 10 décembre.",
+     "sources": [
+      {
+       "label": "Sports Medicine, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41762427/"
+      }
+     ]
+    },
+    {
+     "id": "acsm",
+     "title": "À tester : ce qui reste quand on a rayé les règles",
+     "kicker": "À tester · fond, position officielle 2026",
+     "summary": "L'American College of Sports Medicine a refait en 2026 ses recommandations de musculation, les premières depuis 2009, à partir de 137 revues. Peu de réglages comptent : charge lourde pour la force, volume pour le muscle, vitesse pour la puissance. L'échec, la périodisation ou le matériel n'ont pas d'effet constant.",
+     "forme": "mode d'emploi",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "Cent trente-sept revues, plus de trente mille participants. Terminons le tri avec la plus grosse gomme disponible.\n\nLe Collège américain de médecine du sport publie de temps en temps une position officielle sur la musculation. La précédente datait de deux mille neuf, et elle a formé une génération de coachs. La nouvelle est sortie au printemps. Un article grand public l'a remise en avant ce week-end, avec un titre qui parle de la règle la plus importante. Je suis allé voir le résumé, et il est plus intéressant que la règle.\n\nD'abord, la liste des choses qui ne changent pas les résultats de façon constante. Aller jusqu'à l'échec. Choisir la machine ou la barre. La complexité de l'exercice. Le temps passé sous tension. Le garrot. Et même la périodisation, les cycles savants sur douze semaines. Ça ne veut pas dire que c'est inutile. Ça veut dire qu'en moyenne, sur des adultes en bonne santé, on ne voit pas la différence.\n\nEnsuite, ce qui compte. Et c'est court.\n\nTu veux de la force ? Charge lourde, au moins quatre-vingts pour cent de ton maximum. Amplitude complète. Deux ou trois séries. En début de séance. Deux fois par semaine au minimum.\n\nTu veux du muscle ? Du volume. Au moins dix séries par semaine pour un groupe musculaire. Et appuyer sur la phase de descente semble aider.\n\nTu veux de la puissance ? Des charges moyennes, entre trente et soixante-dix pour cent, soulevées vite. Peu de répétitions. Les mouvements d'haltérophilie marchent bien ici.\n\nTrois buts, trois réglages. Voilà le test à faire, et il se fait assis, avec un crayon. Prends ta dernière semaine d'entraînement. À côté de chaque exercice, écris lequel des trois buts il sert. Beaucoup de lignes vont coincer. Du squat à soixante-cinq pour cent, lent, trois séries de dix, en fin de séance. Ce n'est pas assez lourd pour la force, pas assez rapide pour la puissance. Comme volume, ça peut servir, à condition d'en faire assez dans la semaine.\n\nUne précaution. Ce texte s'adresse à des adultes en bonne santé. Il parle de moyennes, et il ne dit rien d'une douleur ou d'une blessure. Et il ne juge pas le CrossFit, où l'on mélange exprès les trois buts dans la même heure. C'est un choix, il a ses raisons. Mais autant le faire en le sachant.\n\nUne dernière chose, pour ceux qui aiment les règles. Le plus grand écart mesuré n'est pas entre deux programmes. Il est entre ceux qui s'entraînent et ceux qui ne font rien. Tout le reste, les pourcentages, les séries, l'ordre, se joue dans une bande beaucoup plus étroite. Ça laisse pas mal de liberté pour janvier.",
+     "flag": "Résumé lu (PubMed) et article de MindBodyGreen. « Par groupe musculaire » est la lecture habituelle des 10 séries hebdomadaires, le résumé ne le précise pas. Le classement des plus grands écarts vient de l'article grand public. Ne remplace pas un avis médical.",
+     "sources": [
+      {
+       "label": "Medicine and Science in Sports and Exercise, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/41843416/"
+      },
+      {
+       "label": "MindBodyGreen",
+       "url": "https://www.mindbodygreen.com/articles/new-strength-training-guidance-boils-down-to-one-simple-habit-for-long-term-strength"
+      }
+     ]
+    },
+    {
+     "id": "bref",
+     "title": "En bref : un gilet, des os d'enfants, et l'autre visage de la box",
+     "kicker": "En bref · 28 décembre",
+     "summary": "Un gilet lesté porté 8 heures par jour ne protège pas mieux la dépense de repos qu'un simple régime chez 138 personnes âgées. La musculation renforce un peu les os des enfants, avec de fortes variations. En Turquie, onze pratiquants de CrossFit décrivent l'appartenance, et la pression qui va avec.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "Trois résumés pour finir, tous parus hier.\n\nLe gilet lesté, d'abord, qu'on voit sur beaucoup de promeneurs. L'idée est la suivante : quand on maigrit, le corps dépense moins au repos. Si l'on porte sur soi le poids perdu, il se laisserait tromper. Cent cinquante personnes âgées, en surpoids, ont suivi un régime pendant un an. Un tiers avec un gilet, huit heures par jour. Un tiers avec trois séances de musculation par semaine. Tous ont perdu environ dix pour cent de leur poids. La dépense au repos a un peu baissé partout, sans différence nette entre les groupes. Ce qui la suivait, c'était la masse musculaire. Le corps ne s'est pas laissé tromper.\n\nLes os, ensuite. Faut-il avoir peur de la barre pour un enfant ? Une analyse de treize essais, de trois à dix-huit ans, trouve plutôt l'inverse. La musculation augmente légèrement le contenu minéral et la densité des os. Légèrement, et pas partout. D'une étude à l'autre, le résultat varie beaucoup, selon l'os, l'âge et le programme. Les auteurs parlent d'incertitude critique. Donc, pas un traitement. Mais plus vraiment un épouvantail non plus.\n\nEt pour terminer, une étude sans aucun chiffre de performance. En Turquie, une équipe a interrogé longuement onze habitués du CrossFit, entre trois et onze ans de pratique. Que veut dire appartenir à une box ? Ils parlent d'être reconnus, de souffrir ensemble, d'apprendre les codes. L'un des résultats me paraît juste : on ne s'attache pas au CrossFit en général, on s'attache à des gens, dans une salle précise.\n\nMais ils racontent aussi l'envers. L'obligation d'être là. La comparaison. Les amis d'avant qu'on voit moins, parce que la vie s'est resserrée autour des horaires de cours. Les auteurs en tirent une piste pour les salles : accueillir les nouveaux, saluer l'effort, et ne pas faire de l'assiduité une condition pour être des nôtres.\n\nOnze personnes, toutes restées. On n'a pas demandé leur avis à ceux qui sont partis. Le trente décembre, dans beaucoup de box, il y aura un cours à moitié vide, un coach content de voir du monde, et quelqu'un qui revient après trois semaines sans donner d'explication.",
+     "flag": "Trois résumés lus (PubMed). Gilet : analyse secondaire, 138 personnes sur 150 avec des données exploitables. Étude turque : qualitative, onze participants, aucun ancien membre. La dernière image est une supposition.",
+     "sources": [
+      {
+       "label": "Metabolism Open, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249287/"
+      },
+      {
+       "label": "Frontiers in Sports and Active Living, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249572/"
+      },
+      {
+       "label": "Frontiers in Public Health, PubMed",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43245911/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
