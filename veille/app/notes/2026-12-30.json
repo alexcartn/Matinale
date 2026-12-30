@@ -1,0 +1,718 @@
+{
+ "version": 2,
+ "date": "2026-12-30",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Un ordre valide au départ et périmé à l'arrivée, une mini-pelle vue du ciel, un réseau de neurones qui joue le rôle de la machine, et la pompe qui écoute le joystick",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Mercredi trente décembre.\n\nUne pelle peut exécuter un mouvement parfait, fluide, sans la moindre faute mécanique, et vider son godet dans un endroit où elle n'a plus le droit de le faire. C'est le problème qui ouvre l'émission.\n\nL'actualité tourne au ralenti entre les fêtes. J'en profite pour ouvrir trois études passées sous le radar cet automne et cet été, dont une essayée sur une mini-pelle de trois tonnes. Ensuite, on parlera de commande électro-hydraulique avec un ingénieur de John Deere, de brevets Kobelco et ZF, et d'un filtre qui voudrait devenir un capteur. On finira par la Chine, qui vend plus de pelles et gagne moins d'argent, et par la veille d'une date attendue.",
+   "outro": "Voilà pour ce mercredi. Ce qui manque.\n\nRien de neuf en deux jours sur l'architecture logicielle, les interfaces ni l'écoconception. Plusieurs sites ne donnaient que leurs titres : une livraison de chargeuses compactes XCMG, une grosse Hitachi, un dumper Takeuchi. Les études sont des prépublications, à lire avec la prudence qui va avec. Et pour les brevets japonais et chinois, la base européenne ne m'a donné que le résumé.\n\nDemain, on regardera si le Journal officiel a tenu parole. Bonne journée.",
+   "chapters": [
+    {
+     "id": "ordre-perime",
+     "title": "La Une : l'ordre était bon, il ne l'est plus",
+     "kicker": "Sécurité logicielle · rattrapage d'octobre",
+     "summary": "Une étude soutenue par la Corée du Sud s'attaque à une faille des pelles pilotées par un modèle de langage : un mouvement approuvé peut devenir interdit avant ou pendant son exécution. Les auteurs lient l'autorisation au mouvement exact et la revérifient toutes les dix millisecondes. Tout est en simulation.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "script": "Une pelle de trente tonnes a le godet plein. L'opérateur a validé le déchargement sur la zone A. Le bras se lève, la tourelle commence à tourner. Et à cet instant, quelqu'un ferme la zone A. Un camion est arrivé, un collègue est descendu, peu importe. La machine, elle, a son ordre. Elle continue.\n\nC'est le scénario qu'étudie une prépublication d'octobre, financée par un programme public coréen. Le contexte, c'est la pelle à qui l'on parle : un modèle de langage reçoit la consigne et propose une action. On sait déjà que ces modèles se font tromper par un texte piégé. Mais les auteurs posent une question plus large, et elle concerne aussi les machines sans intelligence artificielle. Quand on a dit oui, on a dit oui à quoi exactement, et pour combien de temps ?\n\nAujourd'hui, beaucoup de contrôles vérifient deux choses. La consigne respecte-t-elle les limites de la mission ? Le mouvement est-il mécaniquement faisable ? Si les deux réponses sont bonnes, on part. Or il reste trois trous. Le premier : entre l'approbation et le départ, l'autorisation a pu être retirée. Le deuxième : on a pu glisser un autre mouvement, valable lui aussi, mais qui n'est pas celui qu'on a approuvé. Le troisième : tout était en ordre au départ, et ça change en route.\n\nLeur réponse ressemble à un ticket à usage unique. Le ticket porte l'empreinte du mouvement exact, de la mission, et de la tolérance de position acceptée. Au moment de partir, le système revérifie tout, d'un seul bloc. Le ticket est consommé, on ne peut pas le rejouer. Puis, pendant le mouvement, il contrôle toutes les dix millisecondes que l'autorisation tient toujours.\n\nLe détail de la tolérance mérite qu'on s'y arrête. Une version plus stricte exigeait que la machine soit exactement dans la position prévue. Elle bloquait toutes les attaques. Mais elle refusait aussi des ordres honnêtes, parce qu'un bras hydraulique chargé descend toujours un peu en une seconde. Une sécurité qui ne connaît pas la dérive d'un vérin finit débranchée.\n\nReste le plus délicat. L'autorisation tombe en plein mouvement, godet plein. On fait quoi ? Le réflexe, c'est de figer. Les auteurs l'ont essayé. En pleine rotation, figer la consigne met le moteur de tourelle en saturation pendant trois secondes, et la tourelle repart en arrière de près de vingt-cinq degrés. Leur méthode calcule plutôt un arrêt progressif, en refermant le godet pour garder la terre. Le moteur reste sous les trois quarts de son couple nominal, et le recul disparaît presque.\n\nCe n'est pas gagné partout. Pendant le déversement lui-même, figer retient un peu plus de matière que l'arrêt calculé. Il y a donc un compromis entre la terre qui tombe et l'effort dans la machine, et ils le montrent au lieu de le cacher.\n\nCôté résultats, aucun ordre non autorisé n'est passé sur environ cinq cent cinquante attaques, et tous les ordres légitimes ont été acceptés. C'est propre. C'est aussi entièrement simulé, avec un sol modélisé, une machine posée immobile, et un calcul d'arrêt qui met la simulation en pause le temps de réfléchir. Sur une vraie pelle, personne n'attendra.\n\nÀ retenir, en une phrase : une autorisation n'est pas un état, c'est quelque chose qui expire. Et l'arrêt d'une machine chargée est un mouvement à part entière, qui se conçoit comme les autres.",
+     "flag": "Prépublication d'octobre 2026, lue dans sa version en ligne. Résultats uniquement en simulation. Le calculateur de l'arrêt met environ 142 millisecondes en médiane, et la simulation est mise en pause pendant ce temps : ce délai n'est donc pas éprouvé en temps réel.",
+     "sources": [
+      {
+       "label": "arXiv 2610.14245",
+       "url": "https://arxiv.org/abs/2610.14245"
+      }
+     ]
+    },
+    {
+     "id": "mini-pelle-ciel",
+     "title": "Une mini-pelle, un drone, et aucune donnée d'entraînement",
+     "kicker": "Perception · rattrapage de septembre",
+     "summary": "ExcavaTwin fabrique une carte du terrain, relief et nature des objets, à partir d'images seules et de modèles de vision déjà entraînés. Essai réel avec une Cat 303 CR et un drone : une mise à jour toutes les 1,4 seconde, environ 13 cm d'erreur dans les zones creusées.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "De la carte des droits, on passe à la carte du terrain. Treize centimètres : c'est l'erreur moyenne de hauteur qu'obtient une équipe de chercheurs dans la zone que la pelle est en train de creuser, avec des images et rien d'autre. Pas de lidar pour piloter, il ne sert que de juge. Et surtout, pas une seule image de chantier étiquetée pour apprendre.\n\nLa machine, c'est une Cat 303, une mini-pelle d'environ trois tonnes, équipée d'une commande à distance. Au-dessus d'elle, un drone regarde la scène de biais. Un module de planification externe envoie les ordres de creusement. Et entre les deux, il y a le système qui nous intéresse, baptisé ExcavaTwin.\n\nLe problème de départ est connu. Une carte de hauteur dit où le sol monte et descend. Elle ne dit pas que la bosse, là, c'est un tas de terre, et que celle d'à côté, c'est le capot d'une voiture. À l'inverse, les modèles de vision génériques savent nommer les choses, mais ils ont grandi avec des rues et des salons. Devant un talus boueux, ils se taisent ou racontent n'importe quoi.\n\nLa solution habituelle consiste à étiqueter des milliers d'images de chantier. Ici, on garde les modèles tels quels, sans les réentraîner, et on leur oppose la géométrie. Le système reconstruit la scène en trois dimensions à partir de plusieurs vues. Il sépare ce qui forme le terrain de ce qui en dépasse. Ensuite, chaque étiquette proposée doit être compatible avec la forme. Quelque chose de plat et de continu avec le sol ne peut pas être une machine. Et si les indices se contredisent, la case reste marquée inconnue.\n\nCette case inconnue a l'air modeste. C'est peut-être la meilleure idée du papier. Un système qui doit toujours répondre finit par se tromper avec assurance. Un système qui a le droit de dire je ne sais pas laisse une chance à l'étage du dessus de ralentir.\n\nLe gain est réel, et il part de bas. Sur leur propre jeu d'images de chantier, le meilleur modèle générique couvrait déjà presque toute la scène, mais il se trompait souvent. La correction par la géométrie fait passer son score de reconnaissance d'environ trente-cinq à cinquante-trois pour cent. C'est une vraie progression. Ça reste une note moyenne.\n\nEt puis il y a la cadence. La carte se rafraîchit toutes les une seconde quatre, sur une carte graphique de jeu vidéo. Les auteurs trouvent ça suffisant pour le rythme de leurs passes de creusement. Pour repérer une personne qui traverse, non. D'ailleurs les plus grosses erreurs surviennent quand le terrain change vite, ou quand le bras de la machine brouille l'image. Autrement dit, quand il se passe quelque chose.\n\nTreize centimètres et une seconde et demie, ça ne nivelle pas une plateforme et ça ne protège personne. Ça peut dire où creuser ensuite, et où ne pas aller. Pour une première carte sans entraînement, sur une machine de trois tonnes, c'est un bon point de départ, à condition de ne pas lui demander un autre métier.",
+     "flag": "Prépublication de septembre 2026. L'image vient d'un drone placé en hauteur, pas de caméras sur la machine. L'échelle est recalée sur un objet de dimension connue.",
+     "sources": [
+      {
+       "label": "arXiv 2609.34719",
+       "url": "https://arxiv.org/abs/2609.34719"
+      }
+     ]
+    },
+    {
+     "id": "doublure",
+     "title": "Peut-on remplacer la pelle par sa doublure ?",
+     "kicker": "Simulation · rattrapage de juillet",
+     "summary": "Un réseau de neurones apprend le comportement complet d'une grande pelle Sany, des commandes aux vitesses des articulations, puis rejoue seul plus de six minutes de mouvement. Les angles restent proches de la réalité. Le godet, lui, est nettement moins bien prédit en vitesse.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "ouverture",
+     "script": "Creuser avec une vraie machine coûte cher, même une petite. Alors, est-ce qu'on peut développer un algorithme sur une copie, sans plan hydraulique, sans courbe de pompe, juste en regardant la machine bouger ?\n\nC'est le pari d'une étude mise en ligne en juillet. L'équipe prend une grande pelle, une SY750H, déjà commandée électriquement. Sur chaque articulation, un inclinomètre donne l'angle et la vitesse. Et elle traite tout le reste comme une boîte noire. Ce qui entre, ce sont les commandes. Ce qui sort, ce sont les vitesses de la tourelle, de la flèche, du balancier et du godet. Entre les deux, un réseau de neurones à mémoire, de taille modeste, qui regarde les trente derniers instants.\n\nL'intérêt de la mémoire est évident pour qui a déjà réglé une valve. L'huile a du retard. Un tiroir a une zone morte. La réponse d'aujourd'hui dépend de ce qui s'est passé juste avant.\n\nMais la vraie difficulté n'est pas là. Prédire l'instant suivant, tout le monde y arrive. La doublure doit se débrouiller seule. On lui donne la position de départ, puis uniquement les commandes, et chaque prédiction sert de base à la suivante. La moindre erreur s'accumule. L'équipe l'a laissée tourner ainsi plus de six minutes à vide, sans jamais la recaler. Les trajectoires d'angle restent collées à celles de la machine.\n\nDeux choses rendent ça possible, et ce sont elles qu'il faut garder. La première, c'est la propreté des données. Les capteurs d'angle sautaient avec les vibrations, les capteurs de vitesse dérivaient lentement. Les deux se contredisaient, et un réseau nourri de contradictions apprend des contradictions. Ils ont donc filtré les mesures pour qu'angle et vitesse racontent la même histoire. Pas pour être plus précis : pour être cohérents.\n\nLa seconde concerne l'entraînement. En charge, sur un cycle complet, la tourelle virtuelle dérivait peu à peu. L'erreur à chaque pas était minuscule, mais toujours du même côté. Ils ont ajouté une pénalité sur ce biais moyen, et la dérive a cessé.\n\nIl y a un point faible, et les auteurs ne le cachent pas : le godet. Sa vitesse à vide est médiocrement prédite. L'angle final reste bon, parce que les erreurs se compensent. Pour planifier un cycle, ça passe. Pour mettre au point un contact fin avec le sol, je n'y toucherais pas.\n\nEt il faut mesurer le prix de la boîte noire. Des dizaines d'enregistrements, sur une seule machine, à un certain niveau d'usure, avec une certaine huile. On change un tiroir, on change la température, et rien ne dit que la doublure suive. Un modèle physique bien construit, lui, sait ce qu'est un tiroir.\n\nL'article s'arrête avant l'épreuve décisive. Il montre que la copie ressemble à l'original. Il ne montre pas encore un correcteur mis au point sur la copie, puis posé sur la machine, qui marche du premier coup. C'est la prochaine publication qu'on aimerait lire, et c'est elle qui dira si la doublure peut monter sur scène.",
+     "flag": "Prépublication de juillet 2026. La marque Sany est déduite du nom SY750H cité dans le texte. Validation sur une seule machine ; aucun algorithme de commande n'est développé sur la doublure puis transféré dans l'étude.",
+     "sources": [
+      {
+       "label": "arXiv 2607.15656",
+       "url": "https://arxiv.org/abs/2607.15656"
+      }
+     ]
+    },
+    {
+     "id": "pompe-joystick",
+     "title": "La pompe qui n'attend plus la charge",
+     "kicker": "Électro-hydraulique · rattrapage",
+     "summary": "Robert Moore, responsable mondial de l'ingénierie construction chez John Deere, explique à Power & Motion le passage du débit négatif au débit positif sur les nouvelles pelles P-Tier. Le magazine classe l'article parmi les plus lus de son année 2026.",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "image",
+     "script": "« On n'a plus besoin de s'asseoir et de dessiner un nouveau tiroir principal. » L'homme qui dit ça s'appelle Robert Moore, et il dirige l'ingénierie construction de John Deere dans le monde. Et après la doublure logicielle d'une pelle, voici le logiciel dans la pelle elle-même.\n\nLe magazine Power & Motion vient de publier la liste de ses articles les plus lus de l'année. En tête, une explication sur la différence entre deux sortes de flexibles, ce qui dit quelque chose du renouvellement des générations. En troisième, cet entretien sur les nouvelles pelles de taille moyenne de Deere, présentées en début d'année. Il vaut la relecture, parce qu'il explique simplement un changement qu'on résume souvent par un sigle.\n\nAvant, ces machines fonctionnaient en débit négatif. Le levier envoie un signal d'huile basse pression au distributeur principal. Le distributeur s'ouvre. La charge au bout du godet fait monter une pression, et c'est cette pression qui finit par dire à la pompe de donner plus. La pompe réagit. Elle est toujours la dernière informée.\n\nEn débit positif, le système regarde d'abord ce que demande le conducteur. Le joystick envoie un signal électrique. Ce signal commande les électrovannes qui pilotent le distributeur. Et, au même moment, il prévient la pompe qu'on aura besoin d'elle dans quelques millisecondes. Moore a une bonne formule pour ça : avant, tout se passait à la queue leu leu, maintenant, tout se passe en parallèle.\n\nLe reste découle de là. Il y a un capteur de pression dans chaque circuit, et c'est un programme qui décide du débit. Donc on peut changer le caractère de la machine sans changer une pièce. On écrit une exigence, on code, on règle, on vérifie, et ça part sur le terrain. Donc aussi, le conducteur peut choisir une réponse plus douce ou plus vive, pour lui ou pour la tâche.\n\nIl y a un mot dans cette liste sur lequel il passe vite : vérifier. Un tiroir usiné a un comportement, et il l'a pour la vie. Un logiciel en a autant qu'il y a de versions, multiplié par les réglages du conducteur. Le temps gagné au dessin se retrouve en partie au banc d'essai. L'article ne donne aucun chiffre là-dessus, ni sur la consommation d'ailleurs.\n\nLe passage le plus concret arrive à la fin. Moore décrit un opérateur qui nivelle en automatique. Un gros caillou se présente. Il faut reprendre la main tout de suite, écarter le caillou, puis rendre la main. Pour lui, c'est ça, l'intérêt d'une base électro-hydraulique : que ce passage ne se sente pas. Automatiser une machine tout hydraulique resterait possible sur le papier, mais il n'y voit aucun sens pratique.\n\nIl ne prédit pas pour autant la disparition du reste. Tous les circuits n'y passeront pas, dit-il, mais la plupart des familles de machines auront leur part.\n\nUne pompe qui tourne la tête vers le levier avant même que le godet ait touché la terre. Voilà le changement, sans sigle.",
+     "flag": "Article de février 2026, remis en avant le 28 décembre dans le palmarès du magazine. Les gains sont ceux annoncés par le constructeur, sans mesure indépendante.",
+     "sources": [
+      {
+       "label": "Power & Motion",
+       "url": "https://www.powermotiontech.com/mechatronics/electrohydraulics/article/55358192/john-deere-electrohydraulics-aid-performance-of-new-john-deere-excavators"
+      },
+      {
+       "label": "Power & Motion, palmarès 2026",
+       "url": "https://www.powermotiontech.com/hydraulics/article/55426593/power-motion-top-content-of-2026-hoses-hydraulic-filtration-and-electrohydraulics-rank-highly"
+      }
+     ]
+    },
+    {
+     "id": "brevets",
+     "title": "Brevets : le bras tendu, la pente et la roue qui glisse",
+     "kicker": "Propriété industrielle · publications du 16 au 18 décembre",
+     "summary": "Kobelco (JP2026194685A) règle la précision de l'assistance selon l'angle entre le balancier et la surface visée. Une autre demande Kobelco (JP2026194641A) coupe tout quand le châssis penche trop. ZF (CN123311631A) réduit le freinage électrique dès qu'une roue patine.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "Le conducteur qui reprend la main sur un caillou, les brevets de la quinzaine tournent autour. Trois demandes publiées juste avant Noël, trois façons de dire que la bonne commande dépend de la posture.\n\nKobelco d'abord, avec une demande japonaise sur l'assistance au nivellement. Tout le monde l'a constaté : la même machine, avec le même réglage, travaille bien près d'elle et moins bien bras tendu. La géométrie change, l'effort change, les jeux ne se rattrapent pas du même côté. On peut corriger ça en observant le résultat, passe après passe, et en réglant ensuite. Kobelco écrit justement qu'il veut s'en passer. Son idée : regarder l'angle entre le balancier et la surface à obtenir. Dans une première plage d'angles, le système utilise un premier paramètre de précision. Dans une seconde, un autre. Deux réglages au lieu d'un seul, choisis par la posture.\n\nC'est presque décevant de simplicité, et c'est ce qui rend la chose intéressante. Pas d'apprentissage, pas d'historique de chantier à stocker. Un tableau à deux cases, qu'un technicien peut comprendre et contester. Le résumé ne dit pas comment on passe d'une case à l'autre, ni ce que le conducteur sent à ce moment-là.\n\nDeuxième demande, même entreprise, même jour, et presque les mêmes inventeurs. Cette fois, la machine penche. Un capteur mesure l'inclinaison du châssis. Si elle remplit une condition d'arrêt d'urgence, le calculateur annule les ordres du conducteur et stoppe tout. Le titre parle d'un système d'assistance, et le dispositif distingue bien l'organe de commande de la machine, ce qui laisse penser au pilotage à distance. Le résumé ne le précise pas.\n\nRepense à la première histoire de ce matin. Figer une machine en plein mouvement n'est pas neutre. Sur une pente, avec un godet plein et le bras sorti, l'inertie d'un arrêt brutal peut peser du mauvais côté. Le résumé promet un arrêt immédiat. Je serais curieux de lire ce que la description prévoit pour la manière.\n\nTroisième demande, ZF, publiée en Chine à partir d'un dépôt allemand. On quitte la pelle pour ce qui roule. Quand on lâche la pédale d'un engin à entraînement électrique, la machine freine avec ses moteurs. Agréable, économe, et sans usure. Mais sur un sol gras, ce freinage peut suffire à bloquer une roue. Le système compare la position de la pédale à une référence, applique le freinage normal, et surveille le glissement. Si une roue commence à patiner, il réduit le couple de freinage.\n\nPour un automobiliste, c'est de l'histoire ancienne. Pour une chargeuse, ça l'est moins. Elle a les roues dans la boue, la charge tantôt devant, tantôt nulle part, et souvent une seule pédale pour tout faire.\n\nTrois demandes, donc, et un même geste : regarder l'état de la machine avant de choisir la force. La question que les résumés laissent ouverte est toujours la même. Que ressent la personne aux commandes, à l'instant précis où la règle change ?",
+     "flag": "Résumés seulement, en japonais et en chinois, traduits par mes soins. Revendications non lues. La demande de ZF s'appuie sur un dépôt allemand de juin 2025.",
+     "sources": [
+      {
+       "label": "Espacenet JP2026194685A",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DJP2026194685A"
+      },
+      {
+       "label": "Espacenet JP2026194641A",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DJP2026194641A"
+      },
+      {
+       "label": "Espacenet CN123311631A",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DCN123311631A"
+      }
+     ]
+    },
+    {
+     "id": "filtre",
+     "title": "Le filtre qui voudrait parler",
+     "kicker": "Maintenance · rattrapage d'août",
+     "summary": "Cory Gray, directeur commercial mondial d'Eaton Filtration, décrit le passage du remplacement à date fixe à une surveillance de l'encrassement. Il met aussi en garde contre le filtre trop fin et les décharges électrostatiques avec certaines huiles sans zinc.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Quand change-t-on un filtre hydraulique ? Dans beaucoup d'ateliers, la réponse est sur un calendrier. Et le calendrier se trompe dans les deux sens. Trop tôt, on jette un élément encore bon. Trop tard, la dérivation s'ouvre et l'huile sale passe à côté du filtre sans que personne ne l'apprenne.\n\nC'est le deuxième article le plus lu de Power & Motion cette année, un entretien avec Cory Gray, d'Eaton Filtration. Il vend des filtres, gardons-le en tête. Mais il décrit bien trois pièges, et on peut les prendre dans l'ordre.\n\nPremier piège, croire que plus fin veut dire mieux. Un filtre trop serré pour son circuit fait monter la perte de charge. On perd du débit, on consomme davantage. À froid, avec une huile épaisse, ça empire. Dans les cas sévères, la pompe manque d'huile. On voulait la protéger, on l'affame. Il faut donc partir du débit, de la viscosité, de la température et du cycle de travail, et choisir la finesse à la fin, pas au début.\n\nDeuxième piège, se fier à l'essai de laboratoire. Au banc, la pollution est régulière. Sur une machine, elle arrive par paquets : un raccord ouvert dans la poussière, un reniflard fatigué, un flexible neuf mal rincé, un bidon d'huile neuve qui n'était pas si propre. Le filtre doit encaisser le pic, pas la moyenne.\n\nTroisième piège, plus récent, l'huile elle-même. On va vers des fluides sans zinc ou biodégradables. Certains conduisent mal l'électricité. En traversant le filtre, l'huile se charge, comme un pull qu'on retire en hiver. Et si ça claque à l'intérieur, l'étincelle peut abîmer le média, dégrader l'huile et former du vernis. Il existe des éléments conducteurs, reliés à la masse par un chemin métallique continu. C'est le genre de détail qu'on découvre tard, après avoir changé d'huile pour de bonnes raisons.\n\nEt le capteur dans tout ça ? L'outil de base est modeste : une mesure de pression avant et après le filtre. L'écart dit s'il est encrassé. Mais Gray pousse l'idée un peu plus loin. L'important n'est pas de savoir que le filtre est plein, c'est de savoir à quelle vitesse il se remplit. Un filtre qui se charge deux fois plus vite que d'habitude ne parle plus de lui. Il parle d'une pompe qui s'use, ou d'un joint qui laisse entrer quelque chose.\n\nUn bémol. L'écart de pression dépend aussi du débit et de la température. Sur une machine mobile, les deux changent sans arrêt. Une pente d'encrassement ne se lit donc que si l'on compare des moments comparables, par exemple toujours au même régime et à la même température d'huile. L'entretien n'entre pas dans ce détail, et c'est pourtant là que se joue la différence entre une alarme utile et un voyant qu'on masque avec du ruban adhésif.\n\nAvant d'acheter de l'intelligence, il y a donc une manœuvre gratuite : noter l'écart de pression de chaque filtre qu'on démonte, avec ses heures. Au bout de dix filtres, si tu les compares, le calendrier aura déjà l'air moins sûr de lui.",
+     "flag": "Entretien d'août 2026 avec un fournisseur qui vend les produits décrits. Aucun chiffre de gain n'est donné.",
+     "sources": [
+      {
+       "label": "Power & Motion",
+       "url": "https://www.powermotiontech.com/hydraulics/hydraulic-filters/article/55393818/eaton-corporation-the-role-of-hydraulic-filtration-is-evolving"
+      }
+     ]
+    },
+    {
+     "id": "trier",
+     "title": "2027, l'année du tri ?",
+     "kicker": "Tendances · 29 décembre",
+     "summary": "Equipment World a demandé à des industriels ce qui comptera en 2027. Bluelight Machines prédit un grand tri des outils, Built Robotics parie sur la sécurité plus que sur la vitesse, Leica imagine mesurer le volume du godet avec les caméras de la machine.",
+     "forme": "débat",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "script": "Dick Zhang a cofondé Bluelight Machines, et il la dirige. On attendrait de lui qu'il vende l'abondance. Il fait l'inverse. En seize ans, dit-il à Equipment World, il n'a jamais vu les entreprises de travaux adopter des outils aussi vite. Et c'est pour ça qu'en 2027, elles vont commencer à en jeter.\n\nSon argument tient debout. Il y a des logiciels pour suivre les machines, pour planifier, pour chiffrer, pour les maquettes. Certains sont trop compliqués, d'autres mal suivis, quelques-uns simplement mauvais. Il propose de les juger comme du matériel. Une pelle qui ne travaille pas, on la revend.\n\nEn face, d'autres voix, dans le même article, disent le contraire sans se répondre. Le patron de Trackunit promet une décennie de productivité en un an à ceux qui brancheront une intelligence artificielle sur leurs données. Celui de Topcon veut tout relier : les gens, les machines, les bureaux. L'un trie, les autres empilent. Et ils parlent aux mêmes clients.\n\nEntre les deux, il y a des propositions qu'on peut examiner une par une.\n\nBuilt Robotics fait des robots, et son porte-parole ne met pas la vitesse en avant. Pour lui, le premier bénéfice sera la sécurité : sortir les gens des tâches dangereuses et répétitives. Avec un effet de second tour, une équipe moins abîmée reste plus longtemps et travaille mieux. C'est plausible, et c'est moins facile à vendre qu'un pourcentage. C'est aussi, notons-le, impossible à vérifier avant plusieurs années.\n\nLeica Geosystems a l'idée la plus technique. Les caméras sont arrivées sur les engins comme des caméras de recul. Puis elles ont appris à distinguer une personne d'un tas. L'étape suivante serait de leur faire mesurer le volume de terre dans le godet pendant qu'on charge le camion. Le matériel est déjà là, ou presque. Leur représentant admet qu'il faudrait sans doute de meilleures caméras. Et il parle de petits progrès sur douze mois, pas d'un bond.\n\nChez Moog, on regarde la plomberie. Si l'on ajoute des caméras, des capteurs et des commandes, il faut faire passer tout ça quelque part. Leur réponse, c'est l'Ethernet rapide, y compris à travers les joints tournants, ces pièces discrètes qui laissent passer le courant entre un châssis et une tourelle. Ils en fabriquent, évidemment. N'empêche que c'est un vrai goulot, et le seul du lot à être nommé.\n\nEt puis il y a l'exemple le plus banal, donc le plus solide. Une entreprise, Ramos Oil, laisse un logiciel repérer les fiches de réparation bizarres : trop d'heures, trop de pièces. La personne qui gère la flotte ne relit plus que celles-là. Une heure et demie gagnée par jour. Pas de robot, pas de cabine vide. Juste une pile de papiers plus petite.\n\nSi je devais départager, je donnerais raison à Zhang, pour une raison simple. Les outils qui survivront au tri sont ceux dont on peut dire, en une phrase, quel geste ils ont supprimé. Ramos Oil y arrive. La promesse des dix ans en un an, non.",
+     "flag": "Prédictions de fournisseurs, qui ont tous quelque chose à vendre. L'exemple de Ramos Oil est rapporté par Fleetio.",
+     "sources": [
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/technology/article/16542222/2027-construction-technology-predictions-ai-autonomy-and-more"
+      }
+     ]
+    },
+    {
+     "id": "chine",
+     "title": "Plus de la moitié dehors, et moins de bénéfices",
+     "kicker": "Concurrence · 29 décembre",
+     "summary": "Sur onze mois, la Chine a vendu environ 255 000 pelles, dont plus de la moitié à l'export. Mais sur les neuf premiers mois, les bénéfices du secteur ont reculé de près de 3 % pendant que les ventes montaient de presque 14 %.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "question",
+     "script": "Deux cent cinquante-cinq mille pelles. C'est ce que les fabricants chinois ont vendu en onze mois, un cinquième de plus que l'an dernier. Et pour qui se demande où passera le grand tri, voici le chiffre qui compte : plus de la moitié sont parties à l'étranger.\n\nSany, XCMG et Zoomlion font maintenant tous plus de la moitié de leurs revenus hors de Chine. On pourrait s'arrêter là et conclure que la vague continue. L'article de BigGo Finance va voir une ligne plus bas, et la ligne plus bas est moins triomphale. Sur les neuf premiers mois, les ventes du secteur progressent de presque quatorze pour cent. Les bénéfices, eux, baissent d'environ trois pour cent. Un an plus tôt, ils montaient de près d'un cinquième.\n\nPourquoi vendre plus et gagner moins ? Il y a les monnaies, d'abord. Quand on vend partout, on encaisse des devises qui bougent. Les analystes cités y voient une gêne passagère.\n\nIl y a surtout la géographie. La demande est venue d'Afrique, du Moyen-Orient et d'Amérique latine. Des marchés rapides, mais sensibles au prix, où partent surtout des modèles d'entrée et de milieu de gamme. L'Europe et les États-Unis paient mieux. Mais il faut des certifications, des distributeurs, une réputation. Ça prend des années, et ça se paie d'avance.\n\nEt ces dépenses d'avance, on les voit. Zoomlion agrandit son usine en Allemagne et construit en Hongrie. LiuGong a ouvert la deuxième phase de son usine indienne et bâtit en Indonésie. Sany produit en Europe, au Brésil, en Indonésie. Même les fournisseurs suivent, comme Hengli pour l'hydraulique. Des usines, des magasins de pièces, des techniciens sur place : tout cela pèse sur les marges aujourd'hui, et doit rapporter dans deux ans.\n\nC'est le point à surveiller depuis l'Europe. Une machine importée se bat sur son prix. Une machine assemblée à côté, avec les pièces en stock et un technicien qui répond, se bat sur tout le reste. L'article le dit à sa manière : la concurrence quitte le prix pour les délais, les pièces, le financement et le service.\n\nL'autre pari, c'est l'intelligence embarquée. Au salon de Shanghai, en novembre, chacun avait son démonstrateur. XCMG montrait un système à qui l'on parle. LiuGong, avec NetEase, une pelle électrique sans conducteur présentée comme prête pour la série. Un responsable de LiuGong l'avoue franchement : c'est le moyen d'échapper à la guerre des prix. Pour les bourses, c'est aussi une façon de ne plus être évalué comme un secteur qui monte et descend avec le bâtiment.\n\nLes professionnels interrogés tempèrent. Le cycle ne va pas disparaître, il changera de moteur. Et l'année qui vient doit trancher deux points. Est-ce que la taille prise à l'étranger finit par améliorer les marges ? Et est-ce que ces machines savantes passent de la démonstration à la commande ? Si la réponse au premier est non, combien de temps peut-on financer la seconde ?",
+     "flag": "Article de BigGo Finance qui reprend l'association chinoise du secteur (CCMA) et une note de Caixin Securities. Documents d'origine non lus.",
+     "sources": [
+      {
+       "label": "BigGo Finance",
+       "url": "https://finance.biggo.com/news/5a70fca1-867d-4c40-8e76-2963cd5ed237"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : la liste attendue demain, un robot au fumier, six nouveaux venus debout",
+     "kicker": "En bref · 29 et 30 décembre",
+     "summary": "Suite : les normes du règlement Machines sont attendues demain au Journal officiel. Bobcat et Maum AI ont fait charger du fumier à une chargeuse sans conducteur. Les mini-chargeuses à conducteur debout attirent tout le monde. La première EC230 assemblée à Shippensburg travaille en Caroline du Nord.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "script": "Quatre brèves, et la première a une date dessus.\n\nDemain, trente et un décembre, la liste des normes harmonisées du règlement Machines doit paraître au Journal officiel. On a raconté la liste vendredi, je ne la refais pas. Deux rappels pratiques seulement. Tant que ce n'est pas publié, la version provisoire sert à préparer, pas à signer. Et il n'y aura pas de période de recouvrement : une machine mise sur le marché à partir du vingt janvier relève du nouveau texte. Pour tout ce qui a un logiciel ou une connexion, la norme à ouvrir en premier est la EN 50742. Elle traite de la corruption des fonctions de sécurité, accidentelle ou volontaire. Il faudra comparer les références une par une, éditions comprises, car certaines portent des restrictions.\n\nEn Corée, Doosan Bobcat a terminé ce mois-ci l'évaluation d'une chargeuse compacte autonome, mise au point avec l'entreprise Maum AI. Le chantier choisi n'a rien d'une vitrine. La machine ramassait du fumier, le portait à l'endroit prévu et le chargeait dans une remorque, en boucle, sans conducteur. Tâche répétitive, trajet court, terrain privé, peu de monde autour : c'est un bon portrait des endroits où l'autonomie compacte peut commencer. Le journal ne donne ni cadence, ni taux d'intervention humaine.\n\nAux États-Unis, les petites chargeuses à conducteur debout deviennent un marché encombré. Près de douze mille vendues en un an. En 2026, Caterpillar, John Deere, Manitou, Gehl et SDLG ont tous sorti leur premier modèle, et Bad Boy s'y met aussi. Un accessoiriste, Ignite, lance donc une débroussailleuse d'un peu plus d'un mètre pour elles. Le chiffre qui limite tout, sur ces machines, c'est le débit auxiliaire : entre quarante et soixante litres par minute. L'outil doit être conçu pour cette petite source, et non l'inverse.\n\nEnfin, Volvo. La première pelle sortie de sa nouvelle ligne de Shippensburg, en Pennsylvanie, a été louée par un entrepreneur de Caroline du Nord qui avait besoin d'une vingt-trois tonnes en urgence. Il l'a achetée six semaines après. Il ignorait qu'elle était la première : c'est le distributeur qui a remonté le numéro de série. Ce que ses conducteurs apprécient n'a rien d'exotique. Une cabine silencieuse, la vue à trois cent soixante degrés, et un guidage en deux dimensions qui se passe de maquette.\n\nUne location, un essai, puis un achat. Même pour une machine pleine de logiciel, la vente s'est faite aux heures passées dedans.",
+     "flag": "Suite pour le règlement Machines : la date du 31 décembre vient d'un site spécialisé, la publication n'était pas constatée au moment d'écrire. Bobcat et Maum AI : article du Kukmin Ilbo traduit automatiquement.",
+     "sources": [
+      {
+       "label": "DOC·EU",
+       "url": "https://doc-eu.com/news/eu-machinery-regulation-harmonised-standards/"
+      },
+      {
+       "label": "Kukmin Ilbo",
+       "url": "https://www.kmib.co.kr/en/article/20261229501389"
+      },
+      {
+       "label": "Equipment World",
+       "url": "https://www.equipmentworld.com/attachments/compact-equipment-attachments/article/16579404/ignite-attachments-offers-new-brush-cutter-for-mini-skid-steers"
+      },
+      {
+       "label": "Central Penn Business Journal",
+       "url": "https://www.cpbj.com/first-excavator-from-volvo-ces-shippensburg-line-goes-to-work-in-n-c/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "Du code de Gemini parti à Noël, quarante-huit jours pour fermer une porte connue, des congélateurs déréglés à distance, et une charte PlayStation arrivée avec trois mois de retard",
+   "intro": "A: Bonjour, et bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, qui discutent à partir d'articles lus.\nA: Mercredi trente décembre. À Noël, quelqu'un est entré dans un environnement de test de Google et il est reparti avec du code de Gemini.\nB: Le vingt-quatre décembre aussi, quelqu'un d'autre entrait chez Citrix, par une porte signalée depuis un mois et demi.\nA: On se demandera qui doit payer quand un logiciel est troué. Et là, je vous préviens, on n'est pas d'accord.\nB: Il y aura aussi des puces chinoises qui sortent d'une liste noire pour entrer dans une autre, un patron de l'IA enregistré à son insu, et une application iPhone fabriquée sans Mac.",
+   "outro": "A: Voilà pour ce mercredi. Ce qui manque.\nB: Sur Google, on a lu deux articles qui reprennent son communiqué, pas le communiqué lui-même. Sur Alexandr Wang, l'enquête d'origine est au New York Times, et on s'appuie sur ce qu'en rapporte The Verge.\nA: Pour la mémoire chinoise et pour PlayStation, on a lu les articles, pas les textes officiels. Le congrès de Hambourg se termine aujourd'hui, on n'a rien pu lire de neuf depuis hier.\nB: Demain, dernier café de l'année. Bonne journée.\nA: Et pensez à faire vos mises à jour. Après avoir lu ce qu'elles changent.",
+   "chapters": [
+    {
+     "id": "gemini",
+     "title": "L'histoire du jour : le visiteur de Noël",
+     "kicker": "Cybersécurité · 29 décembre",
+     "summary": "Google annonce qu'un intrus a copié du code de deux modèles, Gemini 4 Hydrogen et Gemini 4 Carbon, les 24 et 25 décembre, en passant par une faille liée aux identifiants d'un employé. L'entreprise ne dit pas si les poids des modèles font partie du vol.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "A: Vingt-quatre décembre. Dans beaucoup d'entreprises, les bureaux se vident et il reste une astreinte. C'est ce jour-là que quelqu'un entre chez Google.\nB: Pas dans la messagerie, pas dans la recherche. Dans un environnement de test, un coin du cloud où l'entreprise essaie ses modèles d'intelligence artificielle.\nA: Il y reste le vingt-quatre et le vingt-cinq. Et il en sort avec des copies de code de deux modèles : Gemini 4 Hydrogen et Gemini 4 Carbon.\nB: Hydrogen, c'est le modèle du quotidien, sorti en novembre. Carbon, c'est le gros. Google le présentait en octobre comme son plus puissant, avec des capacités de pointe en cybersécurité. Au départ, il était réservé à des spécialistes de la défense, le temps de régler les garde-fous.\nA: Le modèle qui devait aider à attraper les cambrioleurs. Cambriolé.\nB: L'annonce est tombée hier, signée par Heather Adkins, qui dirige l'ingénierie de sécurité, et par le responsable de la sécurité du cloud. Le point d'entrée : une faille liée aux identifiants d'un employé.\nA: Et c'est tout. Pas de détail. Vol de mot de passe, jeton oublié, session récupérée, on ne sait pas.\nB: Ce que l'entreprise affirme en revanche : aucun signe que les modèles aient été modifiés, aucune complicité interne, pas d'accès aux données des clients ni aux données d'entraînement. Et rien vu du côté des modèles qui ne sont pas encore sortis.\nA: Je note la formule. Aucun signe. Ça veut dire qu'on a cherché et qu'on n'a pas trouvé. Au bout de quatre jours.\nB: C'est honnête, comme formule. Mais il y a un mot plus gênant dans l'histoire, et c'est le mot code.\nA: Explique, parce que je crois que tout est là.\nB: Un modèle, c'est deux choses. D'un côté, des programmes écrits par des ingénieurs : comment on le lance, comment on répartit le calcul. De l'autre, ce qu'on appelle les poids. Des milliards de nombres, qui contiennent ce que l'IA a appris. Les programmes, c'est la recette du four. Les poids, c'est le gâteau.\nA: Et Google dit qu'on lui a pris du code. Sans préciser.\nB: Si ce sont les programmes, c'est un secret industriel, embêtant, mais un concurrent sérieux a déjà le sien. Si ce sont les poids, quelqu'un peut faire tourner Carbon chez lui. Sans filtre, sans compte, sans journal. Un modèle doué pour trouver des failles.\nA: Alors pourquoi ne pas le dire ? Si les poids n'ont pas bougé, tu l'écris en première ligne. Ça calme tout le monde.\nB: Peut-être qu'ils ne savent pas encore. Peut-être que la police leur a demandé de se taire. L'enquête est en cours.\nA: Peut-être. Mais l'absence de cette phrase, dans un texte aussi pesé, je ne la crois pas accidentelle. Ça, c'est mon avis, pas une information.\nB: Il y a une autre question que pose Numerama. Quelle version de Carbon ? Celle du public, ou celle qui avait été confiée aux partenaires de la défense, avec des réglages différents ? Google parle de versions, au pluriel, sans dire lesquelles.\nA: Et l'entreprise ajoute qu'elle voit régulièrement des tentatives contre ses modèles et contre ceux des autres. Pour y entrer, pour les copier, ou pour les imiter en les interrogeant en masse.\nB: On a longtemps protégé les données des utilisateurs, et c'est normal. Là, l'objet qu'on vole, c'est la machine elle-même.\nA: Donc on attend une phrase, une seule. Est-ce que les poids sont partis, oui ou non ?",
+     "flag": "Communiqué de Google non lu directement. La nature exacte du « code » copié n'est pas précisée.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/google-pirate-le-code-de-gemini-4-hydrogen-et-de-gemini-4-carbon-a-ete-recupere/"
+      }
+     ]
+    },
+    {
+     "id": "citrix",
+     "title": "Quarante-huit jours, c'est long pour une porte ouverte",
+     "kicker": "Cybersécurité · 28 et 29 décembre",
+     "summary": "Citrix s'est fait voler des données de clients dans son service de gestion des téléphones et ordinateurs d'entreprise, par une faille publiée 48 jours plus tôt dans un composant de 2006. Il faut remplacer tous les secrets stockés. Monoprix annonce de son côté une fuite de données clients.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "script": "B: Neuf virgule huit sur dix. C'est la note de gravité de la faille par laquelle on est entré chez Citrix, toujours le vingt-quatre décembre.\nA: Et contrairement à Google, là, on connaît la porte. On la connaissait même avant. Elle avait été rendue publique le six novembre.\nB: Situons. Citrix vend entre autres un service qui gère les téléphones et les ordinateurs des salariés. C'est lui qui installe les applications, qui impose un code, qui efface un appareil perdu. L'entreprise cliente lui confie donc beaucoup de clés.\nA: Et au fond de ce service, il y avait un vieux composant, Apache Axis, version un point quatre. Un outil pour faire dialoguer des serveurs. Il date de 2006 et plus personne ne l'entretient.\nB: Vingt ans. Il y a des gens qui gèrent ces téléphones et qui sont plus jeunes que lui.\nA: Le six novembre, la faille est publiée. Le dix-huit, l'agence américaine de cybersécurité l'ajoute à sa liste des failles déjà exploitées. En clair : ce n'est plus théorique, des gens s'en servent. Le vingt-quatre décembre, quelqu'un prend le contrôle d'un serveur chez Citrix.\nB: Quarante-huit jours après la publication. Et de là, il atteint les bases de données des clients et les sauvegardes.\nA: Dedans, il y a des noms, des numéros, des adresses, et l'historique de localisation des appareils. Et puis les secrets : mots de passe d'annuaire, certificats, jetons, accès au réseau privé et au wifi.\nB: Je veux saluer une phrase, parce qu'elle est rare. Citrix écrit qu'il considère comme exposés tous les secrets des clients touchés, y compris ceux qui étaient chiffrés.\nA: C'est une bonne phrase, et elle fait peur. Si le chiffré compte comme exposé, on peut supposer que la clé n'était pas rangée loin du coffre. Ils n'expliquent pas pourquoi, c'est ma lecture.\nB: Ce qu'ils n'expliquent pas non plus, c'est comment on laisse ce composant en production pendant quarante-huit jours, avec une alerte officielle dessus.\nA: Je vais être moins sévère que toi, pour une fois. Un composant de 2006, souvent, personne ne sait qu'il est là. Il est livré avec un autre, qui est livré avec un troisième. Pour corriger une pièce, il faut d'abord savoir qu'on la possède.\nB: Chez un vendeur de sécurité et d'accès à distance, je maintiens que c'est le métier.\nA: D'accord. Accordé.\nB: Et le même jour qu'on lit ça, Monoprix écrit à ses clients. Rien à voir techniquement, on ne connaît pas la cause. Mais le courriel est devenu un genre littéraire. Noms, adresses, téléphones, dates de naissance, compte de fidélité. Pas de mots de passe, pas de coordonnées bancaires.\nA: Une date de naissance, ça ne se change pas. C'est ça que j'aimerais qu'on arrête de collecter pour offrir trois euros de réduction.\nB: On fait quoi, concrètement ?\nA: Si une entreprise utilise ce service de Citrix, elle change tout. Pas seulement les mots de passe : les certificats, les jetons Apple, les clés du wifi, même si personne ne l'a appelée. Et si tu as une carte Monoprix, tu te méfies du prochain message qui connaît ton nom, ton adresse et ton anniversaire. Avant, ça prouvait qu'il venait du magasin.",
+     "flag": "Le nombre de clients touchés n'est communiqué ni par Citrix ni par Monoprix. Pour Monoprix, on s'appuie sur le courriel envoyé aux clients et relayé par la presse.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275892/citrix-alerte-sur-un-piratage-de-son-service-de-gestion-des-terminaux/"
+      },
+      {
+       "label": "CyberScoop",
+       "url": "https://cyberscoop.com/citrix-endpoint-management-cloud-breach-cve-2026-90436-apache-axis/"
+      },
+      {
+       "label": "SecurityWeek",
+       "url": "https://www.securityweek.com/citrix-cloud-service-hacked-via-known-apache-vulnerability/"
+      },
+      {
+       "label": "KultureGeek",
+       "url": "https://kulturegeek.fr/news-366995/monoprix-pirate-vol-donnees-clients-apres-cyberattaque"
+      }
+     ]
+    },
+    {
+     "id": "responsable",
+     "title": "Le débat : à qui la facture ?",
+     "kicker": "Régulation · 29 décembre",
+     "summary": "MIT Technology Review annonce pour 2027 une dispute sur la responsabilité des éditeurs de logiciels. L'Europe a déjà choisi avec son règlement sur la cyberrésilience. Une ancienne conseillère américaine estime que l'IA prive les éditeurs de leur excuse favorite. Lia et Hugo ne sont pas d'accord.",
+     "forme": "débat",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "A: Quand une voiture sort d'usine avec des freins défectueux, on sait qui paie. Quand un logiciel sort avec un trou, pourquoi est-ce toujours au client de courir après la rustine ?\nB: Ça, c'est la quatrième des prédictions que MIT Technology Review publie pour 2027. La dispute sur la responsabilité va monter. Et l'argument nouveau vient de Sezaneh Seymour, une ancienne conseillère à la sécurité nationale américaine.\nA: Il est redoutable. Depuis toujours, les éditeurs se défendent en disant qu'un logiciel est trop complexe, qu'on ne peut pas prévoir ses défauts. Or ces mêmes entreprises se vantent aujourd'hui d'avoir des IA qui trouvent les failles toutes seules, pour pas cher.\nB: Donc on ne peut plus plaider l'imprévisible.\nA: Tu avais l'outil pour voir. Tu n'as pas regardé. Moi, ça me suffit. Que l'éditeur paie.\nB: Alors là, je freine. Et je ne freine pas pour défendre les géants. Prends le chiffre de l'article : le nombre de failles publiées a plus que doublé en un an, grâce aux IA. Certaines dormaient depuis des décennies dans PHP, dans Java, dans OpenSSL.\nA: Raison de plus.\nB: Non, attends. Qui a écrit ces morceaux-là ? Souvent des bénévoles. Hier, on parlait de la personne qui rédigeait le manuel de Linux et qui n'est plus payée. Si tu mets une responsabilité lourde sur le code, qui la porte ? L'entreprise a des avocats. Lui, non.\nA: Tu mets la responsabilité sur celui qui vend. Pas sur celui qui donne. Citrix a vendu un service avec un composant abandonné dedans. Personne ne demande des comptes aux auteurs du composant.\nB: Sur Citrix, je te suis. Mais il y a un deuxième problème, et c'est le mien. La peur de la sanction pousse à corriger vite. Et corriger vite, ça casse. En novembre, la NSA est tombée en panne à cause d'un correctif. Elle n'était pas attaquée, elle se réparait.\nA: Et Apple aussi, à cause d'une mise à jour interne.\nB: Voilà. Kelly Shortridge, chez Fastly, dit que les équipes corrigent au cas où, partout, et qu'elles n'ont plus le temps de faire ce qui compte : construire des systèmes où une panne reste dans sa pièce. Elle pense aussi que le logiciel bouge trop vite pour être réglementé comme un pont.\nA: Un pont non plus, on ne savait pas le réglementer, avant que quelques-uns tombent. Et on ne demande pas l'absence de défaut. Lauren Zabierek, qui a travaillé sur ces sujets pour l'État américain, dit quelque chose de simple : on inspecte les voitures, les avions, les aliments, les médicaments. Le logiciel, on n'a même pas le droit de regarder dedans.\nB: Ça, j'achète. Ouvrir à l'inspection, oui. Et l'Europe est déjà partie. Avec le règlement sur la cyberrésilience, un fabricant doit signaler les failles exploitées. En décembre 2027, il répondra aussi du code tiers qu'il embarque, et il fournira des mises à jour de sécurité gratuites.\nA: Donc Citrix, dans un an, en Europe, c'est écrit noir sur blanc. Le composant de 2006 est à toi, puisque tu l'as mis dans la boîte.\nB: Et ça touche bien plus que les éditeurs. Une machine-outil, un thermostat, un engin de chantier connecté : tout ce qui a du logiciel est concerné.\nA: Alors, verdict ?\nB: Je garde mon désaccord sur la sanction. Je crois davantage à l'obligation de savoir ce qu'on a mis dedans, et de laisser regarder. L'amende, seulement pour celui qui savait.\nA: Et moi, je dis que quarante-huit jours avec une alerte publique, ça s'appelle savoir. Tu vois, sur le cas du jour, on tombe d'accord.",
+     "flag": "Les deux positions des animateurs sont des opinions, appuyées sur les arguments rapportés par l'article.",
+     "sources": [
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+      }
+     ]
+    },
+    {
+     "id": "congelateurs",
+     "title": "Le poison était dans le thermostat",
+     "kicker": "Infrastructures · rétrospective 2026",
+     "summary": "En 2026, des attaquants ont déréglé des congélateurs de plasma dans trois établissements de transfusion français et touché plus de cent réseaux d'eau américains. Pour les spécialistes, l'époque où l'on était protégé parce que personne ne savait qu'on existait est terminée.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "A: Restons dans ce même article, parce qu'il contient deux histoires dont on n'a pas assez parlé. En novembre, dans trois établissements de transfusion français, des congélateurs se sont mis à se réchauffer.\nB: Des congélateurs à plasma. On y garde une partie du sang des donneurs, à très basse température.\nA: Et ce n'était pas une panne. Des attaquants avaient modifié leur réglage à distance. La température montait vers des valeurs dangereuses.\nB: Ce qui a sauvé le stock, ce n'est pas un logiciel. C'est un technicien d'astreinte. Il a vu, et il a vu à temps.\nA: Je trouve cette histoire très différente d'un vol de données. On ne prend rien. On ne demande rien, en tout cas l'article ne parle d'aucune rançon. On change un nombre dans un appareil, et on attend.\nB: L'autre histoire est américaine. En juillet, des pirates visent les automates qui commandent les pompes et les vannes de plus de cent réseaux d'eau. Dans certains cas, les opérateurs se retrouvent enfermés dehors. Il faut repasser en manuel.\nA: Tourner des vannes à la main, en 2026.\nB: Et encore, ils en étaient capables. Le détail qui m'a marqué, c'est qui tient ces réseaux. Il y en a plus de cinquante mille aux États-Unis. Beaucoup sont minuscules, et parfois une seule personne fait tourner la station et s'occupe aussi de l'informatique.\nA: Lesley Carhart, qui intervient sur ce genre d'incident chez Dragos, explique ce qui a changé. Ces installations étaient protégées par leur obscurité. Personne ne savait qu'il y avait un modem dans la cabane au bord du château d'eau.\nB: Et maintenant ?\nA: Maintenant, tout ce qui a un modem va être trouvé. C'est presque mot pour mot ce que dit Carhart. Les attaques de juillet et de novembre ne sont pas attribuées à une IA. Mais les outils automatiques rendent le repérage facile, et quand on repère facilement, la petite station n'est plus trop petite pour intéresser quelqu'un.\nB: Il y a un effet de bord auquel je n'avais pas pensé. Les entreprises qu'on appelle au secours après une attaque sont pleines. Certaines refusent des clients. Donc la petite station qui se fait avoir risque de reconstruire seule.\nA: La Maison-Blanche a lancé un programme d'essai au Texas, avec des diagnostics gratuits pour de petits réseaux. Une soixantaine d'entreprises y participent. Dragos en fait partie, il faut le dire. Six mois, quelques stations. Et il en reste cinquante mille.\nB: Moi, c'est le mot automate qui me travaille. On imagine toujours un ordinateur avec un écran. Là, c'est souvent une boîte sans écran, avec un programme vieux de plusieurs décennies. Elle ouvre une vanne, elle la ferme. Et elle obéit à qui sait lui parler.\nA: Parce qu'à l'époque, on ne lui demandait pas de se méfier.\nB: Je garde l'image du technicien d'astreinte, devant un congélateur qui se réchauffe. Au bout de toute la chaîne informatique, la dernière défense, c'était quelqu'un.",
+     "flag": "Faits de novembre et de juillet 2026, rapportés par MIT Technology Review. Ni l'un ni l'autre n'est attribué à une IA.",
+     "sources": [
+      {
+       "label": "MIT Technology Review",
+       "url": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/"
+      }
+     ]
+    },
+    {
+     "id": "playstation",
+     "title": "La charte est arrivée, trois mois après son entrée en vigueur",
+     "kicker": "Vie privée · 29 décembre",
+     "summary": "Sony s'autorise à entraîner des modèles d'IA avec les données des joueurs PlayStation depuis le 29 septembre. Les courriels d'information sont partis fin décembre. Aucun réglage ne permet de refuser, mais le RGPD donne un droit d'opposition.",
+     "forme": "mode d'emploi",
+     "ouverture": "annonce",
+     "chute": "conseil",
+     "script": "B: Changement d'échelle. Si tu as un compte PlayStation, tu as peut-être reçu un courriel après Noël. Objet : nouvelle charte de confidentialité. Personne ne le lit.\nA: Moi, si.\nB: Évidemment.\nA: Dedans, il y a une phrase neuve. Sony peut utiliser les informations personnelles pour améliorer ses technologies, notamment pour développer et entraîner des modèles d'intelligence artificielle. Et ce texte s'applique depuis le vingt-neuf septembre.\nB: Donc on prévient les gens trois mois après.\nA: Trois mois pendant lesquels tu avais, sur le papier, accepté quelque chose qu'on ne t'avait pas montré.\nB: Précisons ce qu'on sait. Rien ne prouve que Sony ait commencé. L'entreprise ne dit pas quelles données, ni pour quels modèles.\nA: C'est bien ce qui me gêne. Parce que la liste de ce qu'elle peut collecter est longue. Tes parties enregistrées, tes trophées, tes achats, le temps passé sur chaque jeu. Et le contenu des messages envoyés et reçus. Elle ne dit pas que tout ça y passera. Elle ne l'exclut pas non plus.\nB: Il y a un usage qui me paraît défendable. Apprendre à une IA à jouer en regardant des humains jouer. Des adversaires moins bêtes, des tests plus rapides. Pour ça, tu n'as pas besoin de savoir qui je suis.\nA: Alors écris-le. « Nous utilisons les parties, pas les messages, et sans les noms. » Trois lignes. S'ils ne l'écrivent pas, c'est qu'ils veulent garder la place.\nB: Les autres font pareil ?\nA: Next a comparé. Microsoft a une clause du même genre dans sa déclaration générale, qui couvre la Xbox. Chez Nintendo, pas un mot sur l'intelligence artificielle. Chez Valve, pour Steam, rien non plus.\nB: Et pour refuser, chez Sony, il y a un bouton ?\nA: Non. Il y a des réglages pour la publicité, pour les recommandations, pour la transcription de la voix. Pour l'IA, rien. Donc on passe par le droit. L'article vingt et un du règlement européen sur les données permet de s'opposer.\nB: Comment on s'y prend ?\nA: Sony a un formulaire consacré aux données personnelles. Tu choisis ton compte, tu mets ton pseudo et ton pays. C'est seulement après le pays que le type de demande apparaît, donc ne pars pas trop tôt. Tu choisis « Autre ». Et tu écris que tu t'opposes à l'usage de tes données pour entraîner des IA.\nB: Et il faut prouver qui on est ?\nA: Avec le numéro de série de la console, ou des chiffres de ta carte, ou une transaction récente. Prends le numéro de série. Numerama rappelle que ce genre d'informations a déjà servi à voler des comptes en appelant le service client.\nB: Sony peut dire non ?\nA: S'il démontre un motif impérieux. Pour améliorer un jeu, bon courage. Il y a aussi une option pour le compte d'un enfant, et c'est peut-être par celui-là que je commencerais.",
+     "flag": "Rien n'établit que Sony ait commencé. L'entreprise n'a pas répondu à The Verge au moment de l'article.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/275863/les-donnees-des-joueurs-playstation-pourront-servir-a-entrainer-lia-de-sony/"
+      },
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html"
+      }
+     ]
+    },
+    {
+     "id": "cxmt",
+     "title": "Une liste noire peut en cacher une autre",
+     "kicker": "Puces · 29 décembre",
+     "summary": "Le Pentagone retire le fabricant chinois de mémoire CXMT de sa liste d'entreprises liées à l'armée chinoise, après une décision de justice. Mais une autre interdiction frappera ses puces dans les achats fédéraux américains à partir de décembre 2027.",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "B: Neuf pour cent. C'est la part du marché mondial de la mémoire vive qu'a prise CXMT, un fabricant chinois, au troisième trimestre. Un an plus tôt, c'était cinq.\nA: Et pendant ce temps, tout le monde se plaint que la mémoire est introuvable et hors de prix.\nB: Exactement. Il y a trois géants, Samsung, SK hynix et Micron. Et un quatrième qui monte, en pleine pénurie. Sauf que le quatrième était sur une liste noire du Pentagone, celle des entreprises réputées liées à l'armée chinoise.\nA: Était.\nB: Il vient d'en sortir. Et ce n'est pas un geste de sympathie. En août, un tribunal américain a rendu une décision dans l'affaire d'un autre industriel chinois, Hesai, qui fait des lidars. Le même mois, CXMT a attaqué le ministère, en disant : nous fabriquons de la mémoire, nous ne sommes pas une entreprise militaire. Le Pentagone a tiré les conséquences.\nA: Sans enthousiasme.\nB: Sans enthousiasme. Mais ça compte. Depuis juin, l'armée américaine ne peut plus signer avec les entreprises de cette liste. Et en juin prochain, l'interdiction s'étend aux produits qui contiennent leurs composants. Un fabricant d'ordinateurs qui veut vendre à l'armée ne pouvait pas toucher à ces puces.\nA: Donc la voie est libre ?\nB: Pour six mois de tranquillité, disons. Parce qu'en décembre 2027, une autre règle arrive. Elle interdira à toutes les agences fédérales d'acheter de l'électronique avec des puces de CXMT. Et de deux autres, YMTC pour le stockage et SMIC pour la fabrication.\nA: Je résume : on sort par une porte, et la suivante se ferme dans un an.\nB: Et entre les deux, il y a Apple. Dell et HP évaluent déjà ces puces. Apple, d'après Next, manœuvre à Washington pour pouvoir en mettre dans ses appareils. Cet été, des sénateurs des deux partis ont demandé à Tim Cook d'y renoncer.\nA: Au nom de la sécurité nationale. Mais explique-moi le risque technique. Une barrette de mémoire, ça ne téléphone pas à Pékin.\nB: Non. Une puce de mémoire range et rend ce qu'on lui donne. On peut imaginer des pièges, mais ce n'est pas l'argument principal. L'argument, c'est la dépendance. Si le quatrième devient le deuxième parce qu'on lui a tous acheté pendant la pénurie, le jour où ça se tend, il tient le robinet.\nA: Ça, je le comprends mieux que l'histoire d'espionnage. Et je remarque que personne ne le dit comme ça.\nB: Parce que l'autre version se vote plus facilement. C'est mon avis.\nA: Et pour quelqu'un qui veut juste changer son ordinateur ?\nB: Une concurrence en plus, en théorie, ça détend les prix. Mais c'est l'affaire d'usines et de contrats, pas de semaines. Et ça ne concerne pas que les ordinateurs. La mémoire, il y en a dans une voiture, dans un tableau de bord, dans n'importe quel calculateur un peu costaud. Quand elle manque, ce ne sont pas les joueurs qui attendent le plus longtemps.\nA: Tu penses aux petits volumes.\nB: Oui. Ceux qui en commandent dix mille passent après ceux qui en commandent dix millions. La prochaine liste ne changera rien à ça.",
+     "flag": "Article de Next lu ; document du Pentagone et décision de justice non lus.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/276022/la-memoire-vive-chinoise-devient-un-peu-plus-frequentable-aux-etats-unis/"
+      }
+     ]
+    },
+    {
+     "id": "wang",
+     "title": "Ce qu'on dit quand la porte est fermée",
+     "kicker": "IA · 29 décembre",
+     "summary": "Le New York Times a obtenu l'enregistrement d'une rencontre privée où Alexandr Wang, patron de l'IA chez Meta, juge les humains « stupides » et annonce un monde où l'IA fera mieux que les entrepreneurs. Il s'excuse pour son langage et parle d'un exercice de provocation.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "A: « Les humains sont tellement stupides. » Celui qui dit ça a vingt-neuf ans, et il dirige l'intelligence artificielle chez Meta.\nB: Alexandr Wang. Il avait fondé Scale AI, une entreprise qui prépare des données pour entraîner les modèles. L'an dernier, Meta y a mis quatorze milliards de dollars, et l'a récupéré, lui, au passage.\nA: Il parlait l'été dernier devant des fondateurs de jeunes entreprises, dans une rencontre privée. Quelqu'un a enregistré. Le New York Times a obtenu la bande.\nB: Et devant ces gens dont le métier est de créer des entreprises, il explique que l'IA sera meilleure qu'eux pour créer des entreprises. Il emploie aussi un mot insultant, que je ne répéterai pas.\nA: Pour lequel il a présenté des excuses. Il a écrit que c'était complètement idiot et qu'il en portait la responsabilité.\nB: Sa défense mérite d'être entendue. L'organisateur, un investisseur, confirme qu'il lui avait demandé d'explorer des scénarios dérangeants. C'était l'exercice. Tu demandes à quelqu'un d'être provocant, puis tu publies la provocation.\nA: Je veux bien. Mais il y a des passages qui ne sont pas des scénarios. Il dit pourquoi il a rejoint Meta. Le choix, d'après lui, c'était de participer à l'événement le plus important de l'histoire, ou de rester sur le côté, un squelette, un os sec, pendant que quelques laboratoires videraient la société de sa substance.\nB: L'image est forte.\nA: Et elle décrit son employeur. Il ne dit pas que ça n'arrivera pas. Il dit qu'il préfère être du bon côté de la table.\nB: Alors là, je vais te contredire un peu. J'aime mieux quelqu'un qui le pense et qui le dit, même en privé. Il parle aussi des risques : biologiques, sociaux, une guerre. Et de redistribuer la richesse par les États. Ce n'est pas un cynique, c'est quelqu'un qui a peur et qui court quand même.\nA: Compare avec la version publique. Mark Zuckerberg vient d'écrire que tout le monde aura des outils puissants, que l'économie sera plus entreprenante, que des idées trop chères deviendront possibles. Le même employeur, à quelques mois d'écart.\nB: Les deux peuvent être vrais. Des outils pour chacun pendant dix ans, et ensuite, on ne sait pas.\nA: Les deux peuvent être vrais. Mais on ne nous montre qu'une des deux affiches. Et ce n'est pas la première fois ce mois-ci. On a lu vendredi des échanges internes de Meta sur les sites de presse, que les réponses de l'IA privent de lecteurs. En interne, c'est écrit. Dehors, on parle d'opportunité.\nB: Je note quand même qu'il n'épargne pas la maison. Il traite un modèle de l'an dernier, Llama 4, de mauvais modèle. Et il parle du travail d'avant lui avec un mot de cinq lettres.\nA: Ça, c'est le seul moment de l'enregistrement qui ne surprendra personne.\nB: Ce qui me reste, c'est la salle. Quarante-cinq minutes, des gens qui montent des entreprises, et un homme qui leur explique qu'ils sont provisoires.\nA: Et ils ont posé des questions polies. J'aimerais savoir si l'un d'eux a changé quelque chose à ses projets, le lendemain.",
+     "flag": "Enquête du New York Times non lue, propos rapportés par The Verge. Traduction par nos soins ; Wang et l'organisateur affirment que les propos sont sortis de leur contexte.",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une app sans Mac, un petit Android de poche, une colline repeinte",
+     "kicker": "Logiciels · 28 et 29 décembre",
+     "summary": "Codex Cloud affiche l'aperçu d'une application iPhone dans le navigateur, sans Mac, mais pas l'application finale. Tinydroid lance des applis Android sous Windows et Linux sans machine virtuelle, donc sans isolation. Microsoft redessine le fond d'écran de Windows XP.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "B: Trois brèves, et on commence par quelqu'un qui n'a pas de Mac. Jusqu'ici, pour voir tourner une application iPhone qu'on est en train d'écrire, il en fallait un. OpenAI vient de contourner ça.\nA: Contourner, ou faire semblant ?\nB: Un peu les deux. Dans Codex Cloud, tu décris l'application, et un aperçu s'affiche à côté, qu'on peut toucher. La démonstration montre un jeu de snowboard. Le développeur demande une figure de plus, et quelques secondes après, le personnage la fait.\nA: Et sous le capot ?\nB: Pas d'iPhone simulé. Le code écrit pour Apple est traduit pour tourner dans le navigateur. C'est malin et c'est rapide. Mais c'est un décor. Le rendu peut différer, et les fonctions propres au téléphone sont imitées. Pour fabriquer la vraie application, la signer et l'installer, il faut toujours un Mac.\nA: Donc c'est un outil pour montrer une idée. Pas pour la livrer.\nB: Et c'est déjà beaucoup. Entre « j'ai une idée » et « regarde », il y avait un week-end d'installation.\nA: Je prends la deuxième. Tinydroid, repéré et testé par Korben. Ça lance des applications Android sous Windows ou Linux, sans installer un faux téléphone entier. Le principe est celui de Wine : on fournit à l'application les morceaux du système qu'elle réclame, et on laisse le reste.\nB: Il en a essayé six, les six ont démarré. L'écran s'affiche dans le navigateur.\nA: Mais il y a une ligne à lire deux fois. Comme ce n'est pas une machine virtuelle, il n'y a pas de cloison. Une application douteuse est chez toi, avec toi. On n'y ouvre donc pas un fichier trouvé n'importe où. Et il existe une option qui donne accès à Internet : si l'appli n'en a pas besoin, on ne la met pas.\nB: Pas de caméra, pas de micro, pas d'applis bancaires. Gratuit pour un usage personnel.\nA: Et la troisième, je te la laisse, elle est pour toi.\nB: La colline. Le fond d'écran de Windows XP, l'herbe verte, le ciel bleu. Microsoft l'a refaite, pour remercier les gens qui testent ses versions en avance. Une claire et une sombre. Et d'après Next, sans intelligence artificielle.\nA: Tu te rends compte qu'on en est à le préciser.\nB: L'original était une photo de Charles O'Rear, prise en 1996, presque sans retouche. Il est mort le dix-sept novembre. L'image lui rend hommage.\nA: Et cette année, ce qui rassure, dans une image, c'est de savoir que quelqu'un l'a faite. Gardons ça pour demain, ça fera un bon sujet de réveillon.",
+     "flag": "Le test de Tinydroid est celui de Korben, sur six applications.",
+     "sources": [
+      {
+       "label": "Next, Codex Cloud",
+       "url": "https://next.ink/275873/avec-codex-cloud-openai-permet-de-prototyper-une-app-iphone-sans-xcode/"
+      },
+      {
+       "label": "Korben, Tinydroid",
+       "url": "https://korben.info/tinydroid-applis-android-50-mo.html"
+      },
+      {
+       "label": "Next, Bliss",
+       "url": "https://next.ink/brief-article/un-remaster-pour-le-fond-decran-de-windows-xp-sans-ia-ni-reunion-interminable/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Un instrument qui divise les notes au lieu de les multiplier, un prototype offert à un ami, des touches de guitare creusées depuis des siècles, et des Les Paul pleines de trous",
+   "intro": "Bonsoir, et bienvenue dans Patch Bay, l'atelier.\n\nCe soir, on enlève. C'est le fil de l'épisode. On enlève des vibrations à une note pour en trouver une autre, plus bas. On enlève du bois sous les cordes. On enlève du bois dans le corps de la guitare, là où personne ne regarde. Et on enlève les répétitions avant d'enregistrer un disque.\n\nOn commence à Berlin, en 1930, avec un fil tendu au-dessus d'une plaque de métal. On en tirera un accord à fabriquer dans Live, puis on suivra un synthé sans nom qui a voyagé vingt ans dans les bagages d'un musicien. Ensuite, on prend la guitare, et on finit avec le bruit exact d'un écouteur sans fil qui lâche.",
+   "outro": "Voilà pour ce soir.\n\nPour Rob Hordijk, j'ai lu la présentation de son manuel et plusieurs articles, mais les deux grandes analyses de Perfect Circuit ne s'ouvraient pas. Le code de Stem Fission non plus, je m'appuie sur l'essai de Korben. Et l'exercice sur les notes divisées, c'est moi qui l'ai calculé, à partir de la règle du Trautonium. Fais confiance à tes oreilles avant de me faire confiance.\n\nS'il te reste une demi-heure, prends une seule note aiguë, et cherche ce qu'il y a dessous. Bonne soirée.",
+   "chapters": [
+    {
+     "id": "trautonium",
+     "title": "Les racines : le fil, la plaque et les oiseaux",
+     "kicker": "Histoire · fond",
+     "summary": "Le Trautonium, présenté à Berlin le 20 juin 1930, se joue en pressant un fil contre une plaque de métal. Trop cher, il échoue dans le commerce. Oskar Sala en fait l'œuvre de sa vie, y ajoute un générateur de sous-harmoniques, et en tire les cris des Oiseaux d'Hitchcock.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Vingt juin 1930, à Berlin. Trois hommes sont assis devant trois meubles sans clavier. L'un est le compositeur Paul Hindemith. Le deuxième est un pianiste. Le troisième est son élève, il s'appelle Oskar Sala. Devant chacun, un fil est tendu au-dessus d'une plaque de métal.\n\nOn appuie sur le fil, il touche la plaque, le courant passe, une note sort. On glisse le doigt vers la droite, la note monte. Il n'y a pas de case, pas de touche, rien pour rattraper une erreur. Un violon à une seule corde, branché sur le secteur.\n\nL'instrument s'appelle le Trautonium, du nom de son inventeur, l'ingénieur Friedrich Trautwein. Au départ, le son naît dans des tubes remplis de néon. Hindemith a écrit pour ce soir-là sept petites pièces. Le titre dit à peu près : les morceaux préférés du petit électro-musicien.\n\nTelefunken y croit et fabrique une version pour le salon. Deux cents exemplaires, environ. Mais il coûte deux mois et demi de salaire, et un Allemand sur trois est au chômage. On n'en vend presque pas. En 1937, le fabricant arrête et rend les invendus à l'inventeur. Il faut dire aussi que Trautwein avait recommandé son instrument à Goebbels. L'histoire de la musique électronique n'est pas toujours belle à regarder.\n\nSala, lui, ne lâche pas. Il étudie la physique pour comprendre ce qu'il joue. Et après la guerre, il ajoute au Trautonium la chose qui nous intéresse ce soir, un générateur de sous-harmoniques.\n\nVoici l'idée. Quand une corde vibre, elle produit sa note, et au-dessus, des harmoniques : deux fois, trois fois, quatre fois la fréquence. Tout l'héritage de la musique occidentale s'est construit sur cet empilement vers le haut. Sala fait l'inverse. Il prend une fréquence et il la divise. Par deux, par trois, par quatre, jusqu'à vingt-quatre. On obtient des notes en dessous, liées à la première, et qu'aucune corde ne fabrique toute seule.\n\nIl pouvait en choisir quatre à la fois, les régler d'avance, et passer d'une combinaison à l'autre au pied. Un doigt sur un fil, et c'est un accord entier qui glisse d'un bloc, sans changer de forme.\n\nDans son studio, il a travaillé pour des centaines de films. Le plus célèbre n'a pas de musique, au sens habituel. Dans Les Oiseaux d'Alfred Hitchcock, en 1963, ce sont des cris qui tiennent lieu de partition. Sala les a fabriqués au Trautonium. Les portes et les fenêtres qui claquent aussi.\n\nIl n'a pas formé d'élève. Quand il est mort, en 2002, on pouvait croire l'histoire finie. Aujourd'hui, un musicien néerlandais, LudoWic, joue sur une reconstruction moderne et y a enregistré un disque entier. Agnes Obel en a mis une copie sur l'un des siens.\n\nDes nuées de mouettes, donc, et pas une seule plume. Un homme seul, le doigt posé sur un fil.",
+     "flag": "Le nombre d'exemplaires vendus varie selon les sources. La date du générateur de sous-harmoniques, vers 1948, vient de l'article de Zar.",
+     "sources": [
+      {
+       "label": "IEEE Spectrum",
+       "url": "https://spectrum.ieee.org/how-the-trautonium-found-favor-with-nazis-and-gave-hitchcocks-emthe-birdsem-its-distinctive-screech"
+      },
+      {
+       "label": "Zar, The Trautonium",
+       "url": "https://zarmusics.substack.com/p/the-trautonium-a-forgotten-synth"
+      },
+      {
+       "label": "Doepfer",
+       "url": "https://doepfer.de/traut/traut_e.htm"
+      }
+     ]
+    },
+    {
+     "id": "diviser",
+     "title": "À essayer : l'accord sous la note",
+     "kicker": "Synthèse · fond",
+     "summary": "Diviser une fréquence par quatre, cinq et six donne un accord mineur, là où les multiples quatre, cinq et six donnent un accord majeur. Recette en quatre étapes avec trois oscillateurs, dans Live ou au modulaire.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Et si l'accord mineur était l'image dans un miroir de l'accord majeur ? C'est une vieille idée de théoricien, et des générations de professeurs se sont disputées dessus. Laissons la dispute. Avec trois oscillateurs, on peut l'entendre.\n\nQuand on monte dans les harmoniques, les numéros quatre, cinq et six forment un accord majeur bien rangé. Maintenant, on descend. On prend une note aiguë, et on la divise par quatre, par cinq et par six. Le résultat est un accord mineur. Mêmes nombres, autre direction, autre humeur.\n\nOn le construit en quatre étapes.\n\nUn. Choisis une note haute et garde-la en tête, disons un mi aigu de guitare, douzième case de la première corde. Ce sera la note mère. Tu ne vas peut-être même pas la jouer.\n\nDeux. Prends trois oscillateurs en dents de scie, tous réglés sur cette note. Descends le premier de deux octaves : c'est la division par quatre. Descends le deuxième de vingt-huit demi-tons : c'est la division par cinq. Et le troisième de trente et un : c'est la division par six. Si tu es parti du mi, tu entends la, do, mi. La mineur.\n\nTrois, l'accordage. En divisant pour de vrai, on ne tombe pas exactement sur le clavier. Le deuxième oscillateur doit remonter d'environ quatorze centièmes de demi-ton. Le troisième doit descendre de deux. Fais-le en écoutant. À un moment, les battements s'arrêtent, et les trois sons n'en font plus qu'un. C'est très net, un peu comme quand on accorde deux cordes à vide.\n\nQuatre. Relie le tout à une seule commande. Dans Live, tu peux tenir la même note sur trois oscillateurs du même instrument, avec un temps de glissement. Au modulaire, c'est plus simple encore : une seule horloge rapide, et trois diviseurs qui sortent du son au lieu de donner des coups.\n\nMaintenant, glisse. Tout l'accord se déplace en bloc. L'harmonie classique interdirait ça, les voix y bougent chacune à leur tour. Ici, elles sont soudées. Ça sonne comme une seule créature qui se penche.\n\nUne variante, quand l'accord mineur commence à t'ennuyer. Garde la division par quatre et par six, et remplace le cinq par un sept. Descends-le de trente-quatre demi-tons, puis remonte-le d'un tiers de demi-ton environ. Cette note-là n'existe pas sur ton manche. Elle gratte un peu, au début. Au bout de cinq minutes, c'est la version normale qui semble trop polie.\n\nUn filtre passe-bas par-dessus, à peine ouvert, et tu laisses tourner. Pour y poser une guitare, joue autour de la note mère, tout en haut. Tu seras la seule partie de l'accord à avoir le droit de bouger.",
+     "flag": "Intervalles calculés à partir de la règle des divisions entières décrite pour le Trautonium. Exercice non tiré d'un tutoriel ; à vérifier à l'oreille.",
+     "sources": [
+      {
+       "label": "Zar, The Trautonium",
+       "url": "https://zarmusics.substack.com/p/the-trautonium-a-forgotten-synth"
+      },
+      {
+       "label": "Doepfer",
+       "url": "https://doepfer.de/traut/traut_e.htm"
+      }
+     ]
+    },
+    {
+     "id": "coprimia",
+     "title": "L'outil : quand le rythme se divise aussi",
+     "kicker": "Logiciels · 29 décembre",
+     "summary": "COPRIMIA, une application pour iPhone et iPad inspirée du Subharmonicon de Moog, applique les mêmes divisions aux hauteurs et aux rythmes. Tangle, gratuit, apporte 212 modules dans Live et un cours en treize chapitres jouable dans le navigateur.",
+     "forme": "explication",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "script": "La division, une application sortie hier l'applique à tout. Elle s'appelle COPRIMIA, elle tourne sur iPhone et iPad, et elle doit beaucoup au Subharmonicon de Moog.\n\nCôté son, on est en terrain connu. Deux oscillateurs, et chacun produit deux voix en dessous, par division. Six sons à mélanger, un filtre, deux enveloppes.\n\nC'est le côté rythme qui mérite l'oreille. Une horloge bat. Quatre générateurs la divisent, chacun par un nombre entier. L'un frappe tous les trois coups, un autre tous les quatre, un autre tous les cinq. Et ces frappes font avancer deux petites suites de quatre notes.\n\nQuatre notes, c'est presque rien. Un débutant s'en lasserait en dix secondes. Mais si la première suite avance tous les trois coups, et la seconde tous les quatre, elles ne retombent ensemble qu'au bout d'un long moment. Entre-temps, chaque note de l'une aura croisé chaque note de l'autre. On n'a rien écrit de plus. On a seulement choisi deux nombres qui ne se mangent pas.\n\nC'est le même geste que pour les hauteurs. Un rythme est une fréquence très lente, une note est un rythme très rapide. En dessous d'une vingtaine de battements par seconde, on compte des coups. Au-dessus, on entend un son. Le diviseur, lui, ne voit pas la différence. C'est ce qui rend cette famille d'instruments si cohérente : une seule idée, à deux vitesses.\n\nOn peut aussi combiner les coups par une petite logique. Joue si l'un ou l'autre frappe. Ou bien : joue si un seul des deux frappe, mais tais-toi s'ils tombent ensemble. La deuxième règle fait des trous aux endroits où tout le monde attendait un accent. Il y a là de quoi rendre une batterie bien plus humaine que n'importe quel réglage aléatoire.\n\nCOPRIMIA coûte huit dollars, et existe aussi pour ordinateur. Mais tu peux rester chez toi. Le même jour, un professeur de design de Rochester, Daniel DeLuna, a mis en ligne Tangle, un modulaire complet pour Live. Plus de deux cents modules, et des diviseurs, on imagine, dans le lot. C'est gratuit. Il faut Live en version douze point deux avec Max for Live.\n\nLe plus beau, c'est ce qui l'accompagne : un cours de synthèse en treize chapitres. Les exemples sont de vrais modules, qui se branchent dans la page du navigateur. On tire un câble, on tourne un bouton, on entend. Pas besoin de posséder Live. Il commence par ce qu'est une hauteur, et il arrive au hasard, au chaos et à la réinjection.\n\nL'auteur signale même les endroits où son instrument s'écarte des usages du vrai modulaire. Un professeur qui prévient de ses propres raccourcis, c'est bon signe. Et le chapitre sur le chaos tombe bien, parce que la personne suivante en avait fait un métier.",
+     "flag": "Présentations de sorties, instruments non essayés.",
+     "sources": [
+      {
+       "label": "Synthtopia, COPRIMIA",
+       "url": "https://www.synthtopia.com/content/2026/12/29/coprimia-pairs-subharmonic-synthesis-with-polyrhythmic-sequencing-on-iphone-and-ipad/"
+      },
+      {
+       "label": "Synthtopia, Tangle",
+       "url": "https://www.synthtopia.com/content/2026/12/29/dd3-studio-releases-tangle-a-free-modular-synth-for-ableton-live/"
+      }
+     ]
+    },
+    {
+     "id": "hordijk",
+     "title": "Le geste : le synthé qui n'avait pas de nom",
+     "kicker": "Portrait · 29 décembre",
+     "summary": "Joker Nies publie Twenty47, version logicielle gratuite d'un prototype que Rob Hordijk lui a offert en 2007 et avec lequel il a joué près de vingt ans. L'occasion de comprendre le Rungler, ce circuit où deux oscillateurs se dérèglent l'un l'autre.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "Joker Nies rendait visite à un ami. Il y avait là un boîtier avec une plaque d'aluminium, et des lettres tracées à la main. Ce n'était pas un instrument, juste un prototype, une planche d'essai pour des circuits. Il a passé des nuits entières dessus.\n\nL'ami s'appelait Rob Hordijk. Il était néerlandais, il fabriquait des synthétiseurs modulaires, et en 2007, il a fini par donner le boîtier à Nies. L'objet est devenu son synthé principal. Pendant presque vingt ans, il l'a emmené autour du monde.\n\nIl a fallu lui trouver un nom. Vingt-quatre boutons, sept interrupteurs, et il est toujours allumé. Ce sera Twentyfourseven, vingt-quatre heures sur vingt-quatre, sept jours sur sept. Nies vient d'en publier une copie logicielle, gratuite, sur ordinateur et dans le navigateur.\n\nPour comprendre pourquoi on s'attache à une boîte pareille, il faut parler de son cœur. Hordijk l'a baptisé le Rungler, et le principe tient en peu de mots.\n\nPrends deux oscillateurs. Le premier sert d'horloge. À chaque battement, on regarde l'état du second : haut, ou bas. On note la réponse. Un, ou zéro. On garde les dernières réponses à la file, comme huit personnes qui se passent des cartes. Puis on transforme les dernières cartes en une tension, une petite marche d'escalier.\n\nEt voilà le tour. Cette tension, on la renvoie dans les deux oscillateurs. Donc elle change leur vitesse. Donc elle change les cartes qu'ils vont produire. Donc elle change la tension. Le serpent ne se contente pas de se mordre la queue, il se demande à chaque tour où elle est passée.\n\nCe n'est pas du hasard. Il n'y a de dé nulle part. C'est du chaos, au sens précis : des règles strictes, et un résultat qu'on ne peut pas prévoir. On obtient des motifs qui se répètent, qui s'allongent, qui basculent d'un coup. Un quart de tour de bouton, et la machine passe du criquet à l'orage.\n\nHordijk avait rendu ça accessible à tous. En 2009, il conçoit le Benjolin, un kit pour des ateliers. Une contrainte : un débutant qui n'a jamais tenu un fer à souder doit pouvoir le finir en quatre heures environ. Des centaines de gens l'ont fait. Le nom mélange le banjo et le violon, l'instrument du peuple et celui des salons. Il disait de son circuit qu'il était tordu dès la conception, en clin d'œil à ceux qui tordent les jouets électroniques après coup.\n\nIl avait une autre phrase, souvent reprise : les modulations comptent plus que les modules. Autrement dit, ce qu'on relie compte plus que ce qu'on achète. À une époque où un modulaire se mesure en largeur, ça remet les choses à leur place.\n\nRob Hordijk est mort en 2022. Nies présente son logiciel comme un travail d'amour et d'admiration, et il a gardé la façade d'origine. Les vingt-quatre boutons sont là. Les sept interrupteurs aussi. Et l'instrument ne s'éteint toujours pas.",
+     "flag": "Hordijk est mort en 2022. Les deux analyses de Perfect Circuit n'étaient pas accessibles ; le Rungler est décrit d'après le manuel du Benjolin V2 et un article de blog.",
+     "sources": [
+      {
+       "label": "Synthtopia, Twenty47",
+       "url": "https://www.synthtopia.com/content/2026/12/29/twenty47-is-a-software-recreation-of-rob-hordijks-original-synthesizer-prototype/"
+      },
+      {
+       "label": "Manuel du Benjolin V2",
+       "url": "https://cdn.shopify.com/s/files/1/0591/4309/4430/files/Benjolin_V2_Manual_-_Rev_B_-_Links.pdf"
+      },
+      {
+       "label": "PatchPierre",
+       "url": "https://patchpierre.blogspot.com/search/label/Rungler"
+      },
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/2024/03/benjolin-gorga/"
+      }
+     ]
+    },
+    {
+     "id": "touche",
+     "title": "Le son : du bois en moins sous les cordes",
+     "kicker": "Guitare · 29 décembre",
+     "summary": "La touche creusée n'a pas été inventée par Yngwie Malmsteen ni par Ritchie Blackmore. L'idée vient de la vîna et du sitar, et le luthier français René Lacôte la pratiquait au XIXe siècle. Elle oblige surtout à jouer plus doucement.",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "On a retiré des vibrations, retirons du bois. Sur un manche de guitare, entre deux frettes, il y a une petite plage plate. Certains la creusent en forme de cuvette. Le doigt appuie sur la corde, et il ne touche plus rien en dessous.\n\nOn associe cette touche creusée à Yngwie Malmsteen, à ses arpèges et à son mur de Marshall. Un article de Guitar.com remonte la piste, et la piste est longue.\n\nAvant Malmsteen, il y a son idole, Ritchie Blackmore, qui creusait ses propres manches dans les années soixante, avant Deep Purple. Au début des années soixante-dix, il y a John McLaughlin, du côté du jazz et de la musique indienne. Encore avant, le Canadien Lenny Breau, plus discret. Et bien avant, au dix-neuvième siècle, René Lacôte, un luthier français que l'on a surnommé le Stradivarius de la guitare. Il le faisait pour des guitaristes classiques, qui voulaient un vibrato plus ample.\n\nL'idée vient de plus loin encore. Sur une vîna ou un sitar, les cordes passent très haut au-dessus de l'instrument, sur de grandes frettes. On ne pousse pas une corde contre une surface, on la tire dans le vide, sur plusieurs notes. La touche creusée est une façon de voler un peu de cet espace à un manche plat.\n\nLa réputation dit que ça rend rapide. L'article soutient plutôt le contraire. Au début, ça ralentit, et pour une raison simple. Sur un manche normal, le bois t'arrête. Tu peux serrer comme un sourd, le doigt bute, et la note reste à peu près juste. Quand il n'y a plus de bois, plus rien n'arrête le doigt. Si on serre trop, la corde s'enfonce, elle se tend, et la note monte. Chaque crispation s'entend. Un accord plaqué avec un doigt trop nerveux sonne faux, même si la guitare est parfaitement accordée.\n\nIl faut donc apprendre à s'arrêter à la frette. Juste assez de pression pour que ça sonne, et pas un gramme de plus. Les gens qui s'y font y gagnent un vibrato large, des tirés faciles à attraper, et une main gauche qui cesse de se battre. La vitesse vient après, comme une conséquence.\n\nIl y a des degrés. On peut creuser tout le manche, ou seulement à partir de la douzième case, ou quelques cases dans l'aigu. C'est là que se jouent la plupart des tirés, et là qu'on fait le moins d'accords. Mais l'opération ne s'annule pas. On ne remet pas du bois. Un coup de lime de trop, et on fabrique des notes mortes.\n\nIl existe un essai qui ne coûte rien. Joue une phrase lente, très lente, et relâche la pression jusqu'à ce que la corde frise. Puis remonte d'un cheveu. C'est la pression juste. La plupart d'entre nous appuient beaucoup plus que ça, par habitude, pendant des années.\n\nLa touche creusée ne donne pas une meilleure main. Elle retire le filet, et elle laisse la main se débrouiller. Avant de sortir la lime, il vaut mieux savoir qu'on tient sur le fil.",
+     "flag": "L'antériorité de Lacôte est celle qu'avance Guitar.com. La modification d'un manche est irréversible.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/features/who-really-invented-the-scalloped-fretboard/"
+      }
+     ]
+    },
+    {
+     "id": "orianthi",
+     "title": "Le geste : ne rien préparer, et enregistrer",
+     "kicker": "Entretien · 28 décembre",
+     "summary": "Orianthi, Rhonda Smith et Cindy Blackman Santana ont écrit leur disque en studio, bandes en marche, avec Eddie Kramer aux manettes. Un morceau en une heure, un album en trois ans. La guitariste s'est interdit d'arriver avec ses propres chansons.",
+     "forme": "entretien",
+     "ouverture": "citation",
+     "chute": "conseil",
+     "script": "« J'aurais pu entrer dans la pièce et dire : voilà douze morceaux que j'ai déjà écrits. » Orianthi chante, elle joue la guitare solo, et depuis vingt ans, sur ses disques, c'est elle qui décide. Cette fois, elle a choisi de se retenir. Encore quelque chose qu'on enlève.\n\nLe groupe s'appelle Power of 3. À la basse, Rhonda Smith, qui a joué avec Prince et Jeff Beck. À la batterie, Cindy Blackman Santana. Et l'idée n'est même pas venue d'une musicienne. C'est le propriétaire d'une équipe de football américain qui rêvait d'un trio dans l'esprit du Band of Gypsys de Jimi Hendrix. Orianthi a d'abord dit non.\n\nCe qui l'a fait changer d'avis, c'est un nom, celui de la batteuse. Et la bassiste, c'est Jeff Beck qui la lui avait présentée, dans les coulisses de l'un de ses derniers concerts. Il leur avait dit de faire quelque chose ensemble. On ne discute pas un conseil de Jeff Beck.\n\nLeur producteur est un ancien : Eddie Kramer, l'ingénieur du son de Hendrix. Il les a vues sur scène à Las Vegas, et il a demandé à en être. Alors s'est posée la question du studio. Comment garder l'électricité d'un concert dans une pièce avec des micros ?\n\nLeur réponse, à Premier Guitar, est une contrainte. Pas de longues improvisations pour chercher l'inspiration, on s'y ennuie trop vite. Pas de maquettes. Kramer lance l'enregistrement, et elles composent à ce moment-là. La bande tourne, donc il faut que quelque chose arrive.\n\nLe premier jour, au bout d'une heure à peine, elles tiennent un titre. Orianthi pinçait un riff aux doigts. La batterie est entrée dessus, puis la basse. Elle chantait n'importe quoi, juste pour poser une mélodie, et les vraies paroles sont venues après.\n\nKramer, de son côté, dirigeait peu. Il réglait les sons, et il suggérait. Sa remarque type, telle qu'elle la rapporte : oui, c'est bien, mais tu peux revenir à ce truc que tu jouais il y a une minute ? C'est peut-être le vrai rôle d'un producteur. Se souvenir à ta place de ce que tu as déjà oublié.\n\nIl y a une ironie dans l'histoire. Des morceaux écrits en une heure, et un disque qui a pris trois ans, parce qu'il fallait réunir trois agendas impossibles.\n\nEt une leçon d'arrangement, sur la ballade où joue Carlos Santana. Elle avait enregistré ses rythmiques et son chant en laissant exprès de grands espaces vides pour lui. Il est venu plus tard, seul, et il a joué sur toute la chanson. Il a fallu ensuite que Kramer retrouve de la place pour elle. Les deux guitares ne se sont jamais croisées dans la même pièce, et pourtant elles se répondent.\n\nLa méthode se transpose sans supergroupe. Un minuteur sur une heure, l'enregistrement lancé avant la première note, et l'interdiction d'ouvrir un ancien projet. À la fin, écoute surtout les dix secondes qui précèdent le moment où tu croyais avoir trouvé.",
+     "flag": "Entretien lu dans Premier Guitar. Disque non écouté.",
+     "sources": [
+      {
+       "label": "Premier Guitar",
+       "url": "https://www.premierguitar.com/features/artist-features/orianthis-triple-play"
+      }
+     ]
+    },
+    {
+     "id": "trous",
+     "title": "Le son : ta Les Paul est peut-être un gruyère",
+     "kicker": "Guitare · 28 décembre",
+     "summary": "Depuis le début des années 1980, Gibson perce certaines Les Paul pour les alléger, sous la table en érable. Un luthier de Guitar.com fait le tri entre ces petits trous, qu'on n'entend guère, et les vraies chambres, qui changent la réponse de l'instrument.",
+     "forme": "débat",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "script": "Neuf trous. C'est en général ce que Gibson perçait, au début des années quatre-vingt, dans l'acajou de certaines Les Paul. On collait ensuite la table en érable par-dessus. Personne n'en savait rien, à part l'épaule du guitariste.\n\nVoilà donc du bois retiré en cachette. Et deux camps.\n\nLe premier dit que c'est une hérésie. Une guitare pleine doit être pleine, c'est son poids qui tient la note, et d'ailleurs, les anciennes, celles d'avant les trous, coûtent plus cher. Le second répond que onze livres, cinq kilos, au cou pendant deux heures, ce n'est pas du son, c'est un mal de dos.\n\nLe luthier qui signe l'article de Guitar.com a construit des guitares des deux sortes, et il fait une distinction que les deux camps oublient. Il y a deux façons de creuser.\n\nLa première, ce sont ces petits trous, qui ne communiquent pas entre eux. On enlève quelques dizaines de grammes, au milieu d'un bloc qui reste un bloc. À l'aveugle, écrit-il, la plupart des gens ne savent pas reconnaître une guitare percée d'une guitare pleine. Il conseille de se méfier de ceux qui jurent entendre le jour et la nuit.\n\nLa seconde, ce sont de vraies chambres. On vide de grandes poches autour des micros et du chevalet, et on ne garde qu'une poutre au centre, du manche au chevalet. Gretsch fait ça depuis longtemps. Fender l'a fait en 1968 avec la Telecaster Thinline, parce que le frêne léger venait à manquer. L'ouïe en forme de f, sur le dessus, est là pour faire joli. Le chevalet est posé sur du solide.\n\nLà, oui, quelque chose change. Un micro n'entend que la corde, c'est vrai. Mais la corde est accrochée au bois. Le bois lui prend de l'énergie, et lui en rend un peu. Un corps plus léger réagit davantage. L'attaque paraît plus souple, le grave se tient moins droit, il y a un peu plus d'air. En échange, la note dure moins longtemps, et le larsen arrive plus tôt quand on monte le gain.\n\nEst-ce que c'est mieux ? Ça dépend de ce qu'on fait du larsen. Pour un mur de distorsion très serré, c'est une gêne. Pour quelqu'un qui aime approcher la guitare de l'ampli et attendre que la note se mette à respirer seule, c'est une qualité qu'on achèterait.\n\nEt la raison d'origine n'est presque jamais musicale. Deux Les Paul de la même chaîne, avec la même fiche, peuvent différer de près d'un kilo. L'acajou léger se fait rare. Percer, c'est aussi pouvoir utiliser une planche qu'on aurait mise de côté.\n\nMon verdict, avec la réserve qu'il s'agit d'un luthier et pas d'un laboratoire. Pour les petits trous, on peut arrêter de se disputer. Pour les chambres, la dispute est légitime, mais elle porte sur une façon de jouer, pas sur un défaut.",
+     "flag": "Les différences de son décrites viennent de l'expérience d'un luthier, pas de mesures. Le test à l'aveugle n'est pas référencé.",
+     "sources": [
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/features/guitar-chambering-weight-relief-explained/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une chanson en quatre morceaux, un écouteur qui lâche, une guitare sans frettes",
+     "kicker": "En bref · 29 décembre",
+     "summary": "Stem Fission, de Meta, sépare voix, batterie, basse et reste sur ta machine, lentement. Collapse, gratuit pour Live, imite la dégradation des codecs Bluetooth. Probee 2 tire au sort les déclenchements. Guitar Flatter couvre les frettes d'un manchon à soixante dollars.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "script": "Quatre brèves pour finir, et toutes les quatre retirent quelque chose.\n\nStem Fission, publié par Meta avec une licence très ouverte, découpe une chanson en quatre fichiers : la voix, la batterie, la basse, et le reste. Tout se passe sur ton ordinateur. Korben l'a comparé à son prédécesseur, Demucs, sur cinq chansons dont l'instrumental officiel existe. Le petit modèle a gagné les cinq fois. Le prix à payer, c'est la patience : plus de dix minutes de calcul pour trente secondes de musique, chez lui. Pour travailler un morceau, l'usage est tout trouvé. On enlève la basse, et on prend sa place. Un détail pratique, il faut demander explicitement la version légère, sinon c'est la grosse qui se lance.\n\nCollapse, ensuite. Thomas Neulinger, un musicien autrichien, a modélisé la façon dont le son se défait quand un écouteur Bluetooth s'éloigne du téléphone. Trois codecs, chacun avec sa manière de mourir. L'un perd ses aigus et devient granuleux. L'autre fait entendre une sorte d'écho avant le son. Le troisième reste lisse presque jusqu'au bout. Et un bouton de distance. C'est un appareil Max for Live, gratuit. On connaissait la saturation à bande et le vinyle qui craque. Voici la nostalgie de l'année prochaine.\n\nDans le même article de CDM, il y a Probee 2, d'un musicien qui signe s8jfou, à lire « suis-je fou ». Chaque note qui entre a une chance, et pas une certitude, de déclencher quelque chose. La nouvelle version accepte aussi l'audio. Donc une attaque de guitare peut, une fois sur trois, ouvrir un filtre ou lancer un écho. C'est une façon de rendre un effet moins obéissant sans perdre la main sur le reste.\n\nEt la dernière est un morceau de plastique. Le Guitar Flatter est un manchon transparent qu'on glisse sur le manche, cordes détendues, pour couvrir les frettes. On réaccorde, et on a une guitare sans frettes. On le retire, et on retrouve la sienne. Soixante dollars, d'après Guitar.com, qui rapporte aussi que Steve Vai s'est longtemps senti intimidé par l'exercice, avant de s'y mettre cette année.\n\nUn fil, une plaque, un doigt qui glisse, et rien pour rattraper l'erreur. En 1930, à Berlin, ils auraient trouvé ça tout à fait normal.",
+     "flag": "Stem Fission : essai de Korben sur cinq chansons, dépôt officiel non lu. Aucun de ces outils n'a été essayé par nous.",
+     "sources": [
+      {
+       "label": "Korben",
+       "url": "https://korben.info/stem-fission.html"
+      },
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/data-glitches-free-max-for-live-creations-music/"
+      },
+      {
+       "label": "Guitar.com",
+       "url": "https://guitar.com/news/gear-news/guitar-flatter-fretless-guitar/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Des lapins qui refont l'Énéide, des souris en armure de cosse, un arc qui n'a rien inventé, un carré à qui l'on parle de hauteur, et deux livres sur des gens qui n'étaient pas prêts",
+   "intro": "Bonsoir, et bienvenue dans Parchemin & Plasma, la bibliothèque.\n\nCe soir, on se met à genoux. Pour voir le monde depuis l'herbe, depuis le bord d'une mare, et même depuis une feuille de papier. Le fil de l'épisode, c'est la hauteur du regard, et ce que devient une épopée quand ses héros mesurent trente centimètres.\n\nOn commence avec des lapins, ceux de Watership Down. On enchaîne avec un très vieux poème grec, où des souris et des grenouilles se font la guerre dans le style d'Homère. On passera par les archers anglais, qui étaient d'abord des pauvres. Puis on rendra visite à un carré. Et on finira par deux livres à lire ensuite, où quelqu'un se retrouve dans une pièce beaucoup trop grande.",
+   "outro": "Voilà pour ce soir.\n\nJ'ai lu Flatland dans le texte pour les passages dont je parle, et le début de la bataille des souris dans une vieille traduction anglaise. Les traductions en français sont de moi, donc imparfaites. Pour le roman de Katherine Addison et celui des Diatchenko, je m'appuie sur des critiques, et deux d'entre elles, chez Reactor et chez Locus, ne s'ouvraient pas.\n\nSi tu cherches quelque chose de court avant d'éteindre, la guerre des grenouilles se lit en un quart d'heure. Bonne lecture.",
+   "chapters": [
+    {
+     "id": "watership",
+     "title": "L'œuvre : Watership Down, l'Énéide au ras de l'herbe",
+     "kicker": "Fantasy · fond",
+     "summary": "Watership Down, en bibliothèque : une poignée de lapins quitte une garenne condamnée. Une essayiste y lit l'Énéide de Virgile à hauteur d'animal. Adams, lui, refusait l'allégorie et disait s'être inspiré de ses compagnons d'armes de 1944.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "ouverture",
+     "script": "Un petit lapin regarde un champ, et il le voit couvert de sang. Il n'y a rien dans ce champ. Il y a seulement, à l'entrée, un panneau que des hommes viennent de planter. Les lapins ne savent pas lire. Le panneau annonce la construction de résidences de standing.\n\nC'est ainsi que s'ouvre Watership Down, de Richard Adams, paru en 1972. Le petit s'appelle Fiver. Son frère, Hazel, le croit. Le chef de la garenne, non. Alors ils partent, la nuit, avec quelques volontaires, sans savoir où. Je n'irai pas plus loin dans l'histoire.\n\nEn tête du premier chapitre, Adams a placé quelques vers d'Eschyle. Cassandre sent l'odeur du sang dans une maison, et on lui répond que ce sont les sacrifices. Voilà donc un livre avec un lapin sur la couverture, et qui commence par une tragédie grecque. Personne ne peut dire qu'on ne l'a pas prévenu.\n\nPour l'essayiste du site The Roundel, qui l'a relu des dizaines de fois depuis l'enfance, la clé est arrivée tard, et elle en a presque ri. C'est l'Énéide avec des lapins. Une ville va être détruite. Un petit groupe s'enfuit, conduit par quelqu'un qui n'a pas demandé à l'être. Il traverse des pays étranges, il s'arrête dans des endroits trop accueillants, et il cherche une terre où fonder quelque chose. Chez Virgile, il faut une mer. Chez Adams, une cinquantaine de kilomètres carrés de campagne anglaise suffisent.\n\nCe changement d'échelle n'est pas une plaisanterie. Une route devient un désert. Une rivière devient un détroit. Un chien, c'est Polyphème. Adams s'était renseigné, il avait lu l'étude d'un naturaliste sur la vie des lapins sauvages. Ses héros ont peur comme des lapins, ils se figent comme des lapins. Il ne leur prête que deux choses humaines : la parole, et les histoires.\n\nEt les histoires, c'est le cœur du livre. Le soir, l'un d'eux raconte les aventures d'El-ahrairah, le prince aux mille ennemis. Un voleur, un rusé, cousin de Renart. Au commencement, le dieu soleil a donné à chaque animal des dents pour le tuer. Et à lui, il a laissé de quoi s'enfuir. Il lui dit à peu près : ils te tueront s'ils t'attrapent, mais il faudra d'abord qu'ils t'attrapent.\n\nCes contes ne sont pas des pauses. Quand les lapins sont perdus, c'est là qu'ils vont chercher quoi faire. Le plus petit et le plus fatigué de la bande tient debout parce qu'il se souvient de quelqu'un qui n'existe pas. J'ai rarement vu un roman expliquer aussi simplement à quoi sert un mythe.\n\nAdams, lui, se moquait des interprètes. Allégorie, pour lui, c'était de la foutaise. L'histoire était née en voiture, pour occuper ses deux filles. Elles ont insisté pour qu'il l'écrive. Une longue série d'éditeurs et d'agents l'a refusée : trop enfantine pour les grands, trop dure pour les petits.\n\nMais il a laissé une piste dans son autobiographie. En 1944, il était officier au moment de la bataille d'Arnhem. Hazel, le meneur sans panache, aurait les traits de son commandant, le major John Gifford. Un autre lapin, le costaud, viendrait d'un capitaine resté là-bas, enterré avec les parachutistes.\n\nDonc pas une allégorie, admettons. Un souvenir. Celui d'un petit groupe d'hommes très exposés, qui tenaient ensemble parce qu'ils se connaissaient bien. On pourrait relire d'autres épopées avec cette idée, en cherchant derrière le héros la personne réelle que quelqu'un a suivie.",
+     "flag": "Seul le point de départ du roman est évoqué. Le détail sur Arnhem vient de l'autobiographie de Richard Adams, citée par Wikipédia, et non lue. L'article de The Roundel dévoile la fin : prudence avant de suivre le lien.",
+     "sources": [
+      {
+       "label": "The Roundel",
+       "url": "https://theroundel.substack.com/p/be-cunning-and-full-of-tricks"
+      },
+      {
+       "label": "Ashbrook Center",
+       "url": "https://ashbrook.org/viewpoint/guest-06-policz-watershipdown/"
+      },
+      {
+       "label": "Wikipédia",
+       "url": "https://en.wikipedia.org/wiki/Watership_Down"
+      }
+     ]
+    },
+    {
+     "id": "grenouilles",
+     "title": "Les racines : la guerre qui dura un jour",
+     "kicker": "Antiquité · fond",
+     "summary": "La Batrachomyomachie, la guerre des grenouilles et des souris, parodie Homère en trois cents vers environ. On l'a longtemps attribuée à Homère lui-même. Les Byzantins l'apprenaient à l'école. J'en dévoile la fin, en prévenant.",
+     "forme": "récit",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "Adams n'était pas le premier à rapetisser Virgile. Il y a plus de deux mille ans, quelqu'un a fait la même chose à Homère. Je te préviens, je vais raconter la fin. Elle a eu le temps de se savoir.\n\nLe poème s'appelle la Batrachomyomachie. En grec, la bataille des grenouilles et des souris. Trois cents vers environ, écrits dans la langue solennelle de l'Iliade.\n\nUne souris vient d'échapper à une belette. Elle boit au bord d'un lac. Une grenouille s'approche et lui parle comme on se parle chez Homère : étranger, qui es-tu, d'où viens-tu, quel est ton père ? La grenouille est roi, elle se nomme Gonfle-Joues. La souris se présente à son tour. Elle s'appelle Pille-Miettes, fils de Ronge-Pain, et de Lèche-Meule. Son grand-père maternel est le roi Croque-Jambon. Et elle récite son arbre généalogique, puis la liste de ce qu'elle mange. Le pain dans sa corbeille, la tranche de jambon, le gâteau au miel que les dieux eux-mêmes désirent.\n\nElle ajoute, avec fierté, qu'elle n'a jamais fui le combat. L'homme ? Elle grimpe sur son lit la nuit, et elle lui mordille le bout du doigt, sans même le réveiller.\n\nLa grenouille propose une visite du royaume. Monte sur mon dos. La souris accepte, et la voilà en mer, si l'on peut dire, ramenant ses petites pattes contre elle. Puis un serpent d'eau sort la tête. La grenouille plonge, par réflexe, et elle oublie son passager.\n\nPille-Miettes coule, remonte, coule encore. Avant de disparaître, il prononce un discours, comme il se doit. L'armée des souris le vengera.\n\nEt elle s'arme. L'armure est taillée dans des cosses de pois, les lances sont des aiguilles. Au ciel, Zeus réunit les dieux et demande qui veut aider qui. Athéna refuse les deux camps. Les souris lui ont rongé une robe. Et les grenouilles l'ont empêchée de dormir.\n\nAlors les héros tombent, un par un, avec leur nom et leur blessure, comme dans l'Iliade. Les souris gagnent. Elles vont exterminer les grenouilles jusqu'à la dernière. Zeus lance la foudre, et elles ne s'arrêtent même pas. Il finit par envoyer les crabes. Ils arrivent de biais, ils coupent les queues et les pattes. Les souris rentrent chez elles. Le soleil se couche, et la guerre d'un jour est finie.\n\nQui a écrit ça ? Homère, croyaient beaucoup de Romains. Plutarque avançait un certain Pigrès. Les spécialistes y voient plutôt une œuvre plus tardive, parce qu'elle s'amuse avec des poètes venus après. À Byzance, on la donnait aux écoliers. On imagine pourquoi : c'est Homère, en court, et avec des crabes.\n\nLe critique Art Beck a une jolie formule pour en parler. Il écrit que ce poème parodie sans ricaner. Et c'est vrai que la noyade de la souris fait de la peine. On a ri de sa généalogie, on a ri du jambon, et puis elle remonte une dernière fois pour respirer.\n\nUne guerre pour un accident que personne n'avait voulu. Et à la fin, sur la rive, des crabes, et quelques casques en cosse de pois.",
+     "flag": "Fin du poème racontée, avec avertissement. Lecture directe du début dans la traduction anglaise du XIXe siècle reprise par Wikisource ; la suite d'après le résumé de Coleridge et l'article de la LARB.",
+     "sources": [
+      {
+       "label": "Wikisource",
+       "url": "https://en.wikisource.org/wiki/The_Odyssey_of_Homer,_with_the_Hymns,_Epigrams,_and_Battle_of_the_Frogs_and_Mice/The_Battle_of_the_Frogs_and_Mice"
+      },
+      {
+       "label": "Los Angeles Review of Books",
+       "url": "https://lareviewofbooks.org/article/the-enduring-grace-of-the-trivial-on-the-battle-between-the-frogs-and-the-mice/"
+      }
+     ]
+    },
+    {
+     "id": "arc",
+     "title": "Les racines : l'arme de ceux qui n'avaient rien",
+     "kicker": "Histoire médiévale · 29 décembre",
+     "summary": "Pourquoi l'arc long anglais devient-il décisif au XIVe siècle, alors qu'il existait depuis longtemps ? Pour l'historien John France, la réponse tient moins à l'objet qu'à l'administration : trouver les bons archers, les payer, et les faire travailler avec les chevaliers à pied.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Comment une arme aussi vieille que la chasse peut-elle devenir, tout à coup, celle qui décide des batailles ? Les souris avaient des aiguilles. Les paysans anglais avaient un bout d'if et une corde. Et au quatorzième siècle, ce bout d'if fait tomber la chevalerie française.\n\nLa réponse que tout le monde connaît est technique. Avant, il y avait un petit arc faiblard. Puis les Anglais auraient découvert au pays de Galles un arc plus grand, plus puissant. Et voilà Crécy, et Azincourt.\n\nJohn France, professeur émérite à Swansea, démonte cette histoire pièce par pièce, dans un article que Medievalists vient de reprendre. D'abord, on a des traces de grands arcs bien avant la conquête normande. Ensuite, le fameux petit arc, on le connaît surtout par des images. Et les images mentent. Sur la tapisserie de Bayeux, les archers sont dans la bordure du bas. Le brodeur les a pliés pour qu'ils rentrent dans la bande.\n\nFrance ne va pas jusqu'à dire que le petit arc n'a jamais existé. Il pense qu'il y en avait de toutes les tailles, parce que tout le monde s'en servait. Pour le pigeon, un arc léger suffit. Et c'est là que son article devient vraiment intéressant. L'arc, au treizième siècle, c'est l'arme des pauvres. En 1252, un règlement royal oblige tous les hommes de quinze à soixante ans à posséder de quoi se battre. Aux plus démunis, on demande au moins un arc. Il n'y a presque pas de métal dedans. Ça ne coûte rien.\n\nMais les arcs de guerre, c'est autre chose. On en a retrouvé dans l'épave du Mary Rose, un navire coulé en 1545. Pour les tendre, il fallait tirer entre cinquante et plus de quatre-vingts kilos. À chaque flèche. Et les squelettes trouvés à bord sont déformés, sans doute par une vie entière à faire ce geste. On ne fabrique pas un archer en trois semaines. On le trouve.\n\nVoilà donc le vrai problème d'un roi d'Angleterre. Quelque part dans le royaume, il y a des hommes capables de ça, au milieu de milliers d'autres qui ne le sont pas. Édouard Premier commence par recruter en masse. Il obtient des foules mal équipées, qui désertent. Puis il en prend moins, et il choisit mieux.\n\nLa suite se joue sur du parchemin. La Couronne lève mieux l'impôt, donc elle peut payer. Et elle passe des contrats avec des chefs locaux. Tu me fournis tant d'hommes d'armes et tant d'archers, pour telle durée, à tel prix. Or un seigneur du Cheshire sait qui, dans la vallée, tire juste. Il recrute des gens qu'il connaît, et qui se connaissent.\n\nAjoute les guerres d'Écosse pour apprendre. Un désastre en 1314, une victoire en 1333, où les flèches aveuglent les premiers rangs avant que les chevaliers anglais, descendus de cheval, n'encaissent le choc. L'archer désorganise, l'homme en armure tient. Aucun des deux ne gagne seul.\n\nFrance conclut qu'on a tort de chercher dans la technologie la cause des révolutions militaires. J'y mettrais une nuance. Sans l'if, le contrat n'aurait servi à rien. Mais des ifs, il y en avait ailleurs. Des commis capables de trouver le bon archer, de l'inscrire et de le payer à l'heure, beaucoup moins.",
+     "flag": "Article publié d'abord en 2017 dans le Journal of Medieval Military History et repris par Medievalists.net. La thèse est celle de John France ; d'autres historiens cités privilégient l'évolution de l'arme.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/english-longbow-medieval-warfare/"
+      }
+     ]
+    },
+    {
+     "id": "secretaire",
+     "title": "Une vie : le secrétaire sans emploi",
+     "kicker": "Égypte médiévale · 30 décembre",
+     "summary": "Au XIIIe siècle, en Égypte, al-Nabulusi, fonctionnaire au chômage, décrit le secrétaire idéal : poésie, droit, arithmétique, histoire. Son livre est aussi un pamphlet contre l'emploi des non-musulmans. Il y glisse une belle histoire de loyauté.",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "image",
+     "script": "Des commis, justement. En voici un, et il est de mauvaise humeur. Il s'appelle Uthman ibn Ibrahim al-Nabulusi, il vit en Égypte au treizième siècle, il a servi dans l'administration, et il n'a plus de poste.\n\nAlors il écrit un livre. Le titre est superbe : L'Épée de l'ambition. Et vers la fin, il dresse le portrait du secrétaire idéal.\n\nLe secrétaire idéal a récité le Coran et étudié le droit. Il maîtrise l'arabe. Il a escaladé, je reprends son image, les deux sommets de la poésie et de la prose. Il sait par cœur un très grand nombre de poèmes, arabes et étrangers. Il connaît les batailles, les discours, les vies des grands hommes et les chroniques. Il a appris une bonne dose d'arithmétique. Bref, si on l'écoute, il est entré dans chaque savoir par la plus grande porte.\n\nEt des secrétaires pareils, dit-il, sont le noyau dans la coquille du monde. On n'a jamais mieux défendu une fiche de poste.\n\nOn sourit, puis on se rappelle pourquoi il écrit. Son livre est une charge contre l'emploi de non-musulmans dans l'administration. Son traducteur, Luke Yarbrough, ne le cache pas. Il parle d'un auteur au bord du désespoir, dont les motifs sont intéressés. Quelqu'un a pris sa place, ou il le croit. Il habille sa rancune en théologie et en belles-lettres.\n\nC'est précieux, un texte comme celui-là. La plupart des polémiques anciennes nous arrivent sans l'homme qui les a écrites. On lit des arguments, et on croit que l'époque pensait ainsi. Ici, on voit le ressentiment avec son visage et ses diplômes. L'intolérance ne tombe pas du ciel. Elle a parfois perdu son travail.\n\nEt pourtant, au milieu, il y a une page qui vaut mieux que son auteur. Il raconte Abd al-Hamid, le secrétaire du dernier calife omeyyade, au huitième siècle. On dit que l'art d'écrire des lettres a commencé avec lui. Il avait cette phrase : la plume est un arbre dont le fruit est le sens.\n\nL'empire de son maître s'effondre. Les Abbassides ont gagné, tout le monde le sait. Le calife le fait venir et lui dit : passe dans leur camp. Ils auront besoin de toi. Tu pourras peut-être encore aider ceux que je laisse.\n\nC'est un ordre, et c'est un cadeau. Abd al-Hamid réfléchit en homme de lettres. Il voit tout de suite ce que l'histoire retiendrait. Comment les gens sauront-ils que c'est toi qui me l'as commandé ? Si je t'obéis, on me maudira.\n\nEt il répond par deux vers. Il est resté auprès du calife jusqu'à ce qu'on le tue. Voici ce qu'il avait récité, et on peut bien laisser le dernier mot à un secrétaire :\n\n« Serais-je loyal en secret, et traître au grand jour ? Quelle excuse trouverais-je, pour convaincre les hommes ? »",
+     "flag": "Extrait traduit par Luke Yarbrough, livre entier non lu. L'ouvrage a une visée polémique et discriminatoire, ce que le traducteur souligne.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/how-to-be-a-good-secretary-in-medieval-egypt/"
+      }
+     ]
+    },
+    {
+     "id": "flatland",
+     "title": "L'idée : va expliquer la hauteur à un carré",
+     "kicker": "Science-fiction · fond",
+     "summary": "Flatland (Edwin Abbott, 1884), en bibliothèque : un carré raconte son monde plat, où l'on classe les gens au nombre de leurs côtés. Le livre fait comprendre la quatrième dimension, et se moque de l'Angleterre victorienne, en particulier de ce qu'elle faisait aux femmes.",
+     "forme": "explication",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "« Imaginez une vaste feuille de papier, sur laquelle des lignes, des triangles, des carrés, des hexagones se déplacent librement, sans pouvoir s'élever au-dessus ni s'enfoncer au-dessous. » On était à la hauteur des lapins, puis des souris. Ici, il n'y a plus de hauteur du tout.\n\nCelui qui parle est un carré. Il écrit son pays, Flatland, en 1884, par la plume d'Edwin Abbott, qui dirigeait une grande école de Londres.\n\nLe livre commence par des questions pratiques, et ce sont les meilleures. Si tout est plat, que voit-on ? Pose une pièce sur une table, et baisse l'œil au ras du plateau. Le rond disparaît, il reste un trait. Les habitants de Flatland ne voient que des traits. Un triangle, un carré, un notaire : un trait. Il leur faut des ruses pour savoir à qui ils parlent.\n\nEt c'est important, parce que tout leur rang est là. Plus on a de côtés, plus on est respectable. Les soldats sont des triangles très pointus. Les bourgeois ont trois côtés égaux. Notre narrateur, un carré, est de profession libérale. Au sommet, il y a des figures avec tant de côtés qu'on les appelle des cercles.\n\nLes femmes, elles, sont des lignes. Des aiguilles. Vues de face, un point presque invisible, et mortel si on le heurte. Alors la loi les oblige à pousser un cri continu dans la rue, sous peine de mort. À entrer dans les maisons par une porte à part. Une femme prise d'éternuements violents doit être détruite.\n\nLe carré raconte ça avec un calme parfait. Et des lecteurs ont accusé Abbott de penser comme lui. Un texte de mathématiciens américains répond en rappelant sa vie. Il s'est battu pour que les filles accèdent aux études supérieures. Il travaillait avec les grandes enseignantes de son temps. La cruauté tranquille du carré, c'est celle qu'il entendait dans les comités.\n\nPuis arrive un visiteur. Un cercle, apparemment, mais qui grandit et rapetisse. C'est une sphère, qui traverse la feuille. Elle dit venir de l'espace. Le carré répond : mais nous y sommes, dans l'espace, monseigneur. Elle parle d'une troisième direction, vers le haut. Vers le nord, donc ? Non, pas le nord. Une direction où tu ne peux pas regarder, parce que tu n'as pas d'œil dans le ventre. Un œil dans mon ventre ! Votre seigneurie plaisante.\n\nLa scène est drôle, et elle fait mal, parce qu'aucun des deux n'est idiot. La sphère a raison, et elle ne sait pas le dire. Le carré raisonne bien, avec les seuls mots qu'il possède. Tout le monde a déjà été la sphère dans une réunion. On oublie plus facilement les fois où on était le carré.\n\nC'est là qu'Abbott devient un auteur de science-fiction. Il ne démontre pas la quatrième dimension. Il t'installe dans la peau de quelqu'un à qui il en manque une, il te laisse rire de lui, et il referme le piège. Dans la dédicace, déjà, il souhaitait aux habitants de l'espace de développer un don rare, la modestie, chez les races supérieures de l'humanité solide.\n\nLe livre a plus de cent quarante ans, il se lit en une soirée, et on peut le trouver gratuitement. Reste ce qu'il laisse au fond de la tête. Si une sphère entrait ce soir dans la pièce, à quoi verrait-on qu'elle dit vrai ?",
+     "flag": "Passages lus dans le texte anglais (Project Gutenberg), traductions maison. Le sort final du narrateur n'est pas dévoilé.",
+     "sources": [
+      {
+       "label": "Project Gutenberg, Flatland",
+       "url": "https://www.gutenberg.org/cache/epub/201/pg201.txt"
+      },
+      {
+       "label": "Mathematics Awareness Month, Social Satire in Flatland",
+       "url": "https://ww2.amstat.org/mam/00/master/people/abbott/satire.html"
+      }
+     ]
+    },
+    {
+     "id": "gobelin",
+     "title": "À lire ensuite : The Goblin Emperor, de Katherine Addison",
+     "kicker": "Fantasy · fond",
+     "summary": "The Goblin Emperor (Katherine Addison, 2014, prix Locus) : à dix-huit ans, un fils oublié devient empereur des elfes. Un roman de cour fait surtout de réunions, où la bonté est une compétence et a ses limites.",
+     "forme": "portrait",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "Quelqu'un sur qui la hauteur tombe d'un coup, en voici un autre. Une maison délabrée, au milieu d'un marais. Il fait nuit. On réveille un garçon de dix-huit ans : un messager est là, de la cour. Son père et ses trois frères aînés viennent de mourir dans l'accident d'un dirigeable. Il est empereur.\n\nIl s'appelle Maia. Son père régnait sur les elfes. Sa mère était une gobeline, épousée par politique, et aussitôt écartée. À la mort de sa mère, il avait huit ans, on l'a envoyé loin de tout, chez un cousin brutal. Il connaît les bonnes manières. Il ne connaît personne.\n\nVoilà le début de The Goblin Emperor, publié en 2014 par Katherine Addison. C'est le nom de plume de Sarah Monette, qui avait déjà une carrière derrière elle. Le livre a reçu le prix Locus et il a été finaliste du Hugo, du Nebula et du World Fantasy.\n\nOn attend des batailles. Il y a des réunions. Une critique qui l'a relu trois ou quatre fois s'étonne encore que ça tienne, une intrigue faite surtout de réunions. Qui s'assoit où. Qui a le droit de parler. Quel mot, dans une langue très codée, veut dire non. Le danger est là, on complote, et l'accident n'en est peut-être pas un. Mais l'arme principale de Maia, c'est l'attention.\n\nUn exemple, tout au début. Il doit monter dans un dirigeable, quelques heures après la catastrophe. L'équipage est inquiet, on le serait à moins. Il s'arrête devant le capitaine, et il dit simplement qu'il a toute confiance en eux. C'est gentil. C'est aussi la phrase juste, dite à la bonne personne, par un homme qui ne sait pas encore qu'il sait faire ça.\n\nCe qui empêche le livre d'être sucré, c'est qu'il connaît les limites de la gentillesse. Les gens que Maia aide ne sont pas ceux dont il a besoin. Cent petits serviteurs reconnaissants ne feront pas plier un ministre. Et parfois, un geste généreux se retourne contre lui.\n\nPourquoi celui-là ? Parce que ta bibliothèque a beaucoup d'Abercrombie. Chez lui, le pouvoir abîme tout ce qu'il touche, et les gens honnêtes ne durent pas. Ce roman prend la question par l'autre bout. L'autrice le présentait elle-même comme une digression rafraîchissante dans un régime de fantasy très noire. Les deux se répondent bien. L'un demande ce que le pouvoir fait aux hommes. L'autre, ce qu'un homme décent peut faire du pouvoir sans tricher.\n\nDeux réserves. Les noms, d'abord. Ils sont longs, ils changent avec les titres, et il y en a des dizaines. Même une critique conquise a dû retourner au glossaire. Tiens bon cinquante pages, on finit par être perdu exactement comme lui, ce qui est peut-être voulu. Et puis le livre croit aux institutions. Son empire est injuste, et on y réforme sans renverser. Certains y verront une naïveté.\n\nSur Goodreads, près de soixante mille lecteurs lui donnent un peu plus de quatre sur cinq. Ce n'est pas fait pour qui veut de l'action. C'est fait pour les soirs où l'on a envie que quelqu'un, dans une salle du trône, dise merci.",
+     "flag": "Critique de Lawyers, Guns & Money lue en entier dans sa partie accessible, plus Fantasy Hive et Kirkus. La critique de Reactor était bloquée. Note Goodreads : 4,06 pour près de 60 000 votes, relevée le 30 décembre. Titre français non vérifié.",
+     "sources": [
+      {
+       "label": "Fantasy Hive",
+       "url": "https://fantasy-hive.co.uk/2021/08/the-goblin-emperor-by-katherine-addison-book-review/"
+      },
+      {
+       "label": "Lawyers, Guns & Money",
+       "url": "https://www.lawyersgunsmoneyblog.com/2025/07/the-goblin-emperor-by-katherine-addison"
+      },
+      {
+       "label": "Kirkus Reviews",
+       "url": "https://kirkusreviews.com/book-reviews/katherine-addison/goblin-emperor/print"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/17910048"
+      }
+     ]
+    },
+    {
+     "id": "vita",
+     "title": "À lire ensuite : Vita Nostra, de Marina et Sergueï Diatchenko",
+     "kicker": "Fantastique · fond",
+     "summary": "Vita Nostra (Marina et Sergueï Diatchenko, 2007) : une adolescente est forcée d'entrer dans un institut perdu où l'on étudie des textes illisibles. Une école de magie sans baguette ni réconfort, où apprendre change le corps et la tête.",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "Tous les livres d'école de magie reposent sur une promesse. Là-bas, enfin, on te reconnaîtra. Vita Nostra garde l'école et supprime la promesse.\n\nLes auteurs sont ukrainiens, mari et femme, Marina et Sergueï Diatchenko. Ils ont publié le roman en 2007.\n\nSacha a seize ans. Elle est en vacances à la mer avec sa mère. Un homme la suit. Il finit par lui parler, et il lui demande une chose absurde : aller nager, seule, la nuit, plusieurs nuits de suite. Il ne menace pas vraiment. Il laisse entendre. Elle y va. Et quand elle revient sur la plage, il se passe quelque chose d'impossible, que je te laisse découvrir.\n\nDe tâche en tâche, elle se retrouve inscrite dans un institut dont personne n'a entendu parler, perdu au fond de la campagne russe. On n'y enseigne ni sortilèges ni potions. On donne aux étudiants des livres dont les phrases ne veulent rien dire, et il faut les apprendre. Le texte résiste. Il ne se laisse pas mémoriser. Un professeur prévient que l'établissement ne tolère ni le doute ni l'hésitation. Et ceux qui échouent savent que ce n'est pas eux qui paieront, mais quelqu'un qu'ils aiment.\n\nLa critique de Strange Horizons écarte tout de suite la comparaison avec Harry Potter. Elle est de surface. D'habitude, en fantasy, connaître les vrais noms donne du pouvoir sur les choses. Chez Le Guin, par exemple. Ici, le langage agit dans l'autre sens. À force d'étudier, c'est Sacha qui se transforme. Son corps, sa perception, ce qu'elle appelle moi. Elle a l'impression de penser les pensées de quelqu'un d'autre. Et c'est terrifiant, et elle trouve ça beau, et elle en redemande.\n\nSi tu as déjà travaillé un sujet difficile jusqu'à une heure idiote, tu connais une version douce de cette ivresse. C'est ce que le livre a de plus juste. Le moment où un mur de signes devient, d'un coup, une phrase. Et l'inquiétude, juste après, de ne plus être tout à fait la personne qui avait ouvert le manuel.\n\nDans ta bibliothèque, il a deux voisins. La Volonté du nombre, pour l'école où l'on n'est pas entré de plein gré et où tout a un prix. Et surtout Annihilation, pour la façon dont une chose incompréhensible entre dans quelqu'un et y fait son nid. Il se tient quelque part entre les deux, avec un sens du froid et du couloir mal éclairé qui n'appartient qu'à lui.\n\nLes avis se partagent sur l'arrivée. La critique de Strange Horizons n'arrivait plus à le poser. D'autres trouvent la destination moins forte que le voyage. Sur Goodreads, environ vingt-cinq mille lecteurs le notent autour de quatre sur cinq, et l'un d'eux le résume ainsi : Harry Potter, mais écrit par Kafka. Il faut accepter de ne pas comprendre, longtemps, avec une héroïne qu'on malmène. Et le thème de l'emprise sur une adolescente est là du début à la fin, ce n'est pas une lecture légère.\n\nUne étudiante, un livre ouvert, une page qui ne veut rien dire. Et elle recommence la première ligne.",
+     "flag": "Critique de Strange Horizons lue. Celle de Locus était bloquée, son verdict plus réservé n'est connu que par un extrait. Note Goodreads : 3,99 pour environ 25 000 votes, relevée le 30 décembre. Disponibilité en français non vérifiée.",
+     "sources": [
+      {
+       "label": "Strange Horizons",
+       "url": "https://strangehorizons.com/non-fiction/reviews/vita-nostra-by-marina-and-sergey-dyachenko-translated-by-julia-meitov-hersey/"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/35405144"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

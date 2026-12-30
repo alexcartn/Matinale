@@ -1338,5 +1338,33 @@
  [
   "\\b503\\b",
   "cinq cent trois"
+ ],
+ [
+  "\\bCXMT\\b",
+  "C X M T"
+ ],
+ [
+  "\\bYMTC\\b",
+  "Y M T C"
+ ],
+ [
+  "\\bMIT\\b",
+  "M I T"
+ ],
+ [
+  "\\bCOPRIMIA\\b",
+  "Coprimia"
+ ],
+ [
+  "\\bSY750H\\b",
+  "S Y sept cent cinquante"
+ ],
+ [
+  "\\bEN 50742\\b",
+  "E N cinquante mille sept cent quarante-deux"
+ ],
+ [
+  "\\bs8jfou\\b",
+  "suis-je fou"
  ]
 ]
