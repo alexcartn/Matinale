@@ -1,0 +1,743 @@
+{
+ "version": 2,
+ "date": "2026-12-31",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "Qui a le droit de relâcher un freinage automatique, une huile de retour qu'on renvoie au travail, un accumulateur qui compte ses litres sans débitmètre, et un pulvérisateur couvert de jauges pour prévoir le renversement",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Jeudi trente et un décembre.\n\nUne machine recule, voit quelqu'un et freine toute seule. Très bien. Et ensuite, qui a le droit de relâcher ce frein ? Komatsu y répond dans une demande de brevet publiée hier, et c'est par là qu'on commence.\n\nPour ce dernier jour de l'année, le fil est hydraulique. On va suivre de l'huile qui revient, et tout ce qu'on peut en faire au lieu de la jeter au réservoir. Un laboratoire lyonnais, Hitachi et Volvo ont chacun leur réponse. On parlera aussi d'une pompe pilotée par logiciel sur des mini-pelles italiennes, d'un pulvérisateur bardé de capteurs dans l'Allier, et d'un loueur qui ferait travailler ses batteries la nuit.",
+   "outro": "Voilà pour ce jeudi. Ce qui manque.\n\nRien en deux jours sur les interfaces, l'architecture logicielle ou l'écoconception. La presse passe surtout ses rétrospectives de l'année, je les ai laissées de côté. Plusieurs annonces ne donnaient que leur titre, dont une chargeuse sur chenilles Hyundai. Les demandes européennes de brevets sortent sans texte dans la base. J'ai donc lu leurs versions internationales, parues à l'automne 2025. Et deux des études ne sont vérifiées qu'en simulation.\n\nMerci d'avoir passé ces matins ici. Bonne journée, et bon passage à deux mille vingt-sept.",
+   "chapters": [
+    {
+     "id": "frein-auto",
+     "title": "La Une : qui a le droit de relâcher le frein ?",
+     "kicker": "Sécurité · brevet publié le 30 décembre",
+     "summary": "Komatsu (EP4861786A1) décrit un freinage automatique en marche arrière et, surtout, les conditions pour l'annuler : la vitesse, l'appui sur le frein, le sens de marche, un bouton maintenu. Une seconde série de revendications traite le cas où la machine roule encore.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "rappel",
+     "script": "Une fois que la machine a freiné à ta place, à quel moment te rend-elle la main ? On parle beaucoup de la détection, des caméras, des radars, du taux de fausses alarmes. On parle peu de la suite. Or c'est là que se joue une bonne partie de l'acceptation.\n\nKomatsu a fait publier hier une demande européenne qui ne traite presque que de ça. La base est classique. Une machine roule, un capteur surveille l'arrière, et si un objet apparaît, un frein automatique arrête le véhicule. L'invention commence après l'ordre de freinage. Le calculateur annule ce freinage en regardant deux choses : la vitesse de la machine, et ce que fait le conducteur avec sa propre commande de frein.\n\nL'idée est assez fine. Pour reprendre la machine, on ne demande pas d'abord au conducteur d'appuyer sur un bouton d'annulation. On lui demande de freiner lui-même. S'il appuie sur la pédale, assez fort et assez longtemps, c'est qu'il est présent, qu'il a compris, et que la machine ne partira pas quand l'automate lâchera. C'est un passage de relais, au sens propre. Personne ne lâche le témoin avant que l'autre le tienne.\n\nLes revendications suivantes ajoutent des verrous. Le véhicule doit être sous une vitesse donnée pendant un temps donné. Le levier de sens de marche doit être ailleurs que sur la marche arrière. Et s'il y a un bouton d'annulation, il faut le maintenir un certain temps, pour qu'un coup de coude ne suffise pas.\n\nPuis la demande change de situation. Une deuxième série de revendications s'occupe du cas gênant : la machine recule encore, au-dessus d'un certain seuil de vitesse, et le frein vient de se déclencher. Là, le conducteur peut annuler avec le bouton. Mais le calculateur ne regarde pas si le bouton est enfoncé. Il regarde si le signal change. La différence paraît minuscule. Elle est essentielle.\n\nImagine un conducteur agacé par les fausses alertes. Il coince le bouton avec un morceau de ruban adhésif. Si la machine lit un état, elle a perdu son frein automatique pour toujours. Si elle lit un changement, le ruban ne sert à rien : il faut appuyer après le déclenchement. Le texte que j'ai lu ne donne pas cette raison, c'est ma lecture. Mais tous ceux qui ont vu un contacteur de siège neutralisé la comprendront.\n\nLe texte laisse des questions ouvertes. Il ne donne pas de seuil chiffré dans les revendications. Il ne dit pas ce que devient la détection après l'annulation : est-ce que le système se réarme tout de suite, ou au prochain passage en marche arrière ? Et il ne dit pas ce que le conducteur voit ou entend pendant l'instant où deux volontés tiennent le même frein.\n\nEt nous ? Cette question vaut pour toute fonction qui agit sans demander. On passe des mois à définir quand elle se déclenche. La condition de sortie mérite le même soin : qui la commande, avec quel geste, et comment on empêche de la contourner. Hier, on parlait d'un ordre validé qui devient mauvais en route. C'est le même sujet vu de l'autre côté. Une autorité se prend et se rend, et les deux moments se conçoivent.",
+     "flag": "La demande européenne du 30 décembre n'a pas de texte dans la base : abstract et revendications lus dans la version internationale WO2025205826A1, en japonais, traduits par mes soins. Le type de machine n'est pas précisé dans ce que j'ai lu.",
+     "sources": [
+      {
+       "label": "Espacenet EP4861786A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4861786A1"
+      },
+      {
+       "label": "Espacenet WO2025205826A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2025205826A1"
+      }
+     ]
+    },
+    {
+     "id": "insa-regen",
+     "title": "Le dossier : l'huile de retour n'a pas fini sa journée",
+     "kicker": "Électro-hydraulique · fond",
+     "summary": "Un travail de l'INSA Lyon, cosigné par un auteur de Volvo Compact Equipment à Belley, choisit en ligne la pression de chaque vérin pour que l'huile de retour réalimente la ligne de pompe. La simulation montre que le mode s'active, pas encore combien il fait gagner.",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Rendre la main au bon moment, c'est aussi ce qu'un vérin sait mal faire. Quand il retient une charge, il renvoie de l'huile sous pression, et cette huile part le plus souvent au réservoir en chauffant.\n\nUn article du laboratoire Ampère, à l'INSA Lyon, cherche à la récupérer sans ajouter de gros composants. Parmi les auteurs, il y a Grégory Tardy, rattaché à Volvo Compact Equipment, à Belley, dans l'Ain. Autant dire que la petite machine n'est pas loin.\n\nLe point de départ, c'est la distribution indépendante. Sur un distributeur ordinaire, un seul tiroir ouvre à la fois l'entrée et la sortie du vérin. Les deux sont liées par le métal. Si tu poses une valve de chaque côté, tu gagnes un degré de liberté. La première sert à tenir la vitesse que demande le conducteur. La seconde peut servir à autre chose : choisir la pression dans la chambre qui se vide.\n\nPourquoi choisir cette pression ? Parce que si elle dépasse légèrement celle de la ligne d'alimentation, l'huile de retour peut repartir dans cette ligne. Elle va nourrir l'autre chambre du même vérin, ou un autre vérin qui travaille au même moment. La pompe débite alors moins. C'est comme une eau de rinçage qu'on garderait pour le lavage suivant, au lieu de la vider à l'évier.\n\nSeulement, rien n'est gratuit. Pour pousser cette huile dehors à haute pression, il faut appuyer plus fort de l'autre côté. Donc parfois monter la pression de la pompe. On économise du débit, et on paie en pression. Tout le travail consiste à savoir si l'échange est rentable à cet instant précis.\n\nLes auteurs en font un petit problème d'optimisation, résolu en continu pendant que la machine bouge. Il lui faut deux renseignements par vérin : le sens du mouvement et l'effort. Le sens, on l'a par le joystick. L'effort, personne ne veut coller un capteur sur chaque tige. Ils le reconstruisent par le calcul, à partir des pressions et de la position.\n\nLeur exemple à deux vérins montre bien la logique. Tant que le premier impose une pression basse, le second récupère son huile et la réutilise chez lui. Plus tard, il peut la partager avec le voisin. Et à d'autres moments, l'algorithme renonce : freiner la charge suffit, l'huile part au réservoir. Un bon système de récupération est donc aussi un système qui sait dire non.\n\nVoilà pour l'élégance. Maintenant, les limites, et les auteurs les donnent eux-mêmes. Tout est en simulation. Le modèle détaillé, celui qui inclut la dynamique des valves, le frottement et les fuites, ne contient qu'un seul vérin. Aucun gain d'énergie n'est chiffré. Et surtout, quand la récupération s'enclenche, des oscillations apparaissent.\n\nCe dernier point est le plus intéressant pour qui a déjà conduit une pelle. La pression de pompe varie, le mode change, et le conducteur risque de le sentir dans ses doigts au milieu d'un geste. Les auteurs écrivent que la conduite de la machine reste à étudier, et que cette pression variable peut la rendre plus difficile.\n\nMon verdict : l'idée est solide, la démonstration est partielle. Sur une machine à batterie, chaque litre qu'on ne pompe pas compte. Mais un pour cent d'autonomie gagné ne pèsera rien si le bras tremble. La prochaine étape à attendre, c'est un essai avec plusieurs vérins et quelqu'un aux commandes.",
+     "flag": "Présenté à Toulouse en mai 2025, déposé sur arXiv en juin 2026. Uniquement en simulation, avec un seul vérin dans le modèle détaillé. Les auteurs n'annoncent pas de gain énergétique chiffré.",
+     "sources": [
+      {
+       "label": "arXiv 2606.24284",
+       "url": "https://arxiv.org/abs/2606.24284"
+      }
+     ]
+    },
+    {
+     "id": "hitachi-accu",
+     "title": "Brevets : l'accumulateur qui compte ses litres",
+     "kicker": "Électro-hydraulique · publications du 30 décembre",
+     "summary": "Deux demandes Hitachi du même jour, mêmes inventeurs. La première (EP4861784A1) estime le débit fourni par un accumulateur à partir de sa seule pression, pour réduire la pompe d'autant. La seconde (EP4861785A1) ouvre progressivement la valve qui réinjecte l'huile de la flèche descendante.",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "question",
+     "script": "Hitachi Construction Machinery part du même gaspillage, et prend l'autre route : stocker. Deux demandes européennes sont sorties hier, signées des mêmes quatre inventeurs. Elles se lisent comme les deux moitiés d'une histoire. L'une remplit l'accumulateur, l'autre le vide.\n\nCommençons par le vider. Un accumulateur, c'est une réserve d'huile poussée par un gaz comprimé. Quand le conducteur demande un mouvement, l'accumulateur peut fournir une partie du débit, et la pompe se contenter du reste. Sur le papier, c'est une soustraction. En pratique, il faut connaître le débit qui sort de l'accumulateur, et ce débit change tout le temps, puisque le gaz se détend.\n\nOn pourrait poser un débitmètre. C'est cher, fragile, et ça freine l'huile. Hitachi propose de s'en passer. Le calculateur regarde à quelle vitesse la pression baisse dans l'accumulateur. À partir de la pression, il déduit le volume d'huile restant, avec les lois de la détente d'un gaz. Si le volume baisse de tant par seconde, c'est que tant d'huile est sortie. Il retire ce débit de la demande du conducteur, et ajuste la vitesse du moteur ou la cylindrée de la pompe.\n\nUn capteur de pression, probablement déjà là pour la sécurité, devient donc un compteur de litres. La demande prend même soin de recalculer le coefficient du gaz en fonction de la pression, parce qu'un gaz très comprimé ne se comporte plus comme dans les livres. C'est ce genre de détail qui laisse penser que quelqu'un a essayé.\n\nL'autre moitié, maintenant : remplir. La flèche descend, poussée par son propre poids. L'huile sort du fond du vérin et peut aller à trois endroits. Dans l'accumulateur, pour être stockée. De l'autre côté du même piston, pour y faire monter la pression. Ou au réservoir, si les deux autres ne suffisent pas.\n\nCe passage de l'autre côté du piston joue un rôle de multiplicateur. Il augmente la pression dans le vérin, et permet donc de remplir l'accumulateur plus haut. Mais si on l'ouvre d'un coup, la pression saute. Et le conducteur, qui voulait une descente régulière, risque un à-coup au départ.\n\nLa réponse de Hitachi consiste à l'ouvrir en rampe. Le débit de ce passage monte peu à peu jusqu'à sa cible. Et pendant toute la montée, les autres valves compensent, pour que la somme des trois débits reste égale à ce que le joystick demande. La vitesse de la flèche ne dépend plus du chemin que prend l'huile. Le conducteur ne devrait pas savoir si sa descente recharge une réserve ou chauffe un réservoir.\n\nCompare avec l'article lyonnais. Il laissait ouverte la question du ressenti. Hitachi en fait le cœur de sa revendication. Ce n'est pas une preuve que ça marche, un brevet ne contient ni mesure ni essai comparatif dans ce que j'ai lu. Mais ça dit où l'entreprise pense que se trouve la difficulté.\n\nElle n'est pas dans la récupération. Elle est dans la discrétion. Une énergie récupérée qui se sent dans la main, est-ce que le conducteur l'acceptera, ou est-ce qu'il cherchera le bouton pour la couper ?",
+     "flag": "Textes lus dans les versions internationales WO2025204945A1 et WO2025204507A1, en japonais pour les revendications, traduits par mes soins. L'intention prêtée à l'ouverture progressive est mon interprétation.",
+     "sources": [
+      {
+       "label": "Espacenet EP4861784A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4861784A1"
+      },
+      {
+       "label": "Espacenet EP4861785A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4861785A1"
+      },
+      {
+       "label": "Espacenet WO2025204945A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2025204945A1"
+      },
+      {
+       "label": "Espacenet WO2025204507A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2025204507A1"
+      }
+     ]
+    },
+    {
+     "id": "volvo-translation",
+     "title": "Brevet : avancer droit pendant que le bras travaille",
+     "kicker": "Hydraulique · publication du 30 décembre",
+     "summary": "Volvo CE (EP4861891A1) sépare vraiment les deux pompes d'une pelle : une pour les deux chenilles, l'autre pour le bras, avec une valve qui ferme la ligne de complément entre les deux. Un mode à plusieurs crans limite le débit réservé à la translation.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Reste l'huile qui se trompe de destinataire. Une pelle avance le long d'une tranchée avec un tuyau suspendu au crochet. Le conducteur touche au bras pour corriger la hauteur. La machine ralentit, ou se met à tirer d'un côté. Ce n'est pas lui, c'est la plomberie.\n\nSur une pelle à deux pompes, chacune nourrit une chenille, tant qu'on ne fait que rouler. Dès que le bras bouge aussi, il faut partager. La solution classique s'appelle le tiroir de translation en ligne droite. Il change les branchements : une pompe alimente les deux chenilles, l'autre s'occupe du bras. Les chenilles reçoivent la même source, la machine va droit.\n\nMais il existe souvent une ligne de complément, qui permet à la pompe du bras de venir aider les chenilles. C'est utile quand on veut rouler vite. C'est gênant quand on veut rouler lentement et précisément, parce que chaque mouvement du bras change alors ce que reçoivent les chenilles.\n\nLa demande de Volvo Construction Equipment, publiée hier et née chez trois inventeurs coréens, ajoute une valve sur cette ligne. Quand le conducteur choisit un certain mode, le système passe en ligne droite d'avance, sans attendre que le bras bouge, et la valve ferme le passage. Les deux circuits deviennent étanches l'un à l'autre.\n\nLe mode a plusieurs crans. À chaque cran, la pompe des chenilles est plafonnée à un débit différent, de plus en plus haut, jusqu'au maximum. On règle donc une allure. Et cette allure ne dépend plus de ce que fait la main droite.\n\nIl y a un dernier raffinement. Si on ne fait que rouler dans ce mode, le système ferme aussi les deux circuits de retour, en bout de ligne, pour que l'huile n'aille pas se perdre au réservoir.\n\nRien ici ne demande de capteur nouveau, ni de caméra, ni d'apprentissage. Une valve, un mode, et une décision prise avant le geste au lieu de pendant. Cela rappelle que l'automatisation commence parfois par là : supprimer une interaction parasite entre deux fonctions. Un système qui guide le godet au centimètre ne peut pas grand-chose si le châssis change d'allure à chaque correction.\n\nGarde l'image du tuyau au bout du crochet. À la fin de la journée, personne ne félicitera la valve. Le tuyau sera simplement arrivé sans se balancer.",
+     "flag": "Lu dans la version internationale WO2025178232A1 : abstract en anglais, revendications en coréen traduites par mes soins. L'exemple de la conduite à poser est le mien, il n'est pas dans le texte lu.",
+     "sources": [
+      {
+       "label": "Espacenet EP4861891A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DEP4861891A1"
+      },
+      {
+       "label": "Espacenet WO2025178232A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2025178232A1"
+      }
+     ]
+    },
+    {
+     "id": "rexroth-eoc",
+     "title": "La pompe qui change de caractère à la demande",
+     "kicker": "Électro-hydraulique et logiciel · fond",
+     "summary": "Sampierana, le constructeur italien des Eurocomach, a équipé ses mini-pelles 60ZT et 65TR de la pompe à commande électronique eOC de Bosch Rexroth. Le comportement passe du régulateur hydraulique au logiciel, et le nombre de variantes de pompes baisse.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "script": "« Charger, creuser, terrasser : il faut être très précis, ou rapide et productif, selon le besoin. » C'est à peu près ce que dit Giuseppe Fabbri, directeur technique de Sampierana, le constructeur italien des mini-pelles Eurocomach. Chez lui, le changement de mode ne passe plus par une valve de plus. Il passe par le programme de la pompe.\n\nSon problème de départ est connu. Avec une pompe à régulation classique, on décide à la conception si elle obéira à la pression, au couple ou au débit. Le choix est fait dans l'acier, avec des ressorts et de petits tiroirs. Il vaut pour toute la vie de la machine. Une pelle de six tonnes qui passe du godet au marteau, puis à la tondeuse, vit donc avec un compromis.\n\nSampierana a choisi l'architecture que Bosch Rexroth appelle eOC, pour circuit ouvert électronique. La pompe à pistons porte un capteur d'angle sur son plateau, et des capteurs de pression. Un calculateur ferme la boucle, en quelques millisecondes. Pression, débit, couple : les trois réglages existent toujours, mais ils sont dans un logiciel. On peut les changer pendant que la machine tourne.\n\nDeux modèles ont servi de premier terrain. La 60 ZT, sans déport arrière, et la 65 TR, avec une flèche en trois parties. Le conducteur choisit un comportement à l'écran. Doux et lent pour finir un talus, plus nerveux pour déplacer du volume. Le même matériel, deux caractères.\n\nCe qui me retient dans ce récit, ce n'est pas la conduite. C'est le magasin. Fabbri insiste sur le nombre de références de pompes qui diminue. Moins de variantes à développer, à monter, à stocker, à dépanner. Quand la différence entre deux machines tient dans un fichier, l'atelier garde une seule pompe sur l'étagère. Et la mise en service se fait avec un ordinateur, plutôt qu'avec une clé et un manomètre.\n\nL'autre idée utile, c'est la progression. Le fournisseur dit qu'on peut commencer par la pompe seule, garder le reste de l'hydraulique, puis passer au distributeur électronique plus tard. Le logiciel peut même tourner sur le calculateur d'une autre marque. Pour un constructeur de taille moyenne, c'est souvent la vraie question. Pas de savoir si l'électronique est meilleure, mais par quel morceau on commence.\n\nIl faut lire cette histoire pour ce qu'elle est : un témoignage client publié par le vendeur. Il parle d'économies de carburant sans donner un seul chiffre. Il ne parle pas de ce que devient la pompe quand le capteur d'angle tombe en panne, ni du temps qu'il faut pour régler toutes ces libertés. Un paramètre qu'on peut changer, c'est aussi un paramètre qu'il faut valider.\n\nVerdict, donc : l'argument de la conduite est plausible, celui de la gamme est le plus fort. La souplesse se vend au client. La pompe unique, elle, se voit dans les comptes.",
+     "flag": "Page de Bosch Rexroth, donc du fournisseur, sans chiffre de consommation. La date affichée est récente mais le contenu semble plus ancien.",
+     "sources": [
+      {
+       "label": "Bosch Rexroth",
+       "url": "https://www.boschrexroth.com/en/us/blog/sampierana-moves-ahead-with-rexroth-eoc/"
+      }
+     ]
+    },
+    {
+     "id": "frottement",
+     "title": "Ce que le joint cache au calculateur",
+     "kicker": "Modélisation · fond",
+     "summary": "Des chercheurs de Téhéran estiment en temps réel le frottement d'un vérin avec un réseau de neurones et des arbres de décision. L'erreur reste sous dix pour cent quand la charge monte, alors que le modèle de référence, calé à vide, dérive jusqu'à près de trente.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "Près de trente pour cent d'erreur. C'est ce que peut atteindre un bon modèle de frottement quand on le sort des conditions où il a été réglé. Or tous les calculs dont on vient de parler, la pression idéale, l'effort reconstruit, le débit soustrait, supposent qu'on sait ce que le joint du piston retient pour lui.\n\nLe frottement d'un vérin est une petite plaie. Il dépend de la vitesse, de la température, de la pression, de l'huile. À très basse vitesse, il colle puis lâche. C'est lui qui fait avancer un godet par saccades quand on voudrait un mouvement de fourmi.\n\nUne équipe de l'université Amirkabir, à Téhéran, l'a mesuré sur un banc, puis a comparé deux manières de le prédire. La première est un modèle physique connu, le modèle de LuGre. Il décrit les surfaces en contact comme de petites brosses qui se plient avant de glisser. La seconde est apprise : un réseau de neurones qui garde la mémoire des instants précédents, suivi d'une forêt d'arbres de décision.\n\nÀ vide, les deux se tiennent. Environ neuf pour cent d'erreur pour la physique, six pour l'apprentissage. Puis les chercheurs ferment peu à peu une valve en sortie, pour simuler une charge. Le modèle physique décroche à chaque cran, et finit près de trente pour cent. Le modèle appris reste sous les dix tout du long. Et son calcul prend environ une milliseconde et demie, ce qui le rend utilisable dans une boucle de commande.\n\nLa comparaison mérite un bémol, et il est important. Le modèle physique a été réglé une seule fois, à vide. On l'a ensuite envoyé dans des conditions qu'il ne connaissait pas. Le modèle appris, lui, sort d'une base de mesures plus riche. Ce n'est pas tout à fait la physique contre les données. C'est aussi un réglage figé contre un apprentissage plus large.\n\nMais ce bémol raconte justement la vie réelle. Qui recale un modèle de frottement à chaque changement de charge ? Personne. En pratique, on le règle une fois et on l'oublie dans le calculateur.\n\nIl reste la question que le banc ne pose pas. Un joint vieillit. Après des mois de travail, il ne frotte plus comme au premier jour. Un estimateur appris sur un vérin neuf va se tromper, doucement, sans prévenir. Sauf si on retourne le problème. Si l'écart entre le frottement prévu et le frottement constaté se met à grandir, il parle de l'état du joint. Ce qui gênait la commande deviendrait un capteur d'usure. L'article ne va pas jusque-là. La porte est ouverte.",
+     "flag": "Conférence de 2025, déposée sur arXiv en février 2026. Essais sur banc, quatre niveaux de charge. Je n'ai pas vu de test sur le vieillissement des joints ni sur une machine.",
+     "sources": [
+      {
+       "label": "arXiv 2602.05967",
+       "url": "https://arxiv.org/abs/2602.05967"
+      }
+     ]
+    },
+    {
+     "id": "renversement",
+     "title": "Dix-sept tonnes, une rampe de trente-six mètres et des cales",
+     "kicker": "Sécurité · fond",
+     "summary": "L'INRAE et le CETIM adaptent un estimateur de renversement aux machines dont l'outil bouge. Un pulvérisateur instrumenté a fait cinquante essais dans l'Allier. L'algorithme suit bien les variations du transfert de charge, mais avec un décalage sur la valeur.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "Lama Al Bassit et ses collègues de l'INRAE, eux, ont passé une partie de leur projet à glisser des cales sous les roues d'un pulvérisateur. On quitte donc le vérin pour la machine entière, et pour la question de savoir quand elle va se coucher.\n\nLa scène se passe à Montoldre, dans l'Allier. La machine est un automoteur Berthoud, douze tonnes à vide, dix-sept quand la cuve est pleine. Derrière, une rampe de trente-six mètres qui se déplie, monte et descend. Le renversement est l'une des premières causes de mort au travail dans l'agriculture. On sait déjà l'estimer pour un véhicule rigide. Mais ici, l'outil bouge, la cuve se vide, et le centre de gravité se promène.\n\nLe chiffre qu'on suit s'appelle le transfert de charge. Il compare ce qui pèse sur les roues de gauche et sur celles de droite. À zéro, c'est équilibré. À un, un côté ne touche plus le sol. Tout l'enjeu est de le voir approcher de un avant d'y être.\n\nL'équipe est partie de choses simples. Un capteur à fil sur le vérin de la rampe, pour savoir où est l'outil. Un autre sur la direction. Une centrale inertielle sur l'essieu arrière. Avec les cales, des balances, trois niveaux de cuve et la rampe pliée ou dépliée, ils ont établi comment le centre de gravité se déplace. L'algorithme met ensuite à jour la machine en roulant, et estime au passage l'adhérence.\n\nPour vérifier, il fallait mesurer le vrai transfert de charge. Ils ont trouvé une astuce : la voie du pulvérisateur est réglable, avec des poutres carrées qui coulissent. Quand elles sont sorties, elles fléchissent. On y a collé des jauges, seize par poutre, et le châssis est devenu une balance.\n\nCinquante parcours plus tard, sur route et dans un champ en pente, le résultat est encourageant et incomplet. L'estimation suit bien les mouvements de la mesure. Elle monte et descend au bon moment. Mais les deux courbes ne se superposent pas : il y a un décalage. Les auteurs soupçonnent les paramètres de la machine, notamment la hauteur du centre de gravité, difficile à mesurer proprement.\n\nEt c'est un vrai problème pour une alarme. Une alarme a besoin d'un seuil. Avec la bonne forme et une valeur décalée, soit elle crie trop tôt, soit elle se tait trop tard. La suite prévue passe par la simulation, pour rejouer des accidents qu'on ne va évidemment pas provoquer en vrai.\n\nRemplace la rampe par un bras chargé et la cuve par un godet plein, et tu retrouves une chargeuse compacte qui tourne sur une pente. On en revient au début de cette émission. Avant de décider qui freine et qui relâche, il faut être sûr de ce que l'on mesure.",
+     "flag": "Communication d'octobre 2025, déposée sur arXiv en juillet 2026. Résultats initiaux : le décalage entre estimation et mesure n'est pas chiffré dans le texte. Le parallèle avec une chargeuse est le mien.",
+     "sources": [
+      {
+       "label": "arXiv 2607.09188",
+       "url": "https://arxiv.org/abs/2607.09188"
+      }
+     ]
+    },
+    {
+     "id": "v2g-location",
+     "title": "Le loueur qui vendrait de l'électricité la nuit",
+     "kicker": "Électrification · fond",
+     "summary": "À Aix-la-Chapelle, RWTH et FEV simulent un loueur de dix tracteurs électriques qui revend du courant au réseau. Les échanges rapportent environ 700 euros par an, et la double taxation annulerait l'intérêt.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Que fait une machine électrique quand personne ne la loue ? Elle immobilise une grosse batterie sur un parking. Des chercheurs de l'université d'Aix-la-Chapelle et du bureau d'études FEV se sont demandé si cette batterie pouvait gagner sa vie toute seule. Elle achèterait du courant quand il est bon marché, et le revendrait quand il est cher.\n\nIls ont simulé un loueur de dix tracteurs électriques, avec trois rythmes de location, des panneaux solaires sur le toit et une batterie fixe. Un algorithme cherche la meilleure installation. Un autre décide, quart d'heure par quart d'heure, qui charge et qui rend. Une règle est intouchable : à l'heure du départ, chaque machine est pleine.\n\nLa première réponse est rassurante pour les petits budgets. La meilleure solution n'utilise que des bornes de onze kilowatts, à double sens. Pas de charge rapide. Les machines passent assez de temps au dépôt pour remplir tranquillement. Le poste qui coûte le plus cher, de loin, c'est le raccordement au réseau. Donc tout ce qui évite de tirer fort au même moment rapporte plus que la vitesse.\n\nLa deuxième réponse est plus sobre. Sur un an, l'échange avec le réseau laisse au loueur environ sept cents euros de bénéfice. Pour dix machines. Ce n'est pas un métier, c'est une facture d'électricité qui disparaît.\n\nEt il y a une condition, que les auteurs posent franchement. En Allemagne, on paie des taxes sur chaque kilowattheure acheté, et on ne les récupère pas quand on le revend. L'énergie qui fait un aller et retour est donc taxée deux fois. Selon eux, ça efface à peu près tout l'intérêt. Leur calcul suppose que cette règle change.\n\nIl manque aussi deux choses dans le modèle. Les pertes, car charger puis décharger n'est jamais gratuit. Et l'usure de la batterie, que je n'ai pas vue comptée. Or c'est la première question que posera un loueur : est-ce que je fatigue la pièce la plus chère de ma machine pour quelques dizaines d'euros ?\n\nVerdict : la revente au réseau n'est pas l'argument de vente de la machine compacte électrique, du moins pas en deux mille vingt-sept. Mais l'étude en contient un autre, plus terre à terre. Une petite borne, un planning de location connu d'avance et une charge étalée suffisent. Mardi de la semaine dernière, on racontait un planning de recharge qui ratait souvent sa cible. Celui-ci tient parce que le loueur sait quand ses machines partent. La donnée la plus précieuse n'est pas dans la batterie, elle est dans le carnet de réservations.",
+     "flag": "Simulation, avec des profils de location supposés, sans pertes de charge ni usure de batterie prise en compte dans ce que j'ai lu. L'article porte sur des tracteurs. Dépôt arXiv de décembre 2025.",
+     "sources": [
+      {
+       "label": "arXiv 2512.24101",
+       "url": "https://arxiv.org/abs/2512.24101"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : un squelette de pelle, le Journal officiel, un drame à Adélaïde",
+     "kicker": "En bref · suite, 30 et 31 décembre",
+     "summary": "Apprendre à une caméra à voir le squelette d'une pelle avec peu d'images annotées. La liste des normes du règlement Machines est annoncée pour aujourd'hui. Caterpillar amène en Europe deux compacteurs de sept tonnes. Vertical lève 15 millions pour un ingénieur artificiel. À Adélaïde, une agente de sécurité est morte, heurtée par une pelle.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "script": "Cinq brèves pour fermer l'année, et la première est attendue aujourd'hui même.\n\nLa Commission européenne annonce pour ce trente et un décembre la publication au Journal officiel des quelque huit cents normes du règlement Machines. Au moment où j'écris, je n'ai pas pu le vérifier. Le réflexe du jour est donc simple : aller chercher la décision publiée, avec son numéro, et la comparer à la liste provisoire. Le règlement s'applique dans vingt jours.\n\nEnsuite, une étude sur la vision. Pour qu'une caméra de chantier comprenne ce que fait une pelle, il faut qu'elle en voie le squelette : châssis, flèche, balancier, godet. Annoter des milliers de photos à la main coûte cher. Des chercheurs ont laissé un réseau regarder presque trois mille images sans légende, puis des images de synthèse, puis une centaine de vraies photos annotées. C'est mieux que de partir d'un réseau généraliste. Mais leur surprise est ailleurs. Les images simulées ont moins aidé que prévu, et une partie de la faute revient au cadrage automatique de la machine, approximatif quand elle est vue de dos. La simulation fournit des images à volonté. Encore faut-il que l'étiquette soit juste.\n\nCaterpillar amène en Europe deux compacteurs de sept tonnes, le CS7 à bille lisse et le CP7 à pieds dameurs. Le détail qui compte est discret : une fonction de vibration automatique, pensée pour éviter de trop compacter, et en option un indicateur de raideur du sol. La machine commence à dire quand il faut s'arrêter.\n\nÀ Londres, une jeune entreprise nommée Vertical lève quinze millions de dollars pour un ingénieur artificiel, capable de mener une boucle de conception entière. L'un des fondateurs dirigeait la simulation des écoulements chez Aston Martin en Formule 1. Elle a déjà cinq clients. L'article qui l'annonce reconnaît que la technique n'a pas encore fait ses preuves dans la durée sur des systèmes physiques complexes.\n\nEt une nouvelle plus grave. À Adélaïde, en Australie, une agente de sécurité est morte sur le chantier du futur circuit de moto, heurtée par une pelle. On ne sait pas encore comment. Elle n'était ni conductrice, ni terrassière. Elle était là pour surveiller.\n\nC'est à elle qu'on peut penser en relisant tous ces brevets de détection. La personne derrière la machine n'est pas toujours celle qu'on avait prévue sur le plan.",
+     "flag": "Suite pour le règlement Machines : la page de la Commission annonce la publication ce 31 décembre, je n'ai pas pu ouvrir le Journal officiel pour la constater. Adélaïde : une seule source lue, circonstances non précisées.",
+     "sources": [
+      {
+       "label": "arXiv 2610.41673",
+       "url": "https://arxiv.org/abs/2610.41673"
+      },
+      {
+       "label": "Commission européenne",
+       "url": "https://single-market-economy.ec.europa.eu/single-market/goods/european-standards/harmonised-standards/machinery-mr_en"
+      },
+      {
+       "label": "iVT International",
+       "url": "https://www.ivtinternational.com/news/construction/caterpillar-launches-cs7-and-cp7-soil-compactors-for-the-european-market.html"
+      },
+      {
+       "label": "AI Insider",
+       "url": "https://theaiinsider.tech/2026/12/30/vertical-secures-15m-to-build-autonomous-ai-teammate-for-engineers/"
+      },
+      {
+       "label": "MotorBiscuit",
+       "url": "https://www.motorbiscuit.com/vet-accused-of-plotting-to-blow-up-excavators-at-adelaides-new-motogp-circuit/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "Un oubli de 1999 qui ouvre Linux en 2026, Grok qui aurait copié sur Claude, une Assemblée défigurée en pleine nuit, et un champion qui commente sa propre défaite",
+   "intro": "A: Bonjour, et bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, et des articles lus.\nA: Jeudi trente et un décembre, dernier café de l'année. On ouvre avec un message d'erreur en allemand qui donne les clés d'un serveur Linux.\nB: Ensuite, Grok aurait passé plus d'un an à copier sur Claude, pendant que leurs patrons signaient un contrat à plusieurs milliards. Et là-dessus, on ne sera pas d'accord.\nA: On parlera du site de l'Assemblée nationale, défiguré dans la nuit de mardi à mercredi. Et d'un faux entretien d'embauche qui a coûté plus de six milliards de dollars.\nB: Et d'un homme qui a battu l'IA en deux mille vingt-cinq, et qui raconte comment il s'est retrouvé dans la cabine des commentateurs.",
+   "outro": "A: Voilà pour ce jeudi. Ce qui manque.\nB: L'enquête sur Grok vient du New York Times, qu'on n'a pas pu ouvrir. On s'appuie sur trois reprises. Et comme elle concerne Anthropic, autant le dire : c'est un modèle d'Anthropic qui aide à écrire cette émission.\nA: L'article de Next sur les sites de l'État est réservé aux abonnés, on n'en a lu que le début. Et on n'a que des titres sur la cyberattaque chez Monoprix.\nB: Pour Google, le FBI enquêterait désormais sur le vol du code de Gemini. L'entreprise n'a toujours pas dit si les poids sont partis.\nA: On se retrouve l'année prochaine, c'est-à-dire demain. Bonne journée.\nB: Et si vous avez un Linux sous la main, vous savez quoi faire avant minuit.",
+   "chapters": [
+    {
+     "id": "glibc",
+     "title": "L'histoire du jour : une option invalide, en allemand",
+     "kicker": "Cybersécurité · 29 décembre",
+     "summary": "Les agents d'IA de Wakefield ont trouvé dans la glibc, la bibliothèque au cœur de la plupart des Linux, un oubli de 1999 qui permet à un utilisateur local de devenir administrateur. Le correctif date du 8 décembre. Il faut mettre à jour.",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "script": "A: Un terminal, une machine Debian. On tape « su », la commande qui sert à changer d'utilisateur, avec une option qui n'existe pas. Et on demande la réponse en allemand.\nB: Jusque-là, c'est une blague d'informaticien un vendredi soir.\nA: C'est un test, mené par des agents d'IA d'une start-up qui s'appelle Wakefield. Ils demandent aussi que la réponse soit écrite dans un très vieux format de texte, l'UTF-7. Un format des années quatre-vingt-dix, fait pour les messageries qui ne supportaient pas les accents.\nB: Et la machine répond « option invalide », en allemand.\nA: Oui. Mais avec quelque chose derrière. Des chiffres qui n'ont rien à faire là. Et ces chiffres, c'est l'agent qui les avait glissés dans sa demande.\nB: Ah. Donc le programme lit trop loin.\nA: Exactement. En mémoire, un texte se termine par un caractère invisible qui veut dire stop. En convertissant la phrase, la machine a traduit ce stop en lettres ordinaires. Du coup, plus rien n'arrête la lecture. Elle continue dans la mémoire, et elle tombe sur ce que l'utilisateur a écrit.\nB: Et comme « su » tourne avec les droits de l'administrateur, même quand c'est toi qui le lances, il exécute.\nA: En deux heures environ, les agents avaient les pleins pouvoirs sur la machine. Sans mot de passe.\nB: Le plus beau, c'est l'archéologie. Le réglage qui permet de choisir le format des messages arrive en août mille neuf cent quatre-vingt-dix-neuf. Un an plus tôt, le même développeur avait pensé à protéger le réglage voisin, celui de la langue. Celui-là, non.\nA: Et en septembre deux mille, deuxième chance. On dresse une liste des réglages dangereux à effacer avant de lancer un programme privilégié. Il n'y est pas.\nB: Il n'y est toujours pas vingt-six ans après. Mais pendant vingt ans, le trou était presque inexploitable. Il a fallu deux corrections, en deux mille vingt, sur tout autre chose. Elles ont eu un effet de bord : elles posaient le texte de l'utilisateur juste après le message.\nA: Donc un oubli du siècle dernier, puis une réparation de deux mille vingt. Chacune raisonnable. Ensemble, une porte.\nB: Dans quels cas ça marche ? C'est là qu'il faut être précis.\nA: Il faut déjà avoir un compte sur la machine. Ça n'ouvre pas un serveur depuis Internet. Il faut aussi que des traductions soient installées, ce qui est courant sur un poste de travail. Sur Debian douze, une tentative sur deux réussit. Sur Ubuntu, c'est plutôt une sur deux cents, mais un essai raté fait juste planter le programme. On recommence, et on y est en quelques secondes.\nB: Les images légères de conteneurs sont souvent à l'abri, parce qu'elles jettent les traductions. Avec une exception citée par Wakefield : les images officielles de la base de données Postgres.\nA: Le correctif existe depuis le huit décembre. L'entreprise l'a proposé elle-même, puis elle a attendu trois semaines avant de raconter. Elle affirme que la plupart des systèmes sont encore vulnérables.\nB: Et l'exploitation aurait coûté quelques centimes de calcul.\nA: C'est ce chiffre qui me gêne. Pas la faille. Le prix.\nB: Pour moi, c'est l'inverse. Vingt-six ans de relecture humaine ne l'avaient pas vue. Si ça coûte quelques centimes, on peut relire tout le reste.\nA: À condition d'installer les correctifs. Le verdict du jour tient en une ligne : mettez la glibc à jour, surtout si plusieurs personnes partagent la machine.",
+     "flag": "CVE-2026-136270. Récit fondé sur le billet de Wakefield, l'entreprise qui a trouvé la faille, et sur Numerama. Le code d'attaque n'a pas été publié : les taux de réussite viennent de l'entreprise.",
+     "sources": [
+      {
+       "label": "Wakefield",
+       "url": "https://wakefield.co/research/glibc-local-privilege-escalation"
+      },
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/cyberguerre/2410229-su-ou-sudo-sans-mot-de-passe-des-agents-ia-denichent-une-faille-enfouie-depuis-26-ans-dans-la-glibc-la-bibliotheque-au-coeur-de-linux.html"
+      }
+     ]
+    },
+    {
+     "id": "grok-claude",
+     "title": "Le débat : copier sur le voisin, est-ce voler ?",
+     "kicker": "IA · enquête du New York Times, 30 décembre",
+     "summary": "Selon le New York Times, des ingénieurs de SpaceX ont nourri Grok avec des réponses de Claude pendant plus d'un an, malgré l'interdiction d'Anthropic et plusieurs coupures d'accès. Les deux entreprises sont liées par un énorme contrat de calcul.",
+     "forme": "débat",
+     "ouverture": "fait",
+     "chute": "question",
+     "script": "B: Une machine qui en relit une autre pour trouver ses erreurs, c'est accepté. Une machine qui en recopie une autre pour devenir meilleure, c'est interdit par contrat. Et d'après le New York Times, SpaceX l'aurait fait pendant plus d'un an.\nA: On pose les faits. Le journal a parlé à plus d'une douzaine d'employés, actuels et anciens. Ils décrivent des équipes de centaines de personnes, qui comparaient les réponses de Claude et de Grok. Et parfois, elles versaient directement celles de Claude dans Grok.\nB: Ça s'appelle la distillation. Tu poses des milliers de questions à un modèle, tu gardes ses réponses, et tu t'en sers comme corrigé pour entraîner le tien. Un projet voulait récolter un million d'exemples de Claude en train de programmer. Il s'est arrêté à cent mille.\nA: Et il y a la partie feuilleton. En janvier, Anthropic coupe l'accès. Des ingénieurs continuent avec leurs comptes personnels. On les coupe aussi. Ils passent par un service intermédiaire.\nB: Puis au printemps, réconciliation. Anthropic a besoin de puissance de calcul, SpaceX en a. Contrat signé, accès rendu.\nA: Et en novembre, Anthropic découvre l'ampleur de la chose et se plaint. SpaceX coupe l'accès de ses propres équipes, et celles de Tesla avec. Certains le retrouvent quelques jours après. Ceux qui participaient directement, jamais.\nB: Avec un détail savoureux : Anthropic aurait obtenu un droit de regard sur l'usage que SpaceX fait de ses modèles.\nA: Alors, mon avis. Tu signes des conditions d'utilisation, on te ferme la porte, tu reviens par la fenêtre avec ton compte personnel. Ce n'est pas une zone grise. C'est un contournement, répété, en connaissance de cause.\nB: Sur le contournement, d'accord. Mais sur le fond, je ne te suis pas. Copier les réponses d'un modèle, ce n'est pas voler le modèle. Les poids n'ont pas bougé. Et tout le monde le fait. Elon Musk l'a dit sous serment en avril, à propos des modèles d'OpenAI : c'est une pratique courante.\nA: Que tout le monde le fasse, ce n'est pas un argument. C'est une description du problème.\nB: Alors en voilà un autre. Ces modèles ont été entraînés sur des livres, des articles, des forums, et rarement en demandant la permission. Quand un éditeur se plaint, on lui parle d'usage loyal. Et quand c'est leur propre texte qui sert de matière première, ça devient du vol ? Il faut choisir.\nA: C'est un bon argument contre l'hypocrisie. Pas en faveur de la distillation. Deux torts ne font pas une licence. Et il y a une différence : le romancier n'a rien signé avec personne. SpaceX, si.\nB: Donc le vrai grief, c'est le contrat, pas la copie.\nA: Oui. Et la sécurité, aussi. Quand tu recopies les réponses d'un modèle, tu prends ses capacités, pas forcément ses garde-fous.\nB: Ça, je te l'accorde. Mais je trouve que l'interdiction arrange bien les premiers arrivés. Celui qui a payé pour apprendre veut empêcher que les autres apprennent moins cher. Dans l'industrie, on a toujours démonté la machine du concurrent.\nA: Démontée après l'avoir achetée. Sans promettre de ne pas l'ouvrir.\nB: Touché. Reste une ironie que personne n'a cherchée. Si tous les contrats vont au bout, Anthropic pourrait verser plus de cent milliards de dollars à SpaceX d'ici deux mille vingt-neuf.\nA: Donc le client paie le fournisseur, qui recopie le client. Et aucun des deux ne peut claquer la porte. Tu ferais quoi, toi, à la place d'Anthropic ?",
+     "flag": "Enquête du New York Times non lue directement : on s'appuie sur Reuters, Engadget et Notebookcheck. Ni SpaceX ni Anthropic n'avaient répondu à ces médias. Transparence : cette émission est rédigée avec un modèle d'Anthropic, partie prenante de l'affaire.",
+     "sources": [
+      {
+       "label": "Engadget",
+       "url": "https://www.engadget.com/2360256/spacex-reportedly-used-anthropics-ai-models-to-train-grok/"
+      },
+      {
+       "label": "Reuters via Yahoo Finance",
+       "url": "https://ca.finance.yahoo.com/news/spacex-covertly-used-anthropic-ai-165400475.html"
+      },
+      {
+       "label": "Notebookcheck",
+       "url": "https://www.notebookcheck.net/SpaceX-lifted-Claude-to-train-Grok-until-Anthropic-cut-access.1492331.0.html"
+      }
+     ]
+    },
+    {
+     "id": "assemblee",
+     "title": "Un personnage aux cheveux roses à la place de l'hémicycle",
+     "kicker": "Cybersécurité · 30 décembre",
+     "summary": "Dans la nuit de mardi à mercredi, les sites de l'Assemblée nationale et des législatives ont été défigurés. Un pirate dit vendre 35 millions d'enregistrements, le vol n'est pas confirmé. Le Premier ministre assume de débrancher des services par précaution.",
+     "forme": "analyse",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "A: Il ou elle se fait appeler 0xRuby. Personne ne connaît son identité. Mais dans la nuit de mardi à mercredi, quiconque allait sur le site de l'Assemblée nationale voyait son pseudo, sur fond noir, avec un personnage aux cheveux roses.\nB: Et la même chose sur le site des dernières élections législatives.\nA: Au matin, les deux étaient en maintenance. Le parquet de Paris a ouvert une enquête, confiée à la police spécialisée. Une plainte de la présidente de l'Assemblée est annoncée.\nB: Attends, un défaçage, c'est l'équivalent d'un tag sur la façade. C'est visible, c'est vexant, mais ça ne dit pas qu'on est entré dans les bureaux.\nA: C'est vrai, et c'est pour ça qu'il faut séparer deux choses. Le tag, tout le monde l'a vu. Le vol, c'est le pirate qui l'affirme. Il a mis en vente ce qu'il dit être les bases des deux sites : trente-cinq millions de lignes et presque soixante mille comptes.\nB: Trente-cinq millions de lignes, ce n'est pas trente-cinq millions de personnes.\nA: Non. Et une partie est déjà publique, c'est le principe d'un parlement. Ce qui l'est moins, ce sont les inscriptions aux visites. Le site FrenchBreaches a regardé un échantillon : des noms, des dates de naissance, des téléphones, des mots de passe brouillés.\nB: La classe de quatrième qui a visité l'hémicycle.\nA: On n'en sait rien, on ne sait pas qui est dedans. L'Assemblée ne confirme pas de vol, et l'analyse est en cours avec l'Anssi. Aucun élément ne laisse penser que des résultats d'élection aient été touchés.\nB: C'est la phrase qu'il faut garder, celle-là. Parce que l'année qui arrive, c'est la présidentielle.\nA: Le même pirate revendique aussi le cadastre, visité la nuit du vingt-trois au vingt-quatre. Là, Bercy a confirmé une intrusion et un vol. On demande au pirate si c'était difficile. Il répond : trop facile. Et sa motivation : l'argent.\nB: Qu'est-ce que répond l'État ?\nA: Sébastien Lecornu parle d'une vague sans précédent, et d'attaques industrialisées par l'IA. Et surtout, il assume une méthode : quand une attaque est détectée, on débranche. Il prévient que les Français devront encore accepter ces coupures.\nB: Honnêtement, je préfère ça. Un service fermé une journée, c'est pénible. Une base copiée, c'est pour toujours.\nA: Sur le geste, oui. Mais fais la liste du mois. Les amendes, le cadastre, les messageries du ministère de l'Intérieur, et des dizaines de sites en maintenance avant Noël. Si l'interrupteur devient l'outil principal, c'est que les autres manquent. Débrancher, c'est une réponse à l'incident. Ce n'est pas une politique de sécurité.\nB: Et ça a un coût qu'on ne voit pas. Celui qui n'a que le site pour faire sa démarche, il attend.\nA: Rappel utile, si vous avez réservé une visite ces dernières années : pas de panique, mais méfiance envers les courriels très bien renseignés. Une date de naissance et un numéro de téléphone, ça suffit pour fabriquer un message crédible.",
+     "flag": "Les volumes viennent du pirate et d'un échantillon analysé par FrenchBreaches, pas d'une source officielle. L'article de Next sur les sites débranchés n'a été lu que partiellement (réservé aux abonnés).",
+     "sources": [
+      {
+       "label": "franceinfo",
+       "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html"
+      },
+      {
+       "label": "Actu17",
+       "url": "https://actu17.fr/faits-divers/trop-facile-le-pirate-presume-de-l-assemblee-nationale-dit-vendre-des-donnees-d-elus-et-de-visiteurs.html"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/brief-article/le-site-de-lassemblee-nationale-en-maintenance-apres-un-piratage/"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/276188/face-aux-cyberattaques-letat-debranche-des-sites-et-previent-que-ce-nest-pas-fini/"
+      }
+     ]
+    },
+    {
+     "id": "binance",
+     "title": "Deuxième entretien, premier virus",
+     "kicker": "Cybersécurité · bilan 2026",
+     "summary": "Séoul estime que la Corée du Nord a volé l'équivalent de sept milliards de dollars en cryptomonnaies en 2026, un record. L'essentiel vient de Binance, où tout a commencé par un faux entretien d'embauche.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "image",
+     "script": "B: Sept milliards de dollars, ou presque. C'est ce que la Corée du Nord aurait volé en cryptomonnaies cette année, selon les services de renseignement de Séoul. Un record. Et neuf dixièmes viennent d'un seul coup : Binance, le vingt-neuf octobre.\nA: Et là aussi, on pourrait croire à une prouesse technique. Pas du tout. Ça commence en septembre par une offre d'emploi.\nB: Raconte, parce que c'est un cas d'école.\nA: Un ingénieur logiciel de Binance passe un entretien. D'abord avec une personne des ressources humaines. Puis un second tour, avec le patron de l'entreprise. Ni l'une ni l'autre n'existe. L'entreprise non plus.\nB: Et vers la fin du second entretien, on lui demande de télécharger un petit exercice.\nA: Sur son ordinateur de travail. L'exercice contient un logiciel malveillant. Et on attend. Le vingt octobre, donc un mois plus tard, les intrus se servent de ce poste pour en prendre deux autres. Ceux d'ingénieurs qui travaillent sur les portefeuilles de la plateforme.\nB: En utilisant l'outil d'IA interne de Binance. Ils sont entrés dans la maison, et ils ont demandé leur chemin à l'assistant.\nA: Neuf jours après, l'argent part. La plus grande partie en moins de quatre heures.\nB: Ce qui suit est une course. Certaines de ces monnaies sont émises par des sociétés qui peuvent geler les jetons. D'autres, comme l'Ether, non. Donc les voleurs échangent les premières contre les secondes à toute vitesse. Trois cents millions de dollars en une vingtaine de minutes. Quitte à perdre plus de dix pour cent au change.\nA: On a déjà vu des soldes moins agressifs. Et les clients ?\nB: Remboursés. Binance a remis plus de six milliards de sa poche. Et en face, un peu moins de trois milliards auraient été gelés ou récupérés, d'après son avocat.\nA: Combien le régime a pu convertir en argent utilisable, on ne le sait pas.\nB: Ce qui me frappe, c'est le rapport entre la cible et l'outil. Des milliards protégés par des mathématiques. Et le point d'entrée, c'est quelqu'un qui se dit qu'il gagnerait peut-être mieux sa vie ailleurs.\nA: Et qui ne peut pas demander conseil à son service de sécurité. Tu te vois lui écrire : bonjour, je passe un entretien chez un concurrent, est-ce que ce fichier est propre ?\nB: C'est très bien vu de leur part. Ils ont choisi la seule situation où la victime a intérêt à se taire.\nA: Séoul prévoit la même chose pour deux mille vingt-sept, avec des outils de piratage plus autonomes. Mais je garde cette image plus simple. Un ingénieur en visioconférence, bien habillé, qui répond poliment aux questions d'un patron qui n'existe pas.",
+     "flag": "Estimation des services de renseignement sud-coréens. Le récit de l'intrusion vient de Binance, via Cybernews, repris par BreachNews. Binance n'a pas désigné publiquement de coupable ; le FBI accuse la Corée du Nord.",
+     "sources": [
+      {
+       "label": "BreachNews",
+       "url": "https://breachnews.com/cyber-attacks/north-korea-record-6-95-billion-crypto-theft-2026-nis/"
+      },
+      {
+       "label": "Bitcoin Magazine",
+       "url": "https://bitcoinmagazine.com/news/south-koreas-nis-puts-north-koreas-2026"
+      }
+     ]
+    },
+    {
+     "id": "psyho",
+     "title": "Le dernier programmeur passe au micro",
+     "kicker": "IA · 29 décembre",
+     "summary": "Przemysław Dębiak, dit Psyho, seul humain devant l'IA d'OpenAI en 2025 à Tokyo, raconte en sept dates comment la machine l'a dépassé. En décembre, un modèle public a surpassé en 13 minutes les meilleures solutions d'un concours de 34 heures.",
+     "forme": "portrait",
+     "ouverture": "citation",
+     "chute": "question",
+     "script": "B: « Il m'est désormais difficile de suivre. » Celui qui écrit ça s'appelle Przemysław Dębiak. Dans le monde des concours de programmation, on le connaît sous le nom de Psyho.\nA: Et ce n'est pas n'importe quel dépassé.\nB: Non. En juillet deux mille vingt-cinq, à Tokyo, il était le seul humain à finir devant l'IA d'OpenAI. Dix heures d'épreuve, après avoir dormi une dizaine d'heures en trois jours. Il avait aussi travaillé chez OpenAI, autrefois, sur un robot qui jouait à un jeu vidéo.\nA: Des concours de quoi, précisément ?\nB: Des problèmes sans solution parfaite. Imagine une tournée de livraison : tu cherches le trajet le plus court, et tu ne sais jamais si tu as trouvé le meilleur. Chacun rend sa réponse, et la machine donne un score.\nA: D'accord. Et mardi, il a publié son journal de bord.\nB: Sept dates. Début deux mille vingt-trois, l'assistant de code est « presque inutile ». En deux mille vingt-cinq, ça aide sur de tout petits bouts, lentement, avec des erreurs. Début deux mille vingt-six, ça avance, mais ça produit une bouillie impossible à entretenir. En septembre, un bond, avec une réserve : il manque le flair, il faut un humain pour donner le cap.\nA: Et en novembre, c'est de lui qu'il doute.\nB: Oui. Pour la première fois, il n'est plus sûr que son intuition vaille mieux que celle de la machine. Et en décembre, avec le dernier modèle d'OpenAI, il dit qu'il lui est presque impossible d'apporter quoi que ce soit.\nA: C'est un ressenti. Il a mesuré ?\nB: Il a rejoué la finale de cette année. L'épreuve avait duré trente-quatre heures, et les participants avaient le droit d'utiliser l'IA. Il a donné le même problème au modèle public. En treize minutes, il avait dépassé les meilleures solutions du concours.\nA: Là, je t'arrête. Le modèle est sorti cinq mois après la finale. Le problème et ses solutions étaient peut-être dans ce qu'il a appris.\nB: Possible, on n'en sait rien, et l'article le dit. Mais il a refait des essais sur quatre autres concours, avec dix-huit modèles. Trois ont battu le meilleur humain à chaque fois. Ces concours réunissent environ cinq cents personnes, à qui l'IA est interdite.\nA: Même objection pour ceux-là, je suppose. Et puis, ce sont des épreuves notées. Tout est là. Une machine qui peut essayer mille fois et lire son score à chaque essai, elle est chez elle. Mon travail à moi n'affiche pas de score.\nB: Le tien non. Mais la recherche en apprentissage automatique, si. C'est ce que Psyho pointe : tester une idée, mesurer, recommencer, ça ressemble beaucoup au métier de ceux qui fabriquent ces modèles.\nA: C'est lui qui le dit, et c'est l'endroit où il faut écouter. Pas parce que c'est prouvé. Parce qu'il connaît les deux côtés.\nB: Il garde de l'humour, à froid. Il fait remarquer qu'il n'a techniquement jamais perdu contre la machine. En juillet, il commentait la finale. Alors il conserve son titre dans sa présentation : le dernier programmeur de l'humanité.\nA: Et toi, tu y lis une fin ou un déplacement ? Quand la réponse devient facile, qui choisit la question ?",
+     "flag": "Témoignage d'un seul homme, ancien salarié d'OpenAI, dans une discipline où chaque solution reçoit une note. On ignore si le problème rejoué figurait dans les données d'entraînement du modèle.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2410101-il-mest-desormais-difficile-de-suivre-il-avait-battu-lia-dopenai-en-2025-ce-champion-de-code-raconte-comment-elle-la-depasse.html"
+      }
+     ]
+    },
+    {
+     "id": "photos",
+     "title": "Mille modifications en cinq semaines, et un homme qui relit",
+     "kicker": "IA et logiciel · 30 décembre",
+     "summary": "Microsoft raconte la réécriture de l'application Photos de Windows 11 par des agents d'IA. Le code est venu vite, les bugs corrigés revenaient, et l'année est passée à construire de quoi vérifier.",
+     "forme": "explication",
+     "ouverture": "annonce",
+     "chute": "verdict",
+     "script": "A: Pour une réponse à cette question, Microsoft vient de publier le bilan d'un chantier très ordinaire. L'application Photos de Windows, celle qui affiche les images de vacances.\nB: En mars, l'équipe part d'une page blanche, sur une semaine de concours interne. L'interface est écrite par des agents d'IA. À la fin de la semaine, ça fonctionne. Cinq semaines après, le projet compte environ mille modifications, la plupart faites par les agents.\nA: Voilà la partie qu'on met dans la présentation. Et ensuite ?\nB: Ensuite, les vignettes refusent de se charger quand on fait défiler. Des fonctions doivent être retirées. Et surtout, les agents ont une habitude pénible : ils réintroduisent des bugs qu'on avait déjà corrigés.\nA: Parce qu'ils ne se souviennent pas. Tu corriges, tu expliques, et le lendemain c'est un nouveau stagiaire. Très rapide, très poli, et amnésique.\nB: Donc l'équipe a fabriqué une mémoire. Une base de connaissances, avec une consigne numéro un : la vitesse de l'application passe avant tout. Puis des modes d'emploi pour que l'agent sache lancer le logiciel, faire une capture d'écran, lire les mesures. Et un banc d'essai qui fait défiler une photothèque de quarante-sept mille images.\nA: Tu te rends compte de ce que tu décris ? Des consignes écrites, des procédures, des tests automatiques, une relecture. C'est ce qu'on réclame dans toutes les équipes depuis trente ans.\nB: Et que personne n'avait le temps de faire. C'est ça qui est drôle. Il a fallu des agents pour que ça devienne obligatoire.\nA: La phrase importante de Microsoft, je la reformule : la limite du code écrit par des agents, c'est la vitesse à laquelle on peut le vérifier.\nB: Depuis juin, la chaîne tourne presque seule. Les agents prennent des tâches validées par l'équipe, proposent un plan, écrivent, testent, répondent aux remarques. Et à la fin, quelqu'un dit oui ou non.\nA: C'est ce quelqu'un qui m'intéresse. Mille modifications, c'est mille fois « oui ». Au bout de combien de temps on arrête de lire ? Un relecteur fatigué, c'est un tampon.\nB: C'est un risque réel. Mais c'est aussi un déplacement du métier que je trouve sain. On passe moins de temps à taper, plus à dire ce qui est acceptable et à construire l'instrument qui le prouve.\nA: Sur une visionneuse de photos, un bug, c'est une image qui manque. Il faut le garder en tête avant de transposer à un logiciel qui commande une machine.\nB: Notre verdict commun, pour une fois. Le gain est crédible, il n'est pas chiffré. Et il ne vient pas des agents seuls. Il vient du banc d'essai.",
+     "flag": "Bilan publié par Microsoft, qui vend un des outils utilisés, et lu à travers l'article de Next. Pas de comparaison chiffrée avec une équipe sans agents.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/276049/microsoft-raconte-comment-les-agents-ia-ont-reecrit-linterface-de-photos/"
+      }
+     ]
+    },
+    {
+     "id": "neoclouds",
+     "title": "Quand ton fournisseur est aussi ton banquier",
+     "kicker": "Puces et industrie · 30 décembre",
+     "summary": "The Verge décrit la fragilité des « neoclouds », ces loueurs de puces portés par Nvidia. Dettes gagées sur les puces, clients qui construisent leurs propres centres, et Nvidia qui veut louer en direct.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "ouverture",
+     "script": "B: Toutes ces IA tournent quelque part. Mais qui possède les machines, et avec quel argent ?\nA: Pose le décor. On a parlé des géants. Là, c'est l'étage du dessous.\nB: On les appelle les neoclouds. CoreWeave est la plus connue. Elles achètent des puces à Nvidia, les installent, et louent la puissance de calcul à ceux qui entraînent des modèles. Et Nvidia les a aidées à grandir. Parce que face à Microsoft, Google ou Amazon, un vendeur préfère avoir beaucoup de petits clients que quatre énormes qui négocient.\nA: Aidées comment ?\nB: De toutes les façons possibles. Nvidia est actionnaire de CoreWeave. Elle lui vend ses puces. Elle a aidé à sauver son entrée en Bourse. Elle s'est engagée à racheter de la capacité invendue. Et il lui arrive de louer les puces qu'elle vient de vendre.\nA: Donc le fournisseur est aussi l'actionnaire, le garant et le client. En comptabilité domestique, ça s'appelle se prêter de l'argent à soi-même.\nB: C'est la version sévère. La version aimable, c'est un industriel qui finance son réseau, comme un brasseur finance des cafés.\nA: Sauf que le café ne met pas ses chaises en gage pour acheter des chaises. Ces entreprises empruntent en donnant leurs puces en garantie. Et combien vaut une puce dans trois ans ? Même Jensen Huang a dit les deux. Une année, que l'ancienne génération ne vaudrait plus rien. L'année d'après, que ce sont des biens durables.\nB: Pour l'instant, le marché lui donne raison sur le second point : le prix des anciennes puces continuerait de monter jusqu'en deux mille vingt-huit. Mais les nuages arrivent en même temps. Les taux montent. La dette de CoreWeave a plus que triplé en un an. Et ses plus gros clients construisent leurs propres centres.\nA: Et Nvidia change de métier. On en parlait la semaine dernière : elle veut louer ses puces elle-même, pour savoir où elles finissent. Pour un loueur, voir son fournisseur ouvrir une agence en face, ce n'est pas un détail.\nB: Il y a aussi une phrase dans ses derniers comptes trimestriels. Si les chantiers prennent du retard, la promesse de racheter la capacité ne tient plus. Mardi, Pression Pilote racontait le campus de Nscale, en pause faute de financement. C'est exactement ce genre de cas.\nA: Alors, c'est une bulle ?\nB: Je ne le dirais pas comme ça. La demande est réelle. CoreWeave se dit financée jusqu'à la fin de deux mille vingt-sept. Et si le voisinage bloque les nouveaux centres, ceux qui existent prennent de la valeur. Ce sont les derniers arrivés qui m'inquiètent.\nA: Moi, c'est la boucle. Si un loueur tombe, les labos perdent du calcul, et Nvidia perd un client, un investissement et une garantie le même jour. Un risque réparti sur dix entreprises qui se tiennent par la main, ce n'est pas un risque réparti.\nB: Il y a un rendez-vous à noter. Le Sénat américain veut entendre le conseil d'administration de Nvidia avant la fin janvier. On saura peut-être combien de promesses ont été écrites, et combien ont été seulement dites.",
+     "flag": "Analyse de The Verge, lue presque en entier. Les prévisions de dépenses de CoreWeave viennent d'estimations d'analystes compilées par Bloomberg. Suite de nos chapitres sur la location de puces par Nvidia et sur Nscale.",
+     "sources": [
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : un renard qui remonte, une souris de secours, six cents satellites pour la Lune",
+     "kicker": "En bref · 30 décembre",
+     "summary": "Firefox attribue plus de 8 millions d'utilisateurs à l'écran de choix européen. Asus conseille de retirer un pilote de touchpad sur 239 vieux modèles. SpaceX demande un réseau lunaire de 605 satellites. Google retire Camera Coach des Pixel.",
+     "forme": "brèves",
+     "ouverture": "fait",
+     "chute": "transition",
+     "script": "A: On finit léger. Firefox dit avoir gagné plus de huit millions d'utilisateurs en Europe, grâce à une simple fenêtre.\nB: L'écran de choix du navigateur, imposé par le règlement européen sur les marchés numériques.\nA: Voilà. On demande aux gens ce qu'ils veulent, et certains répondent autre chose que le nom déjà installé. Le patron de Mozilla raconte aussi l'inverse. Quand Windows pousse sa petite bulle « ça marche mieux avec Edge », il dit avoir perdu un million d'utilisateurs.\nB: Le renard reste petit. Un peu plus de quatre pour cent en Europe, moins de trois aux États-Unis. Mais l'écart entre les deux raconte quelque chose.\nA: Deuxième brève, pour ceux qui gardent leurs ordinateurs. Asus a listé plus de deux cents vieux portables dont le pilote du pavé tactile a une faille. Lundi, la marque conseillait carrément d'arrêter de s'en servir.\nB: De s'en servir comme touchpad ?\nA: De s'en servir comme ordinateur. Mercredi, la consigne était redescendue : désinstaller le pilote. Il faut déjà un compte sur la machine pour exploiter la faille. Ne jetez rien. Lancez l'outil d'Asus, et gardez une souris à portée de main, parce que personne ne dit ce que devient le pavé après.\nB: Troisième, plus haut. SpaceX demande l'autorisation d'installer un réseau autour de la Lune. Près de trois cents satellites en orbite lunaire, et un peu plus de trois cents entre la Lune et nous. Avec des caméras qui filmeraient la surface presque en direct.\nA: Et les projets européen, américain et japonais, qui devaient justement parler la même langue ?\nB: Le dossier n'en dit pas un mot. Il promet de travailler avec la NASA. Pour l'instant, ce n'est qu'une demande.\nA: Dernière chose, une petite disparition. Google retire des téléphones Pixel la fonction Camera Coach, une IA qui apprenait à mieux cadrer. Elle datait du modèle dix, l'an dernier. Fin le trente et un janvier.\nB: C'est la deuxième fonction vedette de ce téléphone qui s'en va. On l'avait présentée comme un professeur particulier.\nA: Le professeur a pris sa retraite avant l'élève. On range les tasses.",
+     "flag": "Le chiffre de Firefox est revendiqué par Mozilla. Le Pixel : article de The Verge lu dans son résumé seulement.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/276213/firefox-a-gagne-plus-de-8-millions-dutilisateurs-grace-au-dma/"
+      },
+      {
+       "label": "Korben",
+       "url": "https://korben.info/asus-faille-touchpad-pilotes.html"
+      },
+      {
+       "label": "Next",
+       "url": "https://next.ink/276189/spacex-veut-lancer-un-reseau-de-satellites-pour-les-communications-lunaires-lunarlink/"
+      },
+      {
+       "label": "The Verge",
+       "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Ce que douze verres font à une séance, pourquoi une nuit courte se paie l'après-midi, le seuil des six semaines, et une créatine qui aide la jambe mais pas le cycliste",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nTrente et un décembre. Ce soir, la plupart des salles ferment tôt, et demain elles seront vides. Après-demain, elles déborderont. Le fil de l'épisode, c'est ce passage : la soirée, la nuit courte, la reprise, et les habitudes qui tiennent ou ne tiennent pas.\n\nOn commence par l'alcool après la séance, mesuré à la biopsie. Ensuite, le sommeil, avec une réponse assez pratique sur l'heure à laquelle s'entraîner demain. Puis on regardera combien de semaines il faut pour qu'une inscription devienne une habitude. En deuxième partie, trois choses qu'on achète en janvier : la whey, la créatine et les bandelettes pour le nez. Entre les deux, le portrait en chiffres d'un très bon crossfitteur, avec une surprise sur le gabarit. Et quatre études en bref, du fer jusqu'à l'altitude.",
+   "outro": "Voilà pour ce soir.\n\nJ'ai lu en entier l'étude sur l'alcool et celle sur le sommeil. Pour toutes les autres, seulement les résumés, et je l'ai dit au passage. J'ai écarté une pile d'articles sur les ventres plats et les meilleurs exercices pour les épaules. Ils n'avaient rien mesuré.\n\nSi tu ne devais garder qu'une phrase de l'année : la régularité bat l'intensité, et elle pardonne une soirée. Belle soirée, bonne séance quand elle viendra, et bonne année.",
+   "chapters": [
+    {
+     "id": "alcool",
+     "title": "L'étude : douze verres après la séance",
+     "kicker": "Récupération · fond, lue dans le texte",
+     "summary": "En Australie, huit hommes actifs font une grosse séance puis boivent de l'alcool, avec ou sans protéines. Pendant les huit heures qui suivent, la fabrication de muscle baisse d'environ un quart avec les protéines, et de plus d'un tiers sans.",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "script": "Evelyn Parr et ses collègues, à Melbourne, ont fait une expérience que beaucoup d'équipes de sport font tous les samedis, mais avec un protocole. Huit hommes actifs. Une séance sérieuse. Et ensuite, à boire.\n\nLa séance d'abord. Huit séries de cinq au leg extension, lourd. Puis une demi-heure de vélo, puis dix sprints de trente secondes. On est assez proche de ce que donne un match, ou une classe de CrossFit un peu longue.\n\nChacun a fait l'expérience trois fois, dans trois conditions. Une fois avec vingt-cinq grammes de whey juste après, et encore vingt-cinq grammes quatre heures plus tard. Une fois avec les mêmes protéines et de l'alcool. Une fois avec de l'alcool et du sucre à la place des protéines. La dose est énorme : l'équivalent d'une douzaine de verres. Les chercheurs ne l'ont pas choisie au hasard, c'est à peu près ce que des sportifs d'équipe déclarent boire un soir de fête.\n\nPuis on prélève de minuscules morceaux de cuisse, au repos, deux heures après, et huit heures après. On mesure à quelle vitesse le muscle fabrique ses protéines contractiles, celles qui tirent.\n\nLa séance a fait son travail dans les trois cas. La fabrication augmente toujours par rapport au repos. L'alcool n'éteint donc pas la lumière. Mais il la baisse. Avec protéines et alcool, c'est environ un quart de moins qu'avec les protéines seules. Avec alcool et sucre, plus d'un tiers de moins.\n\nLes auteurs parlent d'un sauvetage partiel. Manger des protéines limite la casse, ça ne l'annule pas. Et ils ajoutent une remarque de bon sens. Dans la vraie vie, celui qui boit douze verres ne pense pas à son shaker. Le troisième cas est donc le plus réaliste.\n\nIl faut maintenant dire ce que cette étude ne montre pas. Elle porte sur huit personnes, tous des hommes. Elle ne teste pas deux verres. Elle ne dit pas si, au bout de six mois, on a perdu du muscle. Elle montre une fenêtre de huit heures, un soir, avec une dose que personne ne devrait considérer comme normale.\n\nDonc mon verdict est double. Sur le mécanisme, c'est prometteur, et cohérent avec ce qu'on voit chez l'animal. Sur la portée, c'est limité : une soirée dans l'année pèse très peu face à cent cinquante séances. En revanche, si c'est tous les samedis après la grosse séance, on touche à la meilleure fenêtre de la semaine, à chaque fois.",
+     "flag": "Huit hommes seulement, une dose très élevée (1,5 g d'alcool par kilo), un seul moment mesuré. L'étude ne mesure ni la force ni la masse musculaire à long terme. Ce n'est pas un conseil de consommation.",
+     "sources": [
+      {
+       "label": "PLOS One (Parr et al., 2014)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3922864/"
+      }
+     ]
+    },
+    {
+     "id": "sommeil",
+     "title": "À tester : demain, le matin plutôt que le soir",
+     "kicker": "Sommeil · fond, lue dans le texte",
+     "summary": "Une méta-analyse de 69 publications sur la perte de sommeil : performance en baisse d'environ 7 % en moyenne. Se coucher tard abîme moins que se lever trop tôt, et l'effet grandit avec les heures passées éveillé.",
+     "forme": "mode d'emploi",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Et la nuit qui suit ? On sait qu'on dormira peu. À quelle heure faut-il s'entraîner le lendemain, si on y tient ?\n\nLa réponse vient d'une équipe de Griffith, en Australie, qui a rassemblé soixante-neuf publications et plus de deux cents mesures. Dans toutes, on compare une nuit normale à une nuit de six heures ou moins, puis on teste. Force, sprints, endurance, intervalles, adresse.\n\nEn moyenne, on perd environ sept pour cent. L'adresse souffre bien plus que le reste, avec une chute d'une vingtaine de pour cent. Retiens ça pour les snatchs et les double unders.\n\nMais la moyenne cache deux choses utiles. La première, c'est la façon de perdre le sommeil. Se coucher tard et se lever à l'heure habituelle : l'effet est faible, et pour la force et les sprints on ne le distingue pas. Se coucher à l'heure et se lever beaucoup trop tôt, ou ne pas dormir du tout : là, ça baisse nettement. Mieux vaut un coucher à deux heures qu'un réveil à quatre.\n\nLa deuxième, c'est le compteur. Après une mauvaise nuit, on perd environ un demi pour cent par heure passée debout. Les tests faits le matin s'en sortent plutôt bien. Ceux de l'après-midi trinquent, alors que d'habitude, c'est l'après-midi qu'on est le meilleur.\n\nÇa donne un mode d'emploi en trois points pour demain.\n\nUn, ne mets pas de réveil. Si la nuit est courte, qu'elle soit courte au début, pas à la fin.\n\nDeux, si tu t'entraînes, fais-le dans les heures qui suivent le lever. N'attends pas seize heures en espérant aller mieux. Le temps joue contre toi.\n\nTrois, choisis du simple. Du rameur, du vélo, une charge que tu connais, des mouvements sans vitesse ni précision. Garde la barre au-dessus de la tête pour samedi.\n\nEt il y a une limite à dire clairement. Ces études parlent de sommeil, pas d'alcool. Quelqu'un qui a bu n'a pas seulement peu dormi. Il est peut-être déshydraté, ses réflexes sont moins bons, et aucune de ces moyennes ne le décrit. Dans ce cas, la bonne séance s'appelle une marche, et elle compte.",
+     "flag": "Environ 90 % d'hommes dans les études, résultats très dispersés d'une étude à l'autre. L'analyse ne porte pas sur le sommeil après avoir bu.",
+     "sources": [
+      {
+       "label": "Sports Medicine (Craven et al., 2022)",
+       "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9584849/"
+      }
+     ]
+    },
+    {
+     "id": "habitude",
+     "title": "L'étude : quatre fois par semaine, pendant six semaines",
+     "kicker": "Comportement · résumés",
+     "summary": "111 nouveaux inscrits en salle, suivis douze semaines : l'habitude s'installe à partir de quatre séances par semaine pendant six semaines. Régularité et simplicité comptent plus que l'envie. Une étude de 2026 montre que les messages WhatsApp n'y changent rien.",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "script": "Sept pour cent de visites en moins, chaque semaine. C'est la pente mesurée cet automne chez soixante et un nouveaux inscrits de deux clubs, badge à l'appui. Pas une chute brutale. Une petite fuite, régulière, qui commence tout de suite.\n\nLes chercheurs avaient un remède à tester. Des messages WhatsApp pendant trois semaines, bien écrits, encourageants, envoyés au bon moment. La moitié du groupe en a reçu, l'autre non. Résultat : la même pente. Le téléphone n'a rien retenu.\n\nAlors, qu'est-ce qui retient ? Une étude canadienne plus ancienne donne une piste. Cent onze nouveaux inscrits, suivis pendant douze semaines, avec une question derrière chaque questionnaire : à partir de quand y vas-tu sans te le demander ? C'est ça, une habitude. Pas de la motivation, mais l'absence de débat.\n\nLeur seuil est exigeant. Au moins quatre séances par semaine, pendant six semaines. En dessous, on peut très bien progresser, mais le geste reste une décision, et une décision se renégocie chaque soir de pluie.\n\nLe plus instructif, ce sont les ingrédients. Quatre facteurs annoncent la solidité de l'habitude. La régularité, d'abord : mêmes jours, même heure. Ensuite la simplicité de ce qu'on fait. Puis le lieu. Et en dernier, le plaisir. Il compte, mais moins que les trois autres.\n\nPour quelqu'un qui programme, c'est une petite leçon. On accueille souvent les nouveaux de janvier avec de la variété, des mouvements techniques, une séance différente chaque jour. C'est ce qui nous plaît, à nous. Pour eux, chaque nouveauté est une raison de plus d'hésiter. Six semaines presque ennuyeuses, avec le même échauffement et cinq mouvements, auraient plus de chances de les garder.\n\nTout ça mérite de la prudence. La première étude repose sur ce que les gens disent d'eux-mêmes. Et ceux qui viennent quatre fois par semaine étaient peut-être déjà différents en poussant la porte. Le chiffre de six semaines est un ordre de grandeur, pas une date d'examen.\n\nMais il a une vertu. Il déplace l'objectif. En janvier, le but n'est pas d'être en forme le trente et un. C'est qu'à la mi-février, la question « est-ce que j'y vais ? » ait cessé de se poser. L'intensité peut attendre jusque-là. L'habitude, non.",
+     "flag": "Lu dans les résumés. La première étude (2015) repose sur des questionnaires, la seconde (2026) sur 61 personnes et des entrées en salle enregistrées. Ce sont des associations, pas des preuves de cause.",
+     "sources": [
+      {
+       "label": "PubMed 25851609",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/25851609/"
+      },
+      {
+       "label": "PubMed 42886855",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42886855/"
+      }
+     ]
+    },
+    {
+     "id": "profil",
+     "title": "La perf : soixante très bons crossfitteurs au laboratoire",
+     "kicker": "CrossFit · résumé",
+     "summary": "À Bâle et Zurich, 60 athlètes du top 5 % de l'Open passent tous les tests. Les mesures de force classiques prédisent très mal le résultat à l'Open. Le gabarit compte, avec un avantage aux membres courts, et le moteur compte chez les femmes, pas chez les hommes.",
+     "forme": "portrait",
+     "ouverture": "fait",
+     "chute": "image",
+     "script": "Le meilleur squatteur du groupe n'est pas forcément le mieux classé. On l'avait vu avec Fran la semaine dernière. Une étude suisse le confirme à plus grande échelle, avec des gens qui, eux, viennent depuis longtemps sans se poser la question.\n\nTrente hommes et trente femmes, tous dans les cinq premiers pour cent de l'Open. Il y a même sept demi-finalistes et trois finalistes des Games. On les a fait passer par à peu près toutes les machines du laboratoire. Force des jambes et du tronc. Tirage isométrique à mi-cuisse, la position la plus forte du soulevé de terre. Détente verticale. Consommation maximale d'oxygène. Et un test de trois minutes à fond sur un vélo, qui est une assez bonne définition d'un mauvais moment.\n\nCe que donne le portrait, c'est un athlète complet, sans extrême. Un homme médian pousse plus de trois cents watts à sa puissance critique, c'est-à-dire l'intensité qu'on peut tenir longtemps avant que tout se dérègle. C'est très solide. Ce n'est pas un cycliste professionnel, et il tire bien plus fort que lui.\n\nPuis on cherche ce qui sépare les meilleurs des simplement excellents. Et la force mesurée en laboratoire n'explique presque rien, ni chez les hommes ni chez les femmes. La consommation d'oxygène, elle, compte chez les femmes, et pas chez les hommes. Pour ces derniers, les auteurs n'ont pas trouvé de lien.\n\nCe qui ressort le plus clairement, c'est le gabarit. Les membres plus courts sont un avantage. On comprend vite pourquoi. Au thruster, la barre fait moins de chemin. À la traction, le corps aussi. Sur une répétition, c'est quelques centimètres. Sur cent cinquante, c'est un étage de plus ou de moins. Les auteurs vont jusqu'à proposer de modifier certaines épreuves de l'Open, pour rendre la partie plus équitable.\n\nAttention à ne pas en tirer que la force ne sert à rien. Tous ces gens sont déjà forts. Quand tout le monde a dépassé le seuil nécessaire, le surplus ne départage plus. C'est comme mesurer la taille des joueurs de la NBA et conclure qu'elle ne compte pas au basket.\n\nLa lecture utile est ailleurs. À partir d'un certain niveau, on ne gagne plus en ajoutant dix kilos à un squat qui va déjà bien. On gagne sur ce que le laboratoire mesure mal : l'enchaînement, le rythme, le mouvement propre quand on est essoufflé.\n\nEt il y a cette image, à garder pour la prochaine fois que tu te compares au voisin de barre. Vous faites le même nombre de thrusters. Le plus grand des deux a simplement porté sa barre un peu plus haut, à chaque fois.",
+     "flag": "Lu dans le résumé. Le groupe est très homogène (tous excellents), ce qui rend mécaniquement les corrélations plus difficiles à voir. Exemples de mouvements ajoutés par WOD Lab.",
+     "sources": [
+      {
+       "label": "PubMed 38849121",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38849121/"
+      }
+     ]
+    },
+    {
+     "id": "whey",
+     "title": "L'étude : la whey contre toutes les autres",
+     "kicker": "Nutrition · résumé, 29 décembre",
+     "summary": "Une méta-analyse de 18 études compare la whey aux autres sources de protéines chez des adultes actifs. Poids, masse grasse, masse maigre : aucune différence significative.",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "script": "Faut-il payer plus cher pour la bonne poudre ? Janvier est la grande saison des pots de protéines. Et la whey, tirée du lait, garde une réputation de reine. Elle est digérée vite, elle est riche en leucine, l'acide aminé qui donne le signal au muscle.\n\nMardi est parue une méta-analyse qui pose la question simplement. Chez des adultes actifs, est-ce que la whey change davantage le corps que d'autres protéines ? Les auteurs ont passé trois bases de données au tamis et gardé dix-huit études.\n\nIls regardent le poids, l'indice de masse corporelle, la masse grasse et la masse maigre. Et la réponse est la même partout : pas de différence claire. Pour la masse maigre, la moyenne penche d'un demi-kilo en faveur de la whey. Mais l'intervalle va d'un léger désavantage à un peu plus d'un kilo d'avantage. En clair, on ne peut pas exclure zéro.\n\nCe qu'il ne faut pas comprendre, c'est que les protéines ne servent à rien. Ici, tout le monde en prend. On compare une source à une autre, pas une source à l'absence de source. C'est comme comparer deux marques d'essence : aucune ne remplace le fait d'en avoir dans le réservoir.\n\nPourquoi l'avantage théorique disparaît-il ? Parce que la vitesse de digestion se mesure en heures, et le muscle en mois. Une protéine plus lente, prise en quantité suffisante, finit par livrer ce qu'il faut. Et sur une journée, on mange autre chose. Le yaourt, les œufs, les lentilles, le poulet de midi noient la différence entre deux poudres.\n\nIl y a des trous dans ce résumé. Il ne dit pas combien de temps duraient les études, ni ce qu'on mettait en face de la whey. Et les auteurs demandent eux-mêmes des essais chez des athlètes bien définis. Un pratiquant avancé qui cherche ses derniers grammes n'est pas forcément représenté.\n\nVerdict : solide sur l'essentiel, muet sur les cas particuliers. Le choix entre whey, caséine, œuf ou pois peut se faire sur la digestion, le goût, le budget ou les convictions. Aucun de ces critères n'est une faute d'entraînement. Le seul critère que les données ne soutiennent pas, c'est la peur de prendre la mauvaise.",
+     "flag": "Lu dans le résumé. Le résumé ne donne ni la durée des études ni les sources comparées. Pas de différence trouvée ne veut pas dire différence impossible.",
+     "sources": [
+      {
+       "label": "PubMed 43251711",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43251711/"
+      }
+     ]
+    },
+    {
+     "id": "creatine",
+     "title": "L'étude : la créatine aide la cuisse, pas l'arrivée de course",
+     "kicker": "Nutrition · résumés, 28 décembre",
+     "summary": "Deux essais du même jour. Chez 18 jeunes cyclistes, six jours de créatine ne changent rien à la puissance après 2 h 30 d'effort. Chez 23 étudiantes, huit semaines avec bandes de restriction du flux sanguin donnent plus de force brute, mais aussi deux kilos de plus.",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "ouverture",
+     "script": "L'autre pot de janvier, c'est la créatine. Lundi, deux essais sont parus sur elle, et ils ont l'air de se contredire. Ils posent en fait deux questions différentes.\n\nLe premier s'intéresse à la durabilité, cette capacité à rester bon quand on est déjà entamé. Dix-huit cyclistes juniors, seize ans en moyenne, très bien entraînés. On leur fait d'abord faire huit minutes à fond et un sprint, frais. Puis, un autre jour, la même chose après deux heures et demie de course simulée. Une fois avec six jours de créatine à forte dose, une fois avec un placebo. Et personne ne sait qui a pris quoi, pas même celui qui analyse.\n\nAprès la course, tout le monde a perdu environ neuf pour cent de puissance sur les huit minutes. Avec créatine, trois cent dix watts. Avec placebo, trois cent sept. L'écart est dans le bruit. Même chose au sprint. Si on espérait que la créatine sauve le final, c'est raté, au moins avec ce protocole.\n\nLe second essai va à l'autre bout du spectre. Vingt-trois étudiantes, huit semaines de travail des quadriceps avec des charges légères, et un brassard qui freine la circulation du sang dans la cuisse. La moitié prend de la créatine. Après correction du niveau de départ, celles qui en prennent développent plus de force, d'environ quatorze pour cent, sur l'ensemble des mesures.\n\nSeulement, elles ont aussi pris du poids. Deux kilos de plus que l'autre groupe à la fin. Et quand on rapporte la force au poids du corps, la différence n'est plus nette. La résistance à la fatigue, elle, ne bouge pas.\n\nMets les deux côte à côte, et une image cohérente apparaît. La créatine recharge plus vite le tout petit réservoir des efforts très courts. Elle aide à pousser plus fort. Elle ne crée pas d'endurance, et elle pèse quelque chose.\n\nPour un soulevé de terre, deux kilos de plus sur la balance ne gênent personne. Pour des muscle-ups, ou pour courir huit fois un kilomètre dans une HYROX, c'est moins évident. Le complément n'est ni bon ni mauvais, il a un métier.\n\nReste un groupe que personne n'a regardé cette semaine-là : ceux qui font les deux le même jour, une barre lourde puis vingt minutes d'essoufflement. Autrement dit, à peu près toutes les box du monde. L'essai qui leur ressemble n'est pas encore écrit.",
+     "flag": "Lu dans les résumés. Cyclistes : au moins deux semaines entre les deux conditions, un délai peut-être trop court pour éliminer la créatine, disent les auteurs. Étudiantes : analyse partielle d'un essai à cinq groupes.",
+     "sources": [
+      {
+       "label": "PubMed 43250672",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43250672/"
+      },
+      {
+       "label": "PubMed 43247347",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43247347/"
+      }
+     ]
+    },
+    {
+     "id": "en-bref",
+     "title": "En bref : du fer, des mères, des anciens et de l'altitude",
+     "kicker": "Quatre résumés · 28 au 30 décembre",
+     "summary": "Une protéine du lait préserve les réserves de fer sans améliorer la course. L'exercice semble aider dans la dépression du post-partum, mais les revues sont de très faible qualité. Chez les anciens fragiles, la musculation aide, avec une confiance basse. En altitude simulée, moins de watts pour la même baisse de tension.",
+     "forme": "brèves",
+     "ouverture": "chiffre",
+     "chute": "transition",
+     "script": "Quatre-vingt-quatorze adultes actifs, quatre semaines, et un supplément moins connu que la créatine : la lactoferrine, une protéine du lait qui accompagne le fer. Première brève d'une série de quatre, toutes lues en résumé.\n\nLa question était simple. Est-ce qu'elle protège les réserves de fer, et est-ce qu'on court mieux ? Oui à la première. Sous placebo, la ferritine baisse un peu en un mois. Avec une version produite en laboratoire, elle tient. Non à la seconde : aucun changement sur des courses menées jusqu'à l'épuisement. Une réserve préservée n'est pas une performance gagnée. Les auteurs demandent des essais plus longs, et c'est la bonne question : le fer, ça se perd en mois.\n\nDeuxième étude, sur la dépression après une naissance. Elle touche jusqu'à une mère sur cinq. Des chercheurs ont rassemblé les synthèses existantes, qui couvrent vingt essais et un peu plus de deux mille femmes. Toutes vont dans le même sens : marcher avec la poussette, faire du yoga, du renforcement ou de l'endurance modérée semble alléger les symptômes. Seulement, la qualité de ces synthèses est jugée extrêmement faible. C'est donc un appui possible à côté des soins, jamais à leur place.\n\nTroisième, une grande compilation sur les personnes âgées fragiles. Près de cent essais, presque dix mille participants. La musculation et les programmes mixtes, force, équilibre et marche, améliorent la poigne et les gestes du quotidien. Mais regarde la note de confiance. Sur trente-huit comparaisons, deux seulement sont jugées de qualité moyenne. Toutes les autres sont en dessous. On sait que bouger aide. On ne sait pas encore dire quel programme gagne, et ceux qui te vendent un classement sont allés plus vite que les données.\n\nQuatrième, quinze hommes sur un vélo, une heure, à la même intensité relative. Une fois à l'air normal, une fois en manque d'oxygène, comme en altitude. En altitude simulée, ils produisent bien moins de watts, un peu moins de cent au lieu d'environ cent vingt-cinq. Et pourtant, leur tension baisse autant dans les trois heures qui suivent. Le corps semble répondre à l'effort ressenti de l'intérieur plus qu'au travail affiché sur l'écran. C'est petit, c'est court, ce sont des hommes en bonne santé. Mais l'idée est jolie pour qui s'entraîne avec une articulation à ménager : la charge mécanique et la charge interne sont deux boutons différents.\n\nQuatre études, et la même leçon de lecture. L'effet qu'on mesure n'est pas toujours celui qu'on espère : du fer sans vitesse, une tension sans watts. La dernière étude de la soirée pousse cette logique jusqu'au bout du nez.",
+     "flag": "Quatre résumés PubMed, aucun article lu en entier. Rien ici ne remplace un avis médical, en particulier pour la dépression du post-partum ou une carence en fer.",
+     "sources": [
+      {
+       "label": "PubMed 43257475",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43257475/"
+      },
+      {
+       "label": "PubMed 43244632",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43244632/"
+      },
+      {
+       "label": "PubMed 43249855",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43249855/"
+      },
+      {
+       "label": "PubMed 43250119",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43250119/"
+      }
+     ]
+    },
+    {
+     "id": "nez",
+     "title": "L'étude : un pansement sur le nez",
+     "kicker": "Matériel · résumé et article, 29 décembre",
+     "summary": "Les bandelettes nasales reviennent en trail et en marathon. Une méta-analyse de 19 études ne trouve aucun effet sur la VO2max, la fréquence cardiaque ou la sensation d'effort chez les gens en bonne santé.",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "script": "Après le fer et l'altitude, il reste l'air. Marathon de Chicago, l'an dernier. Dans la foule, beaucoup de petits pansements en travers du nez. Le même genre d'accessoire qu'il y a vingt ou trente ans, quand Paula Radcliffe en portait. Le site u-Trail raconte leur retour cette semaine, avec une question toute bête : est-ce que ça fait courir plus vite ?\n\nLa bandelette fait vraiment quelque chose, et c'est ce qui la rend convaincante. Elle tire sur les ailes du nez, elle élargit le passage, et l'air entre avec moins de résistance. Ça se mesure, et ça se sent tout de suite. Essaie en écartant tes narines avec deux doigts.\n\nLe problème vient après. Une méta-analyse parue en deux mille vingt et un a réuni dix-neuf études. Consommation maximale d'oxygène : pas de différence. Fréquence cardiaque : pas de différence, le chiffre est presque exactement zéro. Sensation d'effort : pas de différence non plus.\n\nComment peut-on faire entrer l'air plus facilement et ne rien gagner ? Parce que l'air n'était pas le goulot. Chez quelqu'un en bonne santé, les poumons ont de la marge. Ce qui limite, c'est le transport de l'oxygène par le cœur et le sang, puis ce que le muscle sait en faire. Élargir le nez, c'est ajouter une porte à une gare quand ce sont les trains qui manquent.\n\nEt dès que l'intensité monte, on ouvre la bouche. À ce moment-là, la bandelette regarde passer le trafic.\n\nIl reste deux cas honnêtes. Si ton nez est vraiment bouché, une cloison de travers ou une allergie, le confort peut être réel, et ces études ne parlent pas de toi. Et sur les longues sorties faciles, certains aiment respirer par le nez. Se sentir mieux n'est pas rien. C'est juste autre chose qu'un chrono.\n\nOn retrouve ce qu'on disait mardi avec la caféine annoncée et jamais donnée : la sensation est un vrai ingrédient de l'effort, mais elle s'achète souvent moins cher qu'en pharmacie.\n\nFais le compte de la soirée. La poudre la plus chère, le pansement, le complément à la mode : à chaque fois, l'effet est nul, petit ou très spécialisé. Dormir, venir quatre fois par semaine, répéter des choses simples : à chaque fois, l'effet est grand et gratuit. Les vitrines de janvier sont rangées dans l'ordre inverse.",
+     "flag": "Méta-analyse de 2021 lue dans son résumé, sur des effectifs modestes (168 personnes au plus). Elle ne concerne pas les personnes qui ont une obstruction nasale.",
+     "sources": [
+      {
+       "label": "PubMed 32683573",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/32683573/"
+      },
+      {
+       "label": "u-Trail",
+       "url": "https://www2.u-trail.com/bandelettes-nasales-pour-courir-efficacite/"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "synth",
+   "show": "synth",
+   "title": "Patch Bay",
+   "tagline": "Un guitariste qui souffle dans ses cordes, une montée qui n'arrive jamais, trois heures de musique sans plan, et une erreur de résistance devenue une pédale",
+   "intro": "Bonsoir, et bienvenue dans Patch Bay, l'atelier.\n\nDernière soirée de l'année. Tout à l'heure, quelqu'un comptera à rebours, et ça montera, ça montera, jusqu'à minuit. Alors ce soir, je te propose une montée qui n'arrive jamais. C'est une illusion sonore, elle tient en quatre pistes, et on va la construire.\n\nAvant ça, on passera chez Nate Mercereau, qui joue de la guitare comme on joue du cor. On ouvrira un magazine de mille neuf cent quatre-vingt-un pour comprendre la machine qu'il a aux pieds. Et puis on écoutera deux personnes improviser six heures pour des sculptures, on fera la paix entre une grosse caisse et une basse, et on parlera d'un rat, d'un chat, et de la météo.",
+   "outro": "Voilà pour ce soir.\n\nJ'ai lu en entier l'entretien de Nate Mercereau, l'essai de mille neuf cent quatre-vingt-un et le tutoriel d'Attack. Pour la phase, l'article allemand s'arrêtait dans ma copie juste avant sa dernière étape. Et je n'ai entendu aucun des disques : pour eux, je te rapporte ce qu'en dit le critique.\n\nSi la soirée est calme, lance ta montée sans fin à onze heures cinquante, tout bas, sous la conversation. Et regarde qui se met à parler plus vite. Bonne soirée, et bonne année en musique.",
+   "chapters": [
+    {
+     "id": "mercereau",
+     "title": "Le geste : souffler dans une guitare",
+     "kicker": "Guitare et synthèse · 30 décembre",
+     "summary": "Nate Mercereau (Sheila E., André 3000, Jay-Z) sort Fantastic Thoughts, enregistré sans ampli. Ancien corniste, il chante et respire ses phrases au synthé-guitare Roland GR-300, et échantillonne ses propres morceaux pour les rejouer sur le manche.",
+     "forme": "entretien",
+     "ouverture": "personnage",
+     "chute": "rappel",
+     "script": "Nate Mercereau a seize ans, il vient d'avoir le droit de conduire seul. Il a acheté un disque de Yes pour sa pochette verte. Il le met dans la voiture. Ça commence par des oiseaux et de l'eau, et il croit que le bruit vient du dehors. Il n'est pas rentré chez lui. Il est resté assis dans la voiture jusqu'à la fin.\n\nDes années plus tard, il vit à Los Angeles. Il a tourné avec Sheila E., écrit avec André 3000, joué pour Jay-Z. Et il sort Fantastic Thoughts, un disque de guitare où l'on aurait du mal à trouver la guitare.\n\nIl y a dans son histoire un détail qui explique presque tout. Au lycée, il jouait du cor dans la fanfare. Au cor, sans air, il ne se passe rien. Quand il est revenu à la guitare, il a gardé le corps avec lui. Il chante et il respire ce qu'il joue, pour que la phrase ne vienne pas seulement des doigts.\n\nPuis il découvre chez Pat Metheny un son qu'il n'arrive pas à nommer. C'est le Roland GR-300, un synthé-guitare du début des années quatre-vingt. Il en trouve un. Pour lui, c'est le croisement exact entre la guitare et le cor. C'est devenu une de ses voix.\n\nL'autre moitié de sa méthode, c'est l'échantillonnage de lui-même. Pendant le solo d'un morceau, on croit entendre une timbale derrière. C'est en réalité un coup de batterie, volé à une autre chanson du même disque, et rejoué depuis le manche. Il appelle ça des mondes dans des mondes. Il fait la même chose sur scène, en capturant le groupe en direct, sans trop savoir ce qui va sortir.\n\nEt il n'y a aucun ampli. Ni sur l'album, ni en concert. Tout part en direct dans la console. Quand on accepte que la guitare soit un contrôleur, l'ampli cesse d'être obligatoire.\n\nOn pourrait en conclure qu'il faut une montagne de matériel. Sa liste est longue, c'est vrai. Mais la partie qui se copie ne coûte rien. Prends un morceau que tu as déjà fini. Coupe un instant, un seul : une cymbale, une fin d'accord, un souffle. Charge-le dans Sampler, et joue-le dans le morceau suivant. Tes chansons vont commencer à se ressembler de l'intérieur, comme des cousines.\n\nIl dit une dernière chose, et elle n'a rien à voir avec les machines. Longtemps, il a joué comme les autres, un peu de Wes Montgomery, un peu de Steve Vai. Et en se réécoutant, il s'est mis à repérer les moments qui le gênaient un peu, et qu'il n'avait entendus chez personne. Il les a collectionnés. C'est cette collection qu'il appelle sa voix.",
+     "flag": "Entretien lu en entier. L'album n'a pas été écouté : les descriptions du son viennent de l'article.",
+     "sources": [
+      {
+       "label": "Premier Guitar",
+       "url": "https://www.premierguitar.com/features/artist-features/nate-mercereau-s-progressive-lens"
+      }
+     ]
+    },
+    {
+     "id": "gr300",
+     "title": "Les racines : six cordes, six oscillateurs, un seul filtre",
+     "kicker": "Synthé-guitare · fond, magazine de 1981",
+     "summary": "En novembre 1981, un magazine anglais essaie le Roland GR-300. Un oscillateur par corde, aucun générateur d'enveloppe : c'est la corde qui décide de tout. Ce que la machine ne sait pas faire explique pourquoi on la joue encore.",
+     "forme": "explication",
+     "ouverture": "citation",
+     "chute": "verdict",
+     "script": "« La guitare de l'un est le bois de chauffage de l'autre. » C'est ainsi qu'un journaliste anglais, en novembre mille neuf cent quatre-vingt-un, excuse Roland d'obliger ses clients à acheter une guitare spéciale. Il vient d'essayer la machine dont Mercereau parle encore quarante-cinq ans plus tard.\n\nLe problème qu'elle devait résoudre était coriace. Un clavier, c'est simple : une touche, une note, un signal. Une corde, non. Quand elle s'éteint, l'octave du dessus devient plus forte que la note, et les premiers détecteurs sautaient d'un étage au milieu d'une tenue. Quant à un accord, c'était six notes d'un coup, et la machine ne savait plus laquelle suivre.\n\nRoland répond par la force. Un micro avec six capteurs, un par corde, collé au chevalet. Et six oscillateurs, un par corde aussi. Chacune a son petit synthé. Les harmoniques, les tirés, le vibrato du doigt passent, parce qu'on suit la corde et pas la case.\n\nMais regarde ce qui manque. Il n'y a pas de générateur d'enveloppe. Sur un synthé ordinaire, c'est lui qui décide si le son claque ou s'il enfle. Ici, rien. Le son suit la corde. Tu attaques fort, c'est fort. Tu veux une entrée douce, tu le fais au petit doigt, avec le bouton de volume.\n\nEt il n'y a qu'un seul filtre pour les six cordes, sensible à l'attaque. Plus tu joues fort, plus il s'ouvre. L'essayeur le note comme un défaut : les cordes aiguës perdent plus d'harmoniques que les graves.\n\nLe reste tient sous le pied. Deux transpositions réglables, jusqu'à une octave. Une pédale qui remet la note d'origine avec, et on joue en harmonie d'une seule main. Un glissé entre les notes, avec un temps pour monter et un autre pour descendre. On peut même choisir quelles cordes déclenchent le synthé. La grave fait la basse, le reste demeure une guitare.\n\nVoilà le paradoxe. Trois ans plus tard, Roland sort un modèle bien plus imposant, la GR-700. Et c'est le petit, le limité, qu'on associe à Metheny et qu'on retrouve sur un disque de deux mille vingt-six.\n\nMon explication tient en une phrase. Le GR-300 n'imite pas un clavier, il prolonge la corde. Tout ce qu'il ne sait pas faire seul, il faut que le musicien le fasse avec ses mains. Alors on entend les mains.\n\nQuand tu patches une guitare dans un modulaire, c'est la même leçon. Avant d'ajouter une enveloppe, essaie de laisser la tienne passer. Un suiveur d'amplitude branché sur le filtre, et rien d'autre.",
+     "flag": "Sources : l'essai d'Electronics & Music Maker (novembre 1981, archivé par muzines) et une rétrospective de Guitar Player. Le lien entre ses limites et son succès durable est mon interprétation.",
+     "sources": [
+      {
+       "label": "muzines (Electronics & Music Maker, 1981)",
+       "url": "https://www.muzines.co.uk/articles/roland-gr-300-guitar-synthesiser/3609"
+      },
+      {
+       "label": "Guitar Player",
+       "url": "https://guitarplayer.com/gear/played-by-jimmy-page-andy-summers-pat-metheny-and-more-rolands-quirky-gr-guitar-synths-were-surprisingly-versatile-creative-tools"
+      }
+     ]
+    },
+    {
+     "id": "shepard",
+     "title": "À essayer : la montée qui n'arrive jamais",
+     "kicker": "Ableton Live · fond",
+     "summary": "La gamme de Shepard donne l'impression de monter sans fin. Recette d'Attack Magazine dans Live : quatre notes à l'octave, une montée d'une octave en huit mesures, celle du haut qui s'efface, celle du bas qui apparaît, et une réverbération pour cacher la couture.",
+     "forme": "mode d'emploi",
+     "ouverture": "scène",
+     "chute": "image",
+     "script": "Un escalier, dans Super Mario 64. Si tu n'as pas assez d'étoiles, tu montes, tu montes, et tu es toujours au même endroit. La musique monte avec toi, et elle non plus n'arrive nulle part. On va fabriquer ça.\n\nLe principe porte le nom de Roger Shepard, un chercheur en psychologie. Pense à l'enseigne d'un barbier, le cylindre à rayures qui tourne. Les rayures ont l'air de grimper. En fait elles disparaissent en haut pendant que d'autres apparaissent en bas, et l'œil ne voit pas la relève. Ici, c'est l'oreille qu'on trompe. Hans Zimmer s'en est servi dans Dunkerque, pour une tension qui ne se relâche pas.\n\nQuatre étapes.\n\nUn, le son. Une piste avec Operator, une simple sinusoïde. Une seule note, un la, tenue pendant huit mesures.\n\nDeux, la montée. Règle l'amplitude du pitch bend à douze demi-tons dans Operator. Puis dessine l'automation : une ligne droite, de zéro au maximum, sur les huit mesures. La note monte d'une octave, régulièrement.\n\nTrois, l'empilement. Duplique la piste trois fois, en descendant la note d'une octave à chaque copie. Tu as quatre la, du grave à l'aigu, qui montent ensemble.\n\nQuatre, la relève, et c'est là que tout se joue. Sur la piste la plus aiguë, tu baisses le volume jusqu'au silence pendant les huit mesures. Sur la plus grave, l'inverse : elle part de rien et finit à plein. Les deux du milieu ne bougent pas. Fais ça avec le gain d'Utility, pour garder ton fader libre.\n\nMets en boucle. Au moment où ça recommence, chaque note prend exactement la place de celle qui était au-dessus. Celle du haut était déjà muette. Personne n'a rien vu.\n\nTu entendras sans doute un petit clic à la couture. Les ondes ne se raccordent pas parfaitement. Le remède est simple : regroupe les quatre pistes, et une grande réverbération, entièrement mouillée. Un peu de saturation avant, et la sinusoïde trop propre prend du corps.\n\nEnsuite, joue avec. Inverse la courbe, et ça tombe sans fin. Remplace la sinusoïde par une guitare tenue à l'archet électronique. Ou ralentis tout, trente-deux mesures au lieu de huit, très bas dans le mixage. À cette vitesse, on n'entend plus une montée. On sent seulement que la pièce se tend.\n\nC'est un drôle d'objet pour un soir de compte à rebours. Tout le monde attend le sommet. Et derrière la porte, quelqu'un monte toujours le même escalier, sans se presser.",
+     "flag": "Recette d'Attack Magazine, contexte de Splice. Les conseils sur la guitare et la vitesse sont des suggestions de Patch Bay, non tirées des articles.",
+     "sources": [
+      {
+       "label": "Attack Magazine",
+       "url": "https://www.attackmagazine.com/technique/tutorials/how-to-make-an-endless-riser/"
+      },
+      {
+       "label": "Splice",
+       "url": "https://splice.com/blog/how-shepard-tone-works"
+      }
+     ]
+    },
+    {
+     "id": "upwelling",
+     "title": "Le geste : trois heures pour des sculptures",
+     "kicker": "Improvisation · forum lines, 31 décembre",
+     "summary": "softbits publie upwelling : deux séances de trois heures, sans batterie, sans voix, sans plan, jouées pour les céramiques de Kelli Cain et réduites à une heure et demie. Une leçon sur la durée et sur la façon de couper.",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "ouverture",
+     "script": "Trois heures. Sans batterie, sans voix, sans liste de morceaux. Et une semaine plus tard, trois heures de plus. Tehn et Kelli Cain ont joué comme ça en août, au milieu des céramiques de Kelli, pendant les portes ouvertes de l'atelier. L'enregistrement est arrivé cette nuit sur le forum lines, en téléchargement libre.\n\nTehn, c'est l'une des personnes derrière norns et les grilles monome. On imagine un dispositif savant. Il l'est un peu : deux norns qui se rééchantillonnent l'un l'autre, et un petit mélangeur de poche. Mais autour, il y a un métallophone, des cassettes récupérées, et une immense sculpture sonore suspendue au plafond.\n\nIls avaient répété la semaine d'avant. Pas la musique. Ils avaient surtout branché des choses, pour décider lesquelles méritaient le voyage. J'aime beaucoup cette idée. Répéter le choix des instruments, et laisser le reste ouvert.\n\nL'intention était modeste : être le papier peint de l'exposition. Sauf que les gens se sont assis pour écouter. Ça a changé quelque chose. Tehn raconte que ça les a peut-être poussés à avancer un peu plus vite, tout en essayant de rester lents. Plusieurs passages sont devenus exaltés malgré eux.\n\nIl parle aussi de ces moments que tous ceux qui improvisent connaissent, et qu'on n'obtient presque jamais en dix minutes. Des accords qui apparaissent d'eux-mêmes. L'autre qui ajoute un scintillement au même instant, sans signal. Il se dit perplexe que l'ensemble tienne.\n\nTrois heures, c'est peut-être simplement le temps qu'il faut pour cesser de vouloir. La première demi-heure, on montre ce qu'on sait faire. Ensuite on n'a plus rien à montrer, et on commence à entendre.\n\nPuis vient le montage. Six heures réduites à quatre-vingt-dix minutes. Il a gardé l'ordre, coupé de grands blocs, et refusé les petites retouches. Une correction d'égalisation par-ci par-là, c'est tout. C'est une règle précieuse quand on trie ses propres enregistrements. On enlève des pièces entières, on ne repeint pas les murs. Le temps garde sa forme.\n\nIl recommande à tout le monde d'essayer de jouer très longtemps, pour secouer ses habitudes. Je me demande ce que ça donnerait un premier janvier. La maison est lente, personne n'appelle. Un accord, un enregistreur qui tourne, et l'interdiction de regarder l'heure.",
+     "flag": "Fondé sur le message de tehn sur le forum lines, qui est la seule source lue. Je n'ai pas écouté l'enregistrement.",
+     "sources": [
+      {
+       "label": "lines",
+       "url": "https://llllllll.co/t/softbits-upwelling/76088"
+      }
+     ]
+    },
+    {
+     "id": "phase",
+     "title": "À essayer : la grosse caisse et la basse se marchent dessus",
+     "kicker": "Ableton Live · 30 décembre",
+     "summary": "Quand la basse perd du corps dès que la grosse caisse joue, c'est souvent la phase. Un producteur allemand de psytrance propose trois outils de Live, à essayer dans l'ordre : Utility, Multiband Dynamics, EQ Eight.",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "conseil",
+     "script": "Pourquoi une basse qui sonne très bien seule maigrit-elle dès que la grosse caisse arrive ? On n'a touché à rien. On cherche du côté de l'égaliseur, on monte le volume, et c'est pire.\n\nPense à deux vagues dans une baignoire. Si leurs sommets se croisent au même endroit, l'eau déborde. Si le sommet de l'une tombe dans le creux de l'autre, la surface devient plate. La grosse caisse et la basse font ça en permanence, dans le grave. C'est la phase : pas quelles notes, mais où en est chaque onde quand elles se rencontrent.\n\nUn producteur allemand de psytrance vient d'écrire un article un peu agacé là-dessus. Il voit passer chaque jour des modules qui promettent de tout régler d'un clic. Il répond que Live contient déjà ce qu'il faut. Trois outils, à prendre dans l'ordre.\n\nD'abord, regarde. Pose un oscilloscope sur le groupe qui réunit les deux pistes. Tu cherches un trou juste avant l'entrée de la basse, ou une bosse plus haute que l'attaque de la grosse caisse. Et tu ne travailles que sur la basse. La grosse caisse, si tu lui tords la phase, perd son coup de poing.\n\nPremier outil, Utility. Sur la basse, inverse la phase, à gauche et à droite ensemble. Active, désactive, écoute. Une fois sur deux, c'est réglé. Mets aussi le grave en mono, vers cent hertz, pour que les deux côtés racontent la même chose.\n\nSi ça ne suffit pas, deuxième outil, et là c'est malin. Multiband Dynamics, mais sans compresser : tous les ratios à un pour un, la bande aiguë éteinte. Pourquoi charger un compresseur qui ne compresse pas ? Parce que pour découper le son en bandes, il décale un peu la phase autour du point de coupure. On ne garde que cet effet secondaire. Tu fais glisser la coupure lentement, depuis trois mille hertz vers le bas, et tu t'arrêtes quand le grave se remplit.\n\nTroisième outil, EQ Eight, avec un seul filtre coupe-bas, réglé entre dix et vingt hertz. Il ne coupe presque rien d'audible. Lui aussi tourne la phase. Garde la pente raide, la douce mord trop vite dans le grave. Et surveille la fin des notes, elle peut s'allonger.\n\nTu remarqueras le fil : ces trois outils servent à autre chose que ce qui est écrit dessus. Celui qui l'a compris n'a plus besoin du module miracle.\n\nAvant tout ça, si tu veux un réflexe d'une seconde : coupe la grosse caisse et écoute la basse. Remets-la. Si la basse rétrécit, tu sais désormais où chercher.",
+     "flag": "Article de Looprituals lu jusqu'à l'avant-dernière étape (le rendu en audio et la coupe manquaient). En allemand, traduit par mes soins. L'image des vagues est de moi.",
+     "sources": [
+      {
+       "label": "Looprituals",
+       "url": "https://looprituals.de/ableton-phasenprobleme-warum-grundlagen-besser-sind/"
+      }
+     ]
+    },
+    {
+     "id": "rat",
+     "title": "Le son : quarante-sept au lieu de quatre cent soixante-dix",
+     "kicker": "Distorsion · 29 décembre et fond",
+     "summary": "La pédale RAT serait née d'une résistance dix fois trop faible, dans un sous-sol infesté de rats. Le CAT de Mr. Black s'en inspire avec moins de composants, et l'essayeur de Premier Guitar y gagne de l'air et y perd un peu de crasse.",
+     "forme": "portrait",
+     "ouverture": "fait",
+     "chute": "verdict",
+     "script": "Il existe un autre cas d'objet utilisé de travers, et celui-là a fini sur beaucoup de disques. À la fin des années soixante-dix, à Kalamazoo, dans le Michigan, Scott Burnham bricole un circuit de distorsion. Il lui faut une résistance de quatre cent soixante-dix ohms. Il soude une quarante-sept.\n\nDix fois trop peu. Le gain explose, avec des harmoniques partout. Et au lieu de corriger, il écoute. La petite entreprise s'appelle ProCo, elle travaille dans un sous-sol humide où passent des rongeurs. La pédale s'appellera donc le RAT.\n\nC'est du moins la légende telle que la raconte Guitar World. D'autres versions changent les chiffres. Mais tout le monde s'accorde sur la suite : Jeff Beck, Kurt Cobain, Sonic Youth, et même des jazzmen comme Bill Frisell ou John Scofield. Peu de pédales vont aussi loin dans des directions aussi opposées.\n\nLes collectionneurs, eux, se battent pour une puce. Les premiers modèles en contenaient une qu'on a remplacée vers deux mille cinq, et les anciens valent dix fois le prix d'un neuf. Le magazine n'y croit guère. Selon lui, l'écart le plus sensible vient de la tolérance des composants. Deux RAT sortis le même jour peuvent différer plus que deux époques.\n\nUn détail pratique, souvent mal compris. Son bouton de filtre marche à l'envers. À zéro, tous les aigus passent. En le montant, on assombrit. Beaucoup de gens trouvent cette pédale agressive parce qu'ils l'ont réglée comme un bouton de tonalité ordinaire.\n\nEt voilà qu'un fabricant américain, Mr. Black, sort le CAT. Le nom est un programme. Jack Deville, qui l'a dessiné, ne cache pas la parenté, mais il a simplifié le circuit autant que possible, et il se moque des composants magiques : il prend des puces ordinaires.\n\nLe testeur de Premier Guitar l'a mis à côté de son vieux RAT 2. Dans un mixage, écrit-il, presque personne ne les distinguerait. En jouant seul, il trouve le chat plus aéré, un peu creusé dans les médiums, plus sensible au toucher. Ce qui lui manque, c'est la vulgarité. Le rat a une petite saleté métallique que le chat remplace par du poids.\n\nIl conclut qu'il voudrait garder les deux, ce qui est la réponse de tous les guitaristes à toutes les questions. La mienne est plus sobre. Ce manque de graves qu'on reproche au RAT quand on joue seul dans sa chambre, c'est lui qui le fait passer dans un groupe. Une pédale se juge à la batterie qu'il y a derrière.",
+     "flag": "L'histoire de la résistance est racontée par Guitar World ; d'autres récits donnent des valeurs différentes. L'essai du CAT est l'avis d'un seul testeur.",
+     "sources": [
+      {
+       "label": "Guitar World",
+       "url": "https://www.guitarworld.com/gear/guitar-pedals/proco-rat-pedal-history"
+      },
+      {
+       "label": "Premier Guitar",
+       "url": "https://www.premierguitar.com/reviews/pedals/mr-black-cat-review"
+      }
+     ]
+    },
+    {
+     "id": "meteo",
+     "title": "Génératif : jouer la pluie de Reykjavik",
+     "kicker": "Applications · 30 décembre",
+     "summary": "WeatherGen transforme la météo en musique : la température fait la mélodie, le vent la vitesse, l'humidité la réverbération. Natal fait pareil avec les signes du zodiaque. L'intérêt n'est pas la donnée, c'est le choix de ce qu'elle commande.",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "question",
+     "script": "Il pleut à Reykjavik, disons. Tu choisis la ville sur ton téléphone, et une musique commence, un peu lente, très mouillée. Le vent se lève, elle accélère. Personne ne joue.\n\nL'application s'appelle WeatherGen, et son auteur, Jordan Alegant, l'avait imaginée comme un projet dans Max quand il étudiait à Berklee, en deux mille dix. Il l'a reprise cette année pour l'iPhone, avec l'aide d'outils d'IA pour le code. La musique, elle, ne vient pas d'une IA. Elle vient de règles et d'un peu de hasard.\n\nEt ce sont les règles qui m'intéressent. La température dessine la mélodie. Le vent donne la vitesse. L'humidité remplit la réverbération, et ça, c'est très bien trouvé, parce qu'une réverbération longue sonne vraiment humide. Le ciel choisit l'harmonie. Aux États-Unis, il lit même l'image du radar : la pluie proche joue grave, la pluie lointaine joue aigu.\n\nLe même jour sort une autre application, Natal, qui fait la même chose avec le zodiaque. Le Soleil choisit la tonalité et le tempo, la Lune sculpte le son. L'idée jolie, c'est que la roue des douze signes se superpose au cercle des quintes, qui a douze cases aussi. Le hasard fait que ça tombe juste.\n\nQue tu croies ou non aux astres n'a aucune importance pour la musique. Et c'est exactement ce que ces deux objets montrent ensemble. La donnée n'a pas de son. La pluie ne sait pas qu'elle est en ré mineur. Ce qu'on entend, c'est la décision de quelqu'un : ceci commande cela, dans telles limites.\n\nC'est là que beaucoup de projets génératifs tombent à plat. On branche tout sur tout, et le résultat ressemble à une averse sur un clavier. Les bons ont très peu de liaisons, et chacune se laisse deviner. Vent, vitesse. Humidité, réverbération. Un enfant comprendrait.\n\nIl y a de quoi essayer dans un modulaire comme dans Live. Une seule source qui change lentement, un capteur de lumière, l'heure qu'il est, le bruit de la rue. Et trois liaisons, pas une de plus. La première sur quelque chose qu'on remarque tout de suite, la deuxième sur quelque chose qu'on met dix minutes à remarquer.\n\nLa troisième ? Peut-être sur un silence. Qu'est-ce qui, chez toi, mériterait de faire taire la musique ?",
+     "flag": "Deux annonces relayées par Synthtopia, applications non essayées. L'usage de Reykjavik et le petit exercice de fin sont de moi.",
+     "sources": [
+      {
+       "label": "Synthtopia (WeatherGen)",
+       "url": "https://www.synthtopia.com/content/2026/12/30/weathergen-turns-live-weather-into-generative-ambient-music/"
+      },
+      {
+       "label": "Synthtopia (Natal)",
+       "url": "https://www.synthtopia.com/content/2026/12/30/new-software-synth-natal-turns-zodiac-signs-into-generative-music/"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "L'écoute, et trois brèves pour l'an prochain",
+     "kicker": "Disques et outils · 29 et 30 décembre",
+     "summary": "Deux disques choisis dans la liste de fin d'année de CDM : le retour de The Durutti Column et In The North de The Black Dog. Et trois outils : des synthés des années 2000 ressuscités par leur propre logiciel, une Electribe dans Live, un modulaire dans une console de poche.",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "transition",
+     "script": "Pour finir, deux disques, choisis dans la liste que David Abravanel publie chaque année sur CDM. Il y met ce que les autres listes ont oublié.\n\nLe premier s'appelle Renascent, et c'est le retour de The Durutti Column, le projet de Vini Reilly. Si tu ne connais pas, c'est une guitare claire, au toucher délicat, à mille lieues de tout ce qu'on a dit sur le RAT. Le critique y entend la même finesse qu'autrefois, portée par des amis qui l'aiment visiblement. Il conseille de commencer par Time Present and Time Past, et prévient que Sargasso Sea serre un peu la gorge.\n\nLe second, In The North, de The Black Dog, est de la techno faite pour regarder défiler un paysage. L'un des fondateurs, Ken Downie, est mort à la fin de l'an dernier. Les deux autres ont continué. Le disque s'inspire d'un trajet britannique, avec des nuages gris, des champs, du béton. Et une pochette qui salue Autobahn, de Kraftwerk.\n\nTrois outils maintenant, vite.\n\nLe collectif The Usual Suspects ouvre à tous deux nouveaux émulateurs gratuits. L'un fait revivre le Supernova II de Novation, l'autre le Q de Waldorf. Leur méthode est particulière : ils n'imitent pas le son, ils font tourner le programme d'origine sur des processeurs simulés. Il faut donc posséder ce programme légalement. On peut aussi y faire entrer une guitare, et ça, sur le Q, ça donne envie.\n\nEnsuite, un appareil Max for Live qui reprend la façon de travailler de l'Electribe EMX de Korg. Cinq synthés, une boîte à rythmes, des motifs qu'on change depuis les scènes. Douze euros. Son auteur précise que ce n'est pas une copie du son, et c'est très honnête de sa part.\n\nEnfin, Steckfeld met un modulaire de quarante-sept modules dans une petite console de jeu rétro. On patche au joystick. Ça coûte le prix d'un sandwich, et ça tient dans la poche d'un manteau de réveillon.\n\nVoilà de quoi ne pas s'ennuyer si la fête traîne. Moi, je retourne à mon escalier.",
+     "flag": "Disques décrits d'après CDM, non écoutés. Outils annoncés par Synthtopia, non essayés. Les émulateurs exigent le logiciel interne d'origine, à obtenir légalement.",
+     "sources": [
+      {
+       "label": "CDM",
+       "url": "https://cdm.link/the-best-for-last-2026-in-music/"
+      },
+      {
+       "label": "Synthtopia (The Usual Suspects)",
+       "url": "https://www.synthtopia.com/content/2026/12/30/usual-suspects-bluegiant-goldfinger-synth-emulators-public-beta/"
+      },
+      {
+       "label": "Synthtopia (Electribe)",
+       "url": "https://www.synthtopia.com/content/2026/12/30/korg-electribe-emx-1-workflow-comes-to-ableton-live/"
+      },
+      {
+       "label": "Synthtopia (Steckfeld)",
+       "url": "https://www.synthtopia.com/content/2026/12/30/steckfeld-brings-modular-synthesis-to-trimui-and-anbernic-handhelds/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

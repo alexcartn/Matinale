@@ -1366,5 +1366,61 @@
  [
   "\\bs8jfou\\b",
   "suis-je fou"
+ ],
+ [
+  "\\bglibc\\b",
+  "G lib C"
+ ],
+ [
+  "\\beOC\\b",
+  "e O C"
+ ],
+ [
+  "\\bUTF-7\\b",
+  "U T F sept"
+ ],
+ [
+  "\\bCS7\\b",
+  "C S sept"
+ ],
+ [
+  "\\bCP7\\b",
+  "C P sept"
+ ],
+ [
+  "\\bINRAE\\b",
+  "Inraé"
+ ],
+ [
+  "\\bFEV\\b",
+  "F E V"
+ ],
+ [
+  "\\bNBA\\b",
+  "N B A"
+ ],
+ [
+  "\\bEMX\\b",
+  "E M X"
+ ],
+ [
+  "\\b0xRuby\\b",
+  "zéro x Ruby"
+ ],
+ [
+  "\\bGR-300\\b",
+  "G R trois cents"
+ ],
+ [
+  "\\bGR-700\\b",
+  "G R sept cents"
+ ],
+ [
+  "\\bRAT\\b",
+  "Rat"
+ ],
+ [
+  "\\bCAT\\b",
+  "Cat"
  ]
 ]
