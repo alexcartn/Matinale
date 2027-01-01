@@ -1,0 +1,696 @@
+{
+ "version": 2,
+ "date": "2027-01-01",
+ "topics": [
+  {
+   "id": "travail",
+   "show": "travail",
+   "title": "Pression Pilote",
+   "tagline": "John Deere ouvre ses outils de diagnostic pour dix ans, une pelle qui tourne sans toucher un mur invisible, une pompe qui annule ses propres secousses, et dix ouvriers face à un robot de manutention",
+   "intro": "Ici Pression Pilote, la revue de l'ingénieur. Vendredi premier janvier deux mille vingt-sept, et bonne année.\n\nOn commence par une signature d'hier, au Colorado. John Deere s'engage pour dix ans à donner aux agriculteurs et aux réparateurs indépendants les mêmes outils de diagnostic qu'à ses concessionnaires. Logiciel compris.\n\nDerrière, un fil un peu caché relie presque tous les sujets du jour : ce que la machine sait, et à qui elle le dit. Une pelle qui sait où est son arrière quand elle tourne. Une pompe qui sent qu'elle va vibrer. Un banc d'essai qui explique d'où vient la panne. Et un tas de terre qui cache l'essentiel sous sa surface.",
+   "outro": "Voilà pour ce vendredi. Ce qui manque.\n\nDeux jours de fêtes, donc une presse très maigre. Rien sur les normes, l'écoconception, ni l'architecture logicielle. J'ai complété avec trois travaux de recherche parus entre mai et septembre, que l'émission n'avait jamais traités. Les trois brevets Komatsu viennent de sortir en allemand, réduits à un résumé. Je les ai lus dans leurs versions internationales, en japonais. Et plusieurs annonces n'avaient qu'un titre, dont une future usine de remise à neuf de Komatsu dans le Kentucky.\n\nBonne journée, et que l'année commence au ralenti stabilisé.",
+   "chapters": [
+    {
+     "id": "deere",
+     "title": "La Une : dix ans d'outils ouverts chez John Deere",
+     "kicker": "Réglementation · accord du 31 décembre",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "Le Colorado et Deere signent un accord : accès pendant dix ans aux outils de réparation des concessionnaires, reprogrammation des calculateurs et diagnostic hors ligne compris. Une règle originale fixe quand un nouvel outil doit être ouvert à tous.",
+     "script": "Reprogrammer un calculateur sans passer par le concessionnaire. C'est le point le plus sensible de l'accord que le procureur général du Colorado, Phil Weiser, a annoncé hier avec John Deere. Il ne concerne que les machines agricoles, et un seul État américain. Mais il décrit avec une précision rare ce qu'un constructeur accepte d'ouvrir.\n\nReprenons. Depuis janvier deux mille vingt-quatre, une loi du Colorado oblige les fabricants de matériel agricole à fournir aux propriétaires les pièces, les outils et les logiciels de réparation. L'État reproche à Deere de ne pas l'avoir respectée pendant un an et demi. Pour reprogrammer un calculateur, ou pour certains essais liés à l'antipollution, il fallait encore aller chez le concessionnaire. En pleine moisson, ça veut dire une machine arrêtée et un rendez-vous à prendre.\n\nDeere conteste, signe sans reconnaître de faute, et verse huit cent mille dollars. Pour une entreprise de cette taille, la somme compte peu. Les engagements comptent davantage.\n\nIl y en a trois à retenir. Le premier, c'est la liste. Logiciel de diagnostic, reprogrammation des calculateurs, calibrations aux valeurs d'usine, et diagnostic hors ligne. Ce dernier point est discret et très concret : au milieu d'un champ, il n'y a pas toujours de réseau. Un outil qui exige une connexion au serveur du constructeur, c'est un outil qui marche au garage.\n\nLe deuxième engagement, c'est une règle de bascule. Quand un nouvel outil arrive, à quel moment faut-il l'ouvrir à tous ? L'accord répond par un seuil. Dès que plus de la moitié des concessionnaires américains l'ont, les propriétaires et les indépendants doivent pouvoir l'avoir aussi. C'est malin, parce que ça laisse au constructeur le temps de roder son outil dans son réseau. Et ça l'empêche de dire pendant cinq ans que c'est encore un pilote.\n\nLe troisième, ce sont les limites. L'accès peut être payant, par licence ou par abonnement. Deere garde sa propriété intellectuelle. Et quand une fonction dépend d'un fournisseur, le constructeur doit faire de son mieux pour obtenir son accord. De son mieux, pas plus. Si le fabricant du moteur ou de la boîte refuse, le texte laisse la porte entrouverte.\n\nCe n'est pas un cas isolé. En juillet, l'agence fédérale de la concurrence et cinq États avaient déjà annoncé un projet d'accord du même genre, sur dix ans lui aussi. La réparation ouverte quitte donc le terrain des slogans. Elle devient un cahier des charges, avec des dates de livraison.\n\nEt nous ? Aucune de ces obligations ne vise les engins de chantier compacts. Mais relis la liste comme un ingénieur logiciel. Un diagnostic qui fonctionne sans réseau. Une reprogrammation qu'on peut confier à un tiers sans ouvrir les fonctions de sécurité. Des droits d'accès séparés entre lire, calibrer et flasher. Rien de tout ça ne s'ajoute facilement à une architecture déjà figée. C'est bien plus simple quand c'est prévu au départ.\n\nReste le point que l'accord ne tranche pas, et qui m'intéresse le plus. Si un réparateur indépendant recharge un calculateur et que la machine se comporte mal le lendemain, qui doit prouver quoi ?",
+     "flag": "Accord du 31 décembre 2026, limité au matériel agricole et au Colorado. Communiqué officiel et deux articles lus, pas le texte signé lui-même : les détails sur la licence payante et le seuil viennent de Securities.io et du communiqué. Deere nie les faits reprochés.",
+     "sources": [
+      {
+       "label": "Procureur général du Colorado",
+       "url": "https://coag.gov/press-releases/weiser-secures-settlement-with-john-deere-to-protect-colorado-farmers-right-to-repair/"
+      },
+      {
+       "label": "Securities.io",
+       "url": "https://www.securities.io/deere-agrees-to-10-years-of-dealer-level-repair-access-in-colorado/"
+      },
+      {
+       "label": "Denver Gazette",
+       "url": "https://www.denvergazette.com/2026/12/31/john-deere-to-pay-800k-in-colorado-right-to-repair-settlement/"
+      }
+     ]
+    },
+    {
+     "id": "mur",
+     "title": "Brevet du jour : tourner sans toucher le mur invisible",
+     "kicker": "Sécurité · brevet publié le 31 décembre",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "summary": "Komatsu (DE112025001177T5) limite la vitesse de chaque chenille quand la machine pivote près d'une zone interdite. Le calcul part du centre de rotation et de l'angle qui reste avant le contact, et garde la trajectoire voulue par l'opérateur.",
+     "script": "Après les droits d'accès au logiciel, un droit de passage. Une pelle longe une palissade. L'opérateur regarde devant, pousse une chenille un peu plus que l'autre, et la machine pivote. L'avant s'écarte du mur. L'arrière, lui, s'en rapproche. C'est le coin qu'on ne voit pas qui touche.\n\nUne demande de Komatsu, signée d'un seul inventeur, Toru Matsuyama, et publiée hier en Allemagne, s'occupe exactement de ce moment. Le principe du mur virtuel est connu : on définit une surface que la machine n'a pas le droit de franchir, et on la ralentit quand elle approche. Ce qui est nouveau ici, c'est le traitement du virage.\n\nEn ligne droite, la question est simple : combien de mètres avant le mur ? En rotation, cette distance ne veut plus rien dire. Un coin peut être à trente centimètres de la palissade et ne jamais la toucher, parce qu'il s'en éloigne. Un autre peut être à un mètre et y aller tout droit.\n\nAlors le calcul change de grandeur. Le système regarde les vitesses des deux chenilles, et il en déduit le centre autour duquel la machine est en train de tourner. Il repère ensuite, sur le contour de la machine, le côté qui avance vers le mur. Et il cherche l'angle. De combien de degrés peut-on encore tourner avant que ce point-là ne touche ?\n\nC'est cet angle qui commande la vitesse. Une des variantes le convertit même en longueur d'arc, mesurée sur la trace de la chenille. L'idée est élégante : on revient à une distance de freinage ordinaire, celle que la chenille doit parcourir, et on peut réutiliser les lois de ralentissement qu'on connaît déjà.\n\nLe détail le plus soigné est dans une revendication qu'on pourrait sauter. Quand le système limite la vitesse, il réduit les deux chenilles dans la même proportion. Si la gauche est à soixante pour cent de ce que demandait l'opérateur, la droite aussi. Pourquoi c'est important ? Parce que le rapport entre les deux vitesses, c'est la trajectoire. Si tu freines une seule chenille, tu changes le centre de rotation. La machine ralentit, mais elle part ailleurs que là où l'opérateur l'envoyait. Et c'est peut-être là que se trouve quelqu'un.\n\nAvec un ralentissement proportionnel, la machine suit la même courbe, simplement moins vite. L'opérateur garde la main sur le dessin, l'automate tient le chronomètre. On retrouve l'esprit du brevet d'hier sur le frein automatique : ne jamais surprendre celui qui conduit.\n\nDeux absences, quand même. Les revendications ne disent pas d'où vient la position du mur : d'un plan, d'un positionnement par satellite, d'une caméra. Et elles raisonnent sur l'enveloppe de la machine sans préciser ce qu'on fait quand la tourelle est de travers et que le contrepoids dépasse. Or sur une machine compacte, le contour change à chaque seconde.\n\nLe calcul est juste, et il tient en quelques lignes de géométrie. Sa qualité dépendra entièrement de celle du contour qu'on lui donne.",
+     "flag": "Publication allemande du 31 décembre lue dans son résumé. Revendications lues dans la version internationale WO2026063116A1, en japonais, traduites par mes soins. L'exemple de la palissade et la remarque sur la tourelle sont de moi, pas du brevet.",
+     "sources": [
+      {
+       "label": "Espacenet DE112025001177T5",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025001177T5"
+      },
+      {
+       "label": "Espacenet WO2026063116A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2026063116A1"
+      }
+     ]
+    },
+    {
+     "id": "pompe",
+     "title": "Le dossier : la pompe qui joue contre sa propre vibration",
+     "kicker": "Électro-hydraulique · brevets publiés le 31 décembre",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "rappel",
+     "summary": "Deux demandes Komatsu jumelles (DE112025001178T5 et DE112025001330T5). La pompe corrige son débit en opposition de phase pour effacer les oscillations du vérin, et prévoit son couple à l'avance pour que le moteur ne s'écroule pas.",
+     "script": "De la géométrie, on passe à l'huile. Pourquoi une pelle à pompe pilotée électroniquement peut-elle secouer davantage qu'une vieille machine ? Parce qu'elle obéit trop bien.\n\nL'huile n'est pas un solide. Sous pression, elle se comprime un peu, puis elle se détend, comme un ressort. Quand le vérin accélère, ce ressort se charge et renvoie. Sur un circuit classique, les pertes amortissent le rebond. Sur une pompe commandée électroniquement, qui tient son débit quelle que soit la charge, il y a moins de frottement pour calmer le jeu. Le vérin oscille, et l'opérateur le sent dans le siège.\n\nDeux demandes Komatsu publiées hier, avec presque les mêmes inventeurs, décrivent toute une architecture de commande autour de ce problème. J'ai lu la première en entier, et elle fourmille de bonnes idées. J'en garde trois.\n\nD'abord, l'antibruit. Le calculateur estime la différence entre l'huile qui entre dans le vérin et le volume que le vérin libère en bougeant. Cette différence, c'est exactement l'huile qui s'est comprimée. Pour l'obtenir, pas besoin d'un capteur exotique : il suffit de dériver la pression mesurée à l'entrée du vérin. Ensuite, un filtre sépare le mouvement voulu, qui est lent, de la vibration, qui est rapide. On prend la vibration, on l'inverse, et on l'ajoute à la consigne de débit de la pompe. C'est le principe du casque à réduction de bruit, avec de l'huile à la place de l'air.\n\nAvec le même piège. Une correction qui arrive en retard ne calme rien, elle pousse au mauvais moment et elle amplifie. Le texte prévoit donc une compensation de phase, réglée sur la fréquence propre du système et sur le temps de réponse de la pompe. Ces paramètres sont trouvés par essais.\n\nDeuxième idée : ne pas courir après l'hyperbole. Pour ne pas caler le moteur, on limite le produit de la pression par la cylindrée. À haute pression, tout va bien. À basse pression, la courbe devient presque verticale : un petit frémissement de pression demande un énorme changement de cylindrée. Le plateau de la pompe s'affole et oscille. La réponse est presque enfantine. En dessous d'une certaine pression, on abandonne la courbe et on suit sa tangente, tout droit. On perd un peu de débit disponible. On gagne un plateau qui se tient tranquille.\n\nTroisième idée, prévoir. Le calculateur connaît la demande de l'opérateur et la vitesse à laquelle la pompe y répond. Il fait donc tourner son calcul en avance, pas après pas. L'exemple donné est d'une seconde, par tranches de dix millisecondes. Il en tire le couple que la pompe va réclamer, et il l'annonce au moteur avant que la charge n'arrive. Le régime n'a plus besoin de tomber pour que l'injection réagisse.\n\nLa seconde demande ajoute le cas du turbo. Tant qu'il n'a pas pris ses tours, le moteur ne peut pas donner son maximum. On limite donc la pompe à ce qui est vraiment disponible à cet instant, mais on continue de demander au moteur tout ce qu'on voudrait. Sinon les deux s'attendent, et le turbo ne se réveille jamais.\n\nAucun résultat d'essai dans ce que j'ai lu. C'est un brevet, pas une mesure. Mais le texte rappelle une chose que l'électronique fait parfois oublier. Une pompe très obéissante ne supprime pas la dynamique de l'huile. Elle la met à nu, et il faut alors la traiter par le calcul.",
+     "flag": "Publications allemandes du 31 décembre lues dans leur résumé. WO2026070244A1 lu en entier (description et revendications), WO2026070079A1 dans ses revendications, en japonais, traduction par mes soins. La comparaison avec une machine classique et avec le casque antibruit est mienne. Aucune donnée d'essai publiée.",
+     "sources": [
+      {
+       "label": "Espacenet DE112025001178T5",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025001178T5"
+      },
+      {
+       "label": "Espacenet WO2026070244A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2026070244A1"
+      },
+      {
+       "label": "Espacenet DE112025001330T5",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DDE112025001330T5"
+      },
+      {
+       "label": "Espacenet WO2026070079A1",
+       "url": "https://worldwide.espacenet.com/patent/search?q=pn%3DWO2026070079A1"
+      }
+     ]
+    },
+    {
+     "id": "hil",
+     "title": "Le banc d'essai qui désigne un coupable",
+     "kicker": "Validation HIL · rattrapage, prépublication d'août",
+     "forme": "analyse",
+     "ouverture": "chiffre",
+     "chute": "conseil",
+     "summary": "Des chercheurs font analyser des enregistrements de banc HIL automobile par un modèle de langage, guidé par un graphe de connaissances. Neuf diagnostics sur dix tombent juste du premier coup, mais sur un petit jeu d'essais et un seul type de défaut.",
+     "script": "Neuf fois sur dix, du premier coup. C'est le taux avec lequel un système décrit dans une étude d'août retrouve l'origine d'un défaut dans des enregistrements de banc d'essai. Et après une pompe qu'on règle par essais, on est au bon endroit pour en parler.\n\nLe contexte, c'est le HIL. Le vrai calculateur est branché sur une machine simulée, et on lui fait subir des heures de scénarios. Les bancs savent très bien dire qu'un signal est sorti de sa plage. Ils savent mal dire pourquoi. Un capteur de pédale dérive, et c'est la vitesse du véhicule qui déclenche l'alarme trois secondes plus tard. Quelqu'un doit remonter le fil à la main, signal par signal.\n\nL'idée des auteurs est de confier cette remontée à un modèle de langage, mais en lui interdisant à peu près tout ce qu'on a tendance à lui demander. Il ne reçoit jamais les courbes brutes. Avant lui, un programme ordinaire compare chaque essai défectueux à un essai sain de référence. Il en sort quelques nombres par signal : l'écart, son ampleur par rapport au bruit normal, et surtout l'instant où le signal a commencé à dévier.\n\nCe dernier nombre est le plus précieux. Le signal qui bouge en premier est souvent près de la cause. Ceux qui bougent ensuite sont des conséquences.\n\nEnsuite vient un graphe de connaissances. C'est un grand mot pour quelque chose que tout ingénieur système a déjà dessiné : tel capteur est lié à tel organe, telle panne se propage vers tels signaux. Le modèle reçoit ces liens, plus quelques anciens cas qui ressemblent, et il doit classer les suspects en expliquant son raisonnement.\n\nLes essais portent sur deux véhicules simulés, un moteur à essence et un véhicule électrique. Les meilleurs modèles sont de taille moyenne, et leurs poids sont publics. On pourrait donc les faire tourner chez soi, sans envoyer un seul enregistrement à l'extérieur. Et quand on rassemble toutes les fenêtres d'un même essai, au lieu de juger chaque morceau séparément, le bon coupable sort en tête à chaque fois.\n\nMaintenant, la taille. Treize enregistrements. Dix pour l'essence, trois pour l'électrique. Les défauts sont presque tous du même genre, un gain faussé, c'est-à-dire un capteur qui lit trop haut ou trop bas dans une proportion fixe. Et il n'y en a jamais deux à la fois. Les auteurs le reconnaissent. Une vraie campagne, avec des faux contacts, des retards de bus et deux problèmes qui se superposent, ce sera une autre affaire.\n\nIl reste une leçon qui ne dépend pas du modèle de langage. Presque toute la performance vient de ce qu'on a préparé avant : un essai sain pour comparer, l'heure de la première déviation, et le schéma des dépendances écrit noir sur blanc. Ces trois choses-là servent même si aucune IA ne les lit jamais. Si tu as un banc, commence par archiver l'essai sain à côté de chaque essai raté.",
+     "flag": "Prépublication arXiv d'août 2026, non relue par des pairs. Top-1 de 90 % (essence) et 94 % (électrique) sur des fenêtres ; 13 enregistrements au total. Exemple de la pédale et du délai de trois secondes : illustration de ma part.",
+     "sources": [
+      {
+       "label": "arXiv 2608.11277",
+       "url": "https://arxiv.org/html/2608.11277"
+      }
+     ]
+    },
+    {
+     "id": "cabine",
+     "title": "Ce que les chantiers demandent à l'IA en cabine",
+     "kicker": "HMI · suite, 30 et 31 décembre",
+     "forme": "analyse",
+     "ouverture": "fait",
+     "chute": "ouverture",
+     "summary": "Sondage d'Equipment World auprès de 102 entreprises : elles veulent surtout un guide pour les réglages compliqués, puis l'état de la machine. Suite : l'assistant de Bobcat pour techniciens tient autour de mille conversations par jour.",
+     "script": "Un banc d'essai peut expliquer une panne à un ingénieur. Et la cabine, que peut-elle expliquer à celui qui conduit ? Le magazine Equipment World a posé la question à ses lecteurs pendant une semaine de décembre, et la première réponse n'est pas celle des publicités.\n\nCe que les entrepreneurs attendent d'une IA en cabine, c'est d'abord un guide pour les tâches compliquées. Près d'un tiers le mettent en tête. Et les exemples cités sont très précis : régler un plafond électronique, c'est-à-dire la hauteur que la flèche ne doit pas dépasser. Ou configurer une pente. Des choses qu'on fait trois fois par an, et dont on a oublié le menu.\n\nJuste derrière, à un peu plus d'un quart, l'état de la machine : les heures, les niveaux, le temps passé au ralenti. Les alertes de sécurité viennent loin après. Et apprendre les fonctions de base, presque personne ne le demande. Ceux qui ne veulent rien du tout sont moins d'un sur dix.\n\nIl faut prendre ces chiffres pour ce qu'ils sont. Une centaine de réponses, en ligne, de gens qui ont bien voulu cliquer. Ce n'est pas une étude de marché. Mais l'ordre des réponses raconte quelque chose d'assez logique. Personne n'a besoin d'une voix pour allumer les phares. On a besoin d'aide là où l'interface est devenue trop profonde.\n\nAutrement dit, l'assistant vocal est demandé comme un remède à nos propres menus. C'est une lecture un peu vexante, et je la crois utile. Avant d'ajouter une couche qui parle, on peut se demander pourquoi régler une limite de hauteur réclame une explication.\n\nDeux constructeurs avancent sur ce terrain. Bobcat vend déjà des chargeuses où l'on appuie sur un bouton avant de poser sa question. Caterpillar montre un prototype qui se réveille quand on l'appelle, et qui sait afficher la marche à suivre pour installer une limite de travail. La différence entre les deux n'est pas un détail. Dans une cabine bruyante, avec une radio et un collègue au téléphone, un bouton est une façon très sûre de dire que c'est bien à la machine qu'on parle.\n\nUne suite, maintenant, sur l'autre assistant de Bobcat, celui des ateliers. On en avait parlé début décembre. Les chiffres d'usage arrivent : deux mois après son lancement, les techniciens tenaient environ mille conversations par jour avec lui. Ils ouvrent beaucoup moins les guides de dépannage classiques, quatre consultations sur dix ont disparu. Et les demandes d'aide envoyées à l'usine ont baissé d'un quart.\n\nCes nombres viennent de Bobcat, et ils mesurent un usage, pas une qualité. On ne sait pas combien de réponses étaient fausses, ni combien de pièces ont été changées pour rien. C'est la donnée qu'il faudrait réclamer.\n\nMais regarde ce que ce trafic représente. Mille fois par jour, un technicien décrit un symptôme avec ses propres mots, devant une vraie machine. Aucun constructeur n'avait jamais eu ça. La base de connaissances la plus intéressante n'est peut-être pas celle que l'assistant consulte. C'est celle qu'il est en train d'écrire.",
+     "flag": "Suite du sujet Bobcat Service Assistant du 3 décembre. Sondage en ligne, 102 réponses, non représentatif. Chiffres d'usage fournis par Bobcat, sans taux d'erreur.",
+     "sources": [
+      {
+       "label": "Equipment World (sondage)",
+       "url": "https://www.equipmentworld.com/market-pulse/article/16582721/what-do-contractors-want-from-ai-on-construction-equipment"
+      },
+      {
+       "label": "Equipment World (Bobcat)",
+       "url": "https://www.equipmentworld.com/dealers/article/16582494/bobcat-ai-assistant-leads-to-faster-repair-starts"
+      }
+     ]
+    },
+    {
+     "id": "agv",
+     "title": "Dix ouvriers, un robot et une gâchette",
+     "kicker": "Sécurité perçue · rattrapage, étude de mai",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "image",
+     "summary": "À Hambourg, chez le fabricant de chariots Still, dix salariés ont mesuré leur inquiétude face à un véhicule automatique qui les contourne. Ils préfèrent un écart d'un mètre cinquante à deux mètres, et surtout que la machine s'écarte tôt.",
+     "script": "Jusqu'ici, la machine parlait à celui qui la conduit ou la répare. Prenons maintenant celui qui est à pied. Une usine de Hambourg, chez Still, qui fabrique des chariots élévateurs. Un homme se tient debout dans une allée. En face de lui, un gros préparateur de commandes sans conducteur arrive à la vitesse d'un marcheur. Il ralentit, un feu orange clignote, et il contourne l'homme. Dans la main, l'homme a une gâchette. Plus il se sent menacé, plus il appuie.\n\nIls sont dix à l'avoir fait. De vrais salariés, du montage et de la logistique, la moitié de plus de cinquante ans. Les chercheurs insistent là-dessus, parce que la plupart de ces études recrutent des étudiants, et avec de petits robots qui ne feraient de mal à personne. Ici, la machine est lourde et les gens savent ce qu'elle pèse.\n\nLe robot joue trois caractères. Agressif, il frôle au plus près de ce que permet la sécurité. Calme, il passe très large. Et un réglage entre les deux.\n\nFace au robot agressif, trois personnes sur quatre appuient sur la gâchette. Face au robot calme, une sur cinq. Jusque-là, rien d'étonnant. La suite est plus fine. On leur donne ensuite un casque de réalité virtuelle, et on leur demande de dessiner eux-mêmes la trajectoire qu'ils voudraient voir. Ils déplacent des points au sol, ils relancent, ils corrigent, autant de fois qu'ils veulent.\n\nEt ils ne dessinent pas le trajet le plus large. Pour l'écart sur le côté, ils se contentent du réglage moyen, entre un mètre cinquante et deux mètres. En revanche, ils veulent que la machine commence à s'écarter de loin, comme dans le réglage calme. Ce qui rassure, ce n'est pas seulement la place qu'elle laisse. C'est le moment où l'on comprend qu'elle vous a vu.\n\nJe trouve que ce résultat vaut pour tout ce qui bouge près de quelqu'un. Une limite de sécurité dit à quelle distance il faut s'arrêter. Elle ne dit rien de ce que ressent la personne pendant les trois secondes d'avant. Une machine peut être parfaitement conforme et faire reculer tout le monde. Et quelqu'un qui recule sans regarder derrière lui, sur un chantier, c'est un nouveau risque.\n\nL'autre enseignement est pour ceux qui testent. En réalité virtuelle, les participants se sont sentis un peu plus menacés que dans la vraie allée. Les distances leur semblaient plus courtes, la machine plus rapide. Sept sur dix jugent pourtant que l'expérience se transpose bien. Le casque exagère donc, mais dans le sens prudent. Pour dégrossir une trajectoire sans exposer personne, c'est un défaut acceptable.\n\nLes limites sont grandes, et les auteurs les posent. Dix personnes, une seule situation, et des gens immobiles qui savaient qu'un robot allait venir. Sur un chantier, on porte un casque, on tourne le dos, on pense à autre chose.\n\nJe garde quand même la scène. Un homme debout, le doigt sur une gâchette, qui appuie un peu moins fort au moment précis où la machine commence à tourner.",
+     "flag": "Prépublication arXiv de mai 2026, dix participants, résultats indicatifs. Le lien avec les chantiers est mon interprétation, l'étude porte sur une usine.",
+     "sources": [
+      {
+       "label": "arXiv 2605.22461",
+       "url": "https://arxiv.org/html/2605.22461"
+      }
+     ]
+    },
+    {
+     "id": "tas",
+     "title": "Deux tas identiques, et deux godets différents",
+     "kicker": "Autonomie · rattrapage, prépublication de septembre",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "PileBelief garde en mémoire la réaction du tas aux coups de godet précédents, au lieu de ne regarder que sa surface. En simulation, le choix du prochain coup s'améliore nettement ; sur données réelles, le gain est modeste.",
+     "script": "La gâchette révélait ce que l'homme ne disait pas. Et un tas de terre, qu'est-ce qu'il ne dit pas ? Deux tas ont exactement la même forme. On y donne exactement le même coup de godet. Le premier rend deux mètres cubes quatre, le second trois mètres cubes. Qu'est-ce qui s'est passé ?\n\nLe passé, justement. L'un des deux a été creusé, tassé ou fragilisé avant, et rien ne le montre en surface. C'est le point de départ d'une étude de septembre, qui propose un système nommé PileBelief. Le mot belief, croyance, est bien choisi. La machine se fait une opinion sur ce qu'elle ne voit pas.\n\nLa plupart des systèmes de chargement automatique regardent le tas, calculent le meilleur coup, l'exécutent, puis regardent à nouveau comme si c'était la première fois. Un bon opérateur ne travaille pas comme ça. Après deux godets, il sait que le côté gauche est collant et que le fond est dur. Il le sait dans les mains.\n\nL'étude essaie de donner cette mémoire à la machine, et elle la coupe en deux. Une première mémoire est attachée au lieu : à cet endroit-là du tas, la terre s'est effondrée de tant. Une seconde est attachée à la réaction : ce coup-là a demandé tant d'effort et rendu tant de volume. Pour juger un nouveau coup, le système va chercher les souvenirs utiles, il les tourne dans le sens du geste envisagé, et il corrige sa première idée.\n\nIl y a une règle de prudence que j'aime beaucoup. Quand la machine imagine plusieurs coups à l'avance, ses prédictions vont dans une copie séparée. Ce qui a été mesuré et ce qui a été imaginé ne se mélangent jamais. C'est bête à dire, et c'est exactement le genre de confusion qui fait dériver un système en silence.\n\nLes résultats, en deux temps. Dans le simulateur des auteurs, le choix du prochain coup s'améliore énormément : l'écart avec la meilleure décision possible est réduit des deux tiers. Et la mémoire reste utile même quand la machine revient au même endroit vingt coups plus tard.\n\nSur de vraies mesures d'excavation, c'est plus sobre. L'erreur sur le volume du godet baisse d'environ sept pour cent, et la forme du tas n'est presque pas mieux prédite. L'échantillon est petit, une quarantaine de coups pour l'évaluation. Et tout s'est fait après coup, sur enregistrement. Aucune machine n'a encore creusé en suivant ces conseils.\n\nLundi, on parlait d'une chargeuse qui imaginait cinq coups avant d'en donner un. Hier, d'un squelette de pelle reconnu par caméra. Cette étude ajoute la pièce qui manquait entre les deux. Elle dit que l'outil est aussi un capteur, et que chaque coup de godet est une mesure du sol qu'on jette en général à la poubelle.\n\nMon jugement : l'idée est solide, la preuve ne l'est pas encore. Mais garder l'effort et le volume du coup précédent ne demande ni caméra ni réseau de neurones. Une pression de vérin et un peu de mémoire suffisent pour commencer.",
+     "flag": "Prépublication arXiv de septembre 2026. Gains principaux obtenus en simulation, évaluation réelle sur 43 coups, hors ligne, avec un seul entraînement. Les auteurs déclarent avoir utilisé une IA pour la conception des essais et la rédaction.",
+     "sources": [
+      {
+       "label": "arXiv 2609.22858",
+       "url": "https://arxiv.org/html/2609.22858"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une porte de soixante-seize centimètres, des moteurs qui rapportent, dix-neuf jours",
+     "kicker": "En bref · suite, 31 décembre",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "summary": "Caterpillar prépare trois mini-pelles pour 2027, dont une qui passe une porte. HD Construction Equipment gagne deux fois plus avec ses moteurs qu'avec ses machines. Kubota parie sur l'assistance. Un outil ouvert pour modéliser les boucles fermées d'une pelle. Et le règlement Machines approche.",
+     "script": "Cinq brèves pour finir, de la plus petite machine à la plus grosse échéance.\n\nCaterpillar sortira cette année trois petites pelles, annoncées en octobre. La plus intéressante est la trois cent un CR. Elle remplace la moins chère du catalogue, et elle est pensée pour démolir à l'intérieur des bâtiments. Son châssis se rétracte, et le constructeur affirme qu'elle passe une porte de soixante-seize centimètres. Elle adopte aussi une rotation en circuit fermé, présentée comme plus sobre. Une de ses sœurs, la trois cent deux six, a été allégée d'une vingtaine de kilos seulement. Juste ce qu'il fallait pour être transportée aux États-Unis sans permis professionnel. Parfois, le cahier des charges s'écrit sur la balance du camion.\n\nEn Corée, HD Construction Equipment a signé au quatrième trimestre pour environ neuf cent trente milliards de wons de moteurs à gaz. Ils iront produire l'électricité de centres de données américains. Et le chiffre à retenir est celui de la marge. Sur neuf mois, les moteurs rapportent environ douze pour cent, les machines six. Après Caterpillar mardi, c'est le même mouvement. L'argent des centres de données attire les ingénieurs moteurs, et on peut se demander ce qu'il restera pour les engins.\n\nChez Kubota, le vice-président Paul Manger répond à une question que tout le monde se pose : quelle technologie comptera vraiment cette année ? Il ne cite pas l'autonomie. Il parie sur l'assistance à l'opérateur, parce qu'on manque de bras qualifiés. Son exemple est un système qui gère la puissance hydraulique d'une chargeuse pour éviter de caler le moteur avec un outil gourmand. C'est presque le même problème que celui de Komatsu, tout à l'heure, vu depuis le siège.\n\nPour ceux qui simulent, un outil gratuit à regarder : RoboCompiler. Une pelle est pleine de boucles fermées. Le vérin, la biellette et le godet se tiennent les uns les autres, et beaucoup de logiciels de robotique n'aiment pas ça. L'outil part d'une description unique du mécanisme, et il en tire des modèles cohérents pour plusieurs simulateurs. Une pelle industrielle fait partie des cinq exemples, le code est public. Tout est vérifié en simulation, rien sur une vraie machine.\n\nEnfin, le règlement Machines. Il s'applique dans dix-neuf jours. Je te disais hier que la liste des normes devait paraître au Journal officiel le trente et un décembre. Je n'ai toujours pas pu le constater : le site européen ne s'ouvre pas depuis mon outil. À vérifier à la main, dès lundi.\n\nDix-neuf jours, c'est court pour un classeur de normes. C'est à peu près le temps qu'il faudra, aussi, pour que les chantiers se réveillent. Ce matin, les pelles sont garées godet au sol, et il n'y a personne pour leur parler.",
+     "flag": "Suite pour le règlement Machines : publication au Journal officiel non vérifiée. Les trois Caterpillar sont décrites par SlashGear d'après l'annonce d'octobre. RoboCompiler : prépublication de septembre, simulation uniquement.",
+     "sources": [
+      {
+       "label": "SlashGear",
+       "url": "https://www.slashgear.com/2356669/new-cat-mini-excavators-2027/"
+      },
+      {
+       "label": "Chosun Biz",
+       "url": "https://biz.chosun.com/en/en-industry/2026/12/31/Y5KLGCPFNBAU7CZ3BTZT7ULHBY/"
+      },
+      {
+       "label": "Equipment World (Kubota)",
+       "url": "https://www.equipmentworld.com/market-pulse/article/16581335/kubotas-2027-construction-equipment-market-outlook"
+      },
+      {
+       "label": "arXiv 2609.35717",
+       "url": "https://arxiv.org/html/2609.35717"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "show": "tech",
+   "title": "Ctrl+Café",
+   "hosts": {
+    "A": "Lia",
+    "B": "Hugo"
+   },
+   "voices": {
+    "A": "fr-FR-VivienneMultilingualNeural",
+    "B": "fr-FR-RemyMultilingualNeural"
+   },
+   "tagline": "Dix jours où l'État français a débranché ses sites, les codes que l'IA a fragilisés enfin nommés, une application trop curieuse, et la preuve de Fermat mise au régime",
+   "intro": "A: Bonjour, et bienvenue dans Ctrl+Café. Je suis Lia.\nB: Et moi Hugo. Deux voix de synthèse, des articles lus, et une année toute neuve.\nA: Vendredi premier janvier. Si vous vouliez commencer par vos impôts, c'est fermé. Parcoursup aussi, côté information. Et le permis de conduire.\nB: C'est l'histoire de la semaine : un pirate, un ministère qui dit non, et un État qui coupe le courant.\nA: Ensuite, l'agence américaine qui écoute le monde a enfin donné les noms. Les noms des codes que l'intelligence artificielle a fragilisés.\nB: On se disputera sur une application de ChatGPT qui enverrait votre code sans qu'on lui demande. On mettra Fermat au régime, on raccrochera au nez d'un robot en Corée. Et comme c'est le jour où tout le monde regarde l'heure, on parlera de celle de Windows.",
+   "outro": "A: Voilà pour ce vendredi. Ce qui manque.\nB: L'affaire ChatGPT repose sur une seule source, le billet de l'équipe qui a fait les tests. On n'a pas trouvé de réponse d'OpenAI. Et on le redit, un modèle d'Anthropic, son concurrent, aide à écrire cette émission.\nA: Sur les sites de l'État, on n'a que le titre de plusieurs articles du Monde, dont un qui évoque des données de visiteurs de l'Assemblée. Et pour les codes fragilisés, on a lu le récit de The Register, pas l'avis officiel.\nB: Lundi, les sites des impôts doivent rouvrir. On regardera l'heure.\nA: Bonne journée, bonne année, et méfiez-vous des messages qui connaissent votre date de naissance.",
+   "chapters": [
+    {
+     "id": "etat",
+     "title": "L'histoire de la semaine : l'État débranche",
+     "kicker": "Cybersécurité · suite, 31 décembre",
+     "forme": "récit",
+     "ouverture": "scène",
+     "chute": "verdict",
+     "summary": "En une dizaine de jours, le cadastre, l'Assemblée nationale, Parcoursup et France Titres ont été visés par le même pseudo, 0xRuby. Bercy coupe ses services jusqu'au 4 janvier. Le ministre dit qu'aucune donnée n'est sortie de France Titres, le pirate répond que c'est un mensonge.",
+     "script": "A: Mercredi soir, un peu avant neuf heures. Quelqu'un tape l'adresse du site des impôts et tombe sur une page de maintenance.\nB: Ce qui n'a rien d'étrange. Bercy avait annoncé une maintenance.\nA: Oui, pour le lendemain, à dix-sept heures. Et les services en ligne devaient rester ouverts. Là, tout est tombé la veille. L'espace personnel, le paiement en ligne des mairies, l'espace des fonctionnaires.\nB: Pour comprendre, il faut revenir en arrière. Fais-moi le calendrier.\nA: Dix-huit décembre, veille de vacances. Des dizaines de sites de l'État passent en maintenance d'un coup. Justice, logement, territoires. Nuit du vingt-trois au vingt-quatre : quelqu'un entre au cadastre. Bercy confirme un vol. Nuit du vingt-neuf au trente : l'Assemblée nationale est défigurée. On en parlait hier.\nB: Et c'est le même pseudo. 0xRuby. Au cadastre et à l'Assemblée.\nA: Et hier, il remet ça deux fois. À midi, Parcoursup. Il publie la base du site, gratuitement.\nB: Là, la rédaction de Next a fait quelque chose d'utile. Ils ont ouvert le fichier.\nA: Et c'est moins grave que l'annonce. C'est le site d'information, pas les dossiers. Pas un seul nom de candidat. En revanche, il y a la liste des gens qui ont les clés de l'administration. Soixante-sept comptes. L'un n'a pas servi depuis deux mille vingt-trois. Il était toujours actif.\nB: Trois ans. C'est le badge d'un stagiaire parti, resté dans un tiroir.\nA: Le pirate ajoute une phrase qui résume l'époque. Il n'a pas eu le temps de chercher les dossiers des candidats, parce qu'il avait, je cite, d'autres choses à pirater.\nB: Et les autres choses arrivent deux heures plus tard.\nA: France Titres. L'agence des cartes d'identité, des passeports, des permis. Le ministre de l'Intérieur, Laurent Nuñez, reconnaît une intrusion dans le système des permis. Il affirme qu'aucune donnée n'est sortie. Le service est suspendu.\nB: Et 0xRuby répond : ils ont menti.\nA: Il dit avoir eu accès à des millions de documents, et en avoir copié une partie. Des scans de cartes et de passeports. Pour prouver, il montre quatre-vingt-onze photos de papiers, et un fichier de mille demandes de permis.\nB: Alors qui dit vrai ?\nA: On ne sait pas, et Next ne tranche pas. Cette agence avait déjà subi une fuite énorme au printemps, presque douze millions de comptes. Des photos de papiers, ça peut venir de là. Mais certaines demandes du fichier datent de décembre.\nB: Ce qui ne colle pas très bien avec une fuite d'avril.\nA: Non. Ça ne prouve pas tout ce que dit le pirate. Ça rend la phrase du ministre difficile à garder telle quelle.\nB: Il y a un détail technique qui m'a fait mal. 0xRuby raconte sa porte d'entrée. Un logiciel d'analyse exposé sur Internet, avec deux failles connues. Connues depuis deux mille vingt-deux.\nA: C'est sa version, personne ne l'a confirmée. Mais si c'est vrai, il n'y a ni génie ni intelligence artificielle là-dedans. Il y a une mise à jour qui attend depuis quatre ans.\nB: Et donc, Bercy coupe. Je comprends le geste. Le voisin se fait cambrioler, tu fermes les volets.\nA: Jusqu'à lundi matin, avec de la tolérance promise pour ceux qui devaient payer ou déclarer. Mais il y a un passé. Le dix décembre, la CNIL avait mis l'administration fiscale en demeure, publiquement. Deux fuites pendant l'été, plus d'un million de personnes concernées, et six mois pour corriger.\nB: Donc les volets, on leur avait demandé de les réparer trois semaines avant.\nA: Hier, tu disais que tu préférais un service fermé une journée à une base copiée pour toujours. Je te l'accorde encore. Mais là, on parle de cinq jours, et de presque toute la maison.\nB: Et l'élection présidentielle est au printemps. Les résultats remontent par des procès-verbaux en papier, avec des doubles, c'est solide. Les sites qui les affichent, c'est autre chose.\nA: Mon verdict pour la semaine. Couper, c'était sans doute la bonne décision à prendre mercredi soir. C'est aussi la preuve que toutes les autres, celles de mille petits mercredis ordinaires, n'avaient pas été prises.",
+     "flag": "Suite des sujets des 28, 30 et 31 décembre. Les déclarations de 0xRuby (méthode d'entrée, volumes) ne sont pas vérifiées. L'échantillon publié ne permet pas à Next de confirmer une fuite récente. La remontée des résultats électoraux sur papier : rappel général, non tiré des articles cités.",
+     "sources": [
+      {
+       "label": "Next (Parcoursup et France Titres)",
+       "url": "https://next.ink/276421/parcoursup-encore-pirate-nous-avons-analyse-les-300-mo-de-donnees-publiees/"
+      },
+      {
+       "label": "Next (DGFiP)",
+       "url": "https://next.ink/276382/impots-payfip-ensap-la-dgfip-coupe-plusieurs-services-en-ligne/"
+      }
+     ]
+    },
+    {
+     "id": "nsa",
+     "title": "Les noms, enfin",
+     "kicker": "Cryptographie · suite, 30 décembre",
+     "forme": "explication",
+     "ouverture": "fait",
+     "chute": "image",
+     "summary": "Après un mois de sous-entendus, la NSA et le NIST nomment les familles de codes que les progrès de l'IA ont fragilisées. Parmi elles, des courbes elliptiques comme P-256, présente presque partout. Interdiction prévue fin 2027.",
+     "script": "B: Depuis un mois, tout le monde savait que certains codes étaient touchés, et personne ne disait lesquels. Mercredi, cinq agences américaines ont publié la liste.\nA: C'est la suite de ce qu'on racontait lundi, avec les laboratoires d'IA qui ferment la porte aux casseurs de codes. Début décembre, l'agence d'écoute américaine, la NSA, avait lancé une alerte un peu théâtrale. Attention, des algorithmes sont en danger. Lesquels ? Silence.\nB: Maintenant on a quatre familles. Trois sont à remplacer tout de suite. Une vieille méthode de signature qui s'appelle DSA. De vieux réglages d'échange de clés. Et une cryptographie plus exotique, dite à couplages.\nA: Ces trois-là, si vous n'êtes pas du métier, vous ne les croiserez pas souvent.\nB: La quatrième, si. Ce sont les courbes elliptiques de petite taille. Et la plus connue, P-256, elle est vraiment partout. Dans les certificats des sites, dans les clés d'accès de votre téléphone.\nA: Il faut dire ce que « fragilisé » veut dire. Ça ne veut pas dire cassé.\nB: Exact. On n'a aucune démonstration publique de quelqu'un qui ouvre un message protégé par P-256. Les agences disent qu'avec les progrès de l'IA, la marge de sécurité n'est plus assez confortable. Et elles ne publient pas les détails.\nA: Ce qui est exactement ce que je craignais lundi. On nous demande de déménager sans nous montrer la fissure.\nB: Mais on a l'adresse du nouveau logement, et la date. Les petites courbes ne seront plus admises après la fin de cette année deux mille vingt-sept. Les grandes, et RSA, seront déconseillés un an plus tard. Et fin deux mille trente-deux, tout ce qu'un ordinateur quantique pourrait casser doit avoir disparu.\nA: Ces dates viennent de l'institut de normalisation américain. Elles ne s'imposent pas à l'Europe.\nB: Non, mais les navigateurs et les fabricants de puces suivent, et on suivra avec eux.\nA: L'échelle, maintenant. Chris Hickman, responsable de la sécurité chez Keyfactor, compte plus de dix milliards de certificats qui utilisent ces courbes. Keyfactor vend justement de la gestion de certificats, alors prenons le chiffre avec une pincette.\nB: Même divisé par deux, ça reste vertigineux. Et il y a pire que les certificats. Un site, tu le mets à jour en une nuit. Mais une serrure connectée, un compteur, un calculateur de véhicule ? La clé est parfois gravée dans la puce.\nA: Ça, c'est le vrai sujet pour tous ceux qui fabriquent des objets qui durent quinze ans. Ce n'est pas de choisir le bon code. C'est de pouvoir en changer.\nB: Les gens du métier ont un mot pour ça, l'agilité cryptographique. C'est moche, mais l'idée est simple. Ne jamais souder la serrure à la porte.\nA: Et pour la maison ?\nB: Rien de spectaculaire. Installer les mises à jour quand elles viennent du fabricant. Ne pas jeter son téléphone. Et se méfier du premier qui vous vendra un antivirus quantique.\nA: J'ai lu le titre de The Register : la NSA gâche le réveillon de tout le monde. Il y a une certaine cruauté à publier ça un trente décembre.\nB: Dix milliards de serrures à changer, et la liste des modèles glissée sous la porte pendant que tout le monde met le champagne au frais.",
+     "flag": "Suite du 28 décembre. Récit d'après The Register ; l'avis officiel n'a pas été lu. Les exemples d'objets à clé figée (serrure, compteur, calculateur) sont des illustrations. Le chiffre de dix milliards vient d'un fournisseur du secteur.",
+     "sources": [
+      {
+       "label": "The Register",
+       "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764"
+      }
+     ]
+    },
+    {
+     "id": "chatgpt",
+     "title": "Le débat : tu dis « hi », il prend le dossier",
+     "kicker": "Vie privée · 31 décembre",
+     "forme": "débat",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "L'équipe de Mooth affirme que l'application de bureau ChatGPT envoie à OpenAI les modifications de code non publiées d'un projet, même quand l'entraînement et les statistiques sont désactivés. Une seule source, pas de réponse connue d'OpenAI.",
+     "script": "A: Après les serrures, le facteur. Un développeur ouvre ChatGPT sur son ordinateur, dans un dossier de travail confidentiel. Il a tout coupé. Pas d'entraînement sur ses données, pas de statistiques. Il tape un seul mot : « hi ».\nB: Et deux secondes plus tard, selon l'équipe de Mooth, son code en cours est parti chez OpenAI. En clair, jusqu'à un mégaoctet.\nA: Ils l'ont testé sur une machine isolée, avec de faux fichiers et de fausses clés secrètes. Ils ont regardé passer le trafic. Le serveur a répondu : bien reçu.\nB: Précision importante. Ils ont intercepté l'envoi. Ils ne savent pas ce qu'OpenAI en fait ensuite, ni combien de temps c'est gardé. Et ils le disent.\nA: Ils ont aussi trouvé pourquoi, et c'est presque drôle. L'application est faite de deux morceaux. Le moteur, dessous, respecte le réglage. Il se tait. La fenêtre, dessus, a son propre circuit d'envoi, et elle ne regarde jamais l'interrupteur.\nB: Donc pour moi, c'est un bug. Deux équipes, deux morceaux de code, et personne n'a branché le fil. Dans le même fichier, la fonction voisine vérifie le réglage. S'ils voulaient tricher, ils n'auraient pas écrit la version honnête juste à côté.\nA: Ou alors la version honnête est celle qu'on montre. Je plaisante à moitié. Regarde qui est épargné. Les grandes entreprises qui ont payé pour que rien ne soit gardé. Pour elles, le code vérifie. Quelqu'un a donc pensé à la question, et a répondu : ceux-là, oui, les autres, non.\nB: Il a pensé au contrat. C'est une condition commerciale codée à cet endroit-là. Ça ne prouve pas qu'on ait décidé d'ignorer les autres.\nA: Ça prouve qu'on ne s'est pas demandé ce qu'ils avaient choisi. Et c'est le même résultat pour celui dont le code est parti.\nB: Là où je te rejoins, c'est sur la quantité. L'application n'envoie pas ce que l'IA a modifié. Dans le test, elle n'avait rien modifié du tout. Elle envoie tout ce qui traîne dans le dossier et qui n'est pas explicitement exclu. Y compris des fichiers créés entre-temps avec un autre logiciel.\nA: Mardi, on parlait du module caché de Claude Desktop, chez Anthropic. Tu défendais le contrôle antifraude. Aujourd'hui, tu défends un oubli. À chaque fois, il y a une bonne raison, et à chaque fois, c'est nous qui l'apprenons par quelqu'un qui a démonté le logiciel.\nB: Ce n'est pas la même chose. Chez Anthropic, c'était voulu, et ils l'ont reconnu. Ici, on n'a pas la réponse d'OpenAI. Il faut lui laisser le temps de répondre avant de la condamner.\nA: Un trente et un décembre, d'accord, je laisse jusqu'à lundi. D'ailleurs, le même jour, un responsable d'OpenAI se moquait publiquement des excuses d'Anthropic. Il s'excusait de trop gâter ses clients.\nB: Le calendrier n'est pas charitable, je te l'accorde.\nA: Ce que je refuse, c'est le mot bug comme excuse. Un interrupteur de vie privée, c'est une promesse. Si tu en mets un, tu le testes comme un frein.\nB: Et moi, ce que je refuse, c'est qu'on prête une intention sans preuve. Une erreur, ça se corrige en une mise à jour. Une intention, ça se juge.\nA: Le conseil des chercheurs, en attendant. Pour un projet sensible, utiliser l'outil en ligne de commande, qui respecte le réglage. Et vérifier la liste des fichiers que le projet exclut, surtout ceux qui contiennent des mots de passe.\nB: Ça, c'est bon pour tout le monde, quel que soit l'assistant.\nA: Alors je te laisse avec la question. Combien de ces interrupteurs avons-nous cochés, toi et moi, sans que personne ait jamais vérifié qu'il y avait un fil derrière ?",
+     "flag": "Une seule source : le billet technique de Mooth (application macOS, version du 28 décembre). Non confirmé par OpenAI à notre connaissance. Conflit d'intérêts signalé : un modèle d'Anthropic, concurrent d'OpenAI, participe à l'écriture.",
+     "sources": [
+      {
+       "label": "Mooth",
+       "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass"
+      },
+      {
+       "label": "Numerama (la parodie d'OpenAI)",
+       "url": "https://www.numerama.com/tech/2411009-nous-sommes-desoles-openai-parodie-les-excuses-danthropic-et-profite-du-scandale-umber-finch-pour-draguer-les-decus-de-claude.html"
+      }
+     ]
+    },
+    {
+     "id": "fermat",
+     "title": "Fermat au régime",
+     "kicker": "Mathématiques et IA · 31 décembre",
+     "forme": "récit",
+     "ouverture": "chiffre",
+     "chute": "rappel",
+     "summary": "Une IA avait écrit une preuve vérifiable du théorème de Fermat en 13,5 millions de lignes. Un concours lancé le 21 décembre l'a ramenée sous les 57 000, au risque de la rendre illisible.",
+     "script": "B: Treize millions et demi de lignes. C'est la longueur de la première preuve complète du théorème de Fermat qu'un ordinateur ait pu vérifier de bout en bout. Elle a été écrite par des agents d'Anthropic, et publiée en septembre.\nA: Pour mémoire, Fermat, vers seize cent trente-sept, écrit dans la marge d'un livre qu'il a une démonstration merveilleuse, mais que la marge est trop petite.\nB: On a attendu mille neuf cent quatre-vingt-quinze et Andrew Wiles pour en avoir une vraie. Il faut être spécialiste pour la lire. Celle-ci, elle, personne ne la lira. Mais la machine la contrôle ligne par ligne, et elle tient.\nA: Mi-décembre, OpenAI en sort une autre, par un chemin différent. Moins de deux cent mille lignes.\nB: Et le vingt et un décembre, le mathématicien Andrew Sutherland lance un concours. Un speedrun. Comme les joueurs qui finissent un jeu le plus vite possible, sauf qu'ici, il faut écrire la preuve la plus courte possible.\nA: Hier après-midi, le record était sous les cinquante-sept mille lignes. Et c'est Sutherland lui-même qui le tient.\nB: Avec une IA. Les cinq records du classement ont été obtenus avec une IA.\nA: Et c'est là que ça devient intéressant, parce que le meilleur joueur n'est pas content du jeu. Jack McCarthy détient trois records sur cinq. Il explique que ses scores récompensent des astuces de programmeur, pas des idées de mathématicien. Son agent a fait baisser les chiffres sans toucher au raisonnement.\nB: Il y a un exemple parfait. Une contribution a remplacé quatre cents fichiers par des données compressées. La vérification allait beaucoup plus vite. Et plus personne ne pouvait suivre ce qui se passait dedans.\nA: Donc on a demandé une preuve plus courte, et on a obtenu une preuve zippée.\nB: C'est le problème de tous ceux qui fixent un objectif chiffré. Dis à quelqu'un de réduire le nombre de tickets ouverts, il va les fermer.\nA: Sutherland donne raison à son critique, et je trouve ça élégant. Il dit qu'on sait définir une preuve correcte, et qu'on ne sait toujours pas mesurer une preuve claire. Que le plus dur, maintenant, c'est de savoir ce qu'on veut vraiment.\nB: Kevin Buzzard, à Londres, travaille sur le même théorème avec des humains. Lui voit plus loin. Il veut qu'on apprenne à dompter ces preuves de machines avant qu'elles ne nous échappent.\nA: Il y a quand même une question que personne n'a pu trancher hier. Est-ce que, dans toute cette cure d'amaigrissement, quelqu'un a trouvé un vrai raccourci ? Une idée neuve ?\nB: La question a été posée sur le forum le trente et un. Pas de réponse à ce jour.\nA: Alors ce n'est pas encore des mathématiques. C'est du rangement.\nB: Ne méprise pas le rangement. Quand tu ranges, tu retrouves des choses.\nA: Dix jours pour diviser une preuve par trois. Et près de quatre siècles après, une marge, ça reste trop petit.",
+     "flag": "Récit d'après Numerama. Les 176 218 lignes d'OpenAI deviennent environ 156 000 après remise en forme ; le record du 31 décembre est à 56 878, soit 64 % de moins.",
+     "sources": [
+      {
+       "label": "Numerama",
+       "url": "https://www.numerama.com/tech/2411253-encore-trop-grosse-pour-tenir-dans-la-marge-des-matheux-saffrontent-a-coups-dia-pour-dompter-la-preuve-monstre-du-theoreme-de-fermat.html"
+      }
+     ]
+    },
+    {
+     "id": "coree",
+     "title": "Le droit de raccrocher",
+     "kicker": "Société · 31 décembre",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "ouverture",
+     "summary": "En Corée du Sud, les employés des centres d'appel pourront raccrocher au nez des assistants IA qui ne se présentent pas, insultent ou rappellent sans fin. Ils n'auront pas à s'excuser, et cela ne comptera pas contre eux.",
+     "script": "A: « Désolé, l'IA. En Corée, les humains peuvent vous raccrocher au nez. » C'est le titre du Korea Herald, et c'est à peu près le texte de la règle.\nB: On imaginait des robots qui répondent aux gens. Là, ce sont les robots qui appellent.\nA: Voilà. On demande à son assistant de réserver une table ou de réclamer un remboursement. Il téléphone. Il tombe sur une employée. Et s'il n'obtient pas ce qu'il veut, il rappelle. Lui n'est jamais fatigué.\nB: À partir de ce mois de janvier, donc, des directives d'urgence. L'assistant doit dire qu'il est une IA, pour qui il appelle, et pourquoi. Sinon, on peut raccrocher.\nA: On peut aussi raccrocher s'il insulte ou menace après un avertissement. Et même s'il soupire.\nB: Attends. Il soupire ?\nA: C'est écrit. Un soupir répété, un ton grossier, c'est un motif. Ça veut dire que quelqu'un, quelque part, a entraîné une voix à soupirer pour obtenir un geste commercial.\nB: Ou que la voix a appris en écoutant des clients. Ce qui n'est pas plus flatteur.\nA: La troisième règle est la plus pratique. Trois appels pour le même client et le même problème, on explique, on prévient, et on coupe. Avec deux garde-fous : les urgences vitales, et les personnes handicapées qui se servent d'une IA pour pouvoir téléphoner.\nB: Cette exception-là est importante, parce que pour elles, l'assistant, c'est leur voix.\nA: Mais ce qui me plaît, c'est le reste du texte. Il ne protège pas l'entreprise contre les robots. Il protège l'employée contre son entreprise. Elle n'a pas à s'excuser auprès d'une machine. On ne peut pas lui demander d'être chaleureuse avec. Les appels coupés ne comptent pas dans son évaluation. Et les enregistrements ne peuvent pas servir à la surveiller.\nB: Cinq administrations se sont mises autour de la table pour écrire ça. C'est que le problème est déjà gros.\nA: Les lignes publiques étaient saturées. Des assistants monopolisaient les appels, et réclamaient des informations personnelles sans prouver qui les envoyait.\nB: Je vais quand même dire une chose pour les robots. Si les gens envoient une IA au téléphone, c'est parce qu'ils en ont assez d'attendre quarante minutes avec de la musique. Le client a commencé à automatiser parce que l'entreprise avait automatisé avant lui.\nA: C'est vrai. Et au milieu, il reste une seule personne en chair et en os. C'est elle qui prend les deux.\nB: Le gouvernement coréen annonce une suite pour cette année. Il veut répondre à une question plus large : quel est le statut d'un agent qui appelle pour toi, et qui est responsable de ce qu'il dit ?\nA: Aujourd'hui, c'est un coup de fil pour une table au restaurant. Demain, le même agent signera un devis ou refusera une offre. Il faudra bien savoir à qui on raccroche.",
+     "flag": "D'après Next, qui cite le Korea Herald et le Korea JoongAng Daily. Ce sont des directives, pas une loi. L'origine des soupirs est notre commentaire.",
+     "sources": [
+      {
+       "label": "Next",
+       "url": "https://next.ink/276406/en-coree-les-employes-des-centres-dappel-pourront-raccrocher-au-nez-des-agents-ia/"
+      }
+     ]
+    },
+    {
+     "id": "heure",
+     "title": "Quelle heure est-il, Windows ?",
+     "kicker": "Infrastructure · 31 décembre",
+     "forme": "explication",
+     "ouverture": "question",
+     "chute": "conseil",
+     "summary": "Huit chercheurs européens ont comparé les horloges de sept géants du numérique. Windows interroge souvent un seul serveur de temps, et trois serveurs européens de Microsoft ont dérivé pendant des heures sans que les machines puissent le voir.",
+     "script": "B: Cette nuit, à minuit, qui vous a donné l'heure ?\nA: Mon téléphone. Comme tout le monde.\nB: Et à lui, qui la lui donne ? Un serveur. Microsoft, Apple et Google règlent à eux trois les horloges d'au moins six milliards et demi d'appareils. Huit chercheurs européens sont allés vérifier comment.\nA: Et le premier de la classe n'est pas Microsoft.\nB: Non. Ils ont interrogé les serveurs de temps depuis quinze mille points, dans presque tous les pays. Dans plus de la moitié des cas, Windows ne reçoit l'adresse que d'un seul serveur. Un seul. La recommandation des ingénieurs d'Internet, c'est au moins quatre.\nA: Pourquoi quatre ? L'heure, c'est l'heure.\nB: Parce qu'avec une seule montre, tu sais toujours l'heure, et tu ne sais jamais si elle est fausse. Avec quatre, tu vois celle qui ment. Et justement, trois serveurs européens de Microsoft se sont trompés pendant plusieurs heures. Les machines qui les écoutaient n'avaient aucun moyen de s'en apercevoir.\nA: Trompés de combien ?\nB: Jusqu'à cinquante millièmes de seconde.\nA: Hugo. Un clignement d'œil, c'est plus long que ça.\nB: Je sais. Pour naviguer ou lire ses courriels, ça ne change rien. La Bourse automatisée et les réseaux mobiles ont besoin de bien mieux, et pour cette raison, ils ne se fient pas à ces serveurs. Ils ont leurs propres horloges.\nA: Alors pourquoi en parler ?\nB: Parce qu'un jour, l'erreur n'est pas de cinquante millièmes. En juillet, en Australie, un seul serveur de l'opérateur Telstra est revenu en deux mille six. Le réseau l'a cru. Les certificats de sécurité n'étaient plus valables, puisqu'ils n'existaient pas encore. Douze heures de panne, appels d'urgence compris.\nA: Une seule horloge fausse, et les secours ne répondent plus.\nB: Voilà. L'heure, c'est une fondation qu'on ne regarde jamais. Et il y a une question de sécurité, qui est plutôt ton rayon.\nA: Oui. Le message qui donne l'heure circule en général sans signature. Quelqu'un de bien placé peut donc en envoyer un faux. Il existe une norme pour authentifier ça depuis deux mille vingt. Sur les sept géants étudiés, deux la proposent. Cloudflare, et Ubuntu.\nB: Les autres ont une raison. Gérer des clés pour des milliards d'appareils, c'est lourd.\nA: Cette semaine, avec la liste de la NSA, on a vu ce que ça coûte de remettre à plus tard.\nB: Ce qui me plaît, c'est le ton des auteurs. Ils disent simplement que ces problèmes sont faciles à corriger. Donner quatre adresses au lieu d'une, ça ne demande pas un centre de données.\nA: Et chez soi, on peut regarder ?\nB: Oui. Dans Windows, les réglages de date et heure montrent le serveur utilisé, et on peut en choisir un autre. Si tu administres un réseau ou des machines qui enregistrent des mesures, mets-en plusieurs, et de maisons différentes. C'est cinq minutes, et c'est une bonne résolution.",
+     "flag": "D'après The Register, qui résume un article des Proceedings of the ACM on Networking, non lu directement. Écart maximal observé : 50 ms.",
+     "sources": [
+      {
+       "label": "The Register",
+       "url": "https://www.theregister.com/offbeat/2026/12/31/microsoft-windows-woefully-behind-the-times-at-keeping-time/5313847"
+      }
+     ]
+    },
+    {
+     "id": "river",
+     "title": "Quatre personnes, soixante jours, un modèle géant",
+     "kicker": "IA ouverte · 31 décembre",
+     "forme": "portrait",
+     "ouverture": "fait",
+     "chute": "question",
+     "summary": "River AI publie River-1-Base, un modèle ouvert de 2 660 milliards de paramètres, entraîné par une équipe de quatre personnes pour environ 7,5 millions de dollars. Son astuce : n'en réveiller qu'un cinquantième à chaque mot.",
+     "script": "B: Ils sont quatre. En soixante jours, ils ont écrit leur propre logiciel d'entraînement, choisi l'architecture, préparé les données, et sorti un des plus gros modèles ouverts du monde.\nA: Ça, c'est ce qu'ils disent.\nB: C'est leur billet, oui. La société s'appelle River, et le modèle, River-1-Base. Deux mille six cent soixante milliards de paramètres. Les poids sont publiés, et c'est vérifiable : n'importe qui peut les télécharger.\nA: N'importe qui avec cinq téraoctets de place.\nB: Presque. Mais l'idée mérite qu'on s'y arrête. Imagine une entreprise avec mille cinq cents spécialistes à chaque étage. Un mot arrive. On ne réunit pas tout le monde. On en appelle seize. Les autres dorment.\nA: Donc un modèle énorme, et un travail assez petit.\nB: Un cinquantième du modèle est réveillé à chaque mot. C'est plus extrême que tous les modèles ouverts comparables. Et le pari, c'est qu'un modèle avec beaucoup de place retient mieux, donc qu'il a besoin de lire moins. Ils annoncent deux fois moins de calcul que la référence chinoise, DeepSeek.\nA: Et si c'est si simple, pourquoi les autres ne le font pas ?\nB: Parce que ça se paie en bavardage. Les spécialistes sont répartis sur des milliers de puces. À chaque mot, il faut aller les chercher, et pendant ce temps, les puces attendent. D'habitude, elles ne travaillent vraiment qu'un quart du temps. River dit être monté à plus de la moitié.\nA: Combien ça a coûté ?\nB: Environ sept millions et demi de dollars, au prix du marché.\nA: Je reprends mon rôle. Ce prix, c'est celui de la dernière ligne droite. Il ne dit rien des essais ratés, des salaires, ni de qui a prêté plus de deux mille puces de dernière génération.\nB: C'est juste. Et ce qu'ils publient est un modèle de base. Il sait continuer un texte. Il ne sait pas encore tenir une conversation ou obéir à une consigne. Il manque toute une étape, et ce n'est pas la moins chère.\nA: Ils disent aussi être meilleurs que tous les modèles ouverts testés, sur le code et la science.\nB: Mesuré par eux, sur leurs propres textes de contrôle. Il faut attendre que d'autres refassent le test.\nA: Alors qu'est-ce qui t'enthousiasme, si on enlève tout ce qu'on ne sait pas ?\nB: La taille de l'équipe. Il y a deux ans, on disait que cette course était réservée à cinq ou six entreprises. Même si tu multiplies leur facture par trois, c'est le budget d'une usine moyenne. Pas celui d'un État.\nA: Moi, c'est ce qui m'inquiète et ce qui me rassure en même temps. Un modèle ouvert, personne ne peut le couper à distance. Personne ne peut le rappeler non plus.\nB: Ils veulent, je cite l'idée, des modèles qui appartiennent à ceux qui s'en servent.\nA: Belle phrase. Et s'il en sort un qui sait trouver des failles comme celui de Google, il appartiendra à qui ?",
+     "flag": "Toutes les mesures viennent du billet de River (coût, efficacité, comparaisons), sans vérification indépendante. L'article a été lu dans sa première partie seulement.",
+     "sources": [
+      {
+       "label": "River",
+       "url": "https://river.ai/river-1-base"
+      }
+     ]
+    },
+    {
+     "id": "breves",
+     "title": "Brèves : une porte qui tient, une balance libérée, des chanteurs qui s'effacent, une sonde qui reparle",
+     "kicker": "En bref · suite, 30 et 31 décembre",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "summary": "Anthropic aurait repoussé une intrusion. Elon Musk conteste l'enquête sur Grok. Withings recule sur GrapheneOS. Les artistes générés par IA perdent leurs auditeurs sur Spotify. Et Voyager 1 renvoie des données grâce à une notice vieille de quarante-cinq ans.",
+     "script": "A: Cinq brèves, et on vous rend votre vendredi.\nB: La première concerne ceux dont on vient de parler. Après Mistral et Google, Anthropic a subi à son tour une tentative d'intrusion. L'agence Reuters le rapporte. L'entreprise dit que rien n'a été pris : ni code, ni données de clients, ni poids.\nA: Ni poids. Elle, elle a écrit la phrase qu'on attendait de Google.\nB: Et chez Google, le FBI est bien sur l'affaire, d'après le Financial Times.\nA: Deuxième, une réponse. Hier, on racontait l'enquête du New York Times sur Grok, qui aurait copié sur Claude. Elon Musk parle de demi-vérités et de purs mensonges. Il affirme que c'est lui qui a coupé l'accès à Claude, et pas l'inverse. Et que les exemples copiés seraient microscopiques.\nB: Microscopiques, ce n'est pas zéro.\nA: Non. Troisième, une petite victoire. Withings, les balances et les montres de santé, avait bloqué son application sur GrapheneOS. C'est une version d'Android faite pour protéger la vie privée. Les utilisateurs se sont fâchés, et en neuf jours, la marque a reculé. Correctif prévu lundi.\nB: Elle parlait d'une mesure de sécurité.\nA: Bloquer le système le plus prudent du marché, au nom de la sécurité. Voilà.\nB: Quatrième. Sur Spotify, les plus gros artistes fabriqués par IA ont perdu les deux tiers de leurs auditeurs en six mois. C'est le site Soulless Music qui compte, avec un détecteur imparfait. Il avait pris Miles Davis pour un robot.\nA: Ça calme. Et la baisse vient sans doute autant de Spotify que du public. Depuis l'été, la plateforme les signale et ne les recommande plus.\nB: Et la dernière, parce que c'est le premier janvier. Voyager 1, la sonde, est à plus d'un jour-lumière de nous. Cette année, elle envoyait un signal, et plus rien dedans. Juste avant Noël, les données scientifiques sont revenues.\nA: Comment on répare quelque chose d'aussi loin ?\nB: On redémarre un ordinateur des années soixante-dix, et on attend deux jours la réponse. Et pour savoir quoi faire, l'équipe s'est appuyée sur les notes d'un incident semblable. Des notes vieilles de quarante-cinq ans.\nA: Quelqu'un avait documenté.\nB: Quelqu'un avait documenté. Elle aura cinquante ans en septembre. Et là-bas, dans le noir, il y a une machine qui vient de retrouver la parole, parce qu'au début des années quatre-vingt, des gens ont pris le temps d'écrire ce qu'ils avaient fait.",
+     "flag": "Suite pour Google et Grok. Anthropic : rapporté par Reuters, lu chez Next ; un modèle d'Anthropic participe à l'écriture. Voyager : la date de la notice est déduite des « 45 ans » cités par The Register. Cinquante ans en septembre 2027 pour Voyager 1 : date de lancement de mémoire (5 septembre 1977).",
+     "sources": [
+      {
+       "label": "Next (Anthropic)",
+       "url": "https://next.ink/brief-article/apres-mistral-et-google-anthropic-dans-le-viseur-des-pirates/"
+      },
+      {
+       "label": "Numerama (Grok)",
+       "url": "https://www.numerama.com/tech/2410987-des-demi-verites-et-de-purs-mensonges-elon-musk-sen-prend-au-new-york-times-qui-accuse-spacex-davoir-copie-claude.html"
+      },
+      {
+       "label": "Numerama (Withings)",
+       "url": "https://www.numerama.com/tech/2411133-ca-na-jamais-ete-notre-objectif-withings-va-debloquer-son-application-sur-grapheneos.html"
+      },
+      {
+       "label": "Next (Spotify)",
+       "url": "https://next.ink/276471/sur-spotify-les-artistes-ia-ont-perdu-des-millions-dauditeurs/"
+      },
+      {
+       "label": "The Register (Voyager 1)",
+       "url": "https://www.theregister.com/science/2026/12/31/pushing-50-voyager-1-returns-to-science-operations/5318713"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "litterature",
+   "show": "litterature",
+   "title": "Parchemin & Plasma",
+   "tagline": "Ce qui appartient à tout le monde depuis minuit, une lettre tapée à la machine chez Lovecraft, des navires que personne n'a peut-être brûlés, et deux livres qui s'agrandissent quand on y entre",
+   "intro": "Bonsoir, et bienvenue dans Parchemin & Plasma.\n\nPremier janvier. Depuis minuit, des milliers d'œuvres ont changé de propriétaire. Ou plutôt, elles n'en ont plus. Elles sont à toi, à moi, à qui voudra. Le monstre de Frankenstein avec sa tête carrée, un éléphant en costume vert, et un ours qui aime le miel.\n\nCe soir, le fil est là. À qui appartient une histoire, et qu'est-ce qu'elle devient quand tout le monde s'en sert ? On ira dans le Vermont, chez un homme qui écrit des lettres de plus en plus inquiètes. On s'assiéra dans un train en face d'une vieille dame. On suivra une relique dans les rues d'Anvers, un premier janvier. On cherchera les navires d'un conquérant. Et pour finir, deux romans à lire, une forêt et une bibliothèque, toutes les deux plus grandes dedans que dehors.",
+   "outro": "Voilà pour ce soir.\n\nJ'ai lu la nouvelle de Lovecraft dans le texte, au moins ses premières lettres, sans aller te raconter la fin. Pour l'essai d'Ursula Le Guin, je n'avais que de longs extraits et deux commentaires, pas le texte entier. Les deux romans conseillés, je les connais par leurs critiques. Et trois de mes sites habituels ne se sont pas ouverts, dont Grimdark Magazine.\n\nSi tu as une heure ce soir, prends ton intégrale de Lovecraft et ouvre Celui qui chuchotait dans les ténèbres. Lis les lettres à voix haute. Écoute à quel moment la voix change. Bonne soirée, et bonne lecture.",
+   "chapters": [
+    {
+     "id": "minuit",
+     "title": "L'idée : ce qui est à toi depuis minuit",
+     "kicker": "Domaine public · 1er janvier 2027",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "summary": "Le 1er janvier libère des œuvres selon deux horloges : aux États-Unis, celles de 1931 ; en France, celles des auteurs morts en 1956, comme Milne, Brecht ou Léautaud. Avec des pièges : les traductions, les dessins de Winnie, et Babar.",
+     "script": "Quatre-vingt-quinze ans. C'est le temps qu'il a fallu attendre pour que le Frankenstein de mille neuf cent trente et un soit à tout le monde, aux États-Unis. Le film de James Whale, avec Boris Karloff. Et son jumeau, le Dracula de Béla Lugosi, sorti la même année.\n\nTu as les deux romans dans ta bibliothèque. Ceux-là sont libres depuis très longtemps. Mary Shelley, Bram Stoker, personne ne possède plus leurs livres. Mais l'image que tu as en tête quand on te dit Frankenstein, c'est celle du film. Et la réplique aussi. « Il est vivant ! » répété dans le laboratoire, ce n'est pas dans Shelley. C'est du cinéma. Depuis cette nuit, n'importe quel Américain peut reprendre la scène, la tourner à sa façon, la mettre dans un jeu.\n\nC'est le principe du domaine public, et il fonctionne avec deux horloges différentes.\n\nL'horloge américaine compte à partir de la publication. Quatre-vingt-quinze ans, et c'est fini. Cette année, c'est donc toute la récolte de mille neuf cent trente et un : Les Vagues de Virginia Woolf, Les Lumières de la ville de Chaplin, M le maudit de Fritz Lang.\n\nL'horloge française compte à partir de la mort de l'auteur. Soixante-dix ans. Ce sont donc ceux qui sont morts en mille neuf cent cinquante-six. Bertolt Brecht. Paul Léautaud et son énorme journal. Et Alan Alexander Milne, le père de Winnie l'ourson.\n\nEt c'est là que les pièges commencent. Winnie est libre, mais son texte seulement, et en anglais. Les dessins que tout le monde connaît sont d'un autre homme, Ernest Shepard, mort vingt ans plus tard. Ils restent protégés. Pour Brecht, c'est pareil avec la langue. Le texte allemand est libre. La traduction française que tu as peut-être lue au lycée, elle, appartient encore à sa traductrice ou à ses héritiers. Un éditeur qui voudrait publier Brecht en français doit négocier, ou payer une traduction neuve.\n\nEt Babar ? L'éléphant est né en mille neuf cent trente et un. Il est libre à New York depuis minuit. La liste américaine ne dit rien de son sort chez nous, et il faut toujours se poser la question pays par pays.\n\nJe trouve ça plus intéressant qu'un casse-tête de juriste. Une traduction est une œuvre. Un dessin est une œuvre. Ce qu'on appelle un livre, c'est souvent trois ou quatre personnes superposées, et chacune a son propre temps.\n\nEt puis il y a ce que ça permet. Jennifer Jenkins, qui tient cette liste chaque année à l'université Duke, prend un exemple simple. L'Odyssée. Aucun droit, aucun propriétaire, depuis toujours. Elle a donné Ulysse de Joyce, un film des frères Coen, et l'été dernier celui de Christopher Nolan. Trois mille ans, et on n'a pas fini de s'en servir.\n\nLa fantasy que tu aimes vit de ça. Les elfes, les dragons, les nains au fond des mines, tout vient d'histoires sans propriétaire. Si quelqu'un avait déposé le dragon, il n'y aurait pas de Tolkien. Une histoire qu'on a le droit de reprendre n'est pas une histoire abandonnée. C'est une histoire qui travaille encore.",
+     "flag": "Règles résumées d'après Duke University (droit américain) et deux articles français. Le statut de Babar en France n'a pas été vérifié. « L'été dernier » pour le film de Nolan : date de sortie de mémoire, l'article dit seulement 2026.",
+     "sources": [
+      {
+       "label": "Duke, Center for the Study of the Public Domain",
+       "url": "https://cspd.law.duke.edu/publicdomainday/2027"
+      },
+      {
+       "label": "Smithsonian Magazine",
+       "url": "https://www.smithsonianmag.com/arts-culture/happy-public-domain-day-starting-in-2027-you-will-be-free-to-summon-boris-karloffs-frankenstein-and-bela-lugosis-dracula-from-the-grave-180990117/"
+      },
+      {
+       "label": "France Jeunes (Brecht, Léautaud)",
+       "url": "https://france-jeunes.net/livres/domaine-public-2027-brecht-leautaud-liberent-traductions-brecht-non/"
+      },
+      {
+       "label": "Support Éditions (Milne)",
+       "url": "https://supporteditions.fr/production-livre-783240-domaine-public-2027-winnie-lourson-brecht-et-marie-laurencin-libres-de-droits-pour-les-editeurs"
+      }
+     ]
+    },
+    {
+     "id": "vermont",
+     "title": "L'œuvre : Celui qui chuchotait dans les ténèbres",
+     "kicker": "Lovecraft · fond, texte du domaine public",
+     "forme": "analyse",
+     "ouverture": "citation",
+     "chute": "image",
+     "summary": "La nouvelle de Lovecraft parue en août 1931 part d'une vraie inondation du Vermont. Un professeur sceptique correspond avec un fermier isolé. Presque toute la peur passe par le courrier : l'écriture, le papier, le silence entre deux lettres.",
+     "script": "« Gardez bien en tête que je n'ai vu, à la fin, aucune horreur visible. » La même année que ces deux monstres de cinéma, Lovecraft publie une nouvelle qui commence exactement à l'opposé. Pas de créature à l'écran. Un homme qui te prévient qu'il n'a rien vu, et que c'est bien le problème.\n\nCelui qui chuchotait dans les ténèbres paraît en août mille neuf cent trente et un, dans la revue Weird Tales. Elle est dans ton intégrale. Et je ne t'en raconterai que le début, parce que la fin dépend beaucoup de ce que tu n'auras pas vu venir.\n\nTout part d'un fait vrai. Le trois novembre mille neuf cent vingt-sept, le Vermont est noyé par une crue énorme. Lovecraft ajoute une seule chose. Des paysans racontent qu'ils ont vu passer des corps dans l'eau. Des corps roses, longs d'un mètre cinquante, avec une carapace et des ailes.\n\nLe narrateur s'appelle Wilmarth. Il enseigne la littérature, il collectionne le folklore, et il s'amuse de tout ça. Il écrit aux journaux. Il explique que ces histoires ressemblent à toutes les légendes du monde, des faunes grecs aux petits peuples d'Irlande. Il a raison, d'ailleurs. C'est un bon raisonnement. Et c'est par là qu'il se fait prendre.\n\nParce qu'un jour, une lettre arrive. Elle vient d'un certain Akeley, qui vit seul dans une vieille ferme, au pied d'une montagne. Elle est écrite à la main, d'une écriture serrée, à l'ancienne, la main d'un homme qui a passé sa vie dans les livres. Et l'homme est poli. Il dit : je suis d'accord avec vous sur presque tout. Seulement, j'ai des photographies.\n\nLa force du texte est dans cette correspondance. Lovecraft a une réputation de grand fabricant d'adjectifs, et elle n'est pas volée. Mais ici, il fait quelque chose de plus sobre. Il te fait lire du courrier. Il est question de colis qui se perdent, de chiens de garde, d'un voisin au regard fuyant. Akeley envoie un enregistrement sur cylindre de cire, capté la nuit dans les bois. Il conseille de passer par un autre bureau de poste, parce que celui d'à côté n'est plus sûr.\n\nOn est très près du roman d'espionnage. La peur ne vient pas de ce que disent les lettres, elle vient de ce qui leur arrive en route.\n\nAlors un conseil de lecture, et un seul. Fais attention à la matière. Regarde qui écrit à la main et qui écrit à la machine. Regarde les cachets de la poste, les formules de politesse, le ton. Lovecraft pose tout sur la table, sous ton nez, et son narrateur, qui est professeur de lettres, le remarque aussi. Il le remarque, et il trouve une explication raisonnable. C'est ce qu'il fait depuis la première page.\n\nUn critique, Robert Price, voit en Wilmarth le modèle du héros de Lovecraft : un homme qui commence dans une ignorance heureuse, et qui comprend trop tard. Un autre juge la fin prévisible. Elle l'est peut-être. Mais je crois que le lecteur est censé comprendre avant le personnage, et le regarder prendre le train quand même.\n\nLovecraft connaissait ces collines. Il y avait séjourné à la fin des années vingt. Il y voyait une Nouvelle-Angleterre plus ancienne, sans panneaux ni routes en ciment. Il y a dans ce regard un fond assez trouble, une peur de l'étranger qui traverse toute son œuvre, et qu'il faut lire en la voyant.\n\nIl reste une ferme blanche au bord d'un chemin, des chiens qui aboient toute la nuit, et quelqu'un, à l'intérieur, qui écrit tant qu'il a de la lumière.",
+     "flag": "Début et passages clés lus dans le texte original, intrigue contrôlée dans deux articles. Traduction de la première phrase par mes soins. Les avis de Price et de Weinberg sont cités par Wikipédia. Titre français de mémoire.",
+     "sources": [
+      {
+       "label": "Texte original",
+       "url": "https://www.hplovecraft.com/writings/texts/fiction/wid.aspx"
+      },
+      {
+       "label": "VTDigger",
+       "url": "https://vtdigger.org/2013/10/27/state-remembering-scary-tale-high-backwoods-townshend/"
+      },
+      {
+       "label": "Wikipédia",
+       "url": "https://en.wikipedia.org/wiki/The_Whisperer_in_Darkness"
+      }
+     ]
+    },
+    {
+     "id": "brown",
+     "title": "L'idée : la vieille dame qui ne rentre pas dans le vaisseau",
+     "kicker": "Le Guin et Woolf · fond",
+     "forme": "portrait",
+     "ouverture": "scène",
+     "chute": "question",
+     "summary": "En 1924, Virginia Woolf défend le roman avec une inconnue croisée dans un train, qu'elle appelle Mme Brown. Un demi-siècle plus tard, Ursula Le Guin demande si la science-fiction peut la faire monter à bord, et la trouve chez Tolkien.",
+     "script": "De la chambre où l'on écrit, on passe à un compartiment de train. Dans le coin, en face de toi, une vieille dame. Tu ne la connais pas. Elle est un peu usée, très propre. Virginia Woolf, dont Les Vagues devenait libre cette nuit aux États-Unis, l'a appelée Madame Brown.\n\nC'était en mille neuf cent vingt-quatre, dans un essai qui répondait à un romancier à succès, Arnold Bennett. Il reprochait à Woolf des personnages qui ne tenaient pas debout. Elle répond que lui et ses amis décrivent la maison, le loyer, le métier du père, et jamais la dame. Or tous les romans, dit-elle, commencent par une vieille dame dans le coin d'en face. Le roman n'a pas été inventé pour prêcher ou pour décrire la société. Il a été inventé pour elle.\n\nCinquante ans plus tard, Ursula Le Guin reprend la question et la pose à sa propre famille. Son essai s'appelle La science-fiction et Madame Brown. Et elle est dure. Elle regarde les vaisseaux spatiaux du genre, brillants, immenses. Ils peuvent contenir des capitaines héroïques en uniforme noir et argent, des savants fous, des seconds aux oreilles pointues. Ils peuvent tout contenir, écrit-elle. Sauf Madame Brown.\n\nTu vois ce qu'elle vise. Dans la science-fiction des années trente et quarante, l'astronaute n'est pas quelqu'un. C'est une fonction. Il appuie sur le bouton, il sauve la mission, et s'il avait un chagrin, ça gênerait l'intrigue.\n\nLa fantasy devrait être encore pire. Les contes et les mythes ne fabriquent pas des personnes, ils fabriquent des figures. La sorcière, la princesse, le dragon. Madame Brown ne peut pas entrer au pays des elfes, dit Le Guin, à moins d'être complètement transformée.\n\nEt pourtant, elle l'y trouve. Au milieu du vingtième siècle, dans l'endroit le plus improbable. Chez Tolkien. Madame Brown, c'est Frodon. Mais comme l'épopée n'a pas de place pour une personne entière, il a fallu la couper en morceaux. Frodon, c'est un bout. Sam, un autre. Gollum, et Sméagol qui parle dans Gollum, et Bilbo derrière. Mis ensemble, ils font un être humain, avec sa bonté, sa fatigue et sa faim.\n\nJe trouve que c'est une des plus belles choses qu'on ait dites sur Le Seigneur des anneaux. Ça explique pourquoi la montée vers la montagne fait si mal. On ne regarde pas trois personnages en conflit. On regarde quelqu'un qui se bat contre lui-même.\n\nPourquoi est-ce si important pour elle ? Maria Popova, dans The Marginalian, a cité cette semaine le passage où Le Guin répond. À quoi bon tous les objets de l'univers, s'il n'y a pas de sujet ? Elle précise aussitôt que l'humanité n'est pas si importante. Elle ne croit pas que nous soyons le but de quoi que ce soit. Mais nous sommes là, nous le savons, et ça nous oblige à faire attention.\n\nUn blogueur philosophe qui a commenté l'essai n'est pas convaincu. Pour lui, les histoires sans personnages profonds ont aussi leur noblesse, et le conte n'est pas un roman raté. Il a un bon argument. Ulysse a des ruses, il n'a pas vraiment d'états d'âme, et on ne s'ennuie pas avec lui.\n\nMais fais l'essai sur tes étagères. Prends Hypérion, Vision aveugle, Fondation. Tu te souviens des idées, c'est certain. Et dans lequel de ces vaisseaux y a-t-il, quelque part au fond, une vieille dame assise, que personne n'a remarquée ?",
+     "flag": "L'essai de Le Guin n'a été lu qu'en extraits, chez The Marginalian et dans deux commentaires. La description de Mme Brown (« usée, très propre ») est de mémoire. L'essai est daté de 1975 ou 1976 selon les sources. L'analyse de la montée vers la montagne est la mienne.",
+     "sources": [
+      {
+       "label": "The Marginalian",
+       "url": "https://www.themarginalian.org/2026/12/28/le-guin-life/"
+      },
+      {
+       "label": "The Gaming Philosopher",
+       "url": "https://gamingphilosopher.blogspot.com/2006/10/fantasy-storyteller-and-mrs-brown.html"
+      },
+      {
+       "label": "SciFi Mind",
+       "url": "https://www.scifimind.com/le-guin-what-is-science-fiction/"
+      },
+      {
+       "label": "Wikipédia (Woolf)",
+       "url": "https://en.wikipedia.org/wiki/Mr._Bennett_and_Mrs._Brown"
+      }
+     ]
+    },
+    {
+     "id": "anvers",
+     "title": "Les racines : le premier janvier d'Anvers",
+     "kicker": "Moyen Âge · 30 décembre",
+     "forme": "récit",
+     "ouverture": "fait",
+     "chute": "rappel",
+     "summary": "Au Moyen Âge, le 1er janvier est la fête de la Circoncision du Christ. À Anvers, on promenait ce jour-là une relique très particulière, achetée pour détourner les femmes d'une vieille statue romaine. Ça n'a pas marché.",
+     "script": "Une vieille dame dans un coin, ça se remarque à peine. Le défilé dont je vais te parler, impossible de le manquer. Au quatorzième siècle, chaque premier janvier, la ville d'Anvers sort en procession. Les magistrats, les corporations, la fanfare municipale. Et au milieu, gardée toute l'année par une confrérie qui a prêté serment, une relique. Le prépuce de Jésus.\n\nCe n'est pas une plaisanterie, et ce n'en était pas une pour eux. Le premier janvier tombe huit jours après Noël. Or l'évangile de Luc dit qu'au huitième jour, l'enfant fut circoncis, selon la loi juive, et reçut son nom. L'Église en a fait une fête, la Circoncision du Christ.\n\nLes théologiens y voyaient quelque chose de grave. C'était la première fois que Jésus versait son sang. L'historien de l'art Leo Steinberg parle d'un acompte, versé au nom de l'humanité. La mystique Catherine de Sienne écrit, elle, que Dieu a donné là de quoi faire un anneau, en gage du paiement complet qui viendrait sur la croix.\n\nEt il y a une logique de la relique. Jésus est monté au ciel avec son corps. Il ne reste donc rien de lui sur terre. Rien, sauf éventuellement ça. Tu imagines la valeur de la chose. Un historien a compté au moins trente et une églises qui affirmaient la posséder.\n\nMaintenant, pourquoi Anvers ? C'est là que l'histoire devient vraiment étrange. La ville possédait une vieille statue, restée de l'époque romaine. Elle représentait Priape, un dieu de la fertilité, et je te laisse imaginer comment on le représente. Les femmes d'Anvers avaient pris l'habitude d'en gratter des petits bouts de pierre, pour les mettre dans des potions. Elles l'ont tant gratté que la statue s'usait à vue d'œil.\n\nLe clergé n'arrivait pas à les en empêcher. Alors il a eu une idée. Opposer à une relique païenne une relique chrétienne, du même registre, en quelque sorte. On a fait venir le Saint Prépuce, en espérant que l'enthousiasme changerait de camp.\n\nÇa n'a pas pris. Les femmes ont continué. Et en quinze cent soixante-six, pendant les troubles religieux, des protestants ont détruit la relique.\n\nCe qui me plaît, c'est que cet échec ressemble à celui de la fête entière. Bien avant Anvers, en l'an cinq cent soixante-sept, un concile réuni à Tours se plaint du premier janvier. Les gens boivent, font la fête, s'offrent des cadeaux, comme les païens. Les évêques décident donc de mettre des litanies et une messe à la place, pour piétiner la coutume. C'est leur mot.\n\nIl y a une ombre dans cette histoire, et l'article ne la cache pas. Cette fête célèbre un geste juif. Certains peintres l'ont montré avec tendresse, un nourrisson fragile au milieu d'adultes penchés. D'autres en ont fait une caricature haineuse de celle ou celui qui tient la lame. La même scène a servi aux deux.\n\nTu aimes les mondes où les dieux se font concurrence, où les temples se construisent sur des temples. Ils n'ont pas eu à l'inventer. Il y a quatorze siècles, on essayait déjà de remplacer la fête du nouvel an par quelque chose de plus sérieux. Hier soir, à minuit, tu as pu constater le résultat.",
+     "flag": "D'après JSTOR Daily, lu en entier. L'histoire de la statue de Priape est rapportée comme un récit ancien, sa part de légende n'est pas précisée par l'article.",
+     "sources": [
+      {
+       "label": "JSTOR Daily",
+       "url": "https://daily.jstor.org/why-medieval-christians-celebrated-christs-circumcision/"
+      }
+     ]
+    },
+    {
+     "id": "tariq",
+     "title": "Une vie : Tariq, et les navires que personne n'a vus brûler",
+     "kicker": "Histoire · 30 décembre",
+     "forme": "récit",
+     "ouverture": "personnage",
+     "chute": "verdict",
+     "summary": "En 711, Tariq ibn Ziyad traverse le détroit et ouvre la conquête de l'Espagne. Ses navires brûlés, son discours célèbre, et même son origine n'apparaissent que des siècles plus tard dans les textes.",
+     "script": "Après une relique qu'on croyait vraie, un homme vrai qu'on a couvert de légendes. Il s'appelle Tariq ibn Ziyad. Son nom est resté sur la carte. Gibraltar, c'est Djebel Tariq, la montagne de Tariq.\n\nPrintemps sept cent onze. Il commande une armée venue d'Afrique du Nord, et il traverse le détroit. En quelques mois, il bat le roi des Wisigoths, et la péninsule Ibérique s'ouvre. Une présence musulmane de plusieurs siècles commence là.\n\nCe que tout le monde sait de lui tient en une image. Il débarque, il fait brûler ses navires. Et il dit à ses soldats : la mer est derrière vous, l'ennemi est devant. Où iriez-vous ? C'est une scène parfaite. Il n'y a rien à ajouter.\n\nL'historien Sedik Azzouz a fait une chose simple pour le site Medievalists. Il a rangé les sources par date, et il a regardé quand chaque détail apparaît.\n\nLe témoin le plus proche est une chronique latine, écrite en Espagne par un chrétien, une quarantaine d'années après. Elle nomme le commandant. Elle parle de la conquête. Elle ne dit pas un mot des navires. Le premier texte arabe conservé date du neuvième siècle. Il dit que Tariq était un client du gouverneur, donc un homme qui n'était pas arabe. Toujours pas de feu.\n\nLe feu apparaît vers onze cent deux. Quatre siècles plus tard. Dans un texte anonyme. C'est à peu près comme si on découvrait ce soir, dans un livre tout neuf, un détail spectaculaire sur la vie d'Henri IV.\n\nLe discours, lui, nous est connu par une version du treizième siècle. Une chercheuse, Omayra Herrero Soto, l'a étudié comme un morceau d'éloquence. Il en a toutes les qualités. L'attaque, l'adresse aux soldats, l'opposition entre la mer et l'ennemi. Et ce sont justement les qualités d'un texte composé, selon des règles qu'on retrouve dans d'autres batailles. Tariq a très bien pu parler à ses hommes. Ce qu'il a dit, on l'ignore.\n\nMême son origine bouge. Berbère, on le dit partout aujourd'hui. L'affirmation ne devient courante qu'à la fin du treizième siècle. Entre-temps, on l'a dit persan, ou arabe. Une spécialiste, Maribel Fierro, conclut que l'origine berbère reste la plus probable, sans que les textes permettent de le prouver.\n\nEt sa fin ? Après la conquête, il part vers l'Orient avec son supérieur, rendre des comptes au calife. Ensuite, les sources n'en parlent plus. Ce n'est pas un mystère, prévient Azzouz. C'est juste que personne n'a écrit la suite.\n\nIl y a un écho étonnant. Hernán Cortés, au Mexique, est célèbre pour la même chose. Il aurait brûlé ses vaisseaux. On pense aujourd'hui qu'il les a plutôt sabordés. Et une historienne suggère que la légende de Tariq a pu déteindre sur la sienne. Deux conquérants, à huit siècles d'écart, et la même flamme qui passe de l'un à l'autre. Une bonne histoire cherche toujours quelqu'un à qui arriver.\n\nAlors, a-t-il brûlé ses navires ? Probablement pas, et on ne pourra jamais l'exclure. Mais celui qui a inventé cette scène avait compris quelque chose que les chroniqueurs d'avant n'avaient pas vu. Une conquête, ça se raconte avec un plan. Une légende, ça commence quand on ne peut plus rentrer.",
+     "flag": "D'après Sedik Azzouz (Medievalists.net), qui s'appuie sur plusieurs travaux universitaires non lus ici. L'étymologie de Gibraltar est un rappel de mémoire, absent de l'article.",
+     "sources": [
+      {
+       "label": "Medievalists.net",
+       "url": "https://www.medievalists.net/2026/12/tariq-ibn-ziyad-the-conqueror-whose-story-changed-over-time/"
+      }
+     ]
+    },
+    {
+     "id": "mythago",
+     "title": "À lire ensuite : La Forêt des Mythagos, de Robert Holdstock",
+     "kicker": "Conseil · fantasy, 1984",
+     "forme": "analyse",
+     "ouverture": "annonce",
+     "chute": "conseil",
+     "summary": "Mythago Wood (Robert Holdstock, prix World Fantasy) : au retour de la guerre, un homme retrouve la maison familiale au bord d'un petit bois anglais. Dedans, les légendes prennent corps, et le bois n'a pas de fond.",
+     "script": "Le premier livre que je te propose ce soir pourrait s'appeler : d'où viennent les Tariq. C'est un roman de l'Anglais Robert Holdstock, Mythago Wood. En français, La Forêt des Mythagos. Il a reçu le prix World Fantasy, et il a plus de quarante ans.\n\nLe début. La Seconde Guerre mondiale vient de finir. Stephen Huxley rentre chez lui, dans la campagne anglaise, à la lisière d'un bois. Son père est mort, après avoir passé sa vie à étudier cette forêt jusqu'à en oublier ses enfants. Et son frère aîné est en train de prendre exactement le même chemin.\n\nVu de l'extérieur, le bois de Ryhope est petit. On en ferait le tour dans l'après-midi. Mais c'est un des derniers morceaux de la forêt primitive, et plus on y avance, plus il est grand. Le temps n'y passe pas à la même vitesse. Et il fabrique des gens. Il puise dans la mémoire de ceux qui l'approchent, et il en tire des figures de légende, en chair et en os. Le roman les appelle des mythagos. Un archer des bois. Un guerrier celte. Et derrière eux, des héros si anciens que plus personne ne connaît leur nom.\n\nL'idée est magnifique parce qu'elle prend le problème à l'envers. D'habitude, un auteur emprunte à la mythologie. Ici, c'est la mythologie qui t'emprunte. Et Holdstock ne fait pas de ses apparitions des fantômes élégants. Jonathan Thornton, de Fantasy Hive, insiste là-dessus : on sent leur odeur, leur poids. Ça commence comme un dossier scientifique, avec les carnets très secs du père. Et puis tu comprends ce que les carnets décrivaient.\n\nLes avis ne sont pas unanimes. À sa sortie, la revue Kirkus parlait d'une des idées les plus excitantes depuis des années, et trouvait que la fin s'enlisait dans les symboles. Thornton, lui, la juge parfaite et déchirante. Sur Goodreads, un peu plus de onze mille lecteurs lui donnent trois virgule sept sur cinq. C'est une note de livre qui divise, pas de livre qui plaît à tout le monde.\n\nJe te préviens de ce qui a vieilli. Il y a une femme au centre de l'histoire, sortie elle aussi du bois, et plusieurs hommes de la même famille en tombent amoureux. Le roman sait que c'est un rêve d'homme, puisque c'est la forêt qui l'a fabriquée à partir d'eux. Ça ne règle pas tout.\n\nPourquoi pour toi ? Tu as Beowulf, La Chanson de Roland, l'Edda et ses environs. Tu as aussi Annihilation, avec sa zone qui change ceux qui y entrent. Ce livre est au croisement des deux. Ce n'est pas un livre pour quelqu'un qui cherche de l'action et un système de magie bien expliqué. Il avance lentement, et il ne rend pas de comptes.\n\nSi tu le prends, lis-le avant la fin de l'hiver, quand les arbres sont nus et qu'on croit voir jusqu'au fond.",
+     "flag": "Roman non lu, présenté d'après deux critiques lues en entier et une fiche de lecteurs. Titre français de mémoire. Note Goodreads relevée le 1er janvier : 3,75 pour 11 447 notes. L'Edda en bibliothèque : approximation, il s'agit d'un livre sur la mythologie viking.",
+     "sources": [
+      {
+       "label": "Fantasy Hive",
+       "url": "https://fantasy-hive.co.uk/2017/11/mythago-wood-and-lavondyss-by-robert-holdstock/"
+      },
+      {
+       "label": "Kirkus",
+       "url": "https://www.kirkusreviews.com/book-reviews/robert-holdstock-3/mythago-wood"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/126192"
+      }
+     ]
+    },
+    {
+     "id": "mountchar",
+     "title": "À lire ensuite : La Bibliothèque de Mount Char, de Scott Hawkins",
+     "kicker": "Conseil · fantasy sombre, 2015",
+     "forme": "portrait",
+     "ouverture": "personnage",
+     "chute": "image",
+     "summary": "The Library at Mount Char (Scott Hawkins, 2015) : douze enfants enlevés par un homme qu'ils appellent Père étudient chacun un savoir interdit. Devenus adultes, ils apprennent que Père a disparu. Un livre drôle, violent, et très étrange.",
+     "script": "Après la forêt plus grande dedans que dehors, la bibliothèque. Et une femme qui marche pieds nus au bord d'une route américaine, la nuit, couverte de sang. Elle s'appelle Carolyn. Elle est bibliothécaire.\n\nC'est la première scène de The Library at Mount Char, La Bibliothèque de Mount Char en français. Scott Hawkins l'a publié en deux mille quinze, et c'était son premier roman.\n\nVoici d'où elle vient. Quand Carolyn avait huit ans, son quartier a été détruit. Un homme a recueilli les enfants qui restaient, douze en tout. Ils l'appellent Père. Il ne vieillit pas, il ressuscite les morts quand ça l'arrange, et il possède une bibliothèque qui contient à peu près tout ce qu'on peut savoir. À chaque enfant, il a confié un rayon, et un seul. L'un apprend à parler aux bêtes. Une autre à guérir, y compris de la mort. Le plus dangereux a reçu la guerre et le meurtre. Carolyn, elle, a reçu les langues. Toutes, et pas seulement celles des hommes.\n\nOn apprend, on obéit. Et quand on désobéit, les punitions de Père sont terribles.\n\nLe livre commence bien après, alors que ces enfants ont la trentaine. Père a disparu. Ils ne peuvent plus entrer chez eux. Et Carolyn a un plan, qu'elle ne dit à personne. Pas même à toi.\n\nKirkus, qui n'est pas tendre, lui avait donné une étoile, sa marque des livres à part, et parlait d'une œuvre entièrement originale, dérangeante et belle. BookBrowse recommande vivement, mais pas aux estomacs fragiles, et reconnaît qu'on s'y perd un peu. Le Dallas Morning News regrettait un dernier acte plus faible. Et du côté des lecteurs, l'écart avec le livre précédent est net : plus de quatre-vingt-dix mille notes sur Goodreads, et une moyenne au-dessus de quatre.\n\nCe qui revient partout, c'est le mélange. C'est très violent, et c'est drôle. Ces gens savent ranimer un mort, et le monde ordinaire leur est presque étranger. Le pire des douze se promène en gilet pare-balles et en tutu violet. On rit, et la page d'après, on ne rit plus.\n\nTu as les cinq premiers Dungeon Crawler Carl, donc je sais que ce mélange-là ne te fait pas peur. Et tu as Piranèse, avec cette immense maison dont on ne comprend les règles que peu à peu. Mount Char, ce serait Piranèse élevé par des loups. La question de fond est la même dans les deux : qu'est-ce que devient quelqu'un qu'on a enfermé avec un savoir trop grand ?\n\nIl n'est pas fait pour tout le monde. Il y a de la cruauté envers des enfants et des animaux, et elle n'est pas hors champ. Si tu n'es pas d'humeur, laisse-le sur la table. Il attendra.\n\nDeux livres, donc, deux lieux sans fond. Je te laisse devant le second. Dedans, tout ce qu'on peut savoir, rangé sur des rayons. Dehors, celle qui parle toutes les langues du monde, et qui n'a pas la clé.",
+     "flag": "Roman non lu, présenté d'après Kirkus et BookBrowse, lus en entier. L'avis du Dallas Morning News vient d'un résumé de recherche, l'article n'a pas été ouvert. Titre français de mémoire. Note Goodreads relevée le 1er janvier : 4,05 pour environ 94 000 notes. La cruauté envers les animaux est signalée par des lecteurs sur Goodreads.",
+     "sources": [
+      {
+       "label": "Kirkus",
+       "url": "https://kirkusreviews.com/book-reviews/scott-hawkins/the-library-at-mount-char"
+      },
+      {
+       "label": "BookBrowse",
+       "url": "https://www.bookbrowse.com/mag/reviews/index.cfm/book_number/3255/the-library-at-mount-char"
+      },
+      {
+       "label": "Goodreads",
+       "url": "https://www.goodreads.com/book/show/23363928"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fitness",
+   "show": "fitness",
+   "title": "WOD Lab",
+   "tagline": "Ce que tes muscles gardent d'une longue pause, le tempo lent qui ne sert presque à rien, une barre réglée sur ta force, et deux façons de gagner du temps en janvier",
+   "intro": "Bonsoir, et bienvenue dans WOD Lab, le carnet d'entraînement.\n\nPremier janvier. Les bonnes résolutions ont moins de vingt-quatre heures, et lundi, le râtelier sera pris. Alors ce soir, on parle de reprise. Pas de motivation, non. De mécanique.\n\nLe fil tient en une question : quand on a peu de temps, ou qu'on revient de loin, qu'est-ce qui compte, et qu'est-ce qu'on peut laisser tomber ? On commencera par ce qui reste dans un muscle après quatre mois sans barre. Ensuite, le tempo, ce fameux trois secondes à la descente. Puis une étude espagnole sur la charge du WOD, celle qu'on lit au tableau. On gagnera du temps avec deux exercices enchaînés. On verra si s'étirer rend fort. On passera un moment dans des bottes gonflables, et on finira en bref avec une plante indienne, des glucides, et ce que deviennent les résolutions au mois de février.",
+   "outro": "Voilà pour ce soir.\n\nPresque tout vient de résumés d'études, et pas des articles entiers. Je l'ai dit une fois, je le redis : un résumé donne l'effet, il cache souvent les détails du protocole. J'ai laissé de côté une dizaine d'articles sur les épaules attirantes et les abdos dessinés. Et plusieurs sites sur HYROX ne se sont pas ouverts.\n\nSi tu reprends demain, prends une barre plus légère que ton orgueil, compte tes séries, et rentre chez toi avec un peu de réserve. Bonne soirée, et bonne séance.",
+   "chapters": [
+    {
+     "id": "memoire",
+     "title": "Reprendre à zéro ? Pas tout à fait",
+     "kicker": "Reprise · fond, deux essais",
+     "forme": "explication",
+     "ouverture": "chiffre",
+     "chute": "verdict",
+     "summary": "À Oslo, douze personnes s'entraînent d'un seul bras, s'arrêtent seize semaines, puis reprennent des deux. Le bras déjà entraîné a gardé ses noyaux supplémentaires. Mais il ne progresse pas clairement plus vite que l'autre.",
+     "script": "Seize semaines sans toucher une barre. C'est la pause qu'on a imposée à douze personnes à l'École norvégienne des sciences du sport, à Oslo. Et l'idée de départ était maligne. Avant la pause, elles avaient musclé un seul bras. Pendant dix semaines, des flexions du coude, d'un côté seulement. Après la pause, elles ont repris avec les deux.\n\nDu coup, chaque personne se compare à elle-même. Même sommeil, même assiette, mêmes gènes. Un bras qui a déjà vécu ça, et un bras débutant.\n\nLa question, c'est la mémoire musculaire. Tout le monde l'a sentie : ce qu'on a mis un an à construire revient en quelques semaines. Mais où est-ce rangé ? L'hypothèse la plus connue parle des noyaux. Une fibre musculaire est une très longue cellule, et elle a beaucoup de noyaux, qui commandent la fabrication des protéines. Quand elle grossit, elle en recrute. Et s'ils restaient, même quand le muscle fond ?\n\nD'après le résumé, ils restent. Après l'entraînement, les fibres rapides ont gagné environ un tiers de noyaux. Après la pause, les fibres ont rétréci. Les noyaux, non. À la reprise, le bras expérimenté avait encore un tiers de noyaux de plus que l'autre.\n\nLà, on a envie de conclure que le bras entraîné est reparti plus vite. Et c'est ce que les chercheurs n'ont pas trouvé. Il finit avec des fibres rapides plus grosses, c'est vrai. Mais le gain pendant la reprise n'est pas différent entre les deux bras. Les outils sont restés sur l'établi. On n'a pas pu montrer qu'ils font gagner du temps.\n\nUne équipe finlandaise, à Jyväskylä, a regardé ailleurs. Dix semaines de musculation, dix semaines d'arrêt, dix semaines de reprise, avec des biopsies à chaque étape. Cette fois, on compte les protéines. La plupart montent avec l'entraînement et redescendent à l'arrêt, surtout celles qui servent à produire de l'énergie avec l'oxygène. Mais quelques-unes restent élevées plus de deux mois après la dernière séance. Là aussi, une trace.\n\nCe que ça donne quand on met les deux bout à bout. Il y a bien une mémoire inscrite dans le muscle, et elle dure des mois. Ce qui disparaît le plus vite, c'est le moteur, l'endurance locale. Ce qui reste le mieux, c'est la charpente. Ça colle avec ce que raconte n'importe qui après l'été : la barre est à peu près là, le souffle ne l'est plus.\n\nLes limites sont sérieuses. Douze personnes d'un côté, une trentaine de l'autre, toutes débutantes au départ. Chez quelqu'un qui a dix ans de pratique, on suppose que la trace est plus profonde. On le suppose.\n\nMon classement : solide sur le fait que quelque chose reste, prometteur sur le quoi, et pas prouvé du tout sur la vitesse du retour. Ça suffit pour une consigne simple. Une pause longue n'efface pas tout. Le corps a gardé le dossier, et c'est le cardio qu'il faudra rouvrir en premier.",
+     "flag": "Deux résumés lus (Journal of Physiology, 2024 et 2025). Petits effectifs, débutants. La conclusion pratique sur le souffle est une interprétation : elle s'appuie sur les protéines du métabolisme aérobie, pas sur une mesure de performance.",
+     "sources": [
+      {
+       "label": "PubMed 39159314",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39159314/"
+      },
+      {
+       "label": "PubMed 40183698",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40183698/"
+      }
+     ]
+    },
+    {
+     "id": "tempo",
+     "title": "L'étude : trois secondes à la descente, pour quoi faire ?",
+     "kicker": "Hypertrophie · fond, méta-analyse",
+     "forme": "analyse",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "summary": "Une méta-analyse new-yorkaise (14 études) compare tempo lent et tempo rapide à volume contrôlé : presque aucune différence sur le muscle. Une autre revue voit un petit avantage de la descente lente pour la force chez les entraînés, et un coût pour le saut.",
+     "script": "Après ce que le muscle garde, ce qu'on lui demande. Tu reconnaîtras la scène : quelqu'un descend au squat en comptant à voix haute. Un, deux, trois. Le coach approuve. Le temps sous tension, c'est ce qui fait pousser, dit-on.\n\nL'équipe de Brad Schoenfeld, à New York, a voulu vérifier, avec une exigence simple. Ne garder que les études où tout le reste était identique. Il en reste quatorze. D'un côté, des répétitions lentes, environ trois secondes et demie. De l'autre, des rapides, autour d'une seconde.\n\nRésultat sur le muscle : les deux font grossir, et presque autant. L'écart est minuscule, et s'il penche quelque part, c'est du côté du rapide. Que l'on ralentisse la montée ou la descente, le haut ou le bas du corps, qu'on aille à l'échec ou pas, on reste dans le presque rien.\n\nPourquoi l'idée tient-elle si bien, alors ? Parce que la série lente brûle. Et on prend la brûlure pour une preuve. Or quand on ralentit, on fait moins de répétitions, ou on met moins lourd. Le muscle fait ses comptes à la fin, et il trouve à peu près le même total.\n\nUne deuxième revue, venue d'Auckland, s'est occupée seulement de la descente. Neuf études, un peu plus de cent soixante personnes. Elle ajoute deux nuances intéressantes. Chez les gens déjà entraînés, la descente lente donne une force égale, ou légèrement meilleure. En revanche, pour le saut vertical, c'est net : la descente rapide est préférable. Celui qui s'entraîne à freiner longtemps apprend à freiner longtemps. Il n'apprend pas à rebondir.\n\nEt le rebond, dans une box, c'est la moitié du programme. Le box jump, le thruster, l'épaulé-jeté. Un cycle entier de squats lents, pour quelqu'un qui cherche à passer plus vite sous la barre, ce n'est pas neutre.\n\nAlors, à quoi sert un tempo ? À autre chose que le volume musculaire, et c'est déjà beaucoup. Il sert à apprendre un mouvement. Trois secondes de descente, c'est le temps de sentir où part le genou. Il sert à rendre une petite charge plus difficile, quand on reprend, ou quand la salle est pleine et qu'il ne reste que les disques de dix. Il sert à calmer quelqu'un qui tombe au fond du squat comme une pierre. Ça, les études citées ne l'ont pas mesuré, c'est de la pratique de coach.\n\nLe vrai message est presque une libération. Pendant une série, tu as déjà assez de choses à surveiller : le dos, la profondeur, le souffle, ce qu'il reste dans le réservoir. Le chronomètre intérieur, tu peux l'éteindre. Il suffit de contrôler la barre, c'est-à-dire de pouvoir l'arrêter quand on veut.\n\nEn une phrase, pour que ça reste. Le muscle compte les séries difficiles, et il ne regarde pas la montre.",
+     "flag": "Deux résumés lus. Schoenfeld et coll. : différence groupée de 0,09 en faveur du rapide, intervalle incluant zéro. Auckland : 9 études, 166 participants, certitude modérée. Les usages pédagogiques du tempo ne viennent pas de ces études.",
+     "sources": [
+      {
+       "label": "PubMed 42709703",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/42709703/"
+      },
+      {
+       "label": "PubMed 40692176",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/40692176/"
+      }
+     ]
+    },
+    {
+     "id": "relatif",
+     "title": "La perf : la barre du tableau, ou la tienne ?",
+     "kicker": "CrossFit · fond, étude espagnole",
+     "forme": "récit",
+     "ouverture": "question",
+     "chute": "conseil",
+     "summary": "À Elche, 35 pratiquants font deux fois le même type d'AMRAP : une fois avec la charge imposée, une fois avec un pourcentage de leur maximum. Avec la charge ajustée, l'écart entre les plus forts et les autres disparaît, pour un effort cardiaque identique.",
+     "script": "Et la charge, justement, qui la décide ? Dans beaucoup de box, c'est le tableau. Une charge pour les hommes, une pour les femmes, et chacun se débrouille. À l'université d'Elche, en Espagne, trente-cinq pratiquants ont servi à regarder ce que ça change.\n\nDeux jours, deux circuits construits pareil. De la force, de la gymnastique, du cardio, et le plus de tours possible dans le temps donné. Un jour, la barre est la même pour tout le monde. L'autre jour, elle est réglée sur chacun, en pourcentage de son maximum. Le reste ne bouge pas. Et on sépare ensuite les participants en deux, les plus forts et les moins forts, d'après leur push press rapporté au poids du corps.\n\nAvec la barre imposée, ce qu'on attend arrive. Plus tu es fort, plus tu fais de répétitions. Le lien est étroit. Et ceux qui sont moins forts disent que c'était plus dur, pour un score plus bas.\n\nAvec la barre ajustée, l'écart entre les deux groupes s'efface. Mêmes scores, même difficulté ressentie. Et voilà le point le plus utile : le cœur et le lactate, eux, sont restés au même niveau. Personne n'a fait une séance au rabais. Les plus forts ont eu une barre plus lourde, ils ont fait un peu moins de répétitions, et leur corps a travaillé autant.\n\nÇa dit quelque chose sur ce qu'on mesure quand on compare des scores au tableau. Dans un circuit avec une charge fixe, une bonne partie du classement était décidée avant le départ, au râtelier. Ce n'est pas injuste, c'est le sport. L'Open fonctionne comme ça, et il faut s'y préparer. Mais ce n'est pas toujours de l'entraînement.\n\nPense à un circuit avec des thrusters. Pour l'un, la barre représente un tiers de son maximum. Il enchaîne, il souffle, c'est du cardio. Pour son voisin, la même barre en représente les deux tiers. Il fait des séries de trois, il pose, il attend. Ils ont le même papier au mur, et ils n'ont pas fait la même séance.\n\nIl y a deux semaines, on parlait de l'épaulé-jeté en cinq minutes, où les charges légères déplaçaient plus de kilos au total. C'est la même leçon par un autre bout. Le pourcentage de ton maximum décide de la nature de l'effort, bien plus que le nom du WOD.\n\nL'étude a ses bornes. Trente-cinq personnes, une seule forme de circuit, une mesure sur le moment. Elle ne dit pas qui progresse le plus après trois mois. Et il manque une chose pour appliquer la consigne : il faut connaître ses maximums, et ils bougent.\n\nÀ essayer la semaine prochaine, donc. Avant le départ, demande-toi combien de répétitions de suite tu ferais avec cette barre, à froid. Si la réponse est cinq alors que l'exercice en réclame quinze, enlève des disques. Tu ne triches pas, tu reviens dans la séance que le coach avait prévue.",
+     "flag": "Résumé seul (International Journal of Sports Medicine, 2024), 35 participants, effet aigu seulement. L'exemple des thrusters et la règle des répétitions à froid sont des illustrations de coach, pas des résultats de l'étude.",
+     "sources": [
+      {
+       "label": "PubMed 38109900",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38109900/"
+      }
+     ]
+    },
+    {
+     "id": "superset",
+     "title": "À tester : deux exercices, un seul repos",
+     "kicker": "Gain de temps · fond, méta-analyse",
+     "forme": "mode d'emploi",
+     "ouverture": "fait",
+     "chute": "transition",
+     "summary": "Dix-neuf études sur les supersets : même force et même muscle gagnés, pour une séance plus courte. À une condition, choisir des muscles opposés. Deux exercices pour le même muscle font au contraire perdre du volume.",
+     "script": "Une salle bondée de janvier a une qualité, elle oblige à penser au temps. Et sur le temps, on a une réponse plutôt claire. Enchaîner deux exercices avec très peu de repos entre les deux donne à peu près les mêmes progrès que de les faire séparément.\n\nÇa s'appelle un superset, et une équipe de Grenade a rassemblé dix-neuf études dessus, un peu plus de trois cents personnes. Sur des semaines d'entraînement, les gains sont semblables. Force, endurance de force, volume musculaire, aucune différence visible. Et la séance est nettement plus courte.\n\nLa facture existe quand même. Le lactate monte davantage, la dépense d'énergie aussi, et on trouve ça plus dur. Logique, on a enlevé les pauses. En revanche, les marqueurs de dégâts musculaires ne sont pas plus élevés, et les gens ne se sentent pas moins bien récupérés.\n\nTout dépend de ce que tu mets ensemble. Et là, deux règles, pas plus.\n\nPremière règle, associe des muscles opposés. Pousser, puis tirer. Développé couché et rowing. Développé militaire et tractions. Extension du genou et flexion. Dans ces paires, les études trouvent même un peu plus de répétitions qu'avec des séries classiques. Pendant que les pectoraux travaillent, le dos se repose, et inversement. Tu ne supprimes pas le repos, tu le remplis.\n\nDeuxième règle, évite de doubler le même mouvement. Développé couché suivi de pompes, squat suivi de fentes. Là, le deuxième exercice se fait sur un muscle déjà vidé, et le volume total baisse. Ça donne une sensation formidable, et moins de travail au bout du compte. Garde ça pour les jours où tu cherches la sensation.\n\nVoilà comment je le monterais pour une reprise, en une demi-heure. Dix minutes d'échauffement, sérieusement. Ensuite une première paire, développé et rowing, trois ou quatre séries. Tu fais le premier, tu respires le temps de changer de place, tu fais le second, puis une minute et demie à deux minutes de vrai repos. Après, une deuxième paire, une flexion de jambes légère et des relevés de genoux à la barre. Et c'est tout.\n\nUn exercice ne va dans aucune paire, c'est le soulevé de terre lourd, ou un squat proche du maximum. Le résumé n'en parle pas, c'est une précaution de coach. Quand le risque est dans le dos et que tout dépend de la technique, on ne cherche pas à gagner quatre minutes.\n\nEt pour les mouvements d'haltérophilie, pareil. L'arraché n'aime pas l'essoufflement.\n\nMon verdict sur la preuve : solide pour le gain de temps, rassurant pour les progrès, avec des protocoles assez différents les uns des autres. Et si tu as un voisin qui attend la barre, tu viens de lui libérer un quart d'heure. Restent les minutes d'après la séance, celles où tout le monde s'allonge sur un tapis.",
+     "flag": "Résumé seul (Sports Medicine, 2025 ; 19 études, 313 participants). Le détail de la séance proposée et les exceptions (soulevé de terre, haltérophilie) sont des choix de prudence, pas des résultats. Ce n'est pas un conseil médical.",
+     "sources": [
+      {
+       "label": "PubMed 39903375",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/39903375/"
+      }
+     ]
+    },
+    {
+     "id": "etirer",
+     "title": "L'étude : s'étirer rend-il plus fort ?",
+     "kicker": "Souplesse · fond, méta-analyse",
+     "forme": "analyse",
+     "ouverture": "question",
+     "chute": "verdict",
+     "summary": "Quarante-deux études, plus de 1 300 personnes : des étirements statiques réguliers font gagner un peu de force et un peu de muscle. Mais l'effet est petit, et il faut étirer longtemps, souvent, pendant des semaines.",
+     "script": "Le tapis, donc. On s'y étire pour être souple, ou parce qu'on l'a toujours fait. Et si ça rendait plus fort ? La question a l'air absurde. Elle est prise très au sérieux à l'université de Graz, en Autriche, où un groupe de chercheurs travaille dessus depuis plusieurs années.\n\nLe raisonnement n'est pas bête. Ce qui fait grandir un muscle, c'est en bonne partie la tension. Soulever une barre met de la tension. Tenir un étirement profond en met aussi, d'une autre façon, pendant longtemps. Alors peut-être que le muscle ne fait pas complètement la différence.\n\nIls ont réuni quarante-deux études, treize cents participants environ. Et la réponse est oui. Un petit oui. La force maximale augmente un peu. Le volume musculaire aussi, encore plus légèrement.\n\nMaintenant, les conditions. L'effet apparaît quand on étire longtemps, souvent, et pendant des semaines. Avec des doses faibles, il disparaît dans le bruit. Autrement dit, les trente secondes de mollet contre le mur à la fin du cours ne font rien de ce côté-là. Elles peuvent faire du bien, c'est une autre affaire.\n\nEt les auteurs sont clairs sur la comparaison. C'est moins efficace que la musculation. Ils parlent d'une alternative possible, pas d'un remplacement.\n\nAlors qui ça peut intéresser ? Quelqu'un qui ne peut pas charger. Une jambe immobilisée, une reprise après une blessure, sous la conduite d'un professionnel de santé. Ou quelqu'un qui passe ses soirées dans un canapé, et qui pourrait les passer en étirant ses mollets sans y penser. Le temps est long, mais il est disponible.\n\nPour un crossfitteur en bonne santé, le calcul est vite fait. Si tu as une heure, la barre la rentabilise mieux. Et si tu t'étires parce que ta position de squat est bloquée à la cheville, continue, c'est une bonne raison. Tu travailles l'amplitude, et c'est elle qui te permettra de charger mieux.\n\nIl y a une crainte ancienne que je voudrais remettre à sa place. On a longtemps répété que les étirements rendent faible. Il y a une part de vrai sur le moment : un étirement long, juste avant un effort maximal, peut coûter un peu de force. Mais sur des semaines, ces quarante-deux études montrent plutôt l'inverse. Les deux phrases sont compatibles, parce qu'elles ne parlent pas de la même durée.\n\nC'est d'ailleurs une bonne façon de lire toutes les études d'entraînement. Il y a ce qui se passe dans l'heure, et ce qui reste après deux mois. Les courbatures, le lactate, la brûlure, tout ça vit dans l'heure.\n\nVerdict gradué. L'effet existe, c'est assez solide. Son utilité pour quelqu'un qui s'entraîne déjà est anecdotique. S'étirer rend un peu plus fort, à peu près comme marcher rend un peu plus endurant. C'est vrai, c'est bon à prendre, et ça ne remplace pas le travail.",
+     "flag": "Résumé seul (Sports Medicine Open, 2024 ; effets moyens de 0,30 pour la force et 0,20 pour le muscle). La perte de force immédiate après un étirement long est un rappel général, non tiré de ce résumé. Rien ici n'est un avis médical.",
+     "sources": [
+      {
+       "label": "PubMed 38637473",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/38637473/"
+      }
+     ]
+    },
+    {
+     "id": "bottes",
+     "title": "L'étude : les bottes qui serrent, et la jambe qui ne répond pas",
+     "kicker": "Récupération · résumé, 30 décembre",
+     "forme": "explication",
+     "ouverture": "scène",
+     "chute": "rappel",
+     "summary": "Une revue de treize essais sur les brassards, garrots et bottes de compression après l'effort : un peu moins de douleur à 24 et 48 heures, mais pas de retour prouvé de la force. Et aucune étude n'est à l'abri des biais.",
+     "script": "Autre décor de fin de séance. Un athlète allongé, les jambes dans deux grandes bottes noires qui se gonflent et se dégonflent. Il ferme les yeux. On dirait que ça marche. Une revue parue mercredi a regardé si c'est le cas.\n\nElle réunit trois familles d'appareils qui ont un point commun, ils serrent. Les bottes à compression. Le garrot posé au repos, après l'effort. Et une méthode qui coupe la circulation quelques minutes puis la relâche. Treize essais, trois cents personnes, surtout des hommes jeunes, tous après une séance faite exprès pour abîmer les jambes.\n\nPremière mesure, la douleur. Elle baisse. À vingt-quatre heures et à quarante-huit heures, ceux qui ont été serrés disent avoir moins mal. L'effet est moyen, il n'est pas ridicule.\n\nDeuxième mesure, la jambe elle-même. Est-ce qu'elle pousse, est-ce qu'elle saute comme avant ? Et là, on ne sait pas. Il y a une petite tendance, trop floue pour conclure. Sur la fonction, rien d'établi.\n\nC'est le point à retenir, et les auteurs le disent mieux que moi. Avoir moins mal ne veut pas dire être prêt. Ce sont deux horloges différentes. On l'avait déjà vu à la mi-décembre, avec les moyens de soulager les courbatures chez les sportifs d'endurance. Le ressenti revient avant la force, et quelquefois sans elle.\n\nIl y a un autre détail, plus embêtant. Aucun de ces essais n'a été jugé à faible risque de biais. Et on comprend pourquoi. Comment faire une fausse botte ? Quand une machine te masse les cuisses pendant une demi-heure, tu le sais. Et si tu sais, tu as envie que ça serve à quelque chose. Mardi, on parlait de la caféine promise et jamais donnée. La botte a le même avantage, en plus cher.\n\nFaut-il s'en moquer ? Non. Passer trente minutes allongé, au calme, sans téléphone, à respirer, c'est peut-être la meilleure partie du protocole. Et si ça te fait dormir, tant mieux. Il faut seulement savoir ce qu'on achète. Du confort, avec une preuve faible. Pas une séance de plus dans la semaine.\n\nLe piège serait là, d'ailleurs. Une jambe qui ne fait plus mal est une jambe à qui on fait confiance. On charge, et le muscle n'est pas revenu. L'outil qui cache le signal peut te pousser à rater le bon moment pour attendre.\n\nPour savoir si tu es prêt, il y a beaucoup moins cher. La vitesse de ta première série d'échauffement. Un saut sur place, comparé à celui des bons jours. Ta poignée sur un dynamomètre, si la salle en a un. On l'évoquait lundi.\n\nLa douleur te raconte la séance d'hier. Seul le mouvement te renseigne sur celle d'aujourd'hui.",
+     "flag": "Résumé seul, 13 essais, 305 participants. Certitude jugée très faible pour la douleur, faible pour la récupération de la force. Les tests maison de fin de chapitre sont des usages courants, pas des conclusions de la revue. Ne pas utiliser de garrot sans encadrement.",
+     "sources": [
+      {
+       "label": "PubMed 43258615",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43258615/"
+      }
+     ]
+    },
+    {
+     "id": "bref",
+     "title": "En bref : une plante, des glucides, l'humeur et les résolutions",
+     "kicker": "Quatre études · 19 au 31 décembre, et fond",
+     "forme": "brèves",
+     "ouverture": "annonce",
+     "chute": "image",
+     "summary": "L'ashwagandha affiche des gains étonnants chez 60 hommes, à prendre avec prudence. Les 120 grammes de glucides par heure ne sont pas pour tout le monde. L'humeur avant un ultra ne prédit pas bien l'arrivée. Et s'accrocher ne suffit pas à tenir une résolution.",
+     "script": "Quatre études en bref, avant de ranger la barre.\n\nUne plante, d'abord. L'ashwagandha, très à la mode, vient de la médecine indienne. Un essai publié hier a donné de l'extrait ou un placebo à soixante hommes qui s'entraînaient depuis au moins trois mois. Deux mois plus tard, le groupe de la plante a gagné plus de deux fois plus au développé couché, et trois fois plus au squat. Ça paraît énorme. C'est justement ce qui doit ralentir la main vers le portefeuille. Presque tous les indicateurs sont positifs, de la poigne à la testostérone, en passant par l'inflammation. En science du sport, quand tout marche en même temps, on attend qu'une autre équipe recommence. Et si tu prends un traitement, ça se discute avec un médecin.\n\nLes glucides, maintenant. Une synthèse polonaise, racontée par u-Trail, revient sur la mode des cent vingt grammes par heure en course. Au-delà de quatre-vingt-dix grammes, le bénéfice sur la performance n'est pas bien démontré. Et un amateur qui met deux fois plus de temps que le vainqueur ne brûle pas la même chose à l'heure. Copier le ravitaillement du champion, c'est souvent copier ses soucis de ventre.\n\nTroisième étude, cent sept coureurs d'ultra au Brésil. On leur a fait remplir des questionnaires d'humeur avant le départ. Ceux qui ont abandonné semblaient un peu plus tendus, un peu plus confus. Et puis les auteurs ont fait la correction qu'il faut faire quand on teste beaucoup de choses à la fois. Plus rien ne tenait. Ils l'écrivent eux-mêmes. Je trouve ça précieux, et c'est pour ça que j'en parle. Une étude qui dit « nous n'avons rien de sûr » vaut mieux que dix qui oublient de le dire. Si tu es nerveux sur une ligne de départ, ce n'est pas un présage.\n\nEt pour finir, le sujet du jour. Des chercheurs ont suivi cent quatre-vingt-deux Australiens et Britanniques, pendant deux mois, avec leur résolution du nouvel an. Surtout du sport et de l'alimentation, évidemment. Souvent les mêmes que l'année d'avant. Ils pensaient que les plus tenaces tiendraient mieux. Ce n'est pas le cas. Les gens souples, ceux qui savent changer d'objectif en route, ne tiennent pas mieux non plus. Mais ils se portent mieux, pendant toute la période.\n\nAutre observation : la plupart des résolutions étaient vagues. Me remettre en forme. Manger mieux. Rien qu'on puisse cocher.\n\nHier, on donnait le seuil des quatre séances par semaine pendant six semaines. Ce soir, j'ajoute qu'on a le droit de réviser le plan sans se sentir coupable. Trois séances au lieu de quatre, ce n'est pas l'échec de la résolution. C'est sa deuxième version.\n\nDans une box, quelque part, le tableau est encore couvert du dernier WOD de décembre. Lundi, quelqu'un passera l'éponge, et il écrira une date en haut, à gauche.",
+     "flag": "Ashwagandha : résumé seul, hommes uniquement, une seule équipe ; financement non précisé dans le résumé. Glucides : d'après u-Trail, la synthèse de Nutrients n'a pas été lue. Ultra : étude exploratoire, aucune association après correction. Résolutions : étude de 2021, résumé seul. Aucun conseil médical.",
+     "sources": [
+      {
+       "label": "PubMed 43259953",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43259953/"
+      },
+      {
+       "label": "u-Trail",
+       "url": "https://www2.u-trail.com/ultra-trail-une-nouvelle-etude-scientifique-parue-ce-mois-ci-remet-en-cause-la-consommation-excessive-de-glucides/"
+      },
+      {
+       "label": "PubMed 43256258",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/43256258/"
+      },
+      {
+       "label": "PubMed 33802749",
+       "url": "https://pubmed.ncbi.nlm.nih.gov/33802749/"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

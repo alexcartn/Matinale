@@ -1422,5 +1422,25 @@
  [
   "\\bCAT\\b",
   "Cat"
+ ],
+ [
+  "\\bRSA\\b",
+  "R S A"
+ ],
+ [
+  "\\bP-256\\b",
+  "P deux cent cinquante-six"
+ ],
+ [
+  "\\bAkeley\\b",
+  "Ékli"
+ ],
+ [
+  "\\bmythagos\\b",
+  "mitagos"
+ ],
+ [
+  "\\bMythagos\\b",
+  "Mitagos"
  ]
 ]
